@@ -1,0 +1,11 @@
+@font-face{font-family:"Literata";src:url("../fonts/Literata.ttf")}
+body{font-family:Literata,Georgia,serif;font-size:11pt;line-height:1.55;color:#1b2433;max-width:42em;margin:auto}
+h1{font-size:1.6em;line-height:1.25;margin:2.2em 0 .6em;page-break-before:always;break-before:page}
+h3{font-size:1.1em;margin:1.6em 0 .4em}
+p{margin:0 0 .7em;text-align:left}
+p.src{font-size:.82em;color:#5a6475}
+img{max-width:100%}
+a{color:#2c4fa3}
+header#title-block-header{text-align:center;margin:30vh 0 0}
+header .title{font-size:2.2em;page-break-before:avoid;break-before:avoid}
+nav#TOC{break-before:page}
