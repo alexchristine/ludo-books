@@ -6,13 +6,13 @@ R = pathlib.Path(__file__).resolve().parents[1]; SRC = pathlib.Path(sys.argv[1])
 NAMES = {  # tên tranh tiếng Việt, hoạ sĩ, năm
  "game-design-concepts": ("Trò chơi của trẻ em", "Pieter Bruegel Cha", "1560"),
  "game-design-snacks": ("Lâu đài bài", "Jean Siméon Chardin", "khoảng 1737"),
- "game-based-and-adaptive-learning-strategies": ("Cô giáo nhỏ", "Jean Siméon Chardin", "khoảng 1737"),
+ "game-based-and-adaptive-learning-strategies": ("Bài học âm nhạc", "Gerard ter Borch Con", "khoảng 1670"),
  "game-research-methods": ("Nhà thiên văn", "Johannes Vermeer", "1668"),
  "game-design-research": ("Nhà địa lý", "Johannes Vermeer", "1668–1669"),
  "playing-at-a-distance": ("Kẻ lữ hành trên biển sương", "Caspar David Friedrich", "khoảng 1817"),
  "cultural-game-studies": ("Cuộc chiến giữa Lễ hội và Mùa chay", "Pieter Bruegel Cha", "1559"),
  "open-design-now": ("Kẻ trộm dâu (mẫu vải)", "William Morris", "1883"),
- "viet-nam-phong-tuc": ("Mục đồng đọc sách (tranh Đông Hồ)", "Tranh dân gian Đông Hồ", ""),
+ "viet-nam-phong-tuc": ("Hũ gốm có nắp", "gốm Việt Nam", "thế kỷ 15"),
  "the-well-read-game": ("Cô gái đọc sách", "Jean Honoré Fragonard", "khoảng 1769"),
  "characteristics-of-games": ("Những người chơi bài", "Paul Cézanne", "khoảng 1890"),
 }
@@ -50,7 +50,7 @@ for b in d["books"]:
     dr.text((40, yy + 8), ", ".join(b["authors"])[:48], font=a, fill="#57514a")
     out = R / "assets/covers" / f"{s}.jpg"; im.save(out, quality=86)
     nm, ar, yr = NAMES[s]; m = meta[s]
-    b["cover"] = {"path": f"assets/covers/{s}.jpg", "source_name": "Wikimedia Commons", "source_url": m["page"],
+    b["cover"] = {"path": f"assets/covers/{s}.jpg", "source_name": ("Art Institute of Chicago" if "artic.edu" in m["page"] else "Wikimedia Commons"), "source_url": m["page"],
                   "art": f"{nm}, {ar}" + (f" ({yr})" if yr else ""), "license": m["license"]}
     n += 1
 p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n")

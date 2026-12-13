@@ -76,7 +76,7 @@
         }
       ],
       "cover": {
-        "path": "assets/covers/game-design-concepts-vi.jpg",
+        "path": "assets/covers/game-design-concepts.jpg",
         "source_name": "Wikimedia Commons",
         "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg",
         "art": "Trò chơi của trẻ em, Pieter Bruegel Cha (1560)",
@@ -173,7 +173,14 @@
       "files": [],
       "note": "Giáo trình về học qua game và học thích ứng, viết cho người thiết kế khoá học. Hữu ích cho ai làm gamification trong giáo dục.",
       "exceptions": "",
-      "links": []
+      "links": [],
+      "cover": {
+        "path": "assets/covers/game-based-and-adaptive-learning-strategies.jpg",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/512",
+        "art": "Bài học âm nhạc, Gerard ter Borch Con (khoảng 1670)",
+        "license": "CC0"
+      }
     },
     {
       "slug": "making-games-with-python-and-pygame",
@@ -1179,7 +1186,14 @@
           "label": "Open Library",
           "url": "https://openlibrary.org/works/OL18952546W"
         }
-      ]
+      ],
+      "cover": {
+        "path": "assets/covers/viet-nam-phong-tuc.jpg",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/41628",
+        "art": "Hũ gốm có nắp, gốm Việt Nam (thế kỷ 15)",
+        "license": "CC0"
+      }
     },
     {
       "slug": "the-timeless-way-of-building",
@@ -2374,7 +2388,14 @@
       "shelf": "thiet-ke",
       "source_name": "GDC Vault (xem miễn phí)",
       "source_url": "https://gdcvault.com/play/1015756/Interesting",
-      "note": "Người làm Civilization tự mổ xẻ câu nói nổi tiếng của mình: game là một chuỗi quyết định thú vị. Quyết định nào là thú vị, và làm sao để có nhiều quyết định như thế."
+      "note": "Người làm Civilization tự mổ xẻ câu nói nổi tiếng của mình: game là một chuỗi quyết định thú vị. Quyết định nào là thú vị, và làm sao để có nhiều quyết định như thế.",
+      "thumb": {
+        "path": "assets/thumbs/interesting-decisions.jpg",
+        "art": "Những người chơi cờ, Anders Zorn (1891)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/41624"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2396,7 +2417,12 @@
       "shelf": "thiet-ke",
       "source_name": "YouTube",
       "source_url": "https://www.youtube.com/watch?v=Fy0aCDmgnxg",
-      "note": "Hai nhà làm game indie biến một bản Breakout nhạt nhẽo thành trò chơi sống động chỉ bằng những phản hồi nhỏ: âm thanh, chuyển động, rung màn hình. Bài học trực quan nhất về \"juice\"."
+      "note": "Hai nhà làm game indie biến một bản Breakout nhạt nhẽo thành trò chơi sống động chỉ bằng những phản hồi nhỏ: âm thanh, chuyển động, rung màn hình. Bài học trực quan nhất về \"juice\".",
+      "thumb": {
+        "url": "https://i.ytimg.com/vi/Fy0aCDmgnxg/hqdefault.jpg",
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=Fy0aCDmgnxg"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2418,7 +2444,12 @@
       "shelf": "thiet-ke",
       "source_name": "YouTube",
       "source_url": "https://www.youtube.com/watch?v=AJdEqssNZ-U",
-      "note": "Đồng sáng lập Vlambeer thêm lần lượt hàng chục chỉnh sửa nhỏ vào một game bắn súng đơn giản để cho thấy cảm giác tay (game feel) được làm nên từ đâu. Xem cùng cuốn Game Feel."
+      "note": "Đồng sáng lập Vlambeer thêm lần lượt hàng chục chỉnh sửa nhỏ vào một game bắn súng đơn giản để cho thấy cảm giác tay (game feel) được làm nên từ đâu. Xem cùng cuốn Game Feel.",
+      "thumb": {
+        "url": "https://i.ytimg.com/vi/AJdEqssNZ-U/hqdefault.jpg",
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=AJdEqssNZ-U"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2440,7 +2471,14 @@
       "shelf": "lien-nganh",
       "source_name": "Vimeo",
       "source_url": "https://vimeo.com/36579366",
-      "note": "Về công cụ sáng tạo cho phép người làm thấy ngay kết quả việc mình làm, và rộng hơn: sống và làm nghề theo một nguyên tắc. Một bài nói thường được giới làm game, lập trình và thiết kế giới thiệu cho nhau."
+      "note": "Về công cụ sáng tạo cho phép người làm thấy ngay kết quả việc mình làm, và rộng hơn: sống và làm nghề theo một nguyên tắc. Một bài nói thường được giới làm game, lập trình và thiết kế giới thiệu cho nhau.",
+      "thumb": {
+        "path": "assets/thumbs/inventing-on-principle.jpg",
+        "art": "Đồng hồ thiên văn astrolabe, khuyết danh, Iran (cuối thế kỷ 18)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/90589"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2467,7 +2505,12 @@
           "url": "https://www.youtube.com/watch?v=98LdFA-_zfA"
         }
       ],
-      "note": "Tác giả A Pattern Language nói với giới lập trình về con đường từ mẫu hình kiến trúc tới phần mềm, và trách nhiệm tạo ra một thế giới sống động. Đọc cùng The Timeless Way of Building."
+      "note": "Tác giả A Pattern Language nói với giới lập trình về con đường từ mẫu hình kiến trúc tới phần mềm, và trách nhiệm tạo ra một thế giới sống động. Đọc cùng The Timeless Way of Building.",
+      "thumb": {
+        "url": "https://i.ytimg.com/vi/98LdFA-_zfA/hqdefault.jpg",
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=98LdFA-_zfA"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2490,7 +2533,14 @@
       "shelf": "nghien-cuu",
       "source_name": "Trang của Robin Hunicke (PDF)",
       "source_url": "https://users.cs.northwestern.edu/~hunicke/MDA.pdf",
-      "note": "Bài báo ngắn đặt ra khung Cơ chế, Động lực, Thẩm mỹ, với 8 loại niềm vui. Một trong những khung tư duy được dạy nhiều nhất trong thiết kế game."
+      "note": "Bài báo ngắn đặt ra khung Cơ chế, Động lực, Thẩm mỹ, với 8 loại niềm vui. Một trong những khung tư duy được dạy nhiều nhất trong thiết kế game.",
+      "thumb": {
+        "path": "assets/thumbs/mda-framework.jpg",
+        "art": "Đồng hồ treo tường, Jean Pierre Latz (khoảng 1735–1740)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/57819"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2511,7 +2561,14 @@
       "shelf": "nghien-cuu",
       "source_name": "Trang của Richard Bartle",
       "source_url": "https://mud.co.uk/richard/hcds.htm",
-      "note": "Nguồn gốc của bốn kiểu người chơi Achiever, Explorer, Socializer, Killer, rút ra từ quan sát game nhập vai trực tuyến MUD."
+      "note": "Nguồn gốc của bốn kiểu người chơi Achiever, Explorer, Socializer, Killer, rút ra từ quan sát game nhập vai trực tuyến MUD.",
+      "thumb": {
+        "path": "assets/thumbs/players-who-suit-muds.jpg",
+        "art": "Những người chơi bài, Charles Émile Jacque (1850)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/45931"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2532,7 +2589,14 @@
       "shelf": "nghien-cuu",
       "source_name": "jenovachen.com",
       "source_url": "https://www.jenovachen.com/flowingames/thesis.htm",
-      "note": "Luận văn của tác giả Journey về trạng thái dòng chảy và cách để người chơi tự điều chỉnh độ khó, đi kèm game flOw."
+      "note": "Luận văn của tác giả Journey về trạng thái dòng chảy và cách để người chơi tự điều chỉnh độ khó, đi kèm game flOw.",
+      "thumb": {
+        "path": "assets/thumbs/flow-in-games.jpg",
+        "art": "Dưới con sóng ngoài khơi Kanagawa, Katsushika Hokusai (1830–1833)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/24645"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2553,7 +2617,14 @@
       "shelf": "thiet-ke",
       "source_name": "Game Developer",
       "source_url": "https://www.gamedeveloper.com/design/formal-abstract-design-tools",
-      "note": "Lời kêu gọi ngành game xây một vốn từ thiết kế chung, với các khái niệm chủ đích, hệ quả có thể nhận biết và câu chuyện. Khoá Game Design Concepts dùng bài này ở Level 3."
+      "note": "Lời kêu gọi ngành game xây một vốn từ thiết kế chung, với các khái niệm chủ đích, hệ quả có thể nhận biết và câu chuyện. Khoá Game Design Concepts dùng bài này ở Level 3.",
+      "thumb": {
+        "path": "assets/thumbs/formal-abstract-design-tools.jpg",
+        "art": "Bàn cờ vua và cờ thỏ cáo, Johann Nicolaus Haberstumpf (khoảng 1700)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/109536"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2574,7 +2645,14 @@
       "shelf": "thiet-ke",
       "source_name": "Game Developer",
       "source_url": "https://www.gamedeveloper.com/design/the-chemistry-of-game-design",
-      "note": "Nhìn game như chuỗi kỹ năng người chơi học dần, và đề xuất một cách làm thiết kế có hệ thống hơn, bớt \"giả kim\"."
+      "note": "Nhìn game như chuỗi kỹ năng người chơi học dần, và đề xuất một cách làm thiết kế có hệ thống hơn, bớt \"giả kim\".",
+      "thumb": {
+        "path": "assets/thumbs/the-chemistry-of-game-design.jpg",
+        "art": "Những nhà thiên văn, Donato Creti (1711)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/15190"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2595,7 +2673,14 @@
       "shelf": "nghien-cuu",
       "source_name": "Click Nothing",
       "source_url": "https://www.clicknothing.com/click_nothing/2007/10/ludonarrative-d.html",
-      "note": "Bài blog đặt ra thuật ngữ \"ludonarrative dissonance\": khi điều game bắt ta làm mâu thuẫn với điều câu chuyện muốn nói."
+      "note": "Bài blog đặt ra thuật ngữ \"ludonarrative dissonance\": khi điều game bắt ta làm mâu thuẫn với điều câu chuyện muốn nói.",
+      "thumb": {
+        "path": "assets/thumbs/ludonarrative-dissonance.jpg",
+        "art": "Diễn viên Bando Mitsugoro II, Tōshūsai Sharaku (1794)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/89856"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2615,7 +2700,14 @@
       "shelf": "lien-nganh",
       "source_name": "paulgraham.com",
       "source_url": "http://www.paulgraham.com/makersschedule.html",
-      "note": "Bài luận ngắn về hai cách dùng thời gian: theo nửa ngày của người làm ra sản phẩm và theo giờ của người quản lý. Hữu ích cho mọi đội làm game."
+      "note": "Bài luận ngắn về hai cách dùng thời gian: theo nửa ngày của người làm ra sản phẩm và theo giờ của người quản lý. Hữu ích cho mọi đội làm game.",
+      "thumb": {
+        "path": "assets/thumbs/makers-schedule-managers-schedule.jpg",
+        "art": "Người thợ mộc trong xưởng, khuyết danh (1864)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/250184"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2636,7 +2728,12 @@
       "shelf": "thiet-ke",
       "source_name": "YouTube",
       "source_url": "https://www.youtube.com/watch?v=dBmIkEvEBtA",
-      "note": "Video essay về cách Nintendo dựng mỗi màn chơi quanh một ý tưởng: giới thiệu, phát triển, bất ngờ, kết. Một bài nhập môn level design gọn và rõ."
+      "note": "Video essay về cách Nintendo dựng mỗi màn chơi quanh một ý tưởng: giới thiệu, phát triển, bất ngờ, kết. Một bài nhập môn level design gọn và rõ.",
+      "thumb": {
+        "url": "https://i.ytimg.com/vi/dBmIkEvEBtA/hqdefault.jpg",
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=dBmIkEvEBtA"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2657,7 +2754,14 @@
       "vi_translation": "Diệp Đức Bình dịch, đăng trên blog của người dịch",
       "source_name": "Blog Diệp Đức Bình (bản dịch tiếng Việt)",
       "source_url": "https://diepducbinh.wordpress.com/2025/05/13/ai-da-giet-chet-game-cua-chung-ta/",
-      "note": "Chuỗi bài suy tưởng của một người làm game Trung Quốc về việc thị trường và thiết kế chạy theo lợi nhuận đã bào mòn trò chơi ra sao. Đọc như đọc một triết gia, giọng văn đanh thép."
+      "note": "Chuỗi bài suy tưởng của một người làm game Trung Quốc về việc thị trường và thiết kế chạy theo lợi nhuận đã bào mòn trò chơi ra sao. Đọc như đọc một triết gia, giọng văn đanh thép.",
+      "thumb": {
+        "path": "assets/thumbs/ai-da-giet-chet-game-cua-chung-ta.jpg",
+        "art": "Phong cảnh với các tiên nhân chơi cờ vây, Đới Tiến (Dai Jin) (thế kỷ 15–16)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/150406"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2678,7 +2782,12 @@
       "shelf": "kinh-dien",
       "source_name": "YouTube",
       "source_url": "https://www.youtube.com/watch?v=CBrj4S24074",
-      "note": "Bài phát biểu nổi tiếng về game như một loại hình nghệ thuật, nơi Chris Crawford ví mình với Don Quixote trước cối xay gió, rồi rút kiếm lao vào con rồng và rời ngành game thương mại."
+      "note": "Bài phát biểu nổi tiếng về game như một loại hình nghệ thuật, nơi Chris Crawford ví mình với Don Quixote trước cối xay gió, rồi rút kiếm lao vào con rồng và rời ngành game thương mại.",
+      "thumb": {
+        "url": "https://i.ytimg.com/vi/CBrj4S24074/hqdefault.jpg",
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=CBrj4S24074"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2699,7 +2808,12 @@
       "shelf": "kinh-dien",
       "source_name": "YouTube",
       "source_url": "https://www.youtube.com/watch?v=u0OY1RDe8Yg",
-      "note": "Một bài nói dám đặt game cạnh kinh điển: Kinh Thánh, Bach, Shakespeare, The Beatles. Phần lớn thời lượng nói về những bí mật ẩn trong tác phẩm, trước khi quay về với người làm game."
+      "note": "Một bài nói dám đặt game cạnh kinh điển: Kinh Thánh, Bach, Shakespeare, The Beatles. Phần lớn thời lượng nói về những bí mật ẩn trong tác phẩm, trước khi quay về với người làm game.",
+      "thumb": {
+        "url": "https://i.ytimg.com/vi/u0OY1RDe8Yg/hqdefault.jpg",
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=u0OY1RDe8Yg"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2720,7 +2834,12 @@
       "shelf": "nghien-cuu",
       "source_name": "YouTube",
       "source_url": "https://www.youtube.com/watch?v=SqFu5O-oPmU",
-      "note": "Tác giả Braid đối chiếu cơ chế \"hộp Skinner\" trong tâm lý học với World of Warcraft và FarmVille, và hỏi game đang cho người chơi ý nghĩa hay đang lấy đi thời gian sống của họ."
+      "note": "Tác giả Braid đối chiếu cơ chế \"hộp Skinner\" trong tâm lý học với World of Warcraft và FarmVille, và hỏi game đang cho người chơi ý nghĩa hay đang lấy đi thời gian sống của họ.",
+      "thumb": {
+        "url": "https://i.ytimg.com/vi/SqFu5O-oPmU/hqdefault.jpg",
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=SqFu5O-oPmU"
+      }
     }
   ],
   "redirects": {

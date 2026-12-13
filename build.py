@@ -159,9 +159,19 @@ def meta_line(b):
     return " · ".join(bits)
 
 
+def thumb_src(b, prefix=""):
+    t = b.get("thumb")
+    if not t: return ""
+    return t["url"] if t.get("url") else prefix + t["path"]
+
+
 def media_tile(b, prefix="", big=False):
     """Hình đại diện cho tư liệu không phải sách: màn hình cho video và bài nói, tờ giấy cho bài viết và bài báo."""
     big = " big" if big else ""
+    if thumb_src(b):
+        play = '<span class="play" aria-hidden="true"></span>' if b["kind"] in ("video", "bai-noi") else ""
+        return (f'<div class="tile{big}"><div class="ti"><img src="{e(thumb_src(b, prefix))}" alt="" loading="lazy">{play}</div>'
+                f'<div class="tt"><span class="sk">{e(kind(b)[0])}</span><b>{e(b["title"])}</b><span class="sm">{e(meta_line(b))}</span></div></div>')
     if b["kind"] in ("video", "bai-noi"):
         return (f'<div class="screen{big}" style="--c:var(--s-{b["shelf"]})"><span class="play" aria-hidden="true"></span>'
                 f'<span class="sk">{e(kind(b)[0])}</span><b>{e(b["title"])}</b><span class="sm">{e(meta_line(b))}</span></div>')
@@ -193,7 +203,7 @@ def row(b):
         acts = f'<a href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại nguồn</a>'
     return (f'<div class="row" data-slug="{b["slug"]}" data-kind="{b["kind"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if b.get("vi_translation") else b["lang"]}" '
             f'data-q="{e((b["title"] + " " + b.get("orig_title", "") + " " + authors(b) + " " + b["note"]).lower())}">'
-            f'<a class="thumb" href="{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, "", "fc sm") if b["kind"] == "sach" else '<span class="mt k-' + b["kind"] + '" style="--c:var(--s-' + b["shelf"] + ')"></span>'}</a>'
+            f'<a class="thumb" href="{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, "", "fc sm") if b["kind"] == "sach" else ('<img class="mt im" src="' + e(thumb_src(b)) + '" alt="" loading="lazy">' if thumb_src(b) else '<span class="mt k-' + b["kind"] + '" style="--c:var(--s-' + b["shelf"] + ')"></span>')}</a>'
             f'<div><h3><a href="{url(b)}">{e(b["title"])}</a></h3><div class="meta">{e(meta)}</div></div>'
             f'<div class="acts">{acts}</div><div class="tags">{"".join(tags)}</div></div>')
 
@@ -338,7 +348,10 @@ def build_book(b):
         cover_html = (f'<figure class="cimg"><img src="../{c["path"]}" alt="Bìa {e(b["title"])}">'
                       + (f'<figcaption>Bìa do Ludo Lab dựng từ tranh <i>{e(c["art"])}</i>, {e(c.get("license", ""))}, qua <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>' if c.get("art") else f'<figcaption>Ảnh bìa: <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>'))
     else:
-        cover_html = media_tile(b, "../", True) if b["kind"] != "sach" else (f'<div class="cover{light}" style="--c:var(--s-{b["shelf"]})" aria-hidden="true"><div class="ct">{e(b["title"])}</div>'
+        t = b.get("thumb") or {}
+        cap = (f'Ảnh: tranh <i>{e(t["art"])}</i>, {e(t.get("license", ""))}, qua <a href="{e(t["source_url"])}" rel="noopener">{e(t["source_name"])}</a>' if t.get("art")
+               else f'Ảnh: <a href="{e(t["source_url"])}" rel="noopener">{e(t["source_name"])}</a>' if t else "")
+        cover_html = (f'<figure class="tfig">{media_tile(b, "../", True)}<figcaption>{cap}</figcaption></figure>' if t else media_tile(b, "../", True)) if b["kind"] != "sach" else (f'<div class="cover{light}" style="--c:var(--s-{b["shelf"]})" aria-hidden="true"><div class="ct">{e(b["title"])}</div>'
                       f'<div><div class="ca">{e(authors(b))}</div><div class="cl">Ludo Lab</div></div></div>')
     links = ""
     if b.get("links"):
