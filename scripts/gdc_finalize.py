@@ -19,12 +19,14 @@ for line in en.split('\n'):
     if m: last = int(m.group(1))
     elif line.startswith('!['): imgs.setdefault(last, []).append(line)
 def fix(t):
-    for a, b in [('khóa', 'khoá'), ('Khóa', 'Khoá'), ('hóa', 'hoá'), ('Hóa', 'Hoá'), ('tùy', 'tuỳ'), ('Tùy', 'Tuỳ'), ('thúy', 'thuý'), ('hòa', 'hoà'), ('Hòa', 'Hoà'), ('họa', 'hoạ'), ('Họa', 'Hoạ'), ('thỏa', 'thoả'), ('xóa', 'xoá'), ('Xóa', 'Xoá'), ('lòa', 'loà'), ('tòa', 'toà'), ('khỏe', 'khoẻ'), ('quý', 'quý')]:
+    for a, b in [('khóa', 'khoá'), ('Khóa', 'Khoá'), ('hóa', 'hoá'), ('Hóa', 'Hoá'), ('tùy', 'tuỳ'), ('Tùy', 'Tuỳ'), ('thúy', 'thuý'), ('hòa', 'hoà'), ('Hòa', 'Hoà'), ('họa', 'hoạ'), ('Họa', 'Hoạ'), ('thỏa', 'thoả'), ('xóa', 'xoá'), ('Xóa', 'Xoá'), ('lòa', 'loà'), ('tòa', 'toà'), ('khỏe', 'khoẻ'), ('quý', 'quý'), ('tựa game', 'game'), ('Tựa game', 'Game'), ('mỹ cảm', 'thẩm mỹ'), ('Mỹ cảm', 'Thẩm mỹ'), ('Thông báo của khoá học', 'Thông báo khoá học')]:
         t = t.replace(a, b)
     return t
 out = [f'# {title_vi}', '',
        f'Nguyên tác: *Game Design Concepts*, {title_en}, Ian Schreiber, 2009. {url} · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.', '']
 probs = []
+ALT = {'greencircle': 'Vòng tròn xanh lá: mức dễ', 'bluesquare': 'Ô vuông xanh dương: mức vừa', 'blackdiamond': 'Kim cương đen: mức khó',
+       'skiingsymbols': 'Ba ký hiệu độ khó trên đường trượt tuyết: vòng tròn xanh lá (dễ), ô vuông xanh dương (vừa), kim cương đen (khó)'}
 for k in sorted(E):
     e, v = E[k], V.get(k)
     if v is None: probs.append(f'THIẾU đoạn {k}'); v = '(THIẾU)'
@@ -34,7 +36,10 @@ for k in sorted(E):
     elif v.startswith('## ') is False and e.startswith('- ') and not v.startswith('- '):
         v = '- ' + v
     out += [f'[{k}] {v}', '']
-    for im in imgs.get(k, []): out += [im, '']
+    for im in imgs.get(k, []):
+        for key, alt in ALT.items():
+            if key in im: im = im.replace('![]', f'![{alt}]')
+        out += [im, '']
     ue, uv = set(re.findall(r'\]\((http[^)]+)\)', e)), set(re.findall(r'\]\((http[^)]+)\)', v))
     if ue != uv: probs.append(f'URL đoạn {k}: thiếu {ue - uv} thừa {uv - ue}')
     ne, nv = re.findall(r'\d+', re.sub(r'\(http[^)]+\)', '', e)), re.findall(r'\d+', re.sub(r'\(http[^)]+\)', '', v))
@@ -46,3 +51,15 @@ if extra: probs.append(f'Đoạn thừa: {sorted(extra)}')
 (D / f'level-{n:02d}.vi.md').write_text('\n'.join(out).rstrip() + '\n')
 print(f'Level {n}: {len(E)} đoạn gốc, {len(V)} đoạn dịch, {sum(len(x) for x in imgs.values())} hình')
 print('\n'.join(probs) or 'Không có cảnh báo')
+rv = D / f'review-level-{n:02d}.md'
+if not rv.exists():
+    rv.write_text(f'''# Biên bản soát Level {n} (13/12/2026)
+
+Bản dịch: Gemini (1 lượt, theo bảng thuật ngữ). Đối chiếu và biên tập: Claude. Bản thô của Gemini: `raw/gemini-level-{n:02d}.md`; bản đã ghép và sửa: `level-{n:02d}.vi.md` (dựng bằng `scripts/gdc_finalize.py {n}`).
+
+Kiểm tra tự động: {len(V)}/{len(E)} đoạn; {sum(len(x) for x in imgs.values())} hình lấy lại từ bản gốc; cảnh báo: {'; '.join(probs) or 'không có'}.
+
+Sửa tự động: chính tả "khoá/hoá/tuỳ", "tựa game" → "game", "mỹ cảm" → "thẩm mỹ", tiêu đề mục theo bản gốc.
+
+## Ghi chú đối chiếu
+''')
