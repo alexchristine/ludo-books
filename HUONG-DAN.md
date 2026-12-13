@@ -168,3 +168,20 @@ Mỗi trang sách/tư liệu có khung "Thảo luận" dùng Giscus: bình luậ
 - Kiểm duyệt: vào github.com/alexchristine/ludo-books/discussions. Xoá bình luận bằng menu "…" > Delete; khoá discussion bằng "Lock conversation"; chặn người dùng ở Settings > Moderation options > Blocked users (hoặc chặn từ hồ sơ người đó).
 - Nhận thông báo bình luận mới: bấm Watch > Custom > Discussions ở đầu trang repo.
 - Đổi slug một mục sẽ tách nó khỏi discussion cũ: tránh đổi slug khi đã có bình luận.
+
+## Làm việc trên máy Windows
+1. Cài **Git for Windows** (git-scm.com), để mặc định khi cài.
+2. Cài **Fork** bản Windows (git-fork.com). Vào File > Accounts, đăng nhập GitHub. Vào File > Configure Git, đặt tên `Hùng Vũ`, email `contact@ludo.school`.
+3. File > Clone: URL `https://github.com/alexchristine/ludo-books.git`, thư mục ví dụ `C:\Users\<tên>\Documents\ludo-books`.
+4. Sửa nội dung bằng **VS Code** (code.visualstudio.com): mở cả thư mục repo, sửa `data/books.json`, thêm ảnh vào `assets/`.
+5. Trong Fork: Pull trước khi sửa, Commit, rồi Push. GitHub tự build và đăng site sau khoảng 1 phút.
+6. (Tuỳ chọn) Xem trước trên máy: cài **Python 3** từ python.org (tích ô "Add python.exe to PATH"), rồi trong thư mục repo chạy:
+   ```
+   python -m pip install pillow
+   python scripts\make_og.py
+   python build.py
+   python -m http.server -d docs 8000
+   ```
+   và mở http://localhost:8000. Trên Windows gõ `python` thay cho `python3`.
+
+Repo đã có `.gitattributes` giữ xuống dòng kiểu LF, nên sửa trên Mac và Windows xen kẽ không sinh thay đổi thừa.
