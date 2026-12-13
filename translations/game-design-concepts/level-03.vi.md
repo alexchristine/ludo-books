@@ -52,7 +52,7 @@ Nguyên tác: *Game Design Concepts*, Level 3: Formal Elements of Games, Ian Sch
 
 [25] - Chơi đơn (1 người chơi đấu với hệ thống game). Ví dụ bao gồm game bài *Klondike* (đôi khi chỉ được gọi là "Solitaire") và video game *Minesweeper*.
 
-[26] - Đối kháng trực diện (1 người chơi đấu với 1 người chơi). *Chess* và *Go* là những ví dụ kinh điển.
+[26] - Đối kháng trực diện (1 người chơi đấu với 1 người chơi). cờ vua và cờ vây là những ví dụ kinh điển.
 
 [27] - "PvE" (nhiều người chơi đấu với hệ thống game). Cấu trúc này phổ biến trong các game MMO như *World of Warcraft*. Một số board game thuần tuý hợp tác cũng tồn tại, chẳng hạn như *Lord of the Rings* của Knizia, *Arkham Horror* và *Pandemic*.
 
@@ -72,7 +72,7 @@ Nguyên tác: *Game Design Concepts*, Level 3: Formal Elements of Games, Ian Sch
 
 [35] Mục đích của game là gì? Người chơi đang cố gắng làm gì? Đây thường là một trong những câu hỏi đầu tiên bạn có thể tự đặt ra khi thiết kế một game, nếu bạn đang bế tắc và không biết bắt đầu từ đâu. Một khi bạn đã biết mục tiêu, nhiều yếu tố hình thức khác dường như sẽ tự định hình cho bạn. Một số mục tiêu phổ biến (một lần nữa, đây không phải là danh sách đầy đủ):
 
-[36] - Bắt giữ/tiêu diệt. Loại bỏ toàn bộ quân của đối phương khỏi game. *Chess* và *Stratego* là những ví dụ nổi tiếng nơi bạn phải tiêu diệt lực lượng đối địch để giành chiến thắng.
+[36] - Bắt giữ/tiêu diệt. Loại bỏ toàn bộ quân của đối phương khỏi game. cờ vua và *Stratego* là những ví dụ nổi tiếng nơi bạn phải tiêu diệt lực lượng đối địch để giành chiến thắng.
 
 [37] - Kiểm soát lãnh thổ. Trọng tâm không nhất thiết là tiêu diệt đối phương, mà là kiểm soát những khu vực nhất định trên bàn cờ. *RISK* và *Diplomacy* là các ví dụ.
 
@@ -144,7 +144,7 @@ Nguyên tác: *Game Design Concepts*, Level 3: Formal Elements of Games, Ian Sch
 
 [71] Bao nhiêu phần của trạng thái game được hiển thị cho mỗi người chơi? Việc thay đổi lượng thông tin cung cấp cho người chơi tạo ra tác động mạnh mẽ lên game, ngay cả khi tất cả các yếu tố hình thức khác đều giữ nguyên. Một số ví dụ về cấu trúc thông tin trong game:
 
-[72] - Một số ít game cung cấp thông tin toàn phần, nơi tất cả người chơi đều nhìn thấy toàn bộ trạng thái game vào mọi lúc. *Chess* và *Go* là những ví dụ board game kinh điển.
+[72] - Một số ít game cung cấp thông tin toàn phần, nơi tất cả người chơi đều nhìn thấy toàn bộ trạng thái game vào mọi lúc. cờ vua và cờ vây là những ví dụ board game kinh điển.
 
 [73] - Game có thể bao gồm một số thông tin mang tính riêng tư đối với từng cá nhân. Hãy nghĩ đến *Poker* và các game bài khác nơi mỗi người chơi cầm một xấp bài trên tay mà chỉ riêng họ mới nhìn thấy.
 
@@ -160,7 +160,7 @@ Nguyên tác: *Game Design Concepts*, Level 3: Formal Elements of Games, Ian Sch
 
 [79] - Một số game thuần tuý theo lượt: tại bất kỳ thời điểm nào cũng chỉ là "lượt" của một người chơi duy nhất để họ thực hiện hành động. Khi họ xong việc, lượt chuyển sang người khác. Hầu hết các board game kinh điển và game chiến thuật theo lượt đều vận hành theo cách này.
 
-[80] - Các game khác cũng theo lượt, nhưng diễn ra đồng thời (mọi người thực hiện lượt của mình cùng một lúc, thường bằng cách viết ra hành động của họ hoặc úp một lá bài hành động xuống rồi cùng lật ngửa một lượt). Board game *Diplomacy* vận hành như thế này. Ngoài ra còn có một biến thể *Chess* rất thú vị nơi hai người chơi cùng viết ra nước đi của mình một lúc rồi mới phân giải (hai quân cờ cùng tiến vào một ô trong cùng một lượt thì cả hai đều bị bắt) giúp gia tăng sự kịch tính cho ván đấu.
+[80] - Các game khác cũng theo lượt, nhưng diễn ra đồng thời (mọi người thực hiện lượt của mình cùng một lúc, thường bằng cách viết ra hành động của họ hoặc úp một lá bài hành động xuống rồi cùng lật ngửa một lượt). Board game *Diplomacy* vận hành như thế này. Ngoài ra còn có một biến thể cờ vua rất thú vị nơi hai người chơi cùng viết ra nước đi của mình một lúc rồi mới phân giải (hai quân cờ cùng tiến vào một ô trong cùng một lượt thì cả hai đều bị bắt) giúp gia tăng sự kịch tính cho ván đấu.
 
 [81] - Một số game khác lại diễn ra theo thời gian thực, nơi các hành động được thực hiện nhanh nhất có thể tuỳ theo tốc độ của người chơi. Hầu hết các video game thiên về hành động đều rơi vào nhóm này, nhưng ngay cả một số game phi kỹ thuật số (chẳng hạn như game bài *Spit* hoặc *Speed*) cũng vận hành theo cách này.
 
@@ -186,7 +186,7 @@ Nguyên tác: *Game Design Concepts*, Level 3: Formal Elements of Games, Ian Sch
 
 [92] Nếu nó không ảnh hưởng gì đến lối chơi, tại sao phải bận tâm đến nó làm gì? Có hai lý do chính. Thứ nhất, bối cảnh tạo ra sự kết nối cảm xúc với game. Tôi thấy rất khó để thực sự quan tâm đến những quân tốt trên bàn cờ vua của mình theo cách mà tôi quan tâm đến nhân vật *Dungeons & Dragons* của tôi. Và mặc dù điều này không nhất thiết làm cho game này "hay hơn" game kia, nó giúp người chơi dễ dàng đầu tư cảm xúc vào game hơn.
 
-[93] Lý do còn lại là một chủ đề được lựa chọn khéo léo có thể giúp game dễ học và dễ chơi hơn, bởi vì các luật chơi trở nên hợp lý và dễ hiểu. Luật di chuyển của các quân cờ trong *Chess* không có mối liên hệ nào với chủ đề và do đó người mới học chơi bắt buộc phải học thuộc lòng. Ngược lại, các vai trò trong board game *Puerto Rico* lại có mối liên hệ nhất định với chức năng trong game của chúng: thợ xây giúp bạn xây công trình, thị trưởng chiêu mộ thêm dân thuộc địa, thuyền trưởng chở hàng hoá xuất sang Cựu Thế Giới, v.v. Rất dễ để ghi nhớ hầu hết các hành động trong game có tác dụng gì, bởi vì chúng có sự gắn kết với chủ đề của game.
+[93] Lý do còn lại là một chủ đề được lựa chọn khéo léo có thể giúp game dễ học và dễ chơi hơn, bởi vì các luật chơi trở nên hợp lý và dễ hiểu. Luật di chuyển của các quân cờ trong cờ vua không có mối liên hệ nào với chủ đề và do đó người mới học chơi bắt buộc phải học thuộc lòng. Ngược lại, các vai trò trong board game *Puerto Rico* lại có mối liên hệ nhất định với chức năng trong game của chúng: thợ xây giúp bạn xây công trình, thị trưởng chiêu mộ thêm dân thuộc địa, thuyền trưởng chở hàng hoá xuất sang Cựu Thế Giới, v.v. Rất dễ để ghi nhớ hầu hết các hành động trong game có tác dụng gì, bởi vì chúng có sự gắn kết với chủ đề của game.
 
 [94] ## Game dưới góc độ hệ thống
 
