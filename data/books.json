@@ -2897,6 +2897,33 @@
       "translatable": false,
       "files": [],
       "exceptions": "",
+      "lang": "vi",
+      "slug": "thiet-ke-game-nhan-ban",
+      "kind": "bai-noi",
+      "title": "Thiết kế game nhân bản",
+      "authors": [
+        "Vũ Trí Hùng (Hùng Vũ)"
+      ],
+      "year": "2025",
+      "venue": "Saigon Build & Brew, tháng 5/2025",
+      "duration": "khoảng 2 giờ",
+      "shelf": "thiet-ke",
+      "source_name": "YouTube (Saigon Build & Brew)",
+      "source_url": "https://www.youtube.com/watch?v=JnX1UcQVh80",
+      "note": "Bài nói bóc tách bố cục của một khoảnh khắc trải nghiệm trong game, rồi từ đó đề xuất một cách tiếp cận thiết kế game lấy trải nghiệm của người chơi làm trung tâm. Bài nói bằng tiếng Việt.",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=JnX1UcQVh80",
+        "path": "assets/thumbs/thiet-ke-game-nhan-ban.jpg"
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
       "lang": "en",
       "source_name": "YouTube",
       "slug": "into-the-night-rohrer-crawford",
