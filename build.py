@@ -87,13 +87,31 @@ def hosted(b):
     return bool(b["files"])
 
 
-def page(title, body, prefix="", current="", desc="", cls=""):
+SITE = "https://books.ludo.school/"
+DEFAULT_DESC = "Thư viện sách cho người chơi, làm và nghĩ về game: sách mở đọc và tải miễn phí, cùng những cuốn kinh điển được Ludo School giới thiệu."
+
+
+def og(title, desc, path, image, otype):
+    d = e(desc or DEFAULT_DESC); u = SITE + path; img = SITE + image
+    return (f'<link rel="canonical" href="{u}"><link rel="icon" href="{SITE}assets/favicon.svg" type="image/svg+xml">'
+            f'<meta name="theme-color" content="#e9ede8">'
+            f'<meta property="og:site_name" content="Ludo Books · Ludo School"><meta property="og:locale" content="vi_VN">'
+            f'<meta property="og:type" content="{otype}"><meta property="og:title" content="{e(title)}">'
+            f'<meta property="og:description" content="{d}"><meta property="og:url" content="{u}">'
+            f'<meta property="og:image" content="{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+            f'<meta property="og:image:alt" content="{e(title)}">'
+            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}">'
+            f'<meta name="twitter:description" content="{d}"><meta name="twitter:image" content="{img}">')
+
+
+def page(title, body, prefix="", current="", desc="", cls="", path="", image="assets/og/site.jpg", otype="website"):
     nav = [("index.html", "Kệ sách"), ("giay-phep.html", "Giấy phép"), ("gioi-thieu.html", "Giới thiệu")]
     links = "".join(
         f'<a href="{prefix}{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in nav)
     return f"""<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title><meta name="claude:search" content="Ludo Books, thư viện sách mở miễn phí của Ludo School về thiết kế game, lập trình game, nghiên cứu game và sáng tạo liên ngành. Người đọc duyệt kệ sách dạng gáy sách màu, lọc theo giấy phép, đọc EPUB ngay trên trình duyệt và tải sách về."><meta name="description" content="{e(desc or 'Thư viện sách mở, miễn phí và hợp pháp cho người chơi, làm và nghiên cứu game, và người làm sáng tạo.')}">
+<title>{e(title)}</title><meta name="claude:search" content="Ludo Books, thư viện sách mở miễn phí của Ludo School về thiết kế game, lập trình game, nghiên cứu game và sáng tạo liên ngành. Người đọc duyệt kệ sách dạng gáy sách màu, lọc theo giấy phép, đọc EPUB ngay trên trình duyệt và tải sách về."><meta name="description" content="{e(desc or DEFAULT_DESC)}">
+{og(title, desc, path, image, otype)}
 <link rel="stylesheet" href="{prefix}assets/style.css"></head>
 <body class="{cls}"><a class="skip" href="#main">Bỏ qua tới nội dung</a>
 <div class="wrap"><header class="top"><a class="mark" href="{prefix}index.html">Ludo Books <span>· Ludo School</span></a><nav class="nav" aria-label="Chính">{links}</nav></header>
@@ -161,7 +179,7 @@ def build_index():
 {sections}
 <p class="empty" id="empty" hidden>Không có cuốn nào khớp. Thử bỏ bớt bộ lọc hoặc tìm từ khác.</p>
 <script src="assets/app.js"></script>"""
-    (OUT / "index.html").write_text(page("Ludo Books · Thư viện sách mở của Ludo School", body, current="index.html"), encoding="utf-8")
+    (OUT / "index.html").write_text(page("Ludo Books · Thư viện sách của Ludo School", body, current="index.html"), encoding="utf-8")
 
 
 def yes(t):
@@ -268,7 +286,7 @@ def build_book(b):
 <h2 class="skip">Bạn được làm gì với cuốn sách này</h2>
 <table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>{links}
 <p class="small">{"Sách còn bản quyền, có mặt trên Ludo Books dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Books kiểm tra giấy phép</a>.</p>{readers}</div></article>"""
-    (OUT / "sach" / f"{b['slug']}.html").write_text(page(f"{b['title']} · Ludo Books", body, prefix="../", desc=b["note"]), encoding="utf-8")
+    (OUT / "sach" / f"{b['slug']}.html").write_text(page(f"{b['title']} · Ludo Books", body, prefix="../", desc=b["note"], path=f"sach/{b['slug']}.html", image=(f"assets/og/{b['slug']}.jpg" if (ROOT / "assets/og" / f"{b['slug']}.jpg").exists() else "assets/og/site.jpg"), otype="book"), encoding="utf-8")
 
 
 def build_reader():
@@ -307,7 +325,7 @@ def build_static_pages():
 <h2 id="go-bo">Báo sai giấy phép hoặc yêu cầu gỡ sách</h2>
 <p>Nếu bạn là tác giả hoặc bên giữ quyền và thấy thông tin chưa đúng, hãy gửi email tới <a href="mailto:contact@ludo.school?subject=Ludo%20Books%3A%20gi%E1%BA%A5y%20ph%C3%A9p">contact@ludo.school</a> kèm tên sách. Chúng tôi tạm gỡ cuốn sách trong lúc kiểm tra lại.</p>
 <p class="small">Trang này là hướng dẫn vận hành của thư viện, không phải tư vấn pháp lý.</p></div>"""
-    (OUT / "giay-phep.html").write_text(page("Giấy phép · Ludo Books", lic, current="giay-phep.html"), encoding="utf-8")
+    (OUT / "giay-phep.html").write_text(page("Giấy phép · Ludo Books", lic, current="giay-phep.html", path="giay-phep.html", desc="Cách Ludo Books kiểm tra giấy phép: năm mức từ phạm vi công cộng đến sách còn bản quyền được giới thiệu."), encoding="utf-8")
     about = f"""<div class="prose"><h1>Giới thiệu Ludo Books</h1>
 <p>Ludo Books là kệ sách chung của cộng đồng <a href="https://ludo.school">Ludo School</a>: sách tiếng Việt và tiếng Anh cho người chơi game, làm game, làm việc và nghiên cứu trong ngành game, và rộng hơn là những người làm sáng tạo, quý tay nghề và thích nối các ngành với nhau.</p>
 <h2>Vì sao có cả Wells, Okakura và Morris</h2>
@@ -316,7 +334,7 @@ def build_static_pages():
 <p>Sách EPUB đọc ngay trên trình duyệt: lật trang hoặc cuộn dọc, đổi cỡ chữ, chọn nền sáng, nền giấy hoặc nền tối. Sách PDF mở bằng trình xem của trình duyệt. Cuốn nào lưu trên Ludo Books cũng tải về được.</p>
 <h2>Sắp tới</h2>
 <p>Bản dịch tiếng Việt của những cuốn có giấy phép cho phép dịch, bắt đầu với Game Design Concepts của Ian Schreiber.</p></div>"""
-    (OUT / "gioi-thieu.html").write_text(page("Giới thiệu · Ludo Books", about, current="gioi-thieu.html"), encoding="utf-8")
+    (OUT / "gioi-thieu.html").write_text(page("Giới thiệu · Ludo Books", about, current="gioi-thieu.html", path="gioi-thieu.html"), encoding="utf-8")
     nf = '<div class="prose"><h1>Không tìm thấy trang này</h1><p>Đường dẫn có thể đã đổi. <a href="index.html">Quay lại kệ sách</a>.</p></div>'
     (OUT / "404.html").write_text(page("Không tìm thấy · Ludo Books", nf), encoding="utf-8")
 
