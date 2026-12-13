@@ -10,3 +10,4 @@ a{color:#2c4fa3}
 header#title-block-header{text-align:center;margin:30vh 0 0}
 header .title{font-size:2.2em;page-break-before:avoid;break-before:avoid}
 nav#TOC{break-before:page}
+.part{text-align:center;margin-top:30%;font-size:1.6em}

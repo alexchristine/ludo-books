@@ -89,31 +89,53 @@
       "slug": "creating-games",
       "title": "Creating Games",
       "authors": [
-        "Cathie LeBlanc"
+        "Cathie LeBlanc",
+        "Ian Schreiber"
       ],
       "year": "",
-      "lang": "en",
-      "shelf": "thiet-ke",
+      "lang": "vi",
+      "shelf": "tieng-viet",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "level": "B1",
       "translatable": true,
-      "source_name": "Pressbooks",
+      "source_name": "Nguyên tác tiếng Anh (Pressbooks)",
       "source_url": "https://pressbooks.usnh.edu/creatinggames/",
-      "files": [],
-      "note": "Giáo trình môn học sáng tạo dựa trên Game Design Concepts, tập trung vào quá trình làm một board game từ ý tưởng đến playtest.",
-      "exceptions": "Phần chuyển thể từ Game Design Concepts cần ghi công cả Ian Schreiber.",
+      "files": [
+        {
+          "path": "files/creating-games-vi/tao-ra-game.epub",
+          "type": "epub"
+        },
+        {
+          "path": "files/creating-games-vi/tao-ra-game.pdf",
+          "type": "pdf"
+        }
+      ],
+      "note": "Giáo trình mở của Cathie LeBlanc (Đại học Plymouth State), phối lại từ Game Design Concepts của Ian Schreiber và bổ sung phần tư duy sáng tạo. Sách đi từ câu hỏi game là gì, phân tích game qua MDA và các kiểu người chơi, đến quy trình thiết kế: ý tưởng, làm mẫu, playtest và sở hữu trí tuệ, khép lại bằng các bài phân tích Go Fish và War của sinh viên. Bản dịch tiếng Việt đầy đủ của Ludo School.",
+      "exceptions": "Ghi công cả Cathie LeBlanc (CC BY 4.0) và Ian Schreiber, tác giả Game Design Concepts (CC BY 3.0), nơi phần lớn nội dung được chuyển thể. Một số đường dẫn trong sách trỏ về tài liệu gốc và có thể đã không còn.",
       "links": [
+        {
+          "label": "Nguyên tác tiếng Anh (Pressbooks)",
+          "url": "https://pressbooks.usnh.edu/creatinggames/"
+        },
         {
           "label": "Open Library",
           "url": "https://openlibrary.org/works/OL27777800W"
+        },
+        {
+          "label": "Bản dịch từng phần và biên bản soát (GitHub)",
+          "url": "https://github.com/alexchristine/ludo-books/tree/main/translations/creating-games"
         }
       ],
       "cover": {
-        "path": "assets/covers/creating-games.jpg",
-        "source_name": "Open Library",
-        "source_url": "https://openlibrary.org/works/OL27777800W"
-      }
+        "path": "assets/covers/creating-games-vi.jpg",
+        "art": "Trò chơi của trẻ em, Édouard Vuillard (1897)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/83812"
+      },
+      "vi_title": "Tạo ra game",
+      "vi_translation": "Ludo School dịch (Gemini dịch lượt đầu, Claude đối chiếu và biên tập), 2026"
     },
     {
       "slug": "game-design-snacks",
