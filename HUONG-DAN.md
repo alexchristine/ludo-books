@@ -102,6 +102,8 @@ Ludo Lab không chỉ có sách. Mỗi mục trong `data/books.json` có trườ
 
 Thêm hai trường không bắt buộc: `venue` (nơi đăng hoặc nơi nói, ví dụ `"GDC 2012"`) và `duration` (thời lượng, ví dụ `"khoảng 40 phút"`).
 
+**Mọi mục đều phải có ảnh.** Sách dùng `cover`; tư liệu khác dùng `thumb`: video trên YouTube ghi `{"url": "https://i.ytimg.com/vi/<mã video>/hqdefault.jpg", "source_name": "YouTube", "source_url": "<link video>"}`; bài viết, bài báo dùng tranh thuộc phạm vi công cộng (CC0 của Art Institute of Chicago hoặc Wikimedia Commons), lưu ở `assets/thumbs/<slug>.jpg`, ghi rõ `art` (tên tranh, tác giả, năm), `license`, `source_name`, `source_url`. Xem mẫu trong `scripts/get_thumbs_2026-12.py`.
+
 Phần lớn bài viết, video và bài nói còn bản quyền nhưng được xem miễn phí tại nguồn: dùng mức `C`, `license` là `"Bản quyền thuộc tác giả"`, `license_url` để trống, `files` để `[]`, `source_url` là link gốc (YouTube, GDC Vault, trang của tác giả). Không tải video về và không đăng lại toàn văn. Ví dụ mẫu: xem các mục trong `scripts/add_resources_2026-12.py`.
 
 ## 3. Sửa hoặc gỡ một cuốn
