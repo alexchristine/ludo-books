@@ -4,7 +4,7 @@ import re, pathlib, subprocess, urllib.request, hashlib
 R = pathlib.Path(__file__).resolve().parents[1]
 T = R / "translations/creating-games"; OUT = R / "files/creating-games-vi"; IMG = T / "img"
 IMG.mkdir(exist_ok=True); OUT.mkdir(parents=True, exist_ok=True)
-TITLE = "Tạo ra game"
+TITLE = "Làm Game"
 parts = []
 PARTS = {1: "Phần I. Tư duy sáng tạo", 2: "Phần II. Game là gì?", 3: "Phần III. Phân tích game cho người thiết kế game", 4: "Phần IV. Thiết kế game", 6: "Phần V. Sinh viên nói gì"}
 for n in range(1, 7):
@@ -47,7 +47,7 @@ Nguyên tác: https://pressbooks.usnh.edu/creatinggames/ · Giấy phép: https:
 md = T / "book.vi.md"; md.write_text(front + "\n\n" + "\n\n".join(parts))
 css = R / "scripts/book.css"
 cover = R / "assets/covers/creating-games-vi.jpg"
-epub = OUT / "tao-ra-game.epub"
+epub = OUT / "lam-game.epub"
 subprocess.run(["pandoc", str(md), "-o", str(epub), "--toc", "--toc-depth=1", "--split-level=1", f"--css={css}",
                 f"--epub-cover-image={cover}", f"--epub-embed-font={R / 'scripts/fonts/Literata.ttf'}", "--resource-path", str(T)] , check=True)
 pcss = T / "pdf.css"; pcss.write_text(css.read_text().replace('url("../fonts/Literata.ttf")', 'url("' + (R / 'scripts/fonts/Literata.ttf').as_uri() + '")'))
@@ -57,7 +57,7 @@ subprocess.run(["pandoc", str(md), "-s", "-o", str(html), "--toc", "--toc-depth=
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(); pg.goto(html.as_uri()); pg.wait_for_timeout(500)
-    pg.pdf(path=str(OUT / "tao-ra-game.pdf"), format="A5", margin={"top": "18mm", "bottom": "18mm", "left": "16mm", "right": "16mm"},
+    pg.pdf(path=str(OUT / "lam-game.pdf"), format="A5", margin={"top": "18mm", "bottom": "18mm", "left": "16mm", "right": "16mm"},
            display_header_footer=True, header_template="<span></span>",
            footer_template='<div style="font-size:8px;width:100%;text-align:center;color:#777"><span class="pageNumber"></span></div>')
     b.close()

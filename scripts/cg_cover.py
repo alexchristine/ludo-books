@@ -13,7 +13,7 @@ def mont(sz):
     try: f.set_variation_by_axes([700])
     except Exception: pass
     return f
-lines = ["TẠO RA GAME"]; f = mont(46); band = 230
+lines = ["LÀM GAME"]; f = mont(46); band = 230
 dr.rectangle((0, Hh - band, W, Hh), fill="#efe9dd"); dr.rectangle((0, Hh - band, W, Hh - band + 10), fill="#a64200")
 y = Hh - band + 42
 for ln in lines: dr.text((40, y), ln, font=f, fill="#1a1a1a"); y += 60

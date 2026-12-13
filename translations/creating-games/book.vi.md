@@ -1,5 +1,5 @@
 ---
-title: "Tạo ra game"
+title: "Làm Game"
 subtitle: "Bản dịch tiếng Việt của Creating Games"
 author: ["Cathie LeBlanc", "Ian Schreiber"]
 lang: vi

@@ -103,11 +103,11 @@
       "source_url": "https://pressbooks.usnh.edu/creatinggames/",
       "files": [
         {
-          "path": "files/creating-games-vi/tao-ra-game.epub",
+          "path": "files/creating-games-vi/lam-game.epub",
           "type": "epub"
         },
         {
-          "path": "files/creating-games-vi/tao-ra-game.pdf",
+          "path": "files/creating-games-vi/lam-game.pdf",
           "type": "pdf"
         }
       ],
@@ -134,7 +134,7 @@
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/83812"
       },
-      "vi_title": "Tạo ra game",
+      "vi_title": "Làm Game",
       "vi_translation": "Ludo School dịch (Gemini dịch lượt đầu, Claude đối chiếu và biên tập), 2026"
     },
     {

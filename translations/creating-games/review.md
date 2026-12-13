@@ -1,4 +1,4 @@
-# Biên bản soát: Creating Games (bản dịch "Tạo ra game")
+# Biên bản soát: Creating Games (bản dịch "Làm Game")
 
 - Nguồn: https://pressbooks.usnh.edu/creatinggames/ (bản sao của creatinggames.press.plymouth.edu), Cathie LeBlanc, CC BY 4.0; phần chuyển thể từ Game Design Concepts của Ian Schreiber, CC BY 3.0.
 - Dịch lượt đầu: Gemini, theo bảng thuật ngữ dùng cho Game Design Concepts. Đối chiếu và biên tập: Claude, 13/12/2026.
