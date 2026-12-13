@@ -76,7 +76,7 @@ Nguyên tác: *Game Design Concepts*, Level 5: Mechanics and Dynamics, Ian Schre
 
 [37] ## Cơ chế, Động lực (dynamics) và Độ phức tạp
 
-[38] Nhìn chung, việc bổ sung thêm cơ chế, hệ thống mới, đối tượng game bổ sung, và những cách thức mới để các đối tượng tương tác với nhau (hoặc để người chơi tương tác với game) sẽ dẫn đến độ phức tạp cao hơn trong động lực (dynamics) của game. Ví dụ, hãy so sánh cờ vua và *Checkers*. cờ vua có sáu loại quân cờ (thay vì hai) và số lượng hành động mỗi quân có thể thực hiện nhiều hơn, nên rốt cuộc nó có chiều sâu chiến thuật lớn hơn.
+[38] Nhìn chung, việc bổ sung thêm cơ chế, hệ thống mới, đối tượng game bổ sung, và những cách thức mới để các đối tượng tương tác với nhau (hoặc để người chơi tương tác với game) sẽ dẫn đến độ phức tạp cao hơn trong động lực (dynamics) của game. Ví dụ, hãy so sánh cờ vua và *Checkers*. Cờ vua có sáu loại quân cờ (thay vì hai) và số lượng hành động mỗi quân có thể thực hiện nhiều hơn, nên rốt cuộc nó có chiều sâu chiến thuật lớn hơn.
 
 [39] Độ phức tạp cao hơn là tốt hay xấu? Tuỳ trường hợp. *Tetris* là một game rất đơn giản nhưng vẫn cực kỳ thành công. *Advanced Squad Leader* là một game phức tạp đến kinh ngạc, nhưng vẫn có thể coi là thành công xét trên đúng bản chất của nó. Một số game đơn giản đến mức không còn vui nữa khi vượt qua một độ tuổi nhất định, như *Tic-Tac-Toe*. Những game khác lại quá phức tạp so với mức cần thiết của chính nó, và sẽ hay hơn nếu các hệ thống của chúng được đơn giản hoá và tinh gọn hơn một chút (tôi tình cờ nghĩ như vậy về board game *Agricola*; tôi chắc rằng bạn có thể đưa ra các ví dụ từ chính trải nghiệm của mình).
 

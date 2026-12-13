@@ -52,7 +52,7 @@ Nguyên tác: *Game Design Concepts*, Level 3: Formal Elements of Games, Ian Sch
 
 [25] - Chơi đơn (1 người chơi đấu với hệ thống game). Ví dụ bao gồm game bài *Klondike* (đôi khi chỉ được gọi là "Solitaire") và video game *Minesweeper*.
 
-[26] - Đối kháng trực diện (1 người chơi đấu với 1 người chơi). cờ vua và cờ vây là những ví dụ kinh điển.
+[26] - Đối kháng trực diện (1 người chơi đấu với 1 người chơi). Cờ vua và cờ vây là những ví dụ kinh điển.
 
 [27] - "PvE" (nhiều người chơi đấu với hệ thống game). Cấu trúc này phổ biến trong các game MMO như *World of Warcraft*. Một số board game thuần tuý hợp tác cũng tồn tại, chẳng hạn như *Lord of the Rings* của Knizia, *Arkham Horror* và *Pandemic*.
 
@@ -72,7 +72,7 @@ Nguyên tác: *Game Design Concepts*, Level 3: Formal Elements of Games, Ian Sch
 
 [35] Mục đích của game là gì? Người chơi đang cố gắng làm gì? Đây thường là một trong những câu hỏi đầu tiên bạn có thể tự đặt ra khi thiết kế một game, nếu bạn đang bế tắc và không biết bắt đầu từ đâu. Một khi bạn đã biết mục tiêu, nhiều yếu tố hình thức khác dường như sẽ tự định hình cho bạn. Một số mục tiêu phổ biến (một lần nữa, đây không phải là danh sách đầy đủ):
 
-[36] - Bắt giữ/tiêu diệt. Loại bỏ toàn bộ quân của đối phương khỏi game. cờ vua và *Stratego* là những ví dụ nổi tiếng nơi bạn phải tiêu diệt lực lượng đối địch để giành chiến thắng.
+[36] - Bắt giữ/tiêu diệt. Loại bỏ toàn bộ quân của đối phương khỏi game. Cờ vua và *Stratego* là những ví dụ nổi tiếng nơi bạn phải tiêu diệt lực lượng đối địch để giành chiến thắng.
 
 [37] - Kiểm soát lãnh thổ. Trọng tâm không nhất thiết là tiêu diệt đối phương, mà là kiểm soát những khu vực nhất định trên bàn cờ. *RISK* và *Diplomacy* là các ví dụ.
 
@@ -144,7 +144,7 @@ Nguyên tác: *Game Design Concepts*, Level 3: Formal Elements of Games, Ian Sch
 
 [71] Bao nhiêu phần của trạng thái game được hiển thị cho mỗi người chơi? Việc thay đổi lượng thông tin cung cấp cho người chơi tạo ra tác động mạnh mẽ lên game, ngay cả khi tất cả các yếu tố hình thức khác đều giữ nguyên. Một số ví dụ về cấu trúc thông tin trong game:
 
-[72] - Một số ít game cung cấp thông tin toàn phần, nơi tất cả người chơi đều nhìn thấy toàn bộ trạng thái game vào mọi lúc. cờ vua và cờ vây là những ví dụ board game kinh điển.
+[72] - Một số ít game cung cấp thông tin toàn phần, nơi tất cả người chơi đều nhìn thấy toàn bộ trạng thái game vào mọi lúc. Cờ vua và cờ vây là những ví dụ board game kinh điển.
 
 [73] - Game có thể bao gồm một số thông tin mang tính riêng tư đối với từng cá nhân. Hãy nghĩ đến *Poker* và các game bài khác nơi mỗi người chơi cầm một xấp bài trên tay mà chỉ riêng họ mới nhìn thấy.
 
