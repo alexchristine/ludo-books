@@ -1,6 +1,6 @@
 # Level 11: Tổng quan dự án thiết kế
 
-Nguyên tác: *Game Design Concepts*, Level 11: Design Project Overview, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/03/level-11-design-project-overview/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 11: Design Project Overview, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/03/level-11-design-project-overview/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Bạn đã làm một game ngay trong ngày đầu tiên của khoá học này. Bạn chỉ mất vỏn vẹn 15 phút. Có lẽ nó không hay lắm. Đến thời điểm này, với hiểu biết hiện tại của bạn về các trạng thái dòng chảy (flow), vòng phản hồi và các loại quyết định, có lẽ bạn đã có thể chỉ ra những lý do *tại sao* nó lại không hay.
 

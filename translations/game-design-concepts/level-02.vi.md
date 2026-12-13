@@ -1,6 +1,6 @@
 # Level 2: Thiết kế game / Lặp và làm mẫu nhanh
 
-Nguyên tác: *Game Design Concepts*, Level 2: Game Design / Iteration and Rapid Prototyping, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/02/level-2-game-design-iteration-and-rapid-prototyping/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập, Hùng Vũ duyệt), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 2: Game Design / Iteration and Rapid Prototyping, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/02/level-2-game-design-iteration-and-rapid-prototyping/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Buổi trước chúng ta đã đặt câu hỏi: game là gì? Hôm nay, chúng ta tìm hiểu một câu hỏi liên quan: chính xác thì thiết kế game là gì? Buổi trước, chúng ta đã làm một game đơn giản. Lần này, chúng ta sẽ xem xét quy trình làm ra game nói chung. Dù hoàn toàn có thể làm một board game đua về đích trong 15 phút, bạn sẽ cần nhiều thời gian hơn một chút nếu muốn làm ra một *Settlers of Catan* hay *World of Warcraft* tiếp theo.
 

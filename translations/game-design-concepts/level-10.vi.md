@@ -1,6 +1,6 @@
 # Level 10: Kể chuyện phi tuyến tính
 
-Nguyên tác: *Game Design Concepts*, Level 10: Nonlinear Storytelling, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/30/level-10-nonlinear-storytelling/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 10: Nonlinear Storytelling, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/30/level-10-nonlinear-storytelling/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Lần trước, chúng ta đã tìm hiểu một số nguyên lý cơ bản về kể chuyện tuyến tính, được chia sẻ bởi những người làm việc với sách, kịch và phim ảnh. Điều này hoàn toàn ổn và phù hợp với những game có cốt truyện tuyến tính. Nhiều video game vận hành theo cách này, trong đó câu chuyện về cơ bản được kể như một bộ phim chia nhỏ thành từng phần, và người chơi phải hoàn thành từng phân đoạn của game để xem tiếp đoạn phim kế tiếp. Tôi không hề có ý chê bai gì ở đây cả; nhiều game nổi tiếng hoạt động theo kiểu này, và rất nhiều người chơi thấy những game đó cực kỳ cuốn hút. Ngay cả bản thân tôi cũng từng có những lúc mải mê mày mò trong các màn hình phụ để tối ưu hoá tổ đội phiêu lưu của mình, đến mức vợ tôi phải gọi với từ bên kia phòng: “ngừng làm mấy việc đó lại và đi đánh con trùm tiếp theo để cốt truyện còn tiến triển đi chứ!”
 

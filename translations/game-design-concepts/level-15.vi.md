@@ -1,6 +1,6 @@
 # Level 15: Playtest mù
 
-Nguyên tác: *Game Design Concepts*, Level 15: Blindtesting, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/17/level-15-blindtesting/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 15: Blindtesting, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/17/level-15-blindtesting/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Khi game của bạn được playtest mà không có bạn (hoặc một nhà thiết kế game nào khác của game đó) trực tiếp có mặt để quan sát, quá trình đó được gọi là **playtest mù** (blindtesting). Đây chính là chủ đề chúng ta sẽ tìm hiểu hôm nay.
 

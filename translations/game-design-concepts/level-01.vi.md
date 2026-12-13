@@ -1,6 +1,6 @@
 # Level 1: Tổng quan / Game là gì?
 
-Nguyên tác: *Game Design Concepts*, Level 1: Overview / What is a Game?, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/06/29/level-1-overview-what-is-a-game/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập, Hùng Vũ duyệt), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 1: Overview / What is a Game?, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/06/29/level-1-overview-what-is-a-game/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Chào mừng bạn đến với Game Design Concepts! Tôi là Ian Schreiber, và tôi sẽ là người dẫn đường cho bạn xuyên suốt toàn bộ thử nghiệm này. Tôi đã nghe thấy rất nhiều sự hào hứng trong suốt quá trình đăng ký vài tháng qua, và hãy yên tâm rằng tôi cũng hào hứng (và hồi hộp) trước toàn bộ quá trình này không kém bất kỳ ai. Vì vậy, tôi muốn nói rằng tôi rất trân trọng thời gian của bạn, và sẽ làm hết sức mình để khoảng thời gian bạn dành cho khoá học này trở nên xứng đáng.
 

@@ -1,6 +1,6 @@
 # Level 5: Cơ chế và Động lực (dynamics)
 
-Nguyên tác: *Game Design Concepts*, Level 5: Mechanics and Dynamics, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/13/level-5-mechanics-and-dynamics/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 5: Mechanics and Dynamics, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/13/level-5-mechanics-and-dynamics/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Cho tới thời điểm này, chúng ta đã tạo ra rất nhiều game và luật chơi, nhưng chưa bao giờ xem xét điều gì phân biệt một luật chơi *hay* với một luật chơi *dở*. Chúng ta cũng chưa thực sự xem xét các *loại* luật chơi khác nhau tạo nên bảng màu của một nhà thiết kế game. Cũng như chưa bàn về mối quan hệ giữa luật chơi của game và trải nghiệm người chơi. Đó chính là những điều chúng ta sẽ xem xét hôm nay.
 

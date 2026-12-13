@@ -1,6 +1,6 @@
 # Level 13: Chơi cùng các nhà thiết kế
 
-Nguyên tác: *Game Design Concepts*, Level 13: Playing With Designers, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/10/level-13-playing-with-designers/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 13: Playing With Designers, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/10/level-13-playing-with-designers/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Là một nhà thiết kế, khả năng tự playtest các tạo tác của chính mình (điều bạn đã làm ít nhất một lần) là một kỹ năng quan trọng. Khả năng thiết lập các điều kiện để *người khác* playtest game của bạn, giúp bạn thu được thông tin hữu ích từ quỹ thời gian quý báu mình có, cũng quan trọng không kém (nội dung mà chúng ta sẽ đề cập trong tuần tới).
 

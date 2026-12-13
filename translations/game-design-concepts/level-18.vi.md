@@ -1,6 +1,6 @@
 # Level 18: Lần lặp cuối cùng
 
-Nguyên tác: *Game Design Concepts*, Level 18: The Final Iteration, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/27/level-18-the-final-iteration/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 18: The Final Iteration, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/27/level-18-the-final-iteration/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Chúng ta đang tiến gần đến chặng cuối của cuộc phiêu lưu này, nên nếu bạn vẫn còn đồng hành tới đây, bạn xứng đáng nhận được những lời chúc mừng.
 

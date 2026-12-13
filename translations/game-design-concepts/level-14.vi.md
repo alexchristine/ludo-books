@@ -1,6 +1,6 @@
 # Level 14: Chơi cùng những người không phải nhà thiết kế
 
-Nguyên tác: *Game Design Concepts*, Level 14: Playing with Non-Designers, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/13/level-14-playing-with-non-designers/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 14: Playing with Non-Designers, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/13/level-14-playing-with-non-designers/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Vào năm 2006 tại GDC, nhà thiết kế game và học giả Jesse Schell đã nói rằng kỹ năng quan trọng nhất của một nhà thiết kế là biết lắng nghe:
 

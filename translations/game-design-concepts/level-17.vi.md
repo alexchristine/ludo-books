@@ -1,6 +1,6 @@
 # Level 17: Giao diện người dùng
 
-Nguyên tác: *Game Design Concepts*, Level 17: User Interfaces, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/24/level-17-user-interfaces/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 17: User Interfaces, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/24/level-17-user-interfaces/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Nếu bạn đã đi được tới chặng này, hy vọng game của bạn đang tiến triển suôn sẻ và bạn cũng sắp bước vào những giai đoạn thiết kế cuối cùng. Có thể bạn vẫn còn cám dỗ muốn chỉnh sửa thêm phần cơ chế, nhất là khi quỹ thời gian dành cho Dự án Thiết kế khá eo hẹp, nhưng lúc này tôi muốn bạn chốt lại ở một phiên bản ít nhất là “đủ tốt” để còn trải nghiệm các bước thiết kế về sau.
 

@@ -1,6 +1,6 @@
 # Level 12: Tự playtest một mình
 
-Nguyên tác: *Game Design Concepts*, Level 12: Solo Testing, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/06/level-12-solo-testing/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 12: Solo Testing, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/06/level-12-solo-testing/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Đến thời điểm này, bạn đã có một vài ý tưởng và một vài phản hồi. Cũng như nhiều việc khác trong cuộc sống và trong thiết kế game, bạn có thể ngồi đây mãi mãi để ngẫm xem đâu là lựa chọn tốt nhất… nhưng đến một lúc nào đó, bạn sẽ cần bắt tay vào hành động hướng tới mục tiêu của mình. Hãy chọn một hướng đi và theo đuổi nó, ngay cả khi đó chưa chắc đã là hướng tốt nhất. Hãy tin rằng bạn sẽ có thể sử dụng quá trình lặp để sửa chữa bất kỳ sai lầm nào mắc phải dọc đường.
 

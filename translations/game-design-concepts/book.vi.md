@@ -12,7 +12,7 @@ publisher: "Ludo School · Ludo Lab"
 
 *Game Design Concepts* là khoá học thiết kế game trực tuyến miễn phí Ian Schreiber mở trên blog gamedesignconcepts.wordpress.com vào mùa hè năm 2009, gồm 20 bài (gọi là "Level"). Tác giả phát hành nội dung theo giấy phép Creative Commons Ghi công 3.0 (CC BY 3.0), cho phép dịch và chia sẻ với điều kiện ghi công.
 
-Bản dịch tiếng Việt do Ludo School thực hiện: Gemini dịch lượt đầu theo bảng thuật ngữ chung, Claude đối chiếu với bản gốc và biên tập; biên bản soát từng Level nằm trong kho mã nguồn của Ludo Lab. Bản dịch phát hành cùng giấy phép CC BY 3.0. Các đường dẫn trong sách trỏ về tài liệu gốc năm 2009; một số trang có thể đã không còn.
+Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc. Bản dịch phát hành cùng giấy phép CC BY 3.0. Các đường dẫn trong sách trỏ về tài liệu gốc năm 2009; một số trang có thể đã không còn.
 
 Một vài thuật ngữ giữ nguyên tiếng Anh vì đã quen dùng trong giới làm game Việt Nam: game, playtest, Level. "Homeplay", cách tác giả gọi bài tập về nhà, được dịch là "bài chơi về nhà".
 
@@ -21,7 +21,7 @@ Nguyên tác: https://gamedesignconcepts.wordpress.com · Giấy phép: https://
 
 # Level 1: Tổng quan / Game là gì?
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 1: Overview / What is a Game?, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/06/29/level-1-overview-what-is-a-game/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập, Hùng Vũ duyệt), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 1: Overview / What is a Game?, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/06/29/level-1-overview-what-is-a-game/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Chào mừng bạn đến với Game Design Concepts! Tôi là Ian Schreiber, và tôi sẽ là người dẫn đường cho bạn xuyên suốt toàn bộ thử nghiệm này. Tôi đã nghe thấy rất nhiều sự hào hứng trong suốt quá trình đăng ký vài tháng qua, và hãy yên tâm rằng tôi cũng hào hứng (và hồi hộp) trước toàn bộ quá trình này không kém bất kỳ ai. Vì vậy, tôi muốn nói rằng tôi rất trân trọng thời gian của bạn, và sẽ làm hết sức mình để khoảng thời gian bạn dành cho khoá học này trở nên xứng đáng.
 
@@ -214,7 +214,7 @@ Trước thứ Năm tuần này, hãy đọc các tài liệu sau:
 
 # Level 2: Thiết kế game / Lặp và làm mẫu nhanh
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 2: Game Design / Iteration and Rapid Prototyping, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/02/level-2-game-design-iteration-and-rapid-prototyping/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập, Hùng Vũ duyệt), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 2: Game Design / Iteration and Rapid Prototyping, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/02/level-2-game-design-iteration-and-rapid-prototyping/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Buổi trước chúng ta đã đặt câu hỏi: game là gì? Hôm nay, chúng ta tìm hiểu một câu hỏi liên quan: chính xác thì thiết kế game là gì? Buổi trước, chúng ta đã làm một game đơn giản. Lần này, chúng ta sẽ xem xét quy trình làm ra game nói chung. Dù hoàn toàn có thể làm một board game đua về đích trong 15 phút, bạn sẽ cần nhiều thời gian hơn một chút nếu muốn làm ra một *Settlers of Catan* hay *World of Warcraft* tiếp theo.
 
@@ -356,7 +356,7 @@ Trước thứ Hai tuần sau, hãy đọc những bài sau. Tôi sẽ nhắc t�
 
 # Level 3: Các yếu tố hình thức của game
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 3: Formal Elements of Games, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/06/level-3-formal-elements-of-games/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 3: Formal Elements of Games, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/06/level-3-formal-elements-of-games/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Hôm nay là buổi cuối cùng chúng ta tiếp tục xây dựng vốn từ vựng phê bình để bàn luận về game; thứ Năm này chúng ta sẽ đi thẳng vào quy trình thiết kế game. Hôm nay tôi muốn đặt nốt những mảnh ghép cuối cùng: chúng ta cần một cách để mổ xẻ và phân tích một game bằng cách thảo luận về các bộ phận cấu thành của nó và cách chúng ăn khớp với nhau. Điều này có thể hữu ích khi bàn luận về game của người khác (chẳng hạn, sẽ thật tuyệt nếu nhiều bài đánh giá game chuyên nghiệp hơn có thể làm được điều này một cách bài bản), nhưng nó cũng hữu ích khi thiết kế game của chính chúng ta. Xét cho cùng, làm sao bạn có thể thiết kế một game nếu bạn không biết tất cả các bộ phận khác nhau khớp với nhau như thế nào?
 
@@ -652,7 +652,7 @@ Một học viên của khoá học này, Dan Rosenthal, đã nhiệt tình [vi�
 
 # Level 4: Những giai đoạn đầu của quy trình thiết kế
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 4: The Early Stages of the Design Process, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/09/level-4-the-early-stages-of-the-design-process/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 4: The Early Stages of the Design Process, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/09/level-4-the-early-stages-of-the-design-process/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Chúng ta đã làm ra một vài game trong khoá học này, nên cũng đã trải qua quy trình sáng tạo ở quy mô nhỏ rồi. Nhưng phần lớn cách thiết kế của chúng ta từ đầu đến giờ đều mang tính chắp vá, ngẫu hứng: đây là một mớ yếu tố, cứ ném chung lại rồi gọi đó là game. Kết quả của kiểu thiết kế này, như dự đoán, sẽ là hên xui may rủi.
 
@@ -962,7 +962,7 @@ Dù không phải là bài đọc bắt buộc, tôi vẫn gợi ý hai bài vi�
 
 # Level 5: Cơ chế và Động lực (dynamics)
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 5: Mechanics and Dynamics, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/13/level-5-mechanics-and-dynamics/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 5: Mechanics and Dynamics, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/13/level-5-mechanics-and-dynamics/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Cho tới thời điểm này, chúng ta đã tạo ra rất nhiều game và luật chơi, nhưng chưa bao giờ xem xét điều gì phân biệt một luật chơi *hay* với một luật chơi *dở*. Chúng ta cũng chưa thực sự xem xét các *loại* luật chơi khác nhau tạo nên bảng màu của một nhà thiết kế game. Cũng như chưa bàn về mối quan hệ giữa luật chơi của game và trải nghiệm người chơi. Đó chính là những điều chúng ta sẽ xem xét hôm nay.
 
@@ -1224,7 +1224,7 @@ Hãy lấy môn thể thao vận động yêu thích của bạn. Xác định m
 
 # Level 6: Game và nghệ thuật
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 6: Games and Art, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/16/level-6-games-and-art/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 6: Games and Art, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/16/level-6-games-and-art/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Đến đây, tôi muốn rẽ ngang một chút để bàn về cả cái chuyện “game có thể là nghệ thuật hay không?”. Nghe có vẻ hơi lạ khi chen chủ đề này vào giữa một loạt nguyên lý thiết kế nặng đô. Đây cũng là một trong những cuộc tranh cãi cũ rích đã kéo dài nhiều năm nay rồi, vậy việc gì phải tốn thời gian nhai đi nhai lại lối mòn? Tôi có vài lý do để đưa nội dung này vào giáo trình, và bạn cứ tự nhiên tranh luận về mặt được và mất của việc đưa nó vào khoá học này.
 
@@ -1452,7 +1452,7 @@ Hãy nghĩ ra một ý tưởng cốt lõi cho bất kỳ loại game nghệ thu
 
 # Level 7: Ra quyết định và lý thuyết dòng chảy (flow)
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 7: Decision-Making and Flow Theory, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/20/level-7-decision-making-and-flow-theory/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 7: Decision-Making and Flow Theory, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/20/level-7-decision-making-and-flow-theory/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Tôi rất hào hứng với tuần học này, vì đây là lúc chúng ta thực sự đi sâu vào bản chất của thiết kế game, bắt đầu từ hôm nay với việc ra quyết định và tiếp tục vào thứ Năm tới với bản chất của sự vui vẻ. Đây là một vài chủ đề yêu thích nhất của tôi để thảo luận, bởi chính sự tương tác giữa người chơi và hệ thống là thứ phân biệt game với hầu hết các loại hình truyền thông truyền thống khác. Đây là nơi phép màu của việc chơi diễn ra, và với tư cách là một nhà thiết kế hệ thống, điều này chạm thẳng vào cốt lõi những gì tôi xử lý khi làm một game.
 
@@ -1716,7 +1716,7 @@ Nếu bạn vẫn còn tò mò, thì "Csikszentmihalyi" được phát âm là "
 
 # Level 8: Các loại niềm vui, các kiểu người chơi
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 8: Kinds of Fun, Kinds of Players, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/23/level-8-kinds-of-fun-kinds-of-players/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 8: Kinds of Fun, Kinds of Players, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/23/level-8-kinds-of-fun-kinds-of-players/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Hôm thứ Hai vừa rồi, chúng ta đã khám phá ra rằng "niềm vui" thực chất chỉ là một cách gọi khác của "việc học", và việc đưa người chơi vào trạng thái dòng chảy (flow) chính là cội nguồn của thứ "niềm vui" khó nắm bắt này. Hôm nay, chúng ta sẽ đào sâu hơn vào khái niệm này để tìm hiểu thêm về "niềm vui", đi sâu vào "8 loại niềm vui" của LeBlanc *et al.* và liên hệ điều đó trở lại với lý thuyết dòng chảy (flow) cũng như nhiều thứ khác.
 
@@ -1982,7 +1982,7 @@ Bạn có thể nghĩ ra một loại niềm vui mới không? Hãy mô tả nó
 
 # Level 9: Câu chuyện và game
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 9: Stories and Games, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/27/level-9-stories-and-games/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 9: Stories and Games, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/27/level-9-stories-and-games/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Cho đến thời điểm này, chúng ta mới chỉ bàn về game dưới góc nhìn thuần tuý *trò chơi học* (*ludological*). Tức là chúng ta nhìn nhận game như một hệ thống luật chơi, với giả định ngầm rằng luật chơi *chính là* game, còn bất kỳ dạng cốt truyện nào cũng chỉ là lớp vỏ trang trí bên ngoài. (Mọi từ có gốc *lud-* hoặc *ludo-* đều dùng để chỉ game; gốc từ này trong tiếng Latin nghĩa là *chơi*. Chúng ta dùng những từ như *ludology*, *ludography* và *ludic* vì nói bằng tiếng Latin thì nghe cái gì cũng sang trọng hơn.)
 
@@ -2274,7 +2274,7 @@ Hãy đăng bài của bạn vào hoặc trước thứ Năm, ngày 30 tháng 7,
 
 # Level 10: Kể chuyện phi tuyến tính
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 10: Nonlinear Storytelling, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/30/level-10-nonlinear-storytelling/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 10: Nonlinear Storytelling, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/30/level-10-nonlinear-storytelling/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Lần trước, chúng ta đã tìm hiểu một số nguyên lý cơ bản về kể chuyện tuyến tính, được chia sẻ bởi những người làm việc với sách, kịch và phim ảnh. Điều này hoàn toàn ổn và phù hợp với những game có cốt truyện tuyến tính. Nhiều video game vận hành theo cách này, trong đó câu chuyện về cơ bản được kể như một bộ phim chia nhỏ thành từng phần, và người chơi phải hoàn thành từng phân đoạn của game để xem tiếp đoạn phim kế tiếp. Tôi không hề có ý chê bai gì ở đây cả; nhiều game nổi tiếng hoạt động theo kiểu này, và rất nhiều người chơi thấy những game đó cực kỳ cuốn hút. Ngay cả bản thân tôi cũng từng có những lúc mải mê mày mò trong các màn hình phụ để tối ưu hoá tổ đội phiêu lưu của mình, đến mức vợ tôi phải gọi với từ bên kia phòng: “ngừng làm mấy việc đó lại và đi đánh con trùm tiếp theo để cốt truyện còn tiến triển đi chứ!”
 
@@ -2520,7 +2520,7 @@ Chúc các bạn có một kỳ nghỉ cuối tuần thư thái, và hẹn gặp
 
 # Level 11: Tổng quan dự án thiết kế
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 11: Design Project Overview, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/03/level-11-design-project-overview/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 11: Design Project Overview, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/03/level-11-design-project-overview/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Bạn đã làm một game ngay trong ngày đầu tiên của khoá học này. Bạn chỉ mất vỏn vẹn 15 phút. Có lẽ nó không hay lắm. Đến thời điểm này, với hiểu biết hiện tại của bạn về các trạng thái dòng chảy (flow), vòng phản hồi và các loại quyết định, có lẽ bạn đã có thể chỉ ra những lý do *tại sao* nó lại không hay.
 
@@ -2630,7 +2630,7 @@ Bạn cũng có thể sử dụng Twitter (kèm thẻ #GDCU) để xin phản h�
 
 # Level 12: Tự playtest một mình
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 12: Solo Testing, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/06/level-12-solo-testing/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 12: Solo Testing, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/06/level-12-solo-testing/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Đến thời điểm này, bạn đã có một vài ý tưởng và một vài phản hồi. Cũng như nhiều việc khác trong cuộc sống và trong thiết kế game, bạn có thể ngồi đây mãi mãi để ngẫm xem đâu là lựa chọn tốt nhất… nhưng đến một lúc nào đó, bạn sẽ cần bắt tay vào hành động hướng tới mục tiêu của mình. Hãy chọn một hướng đi và theo đuổi nó, ngay cả khi đó chưa chắc đã là hướng tốt nhất. Hãy tin rằng bạn sẽ có thể sử dụng quá trình lặp để sửa chữa bất kỳ sai lầm nào mắc phải dọc đường.
 
@@ -2788,7 +2788,7 @@ Cuối cùng, hãy **viết ra luật chơi** một khi game của bạn ít nh�
 
 # Level 13: Chơi cùng các nhà thiết kế
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 13: Playing With Designers, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/10/level-13-playing-with-designers/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 13: Playing With Designers, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/10/level-13-playing-with-designers/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Là một nhà thiết kế, khả năng tự playtest các tạo tác của chính mình (điều bạn đã làm ít nhất một lần) là một kỹ năng quan trọng. Khả năng thiết lập các điều kiện để *người khác* playtest game của bạn, giúp bạn thu được thông tin hữu ích từ quỹ thời gian quý báu mình có, cũng quan trọng không kém (nội dung mà chúng ta sẽ đề cập trong tuần tới).
 
@@ -2902,7 +2902,7 @@ Bạn có biết bài viết hay nào về việc đưa ra lời phê bình mang
 
 # Level 14: Chơi cùng những người không phải nhà thiết kế
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 14: Playing with Non-Designers, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/13/level-14-playing-with-non-designers/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 14: Playing with Non-Designers, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/13/level-14-playing-with-non-designers/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Vào năm 2006 tại GDC, nhà thiết kế game và học giả Jesse Schell đã nói rằng kỹ năng quan trọng nhất của một nhà thiết kế là biết lắng nghe:
 
@@ -3002,7 +3002,7 @@ Bạn có biết bài viết hay nào về việc tổ chức các buổi playte
 
 # Level 15: Playtest mù
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 15: Blindtesting, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/17/level-15-blindtesting/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 15: Blindtesting, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/17/level-15-blindtesting/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Khi game của bạn được playtest mà không có bạn (hoặc một nhà thiết kế game nào khác của game đó) trực tiếp có mặt để quan sát, quá trình đó được gọi là **playtest mù** (blindtesting). Đây chính là chủ đề chúng ta sẽ tìm hiểu hôm nay.
 
@@ -3104,7 +3104,7 @@ Bạn có biết bài viết hay nào về playtest mù không? Khi tự mình t
 
 # Level 16: Cân bằng game
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 16: Game Balance, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/20/level-16-game-balance/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 16: Game Balance, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/20/level-16-game-balance/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Khi các game thủ kỳ cựu hoặc các nhà thiết kế game chơi một game nào đó, nếu họ thắng quá dễ hoặc thua quá thảm, họ thường sẽ nhận xét về sự **cân bằng** của game. Thuật ngữ này rất quan trọng, nhưng tôi e rằng nó đang bị lạm dụng. Cũng giống như từ "vui" (fun), có nhiều loại cân bằng khác nhau, và việc hiểu cân bằng game là gì cũng như tại sao nó lại quan trọng chính là nội dung chúng ta sẽ tìm hiểu hôm nay.
 
@@ -3302,7 +3302,7 @@ Cuối cùng, hãy quyết định vấn đề cân bằng game nghiêm trọng 
 
 # Level 17: Giao diện người dùng
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 17: User Interfaces, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/24/level-17-user-interfaces/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 17: User Interfaces, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/24/level-17-user-interfaces/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Nếu bạn đã đi được tới chặng này, hy vọng game của bạn đang tiến triển suôn sẻ và bạn cũng sắp bước vào những giai đoạn thiết kế cuối cùng. Có thể bạn vẫn còn cám dỗ muốn chỉnh sửa thêm phần cơ chế, nhất là khi quỹ thời gian dành cho Dự án Thiết kế khá eo hẹp, nhưng lúc này tôi muốn bạn chốt lại ở một phiên bản ít nhất là “đủ tốt” để còn trải nghiệm các bước thiết kế về sau.
 
@@ -3470,7 +3470,7 @@ Trước thứ Hai tuần tới (31 tháng 8), **hãy đọc và phản hồi í
 
 # Level 18: Lần lặp cuối cùng
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 18: The Final Iteration, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/27/level-18-the-final-iteration/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 18: The Final Iteration, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/27/level-18-the-final-iteration/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Chúng ta đang tiến gần đến chặng cuối của cuộc phiêu lưu này, nên nếu bạn vẫn còn đồng hành tới đây, bạn xứng đáng nhận được những lời chúc mừng.
 
@@ -3600,7 +3600,7 @@ Hãy nhớ rằng, bạn đã đi gần tới đích rồi! Chỉ cần một c�
 
 # Level 19: Phê bình và phân tích game
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 19: Game Criticism and Analysis, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/31/level-19-game-criticism-and-analysis/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 19: Game Criticism and Analysis, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/31/level-19-game-criticism-and-analysis/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Nếu bạn đã đi được đến chặng này và theo kịp khoá học theo thời gian thực… thì hẳn bạn có một ý chí kiên cường, cùng rất nhiều thời gian rảnh.
 
@@ -3670,7 +3670,7 @@ Bạn chỉ cần làm việc này cho một game. Nếu bạn *muốn* đưa ra
 
 # Level 20: Tổng kết khoá học và những bước tiếp theo
 
-<p class="src">Nguyên tác: *Game Design Concepts*, Level 20: Course Summary and Next Steps, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/09/03/level-20-course-summary-and-next-steps/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.</p>
+<p class="src">Nguyên tác: *Game Design Concepts*, Level 20: Course Summary and Next Steps, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/09/03/level-20-course-summary-and-next-steps/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.</p>
 
 Vậy là chúng ta đã đi đến hồi kết của khoá học. Tôi rất trân trọng thời gian mà bạn đã bỏ ra, nếu bạn đã đọc đến tận đây và đồng hành cùng tôi từ đầu đến cuối. Tôi hy vọng rằng những gì bạn nhận được từ khoá học này có giá trị lớn hơn những gì bạn đã bỏ ra.
 

@@ -1,6 +1,6 @@
 # Level 3: Các yếu tố hình thức của game
 
-Nguyên tác: *Game Design Concepts*, Level 3: Formal Elements of Games, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/06/level-3-formal-elements-of-games/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 3: Formal Elements of Games, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/06/level-3-formal-elements-of-games/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Hôm nay là buổi cuối cùng chúng ta tiếp tục xây dựng vốn từ vựng phê bình để bàn luận về game; thứ Năm này chúng ta sẽ đi thẳng vào quy trình thiết kế game. Hôm nay tôi muốn đặt nốt những mảnh ghép cuối cùng: chúng ta cần một cách để mổ xẻ và phân tích một game bằng cách thảo luận về các bộ phận cấu thành của nó và cách chúng ăn khớp với nhau. Điều này có thể hữu ích khi bàn luận về game của người khác (chẳng hạn, sẽ thật tuyệt nếu nhiều bài đánh giá game chuyên nghiệp hơn có thể làm được điều này một cách bài bản), nhưng nó cũng hữu ích khi thiết kế game của chính chúng ta. Xét cho cùng, làm sao bạn có thể thiết kế một game nếu bạn không biết tất cả các bộ phận khác nhau khớp với nhau như thế nào?
 

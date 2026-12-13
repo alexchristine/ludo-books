@@ -25,7 +25,7 @@ def fix(t):
     t = re.sub(r'(^|[.!?:]\s+|- )(cờ|bóng) ', lambda m: m.group(1) + m.group(2).capitalize() + ' ', t)
     return t
 out = [f'# {title_vi}', '',
-       f'Nguyên tác: *Game Design Concepts*, {title_en}, Ian Schreiber, 2009. {url} · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.', '']
+       f'Nguyên tác: *Game Design Concepts*, {title_en}, Ian Schreiber, 2009. {url} · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.', '']
 probs = []
 SKIP = ['snidelywhiplash', 'magiccards']
 ALT = {'greencircle': 'Vòng tròn xanh lá: mức dễ', 'bluesquare': 'Ô vuông xanh dương: mức vừa', 'blackdiamond': 'Kim cương đen: mức khó',

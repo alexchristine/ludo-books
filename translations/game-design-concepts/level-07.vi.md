@@ -1,6 +1,6 @@
 # Level 7: Ra quyết định và lý thuyết dòng chảy (flow)
 
-Nguyên tác: *Game Design Concepts*, Level 7: Decision-Making and Flow Theory, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/20/level-7-decision-making-and-flow-theory/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 7: Decision-Making and Flow Theory, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/20/level-7-decision-making-and-flow-theory/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Tôi rất hào hứng với tuần học này, vì đây là lúc chúng ta thực sự đi sâu vào bản chất của thiết kế game, bắt đầu từ hôm nay với việc ra quyết định và tiếp tục vào thứ Năm tới với bản chất của sự vui vẻ. Đây là một vài chủ đề yêu thích nhất của tôi để thảo luận, bởi chính sự tương tác giữa người chơi và hệ thống là thứ phân biệt game với hầu hết các loại hình truyền thông truyền thống khác. Đây là nơi phép màu của việc chơi diễn ra, và với tư cách là một nhà thiết kế hệ thống, điều này chạm thẳng vào cốt lõi những gì tôi xử lý khi làm một game.
 

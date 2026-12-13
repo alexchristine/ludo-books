@@ -1,6 +1,6 @@
 # Level 16: Cân bằng game
 
-Nguyên tác: *Game Design Concepts*, Level 16: Game Balance, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/20/level-16-game-balance/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 16: Game Balance, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/20/level-16-game-balance/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Khi các game thủ kỳ cựu hoặc các nhà thiết kế game chơi một game nào đó, nếu họ thắng quá dễ hoặc thua quá thảm, họ thường sẽ nhận xét về sự **cân bằng** của game. Thuật ngữ này rất quan trọng, nhưng tôi e rằng nó đang bị lạm dụng. Cũng giống như từ "vui" (fun), có nhiều loại cân bằng khác nhau, và việc hiểu cân bằng game là gì cũng như tại sao nó lại quan trọng chính là nội dung chúng ta sẽ tìm hiểu hôm nay.
 

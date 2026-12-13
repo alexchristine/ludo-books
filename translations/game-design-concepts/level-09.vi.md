@@ -1,6 +1,6 @@
 # Level 9: Câu chuyện và game
 
-Nguyên tác: *Game Design Concepts*, Level 9: Stories and Games, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/27/level-9-stories-and-games/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 9: Stories and Games, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/27/level-9-stories-and-games/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Cho đến thời điểm này, chúng ta mới chỉ bàn về game dưới góc nhìn thuần tuý *trò chơi học* (*ludological*). Tức là chúng ta nhìn nhận game như một hệ thống luật chơi, với giả định ngầm rằng luật chơi *chính là* game, còn bất kỳ dạng cốt truyện nào cũng chỉ là lớp vỏ trang trí bên ngoài. (Mọi từ có gốc *lud-* hoặc *ludo-* đều dùng để chỉ game; gốc từ này trong tiếng Latin nghĩa là *chơi*. Chúng ta dùng những từ như *ludology*, *ludography* và *ludic* vì nói bằng tiếng Latin thì nghe cái gì cũng sang trọng hơn.)
 

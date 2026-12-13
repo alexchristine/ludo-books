@@ -12,7 +12,7 @@ publisher: "Ludo School · Ludo Lab"
 
 *Creating Games* là giáo trình mở của Cathie LeBlanc (Đại học Plymouth State, Hoa Kỳ), phát hành theo giấy phép Creative Commons Ghi công 4.0 (CC BY 4.0). Phần lớn nội dung được phối lại và chuyển thể từ khoá học *Game Design Concepts* (2009) của Ian Schreiber, phát hành theo giấy phép CC BY 3.0; Ludo Lab cũng có bản dịch đầy đủ của khoá học đó với tên *Các khái niệm thiết kế game*. Phần V cuối sách là các bài phân tích game do sinh viên của tác giả viết.
 
-Bản dịch tiếng Việt do Ludo School thực hiện: Gemini dịch lượt đầu theo bảng thuật ngữ chung, Claude đối chiếu với bản gốc và biên tập. Bản dịch phát hành theo giấy phép CC BY 4.0, ghi công Cathie LeBlanc và Ian Schreiber. Một số đường dẫn trong sách trỏ về tài liệu gốc và có thể đã không còn.
+Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc. Bản dịch phát hành theo giấy phép CC BY 4.0, ghi công Cathie LeBlanc và Ian Schreiber. Một số đường dẫn trong sách trỏ về tài liệu gốc và có thể đã không còn.
 
 Ảnh bìa: *Trò chơi của trẻ em* (Jeux d'enfants), tranh in thạch bản của Édouard Vuillard, 1897, Art Institute of Chicago, phạm vi công cộng (CC0).
 

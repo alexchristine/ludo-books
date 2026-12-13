@@ -1,6 +1,6 @@
 # Level 4: Những giai đoạn đầu của quy trình thiết kế
 
-Nguyên tác: *Game Design Concepts*, Level 4: The Early Stages of the Design Process, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/09/level-4-the-early-stages-of-the-design-process/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 4: The Early Stages of the Design Process, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/09/level-4-the-early-stages-of-the-design-process/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Chúng ta đã làm ra một vài game trong khoá học này, nên cũng đã trải qua quy trình sáng tạo ở quy mô nhỏ rồi. Nhưng phần lớn cách thiết kế của chúng ta từ đầu đến giờ đều mang tính chắp vá, ngẫu hứng: đây là một mớ yếu tố, cứ ném chung lại rồi gọi đó là game. Kết quả của kiểu thiết kế này, như dự đoán, sẽ là hên xui may rủi.
 

@@ -1,6 +1,6 @@
 # Level 6: Game và nghệ thuật
 
-Nguyên tác: *Game Design Concepts*, Level 6: Games and Art, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/16/level-6-games-and-art/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 6: Games and Art, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/16/level-6-games-and-art/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Đến đây, tôi muốn rẽ ngang một chút để bàn về cả cái chuyện “game có thể là nghệ thuật hay không?”. Nghe có vẻ hơi lạ khi chen chủ đề này vào giữa một loạt nguyên lý thiết kế nặng đô. Đây cũng là một trong những cuộc tranh cãi cũ rích đã kéo dài nhiều năm nay rồi, vậy việc gì phải tốn thời gian nhai đi nhai lại lối mòn? Tôi có vài lý do để đưa nội dung này vào giáo trình, và bạn cứ tự nhiên tranh luận về mặt được và mất của việc đưa nó vào khoá học này.
 

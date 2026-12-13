@@ -1,6 +1,6 @@
 # Level 20: Tổng kết khoá học và những bước tiếp theo
 
-Nguyên tác: *Game Design Concepts*, Level 20: Course Summary and Next Steps, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/09/03/level-20-course-summary-and-next-steps/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 20: Course Summary and Next Steps, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/09/03/level-20-course-summary-and-next-steps/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Vậy là chúng ta đã đi đến hồi kết của khoá học. Tôi rất trân trọng thời gian mà bạn đã bỏ ra, nếu bạn đã đọc đến tận đây và đồng hành cùng tôi từ đầu đến cuối. Tôi hy vọng rằng những gì bạn nhận được từ khoá học này có giá trị lớn hơn những gì bạn đã bỏ ra.
 

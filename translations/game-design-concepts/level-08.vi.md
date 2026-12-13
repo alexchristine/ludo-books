@@ -1,6 +1,6 @@
 # Level 8: Các loại niềm vui, các kiểu người chơi
 
-Nguyên tác: *Game Design Concepts*, Level 8: Kinds of Fun, Kinds of Players, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/23/level-8-kinds-of-fun-kinds-of-players/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 8: Kinds of Fun, Kinds of Players, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/07/23/level-8-kinds-of-fun-kinds-of-players/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Hôm thứ Hai vừa rồi, chúng ta đã khám phá ra rằng "niềm vui" thực chất chỉ là một cách gọi khác của "việc học", và việc đưa người chơi vào trạng thái dòng chảy (flow) chính là cội nguồn của thứ "niềm vui" khó nắm bắt này. Hôm nay, chúng ta sẽ đào sâu hơn vào khái niệm này để tìm hiểu thêm về "niềm vui", đi sâu vào "8 loại niềm vui" của LeBlanc *et al.* và liên hệ điều đó trở lại với lý thuyết dòng chảy (flow) cũng như nhiều thứ khác.
 

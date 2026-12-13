@@ -1,6 +1,6 @@
 # Level 19: Phê bình và phân tích game
 
-Nguyên tác: *Game Design Concepts*, Level 19: Game Criticism and Analysis, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/31/level-19-game-criticism-and-analysis/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.
+Nguyên tác: *Game Design Concepts*, Level 19: Game Criticism and Analysis, Ian Schreiber, 2009. https://gamedesignconcepts.wordpress.com/2009/08/31/level-19-game-criticism-and-analysis/ · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School, cùng giấy phép CC BY 3.0.
 
 [1] Nếu bạn đã đi được đến chặng này và theo kịp khoá học theo thời gian thực… thì hẳn bạn có một ý chí kiên cường, cùng rất nhiều thời gian rảnh.
 

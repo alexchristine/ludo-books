@@ -35,7 +35,7 @@ publisher: "Ludo School · Ludo Lab"
 
 *Game Design Concepts* là khoá học thiết kế game trực tuyến miễn phí Ian Schreiber mở trên blog gamedesignconcepts.wordpress.com vào mùa hè năm 2009, gồm 20 bài (gọi là "Level"). Tác giả phát hành nội dung theo giấy phép Creative Commons Ghi công 3.0 (CC BY 3.0), cho phép dịch và chia sẻ với điều kiện ghi công.
 
-Bản dịch tiếng Việt do Ludo School thực hiện: Gemini dịch lượt đầu theo bảng thuật ngữ chung, Claude đối chiếu với bản gốc và biên tập; biên bản soát từng Level nằm trong kho mã nguồn của Ludo Lab. Bản dịch phát hành cùng giấy phép CC BY 3.0. Các đường dẫn trong sách trỏ về tài liệu gốc năm 2009; một số trang có thể đã không còn.
+Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc. Bản dịch phát hành cùng giấy phép CC BY 3.0. Các đường dẫn trong sách trỏ về tài liệu gốc năm 2009; một số trang có thể đã không còn.
 
 Một vài thuật ngữ giữ nguyên tiếng Anh vì đã quen dùng trong giới làm game Việt Nam: game, playtest, Level. "Homeplay", cách tác giả gọi bài tập về nhà, được dịch là "bài chơi về nhà".
 
