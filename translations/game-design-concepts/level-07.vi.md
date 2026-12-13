@@ -250,7 +250,7 @@ Nguyên tác: *Game Design Concepts*, Level 7: Decision-Making and Flow Theory, 
 
 ![Kim cương đen: mức khó](https://gamedesignconcepts.wordpress.com/wp-content/uploads/2009/07/blackdiamond.gif)
 
-[121] Hãy đăng bài của bạn vào hoặc trước thứ Năm, ngày 23 tháng 7, 12 giờ trưa giờ GMT. Sau đó, hãy **đưa ra phản hồi mang tính xây dựng** cho ít nhất hai bài đăng khác trong cùng mục diễn đàn, *và* ít nhất ba bài đăng ở một mục diễn đàn "thấp hơn" mục của bạn nếu bạn đã đăng bài ở mục Blue Square hoặc Black Diamond.
+[121] Hãy đăng bài của bạn vào hoặc trước thứ Năm, ngày 23 tháng 7, 12 giờ trưa giờ GMT. Sau đó, hãy **đưa ra phản hồi mang tính xây dựng** cho ít nhất hai bài đăng khác trong cùng mục diễn đàn, *và* ít nhất ba bài đăng ở một mục diễn đàn "thấp hơn" mục của bạn nếu bạn đã đăng bài ở mục Ô vuông xanh dương hoặc Kim cương đen.
 
 [122] ## Thử thách nhỏ
 

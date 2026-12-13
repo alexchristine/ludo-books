@@ -222,7 +222,7 @@ Nguyên tác: *Game Design Concepts*, Level 8: Kinds of Fun, Kinds of Players, I
 
 [110] ## Phản hồi
 
-[111] Nếu bạn có thời gian, trước khi bắt đầu Bài chơi về nhà bên dưới, vui lòng dành thời gian đưa ra **phản hồi mang tính xây dựng** cho ít nhất hai bài đăng khác cùng trình độ với bạn từ thử thách War ở Level 7 (được đăng trên [diễn đàn](http://gamedesignconcepts.aceboard.com/)), và cũng cho ít nhất ba bài đăng khác ở trình độ thấp hơn bạn (trừ khi bạn đăng bài ở nhóm Green Circle).
+[111] Nếu bạn có thời gian, trước khi bắt đầu Bài chơi về nhà bên dưới, vui lòng dành thời gian đưa ra **phản hồi mang tính xây dựng** cho ít nhất hai bài đăng khác cùng trình độ với bạn từ thử thách War ở Level 7 (được đăng trên [diễn đàn](http://gamedesignconcepts.aceboard.com/)), và cũng cho ít nhất ba bài đăng khác ở trình độ thấp hơn bạn (trừ khi bạn đăng bài ở nhóm Vòng tròn xanh lá).
 
 [112] Hãy cố gắng hoàn thành phản hồi của bạn vào hoặc trước thứ Hai, ngày 27 tháng 7, lúc 12 giờ trưa giờ GMT.
 
@@ -256,7 +256,7 @@ Nguyên tác: *Game Design Concepts*, Level 8: Kinds of Fun, Kinds of Players, I
 
 ![Kim cương đen: mức khó](https://gamedesignconcepts.wordpress.com/wp-content/uploads/2009/07/blackdiamond.gif)
 
-[125] Hãy đăng bài của bạn vào hoặc trước thứ Hai, ngày 27 tháng 7, lúc 12 giờ trưa giờ GMT. Sau đó, hãy **đưa ra phản hồi mang tính xây dựng** cho ít nhất hai bài đăng khác trong cùng diễn đàn, *và* ít nhất ba bài đăng ở một diễn đàn "thấp hơn" của bạn nếu bạn đăng bài ở nhóm Blue Square hoặc Black Diamond, trước thứ Năm, ngày 30 tháng 7.
+[125] Hãy đăng bài của bạn vào hoặc trước thứ Hai, ngày 27 tháng 7, lúc 12 giờ trưa giờ GMT. Sau đó, hãy **đưa ra phản hồi mang tính xây dựng** cho ít nhất hai bài đăng khác trong cùng diễn đàn, *và* ít nhất ba bài đăng ở một diễn đàn "thấp hơn" của bạn nếu bạn đăng bài ở nhóm Ô vuông xanh dương hoặc Kim cương đen, trước thứ Năm, ngày 30 tháng 7.
 
 [126] ## Thử thách nhỏ
 

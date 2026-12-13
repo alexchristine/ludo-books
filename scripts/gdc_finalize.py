@@ -19,7 +19,7 @@ for line in en.split('\n'):
     if m: last = int(m.group(1))
     elif line.startswith('!['): imgs.setdefault(last, []).append(line)
 def fix(t):
-    for a, b in [('khóa', 'khoá'), ('Khóa', 'Khoá'), ('hóa', 'hoá'), ('Hóa', 'Hoá'), ('tùy', 'tuỳ'), ('Tùy', 'Tuỳ'), ('thúy', 'thuý'), ('hòa', 'hoà'), ('Hòa', 'Hoà'), ('họa', 'hoạ'), ('Họa', 'Hoạ'), ('thỏa', 'thoả'), ('xóa', 'xoá'), ('Xóa', 'Xoá'), ('lòa', 'loà'), ('tòa', 'toà'), ('khỏe', 'khoẻ'), ('quý', 'quý'), ('tựa game', 'game'), ('Tựa game', 'Game'), ('mỹ cảm', 'thẩm mỹ'), ('Mỹ cảm', 'Thẩm mỹ'), ('Thông báo của khoá học', 'Thông báo khoá học'), ('*Chess*', 'cờ vua'), ('*Basketball*', 'bóng rổ'), ('*Go*', 'cờ vây')]:
+    for a, b in [('khóa', 'khoá'), ('Khóa', 'Khoá'), ('hóa', 'hoá'), ('Hóa', 'Hoá'), ('tùy', 'tuỳ'), ('Tùy', 'Tuỳ'), ('thúy', 'thuý'), ('hòa', 'hoà'), ('Hòa', 'Hoà'), ('họa', 'hoạ'), ('Họa', 'Hoạ'), ('thỏa', 'thoả'), ('xóa', 'xoá'), ('Xóa', 'Xoá'), ('lòa', 'loà'), ('tòa', 'toà'), ('khỏe', 'khoẻ'), ('quý', 'quý'), ('tựa game', 'game'), ('Tựa game', 'Game'), ('mỹ cảm', 'thẩm mỹ'), ('Mỹ cảm', 'Thẩm mỹ'), ('Thông báo của khoá học', 'Thông báo khoá học'), ('Black Diamond', 'Kim cương đen'), ('Blue Square', 'Ô vuông xanh dương'), ('Green Circle', 'Vòng tròn xanh lá'), ('*Chess*', 'cờ vua'), ('*Basketball*', 'bóng rổ'), ('*Go*', 'cờ vây')]:
         t = t.replace(a, b)
     t = re.sub(r'(^|[.!?:]\s+|- )(cờ|bóng) ', lambda m: m.group(1) + m.group(2).capitalize() + ' ', t)
     return t
