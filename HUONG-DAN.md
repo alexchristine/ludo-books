@@ -158,3 +158,6 @@ Phiên bản cũ (3.0, 2.5…) chỉ cần đổi số trong link, ví dụ `...
 ## Nguồn sách đáng tin cậy
 
 Project Gutenberg, Standard Ebooks, Wikisource tiếng Việt (vi.wikisource.org), ETC Press (press.etc.cmu.edu), OAPEN (library.oapen.org), DOAB (directory.doabooks.org), MIT Press Direct (mục open access), Open Textbook Library (open.umn.edu/opentextbooks), Pressbooks, Gallica (gallica.bnf.fr).
+
+### Ảnh YouTube
+Ghi `thumb.url` là link i.ytimg.com của video, rồi chạy `python3 scripts/yt_thumbs.py`: script tải ảnh về `assets/thumbs/`, cắt viền đen, đưa về 800×450 để mọi thẻ cùng cỡ.
