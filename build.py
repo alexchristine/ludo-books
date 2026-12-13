@@ -258,7 +258,7 @@ def build_book(b):
     if b.get("cover"):
         c = b["cover"]
         cover_html = (f'<figure class="cimg"><img src="../{c["path"]}" alt="Bìa sách {e(b["title"])}">'
-                      f'<figcaption>Ảnh bìa: <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>')
+                      + (f'<figcaption>Bìa do Ludo Books dựng từ tranh <i>{e(c["art"])}</i>, {e(c.get("license", ""))}, qua <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>' if c.get("art") else f'<figcaption>Ảnh bìa: <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>'))
     else:
         cover_html = (f'<div class="cover{light}" style="--c:var(--s-{b["shelf"]})" aria-hidden="true"><div class="ct">{e(b["title"])}</div>'
                       f'<div><div class="ca">{e(authors(b))}</div><div class="cl">Ludo Books</div></div></div>')

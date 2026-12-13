@@ -56,7 +56,14 @@
       "files": [],
       "note": "Một khoá thiết kế game nhập môn trọn vẹn, chia thành các \"level\" từ định nghĩa game đến làm thử board game. Giấy phép CC BY cho phép dịch và dùng trong lớp học, chỉ cần ghi công tác giả.",
       "exceptions": "",
-      "links": []
+      "links": [],
+      "cover": {
+        "path": "assets/covers/game-design-concepts.jpg",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg",
+        "art": "Trò chơi của trẻ em, Pieter Bruegel Cha (1560)",
+        "license": "Public domain"
+      }
     },
     {
       "slug": "creating-games",
@@ -115,7 +122,14 @@
           "label": "Open Library",
           "url": "https://openlibrary.org/works/OL28486184W"
         }
-      ]
+      ],
+      "cover": {
+        "path": "assets/covers/game-design-snacks.jpg",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Sim%C3%A9on_Chardin,_The_House_of_Cards,_probably_1737,_NGA_97.jpg",
+        "art": "Lâu đài bài, Jean Siméon Chardin (khoảng 1737)",
+        "license": "CC0"
+      }
     },
     {
       "slug": "game-based-and-adaptive-learning-strategies",
@@ -509,7 +523,14 @@
           "label": "Goodreads",
           "url": "https://www.goodreads.com/search?q=Game+Research+Methods+Petri+Lankoski"
         }
-      ]
+      ],
+      "cover": {
+        "path": "assets/covers/game-research-methods.jpg",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+        "art": "Nhà thiên văn, Johannes Vermeer (1668)",
+        "license": "Public domain"
+      }
     },
     {
       "slug": "game-design-research",
@@ -535,7 +556,14 @@
           "label": "Goodreads",
           "url": "https://www.goodreads.com/search?q=Game+Design+Research+Petri+Lankoski"
         }
-      ]
+      ],
+      "cover": {
+        "path": "assets/covers/game-design-research.jpg",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Geographer_-_Google_Art_Project.jpg",
+        "art": "Nhà địa lý, Johannes Vermeer (1668–1669)",
+        "license": "Public domain"
+      }
     },
     {
       "slug": "playing-at-a-distance",
@@ -564,7 +592,14 @@
           "label": "Open Library",
           "url": "https://openlibrary.org/works/OL27674669W"
         }
-      ]
+      ],
+      "cover": {
+        "path": "assets/covers/playing-at-a-distance.jpg",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+        "art": "Kẻ lữ hành trên biển sương, Caspar David Friedrich (khoảng 1817)",
+        "license": "Public domain"
+      }
     },
     {
       "slug": "cultural-game-studies",
@@ -594,7 +629,14 @@
           "label": "Open Library",
           "url": "https://openlibrary.org/works/OL45607883W"
         }
-      ]
+      ],
+      "cover": {
+        "path": "assets/covers/cultural-game-studies.jpg",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Fight_Between_Carnival_and_Lent.jpg",
+        "art": "Cuộc chiến giữa Lễ hội và Mùa chay, Pieter Bruegel Cha (1559)",
+        "license": "Public domain"
+      }
     },
     {
       "slug": "little-wars",
@@ -1085,6 +1127,13 @@
           }
         ],
         "checked": "13/12/2026"
+      },
+      "cover": {
+        "path": "assets/covers/open-design-now.jpg",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Morris_Strawberry_Thief_1883.jpg",
+        "art": "Kẻ trộm dâu (mẫu vải), William Morris (1883)",
+        "license": "Public domain"
       }
     },
     {
@@ -2031,6 +2080,13 @@
           }
         ],
         "checked": "13/12/2026"
+      },
+      "cover": {
+        "path": "assets/covers/the-well-read-game.jpg",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Honor%C3%A9_Fragonard,_Young_Girl_Reading,_c._1769,_NGA_46303.jpg",
+        "art": "Cô gái đọc sách, Jean Honoré Fragonard (khoảng 1769)",
+        "license": "CC0"
       }
     },
     {
@@ -2150,6 +2206,13 @@
             "url": "https://www.goodreads.com/book/show/13183103-characteristics-of-games"
           }
         ]
+      },
+      "cover": {
+        "path": "assets/covers/characteristics-of-games.jpg",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Les_Joueurs_de_cartes,_par_Paul_C%C3%A9zanne.jpg",
+        "art": "Những người chơi bài, Paul Cézanne (khoảng 1890)",
+        "license": "Public domain"
       }
     },
     {
