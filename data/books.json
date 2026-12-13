@@ -1533,10 +1533,14 @@
       "exceptions": "",
       "review": [
         "Michael Sellers bắt đầu từ lý thuyết hệ thống chung (các phần tử, quan hệ, vòng phản hồi) rồi áp dụng vào game: vòng lặp cốt lõi, kinh tế trong game, cân bằng, và cách các luật đơn giản sinh ra hành vi phức tạp. Sách viết cho người muốn thiết kế có phương pháp thay vì dựa vào cảm tính.",
-        "Sách có bản tiếng Việt do Vũ Trí Hùng dịch cho VGDA. Nên đọc sau The Art of Game Design."
+        "Bản tiếng Việt Thiết kế game nâng cao do Hùng Vũ và MercTrans dịch, NXB Thế Giới và Alpha Books phát hành. Nên đọc sau Nghệ thuật thiết kế game."
       ],
-      "vi_translation": "Vũ Trí Hùng dịch cho VGDA",
+      "vi_translation": "Thiết kế game nâng cao: Phương pháp tư duy hệ thống, Hùng Vũ và MercTrans dịch, NXB Thế Giới và Alpha Books phát hành",
       "links": [
+        {
+          "label": "Mua bản tiếng Việt (Alpha Books)",
+          "url": "https://shop.alphabooks.vn/thiet-ke-game-nang-cao-phuong-phap-tu-duy-he-thong-p39104459.html"
+        },
         {
           "label": "Bản tiếng Anh (Pearson)",
           "url": "https://www.pearson.com/store/en-gb/p/advanced-game-design-a-systems-approach/P200000009594"
@@ -1556,8 +1560,8 @@
       ],
       "cover": {
         "path": "assets/covers/advanced-game-design.jpg",
-        "source_name": "Open Library",
-        "source_url": "https://openlibrary.org/works/OL20196507W"
+        "source_name": "Alpha Books",
+        "source_url": "https://shop.alphabooks.vn/thiet-ke-game-nang-cao-phuong-phap-tu-duy-he-thong-p39104459.html"
       },
       "readers": {
         "summary": [
@@ -1581,7 +1585,8 @@
             "url": "https://www.goodreads.com/book/show/35135766-advanced-game-design"
           }
         ]
-      }
+      },
+      "vi_title": "Thiết kế game nâng cao: Phương pháp tư duy hệ thống"
     },
     {
       "slug": "game-feel",
@@ -1603,10 +1608,14 @@
       "exceptions": "",
       "review": [
         "Steve Swink chia cảm giác game thành các thành phần đo được: điều khiển theo thời gian thực, không gian mô phỏng, và phần \"đánh bóng\" (hiệu ứng, âm thanh, rung màn hình). Sách phân tích nhiều game kinh điển để chỉ ra từng thông số tạo nên cảm giác.",
-        "Hữu ích cho cả designer lẫn lập trình viên gameplay, nhất là khi làm game hành động hay platformer. Sách có bản tiếng Việt do Vũ Trí Hùng dịch."
+        "Hữu ích cho cả designer lẫn lập trình viên gameplay, nhất là khi làm game hành động hay platformer. Bản tiếng Việt Thiết kế game: Cảm nhận và tương tác do Hùng Vũ và Kiên Xuân Võ dịch, NXB Thế Giới và Alpha Books phát hành."
       ],
-      "vi_translation": "Vũ Trí Hùng dịch cho VGDA",
+      "vi_translation": "Thiết kế game: Cảm nhận và tương tác – Bí quyết tạo trải nghiệm \"game feel\" đỉnh cao, Hùng Vũ và Kiên Xuân Võ dịch, NXB Thế Giới và Alpha Books phát hành",
       "links": [
+        {
+          "label": "Mua bản tiếng Việt (Alpha Books)",
+          "url": "https://shop.alphabooks.vn/thiet-ke-game-cam-nhan-va-tuong-tac-bi-quyet-tao-trai-nghiem-game-feel-dinh-cao-steve-swink-p39106580.html"
+        },
         {
           "label": "Bản tiếng Anh (Routledge)",
           "url": "https://www.routledge.com/Game-Feel-A-Game-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282"
@@ -1622,8 +1631,8 @@
       ],
       "cover": {
         "path": "assets/covers/game-feel.jpg",
-        "source_name": "Open Library",
-        "source_url": "https://openlibrary.org/works/OL12037852W"
+        "source_name": "Alpha Books",
+        "source_url": "https://shop.alphabooks.vn/thiet-ke-game-cam-nhan-va-tuong-tac-bi-quyet-tao-trai-nghiem-game-feel-dinh-cao-steve-swink-p39106580.html"
       },
       "readers": {
         "summary": [
@@ -1647,7 +1656,8 @@
             "url": "https://www.goodreads.com/book/show/3385050-game-feel"
           }
         ]
-      }
+      },
+      "vi_title": "Thiết kế game: Cảm nhận và tương tác"
     },
     {
       "slug": "cac-khai-niem-thiet-ke-game",
