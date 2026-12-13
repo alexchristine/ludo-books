@@ -8,4 +8,4 @@ Sửa tự động: chính tả "khoá/hoá/tuỳ", "tựa game" → "game", "m�
 
 ## Ghi chú đối chiếu
 - Đã đối chiếu các đoạn 11, 20, 28, 51, 52, 62; dịch đủ ý. Cảnh báo số ở 95, 115 là do "noon" → "12 giờ trưa". Phần còn lại qua kiểm tra tự động.
-- Thêm lại 5 sơ đồ cấu trúc cốt truyện của tác giả. Bỏ ảnh nhân vật hoạt hình Snidely Whiplash (đoạn 87) vì ảnh này có bản quyền riêng, không thuộc giấy phép CC BY của bài.
+- Thêm lại 5 sơ đồ cấu trúc cốt truyện của tác giả. Bỏ ảnh nhân vật hoạt hình Snidely Whiplash (sau đoạn 81) vì ảnh này có bản quyền riêng, không thuộc giấy phép CC BY của bài.
