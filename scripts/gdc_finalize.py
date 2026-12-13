@@ -26,9 +26,9 @@ def fix(t):
 out = [f'# {title_vi}', '',
        f'Nguyên tác: *Game Design Concepts*, {title_en}, Ian Schreiber, 2009. {url} · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.', '']
 probs = []
-SKIP = ['snidelywhiplash']
+SKIP = ['snidelywhiplash', 'magiccards']
 ALT = {'greencircle': 'Vòng tròn xanh lá: mức dễ', 'bluesquare': 'Ô vuông xanh dương: mức vừa', 'blackdiamond': 'Kim cương đen: mức khó',
-       'storylinear': 'Sơ đồ cốt truyện tuyến tính', 'storybranching': 'Sơ đồ cốt truyện phân nhánh', 'storyparallel': 'Sơ đồ cốt truyện song song', 'storythreaded': 'Sơ đồ cốt truyện đan tuyến', 'storydynamic': 'Sơ đồ cốt truyện động', 'czikszentmihalyi': 'Biểu đồ dòng chảy của Csikszentmihalyi: thử thách so với kỹ năng', 'skiingsymbols': 'Ba ký hiệu độ khó trên đường trượt tuyết: vòng tròn xanh lá (dễ), ô vuông xanh dương (vừa), kim cương đen (khó)'}
+       'woodpawns': 'Quân cờ gỗ', 'storylinear': 'Sơ đồ cốt truyện tuyến tính', 'storybranching': 'Sơ đồ cốt truyện phân nhánh', 'storyparallel': 'Sơ đồ cốt truyện song song', 'storythreaded': 'Sơ đồ cốt truyện đan tuyến', 'storydynamic': 'Sơ đồ cốt truyện động', 'czikszentmihalyi': 'Biểu đồ dòng chảy của Csikszentmihalyi: thử thách so với kỹ năng', 'skiingsymbols': 'Ba ký hiệu độ khó trên đường trượt tuyết: vòng tròn xanh lá (dễ), ô vuông xanh dương (vừa), kim cương đen (khó)'}
 for k in sorted(E):
     e, v = E[k], V.get(k)
     if v is None: probs.append(f'THIẾU đoạn {k}'); v = '(THIẾU)'
