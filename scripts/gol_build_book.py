@@ -13,7 +13,7 @@ for n in range(1, 6):
     body = re.sub(r"^\[\d+\] ", "", body, flags=re.M)
     body = re.sub(r"!\[[^\]]*\]\(img/([^)]+)\)", lambda m: f"![{CAP[m.group(1)]}](img/{m.group(1)})", body)
     parts.append(body)
-book = "\n\n".join(parts)
+book = "\n\n".join(parts).replace("&there4", "∴").replace("&there4;", "∴")
 # Trang tên của bản gốc thay bằng phần "Về bản dịch"; chương La Mã: "### I" + "### TÊN" → "# I. Tên"
 def sc(t):
     t = t.strip().lower(); t = t[:1].upper() + t[1:]

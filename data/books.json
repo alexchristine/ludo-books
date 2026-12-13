@@ -738,7 +738,7 @@
       ],
       "year": "1886",
       "lang": "en",
-      "shelf": "kinh-dien",
+      "shelf": "tieng-viet",
       "license": "Public domain",
       "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
       "level": "A",
@@ -748,10 +748,14 @@
       "files": [
         {
           "type": "epub",
-          "path": "files/the-game-of-logic/the-game-of-logic.epub"
+          "path": "files/the-game-of-logic-vi/tro-choi-logic.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/the-game-of-logic-vi/tro-choi-logic.pdf"
         }
       ],
-      "note": "Tác giả Alice ở xứ sở thần tiên biến tam đoạn luận thành trò chơi trên bàn cờ với quân đỏ và xám. Một ví dụ sớm của game giáo dục.",
+      "note": "Bản dịch tiếng Việt trọn vẹn cuốn sách năm 1886, trong đó tác giả Alice ở xứ sở thần tiên biến tam đoạn luận thành trò chơi trên bàn với quân đỏ và quân xám. Một ví dụ sớm của game giáo dục; giữ nguyên các sơ đồ bàn chơi.",
       "exceptions": "",
       "links": [
         {
@@ -772,14 +776,14 @@
         }
       ],
       "cover": {
-        "path": "assets/covers/the-game-of-logic.jpg",
-        "source_name": "Open Library",
-        "source_url": "https://openlibrary.org/works/OL151428W"
+        "path": "assets/covers/the-game-of-logic-vi.jpg",
+        "source_name": "Ludo Lab",
+        "source_url": "https://lab.ludo.school"
       },
       "readers": {
         "summary": [
           "Độc giả thích giọng văn hóm hỉnh của Lewis Carroll và cách biến logic thành một trò chơi có bàn và quân.",
-          "Lưu ý của nhiều người: bản điện tử kém thường làm mất bàn chơi; nên đọc bản có đủ hình, như bản trên Project Gutenberg mà Ludo Books dùng."
+          "Lưu ý của nhiều người: bản điện tử kém thường làm mất bàn chơi; nên đọc bản có đủ hình, như bản trên Project Gutenberg mà Ludo Lab dùng."
         ],
         "ratings": [
           {
@@ -790,7 +794,9 @@
           }
         ],
         "checked": "13/12/2026"
-      }
+      },
+      "vi_title": "Trò chơi Logic",
+      "vi_translation": "Ludo School dịch, 2026"
     },
     {
       "slug": "flatland",
