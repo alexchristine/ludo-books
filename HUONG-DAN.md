@@ -161,3 +161,10 @@ Project Gutenberg, Standard Ebooks, Wikisource tiếng Việt (vi.wikisource.org
 
 ### Ảnh YouTube
 Ghi `thumb.url` là link i.ytimg.com của video, rồi chạy `python3 scripts/yt_thumbs.py`: script tải ảnh về `assets/thumbs/`, cắt viền đen, đưa về 800×450 để mọi thẻ cùng cỡ.
+
+### Bình luận (Giscus)
+Mỗi trang sách/tư liệu có khung "Thảo luận" dùng Giscus: bình luận lưu trong mục Discussions của repo này, mỗi mục là một discussion đặt tên theo `slug`. Người viết bình luận phải đăng nhập GitHub (chặn spam).
+- Bật/tắt: sửa `GISCUS["category_id"]` trong `build.py` (để trống là tắt khung bình luận trên toàn site).
+- Kiểm duyệt: vào github.com/alexchristine/ludo-books/discussions. Xoá bình luận bằng menu "…" > Delete; khoá discussion bằng "Lock conversation"; chặn người dùng ở Settings > Moderation options > Blocked users (hoặc chặn từ hồ sơ người đó).
+- Nhận thông báo bình luận mới: bấm Watch > Custom > Discussions ở đầu trang repo.
+- Đổi slug một mục sẽ tách nó khỏi discussion cũ: tránh đổi slug khi đã có bình luận.

@@ -27,6 +27,30 @@ url = lambda b: f'{kind(b)[3]}/{b["slug"]}.html'
 noun = lambda b: "cuốn sách" if b["kind"] == "sach" else "tư liệu"
 LEVEL_NAME = {"A": "Phạm vi công cộng", "B1": "Giấy phép mở, dịch được", "B2": "Giấy phép mở, giữ nguyên bản", "C": "Miễn phí tại nguồn", "D": "Ludo giới thiệu"}
 e = html.escape
+# Bình luận qua Giscus (GitHub Discussions). Điền category_id sau khi bật Discussions và cài ứng dụng giscus cho repo;
+# để trống thì trang không hiện khung bình luận.
+GISCUS = {"repo": "alexchristine/ludo-books", "repo_id": "R_kgDOWRXJVg", "category": "Announcements", "category_id": ""}
+
+ABOUT_DISCUSS = ('<h2>Thảo luận</h2><p>Mỗi mục trong thư viện có khung thảo luận ở cuối trang. Ai cũng đọc được, nhưng để viết bình luận '
+                 'bạn cần một tài khoản GitHub (<a href="https://github.com/signup" rel="noopener">đăng ký miễn phí</a>). '
+                 'Ludo Lab dùng cách này để chặn spam. Bình luận lưu công khai trong mục Discussions của '
+                 '<a href="https://github.com/alexchristine/ludo-books/discussions" rel="noopener">kho mã Ludo Lab</a>; '
+                 'bình luận lạc đề, quảng cáo hoặc thiếu tôn trọng sẽ bị gỡ.</p>')
+
+
+def discuss(b):
+    if not GISCUS["category_id"]:
+        return ""
+    return (f'<section class="discuss" id="thao-luan"><h2>Thảo luận</h2>'
+            f'<p class="small">Ai cũng đọc được các bình luận. Để <b>viết bình luận</b>, bạn cần đăng nhập bằng tài khoản GitHub: '
+            f'nếu chưa có, hãy <a href="https://github.com/signup" rel="noopener">đăng ký tài khoản GitHub</a> (miễn phí, khoảng hai phút), '
+            f'rồi bấm "Sign in with GitHub" trong khung bên dưới. Ludo Lab dùng cách này để hạn chế spam. '
+            f'Bình luận lạc đề, quảng cáo hoặc thiếu tôn trọng sẽ bị gỡ.</p>'
+            f'<div class="giscus"></div>'
+            f'<script src="https://giscus.app/client.js" data-repo="{GISCUS["repo"]}" data-repo-id="{GISCUS["repo_id"]}" '
+            f'data-category="{e(GISCUS["category"])}" data-category-id="{GISCUS["category_id"]}" data-mapping="specific" '
+            f'data-term="{e(b["slug"])}" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" '
+            f'data-input-position="top" data-theme="light" data-lang="vi" data-loading="lazy" crossorigin="anonymous" async></script></section>')
 
 
 REQUIRED = ["slug", "title", "authors", "year", "lang", "shelf", "license", "license_url", "level",
@@ -378,7 +402,7 @@ def build_book(b):
 <p class="why">{e(b['note'])}</p>{incl}{review}<div class="cta">{cta}</div>
 <h2 class="skip">Bạn được làm gì với {noun(b)} này</h2>
 <table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>{links}
-<p class="small">{"Sách còn bản quyền, có mặt trên Ludo Lab dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Lab kiểm tra giấy phép</a>.</p>{readers}</div></article>"""
+<p class="small">{"Sách còn bản quyền, có mặt trên Ludo Lab dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Lab kiểm tra giấy phép</a>.</p>{readers}{discuss(b)}</div></article>"""
     (OUT / url(b)).write_text(page(f"{b['title']} · Ludo Lab", body, prefix="../", desc=b["note"], path=url(b), image=(f"assets/og/{b['slug']}.jpg" if (ROOT / "assets/og" / f"{b['slug']}.jpg").exists() else "assets/og/site.jpg"), otype="book" if b["kind"] == "sach" else ("video.other" if b["kind"] in ("video", "bai-noi") else "article")), encoding="utf-8")
 
 
@@ -427,7 +451,7 @@ def build_static_pages():
 <h2>Đọc thế nào</h2>
 <p>Sách EPUB đọc ngay trên trình duyệt: lật trang hoặc cuộn dọc, đổi cỡ chữ, chọn nền sáng, nền giấy hoặc nền tối. Sách PDF mở bằng trình xem của trình duyệt. Cuốn nào lưu trên Ludo Lab cũng tải về được. Bài viết, video và bài nói mở tại trang gốc.</p>
 <h2>Bản dịch của Ludo School</h2>
-<p>Với tác phẩm có giấy phép cho phép dịch, Ludo School dịch sang tiếng Việt. Bản đầu tiên là <a href="sach/game-design-concepts.html">Các khái niệm thiết kế game</a>, bản dịch trọn bộ khoá Game Design Concepts của Ian Schreiber.</p></div>"""
+<p>Với tác phẩm có giấy phép cho phép dịch, Ludo School dịch sang tiếng Việt. Bản đầu tiên là <a href="sach/game-design-concepts.html">Các khái niệm thiết kế game</a>, bản dịch trọn bộ khoá Game Design Concepts của Ian Schreiber.</p>{ABOUT_DISCUSS if GISCUS["category_id"] else ""}</div>"""
     (OUT / "gioi-thieu.html").write_text(page("Giới thiệu · Ludo Lab", about, current="gioi-thieu.html", path="gioi-thieu.html"), encoding="utf-8")
     nf = '<div class="prose"><h1>Không tìm thấy trang này</h1><p>Đường dẫn có thể đã đổi. <a href="index.html">Quay lại thư viện</a>.</p></div>'
     (OUT / "404.html").write_text(page("Không tìm thấy · Ludo Lab", nf), encoding="utf-8")
