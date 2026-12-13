@@ -336,3 +336,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .vsum ul{margin:8px 0 12px;padding-left:20px}
 .vsum li{margin:6px 0}
 .vsum .small{font-size:12.5px;margin-top:12px;color:var(--ink-muted,#57514a)}
+/* Trình đọc: nền đồng bộ cả trang theo lựa chọn, trang đôi trên màn hình rộng (13/12/2026) */
+body.reader{background-image:none!important;border-bottom:0}
+body.reader.light{--paper:#fbfaf7;--bg:#fbfaf7;--ink:#1a1a1a;--muted:#57514a;--rule:#d6ccb9;color-scheme:light}
+body.reader.sepia{--bg:#f1e7d3;color-scheme:light}
+body.reader.dark{--bg:#1c1f24;color-scheme:dark}
+body.reader,body.reader .rbar,body.reader .rnav{background:var(--paper)!important;color:var(--ink)}
+body.reader .rbar select,body.reader .rbar button,body.reader .rnav button{background:var(--paper);color:var(--ink);border-color:var(--rule)}
+body.reader select option{background:var(--paper);color:var(--ink)}
+body.reader .rbar a,body.reader .rbar .rt{color:var(--ink)}
+#viewer.epub{max-width:1400px}
+#viewer.epub.scrolled{max-width:820px}
+@media (max-width:1000px){#viewer.epub{max-width:820px}}

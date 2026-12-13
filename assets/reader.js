@@ -11,12 +11,12 @@
 
   if (!book) {
     $('rt').textContent = 'Không tìm thấy sách';
-    viewer.innerHTML = '<div class="rmsg"><p>Đường dẫn này không trỏ tới cuốn sách nào đọc được trên Ludo Books.</p><p><a href="./">Quay lại kệ sách</a></p></div>';
+    viewer.innerHTML = '<div class="rmsg"><p>Đường dẫn này không trỏ tới cuốn sách nào đọc được trên Ludo Lab.</p><p><a href="./">Quay lại thư viện</a></p></div>';
     $('dl').hidden = true;
     return;
   }
 
-  document.title = book.title + ' · Ludo Books';
+  document.title = book.title + ' · Ludo Lab';
   $('rt').textContent = book.title;
   $('back').href = 'sach/' + slug;
   var file = book.files[0];
@@ -43,22 +43,42 @@
   var rendition;
 
   var themes = {
-    '': { body: { color: '#1b2433', background: '#f7f8f5' } },
-    sepia: { body: { color: '#3b2f22', background: '#f1e7d3' } },
-    dark: { body: { color: '#e3e5e8', background: '#1c1f24' }, a: { color: '#8fb0ff' } }
+    '': { color: '#1a1a1a', background: '#fbfaf7', link: '#a64200' },
+    sepia: { color: '#3b2f22', background: '#f1e7d3', link: '#8a3a00' },
+    dark: { color: '#e3e5e8', background: '#1c1f24', link: '#ffb27a' }
   };
+  var wide = function () { return !scrolled && viewer.clientWidth >= 1000; };
+
+  function paint() {
+    var t = themes[theme] || themes[''];
+    if (!rendition) return;
+    rendition.themes.override('color', t.color, true);
+    rendition.themes.override('background', t.background, true);
+  }
 
   function render(cfi) {
     if (rendition) rendition.destroy();
     viewer.innerHTML = '';
+    viewer.classList.toggle('scrolled', scrolled);
     rendition = epub.renderTo(viewer, {
-      width: '100%', height: '100%', spread: 'none',
+      width: '100%', height: '100%', spread: scrolled ? 'none' : 'auto', minSpreadWidth: 1000,
       flow: scrolled ? 'scrolled-doc' : 'paginated', manager: scrolled ? 'continuous' : 'default'
     });
-    Object.keys(themes).forEach(function (k) { rendition.themes.register(k || 'light', themes[k]); });
-    rendition.themes.default({ body: { 'font-family': 'Literata, Georgia, serif', 'line-height': '1.65', padding: '0 4%' }, img: { 'max-width': '100%' } });
-    rendition.themes.select(theme || 'light');
+    rendition.themes.default({ body: { 'font-family': 'Literata, Georgia, serif', 'line-height': '1.65', padding: '0 4% !important' }, img: { 'max-width': '100%' }, a: { color: 'inherit' } });
     rendition.themes.fontSize(size + '%');
+    paint();
+    // Lăn chuột và bấm hai bên mép trang để lật trang (chế độ lật trang)
+    rendition.hooks.content.register(function (contents) {
+      var doc = contents.document;
+      doc.addEventListener('wheel', wheel, { passive: true });
+      doc.addEventListener('click', function (ev) {
+        if (scrolled || ev.target.closest('a') || (doc.getSelection() && String(doc.getSelection()))) return;
+        var w = contents.window.innerWidth, x = ev.clientX % (wide() ? w / 2 : w), pw = wide() ? w / 2 : w;
+        var page = ev.clientX < w / 2 ? 'left' : 'right';
+        if (wide() ? (page === 'left' && x < pw * 0.3) : x < pw * 0.3) rendition.prev();
+        else if (wide() ? (page === 'right' && x > pw * 0.7) : x > pw * 0.7) rendition.next();
+      });
+    });
     rendition.on('relocated', function (loc) {
       store('pos:' + slug, loc.start.cfi);
       var pct = epub.locations.length() ? Math.round(epub.locations.percentageFromCfi(loc.start.cfi) * 100) + '%' : '';
@@ -74,6 +94,23 @@
   }
   document.addEventListener('keyup', key);
 
+  var lastWheel = 0;
+  function wheel(e) {
+    if (scrolled || !rendition) return;
+    var now = Date.now();
+    if (now - lastWheel < 450 || Math.abs(e.deltaY) < 8) return;
+    lastWheel = now;
+    if (e.deltaY > 0) rendition.next(); else rendition.prev();
+  }
+  viewer.addEventListener('wheel', wheel, { passive: true });
+  // Bấm vào khoảng trống hai bên ngoài trang sách cũng lật trang
+  document.addEventListener('click', function (e) {
+    if (scrolled || !rendition || e.target.closest('.rbar, .rnav, a, button, select')) return;
+    var r = viewer.getBoundingClientRect();
+    if (e.clientX < r.left + r.width * 0.15) rendition.prev();
+    else if (e.clientX > r.right - r.width * 0.15) rendition.next();
+  });
+
   function setMode() {
     $('mode').setAttribute('aria-pressed', scrolled);
     $('mode').textContent = scrolled ? 'Lật trang' : 'Cuộn dọc';
@@ -82,9 +119,10 @@
   }
 
   function applyTheme() {
-    document.body.classList.remove('dark', 'sepia');
-    if (theme) document.body.classList.add(theme);
+    document.body.classList.remove('dark', 'sepia', 'light');
+    document.body.classList.add(theme || 'light');
     $('theme').value = theme;
+    paint();
   }
 
   epub.ready.then(function () {
@@ -115,7 +153,8 @@
     var cfi = rendition.currentLocation() && rendition.currentLocation().start && rendition.currentLocation().start.cfi;
     scrolled = !scrolled; store('mode', scrolled ? 'scroll' : 'page'); setMode(); render(cfi);
   });
-  $('theme').addEventListener('change', function () { theme = this.value; store('theme', theme); applyTheme(); rendition.themes.select(theme || 'light'); });
+  $('theme').addEventListener('change', function () { theme = this.value; store('theme', theme); applyTheme(); });
+  var rz; window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { if (rendition) rendition.resize(); }, 250); });
 
   setMode();
   applyTheme();
