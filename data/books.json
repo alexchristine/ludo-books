@@ -584,7 +584,7 @@
       ],
       "year": "1913",
       "lang": "en",
-      "shelf": "kinh-dien",
+      "shelf": "tieng-viet",
       "license": "Public domain",
       "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
       "level": "A",
@@ -594,10 +594,14 @@
       "files": [
         {
           "type": "epub",
-          "path": "files/little-wars/little-wars.epub"
+          "path": "files/little-wars-vi/nhung-cuoc-chien-ti-hon.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/little-wars-vi/nhung-cuoc-chien-ti-hon.pdf"
         }
       ],
-      "note": "Bộ luật wargame với lính đồ chơi do tác giả Chiến tranh giữa các thế giới viết. Một văn bản thiết kế game sớm: có luật, có cân bằng, có cả nhật ký playtest.",
+      "note": "Bản dịch tiếng Việt trọn vẹn của bộ luật wargame với lính đồ chơi do tác giả Chiến tranh giữa các thế giới viết năm 1913. Một văn bản thiết kế game sớm: có luật, có cân bằng, có cả nhật ký playtest, và một lời kết phản chiến.",
       "exceptions": "",
       "links": [
         {
@@ -618,9 +622,11 @@
         }
       ],
       "cover": {
-        "path": "assets/covers/little-wars.jpg",
-        "source_name": "Open Library",
-        "source_url": "https://openlibrary.org/works/OL52197W"
+        "path": "assets/covers/little-wars-vi.jpg",
+        "art": "Trận Hook's Farm, ảnh minh hoạ trong ấn bản gốc Little Wars (1913)",
+        "license": "Phạm vi công cộng",
+        "source_name": "Project Gutenberg",
+        "source_url": "https://www.gutenberg.org/ebooks/3691"
       },
       "readers": {
         "summary": [
@@ -644,7 +650,9 @@
             "url": "https://www.goodreads.com/book/show/378977.Little_Wars"
           }
         ]
-      }
+      },
+      "vi_title": "Những cuộc chiến tí hon",
+      "vi_translation": "Ludo School dịch, 2026"
     },
     {
       "slug": "floor-games",
