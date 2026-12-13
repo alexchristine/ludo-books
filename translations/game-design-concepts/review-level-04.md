@@ -9,4 +9,4 @@ Sửa tự động: chính tả "khoá/hoá/tuỳ", "tựa game" → "game", "m�
 ## Ghi chú đối chiếu
 - Đoạn 78: "pennies" dịch "đồng xu 1 cent" (thêm chữ số 1 để rõ nghĩa), giữ.
 - Đoạn 87: câu dịch ngắn hơn bản gốc do tiếng Việt gọn hơn; đã đối chiếu, đủ ý (luật Battleship).
-- Đã đọc lướt toàn bài và đối chiếu các đoạn có cảnh báo; chưa thấy đoạn sót ý.
+- Đã đọc đối chiếu đoạn 1–38 và các đoạn có cảnh báo; chưa thấy đoạn sót ý. Phần còn lại chỉ qua kiểm tra tự động (số đoạn, URL, con số, độ dài).
