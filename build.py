@@ -39,6 +39,30 @@ ABOUT_DISCUSS = ('<h2>Thảo luận</h2><p>Mỗi mục trong thư viện có khu
                  'bình luận lạc đề, quảng cáo hoặc thiếu tôn trọng sẽ bị gỡ.</p>')
 
 
+
+def vsum(b):
+    """Tóm tắt video: lấy từ công cụ AI của YouTube (nút Ask > Summarize the video), dịch sang tiếng Việt.
+    Mốc thời gian dạng (m:ss) hoặc (h:mm:ss) thành link nhảy tới đúng đoạn trong video."""
+    sm = b.get("summary")
+    if not sm: return ""
+    vid = sm["youtube"]
+    def ts(m):
+        parts = [int(x) for x in m.group(1).split(":")]
+        sec = sum(v * 60 ** i for i, v in enumerate(reversed(parts)))
+        return f' (<a href="https://www.youtube.com/watch?v={vid}&amp;t={sec}s" rel="noopener">{m.group(1)}</a>)'
+    def fmt(t):
+        t = e(t)
+        t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+        return re.sub(r" \((\d{1,2}(?::\d{2}){1,2})\)", ts, t)
+    out, ul = [], []
+    for line in sm["text"].split("\n"):
+        if line.startswith("- "): ul.append(f"<li>{fmt(line[2:])}</li>"); continue
+        if ul: out.append("<ul>" + "".join(ul) + "</ul>"); ul = []
+        if line.strip(): out.append(f"<p>{fmt(line)}</p>")
+    if ul: out.append("<ul>" + "".join(ul) + "</ul>")
+    return (f'<section class="vsum"><h2>{e(sm.get("label", "Tóm tắt nội dung"))}</h2>' + "".join(out) +
+            f'<p class="small">Tóm tắt do công cụ AI của YouTube tạo, Ludo Lab dịch sang tiếng Việt; có thể có sai sót. Bấm vào mốc thời gian để xem đúng đoạn đó trong <a href="https://www.youtube.com/watch?v={vid}" rel="noopener">video</a>.</p></section>')
+
 def discuss(b):
     if not GISCUS["category_id"]:
         return ""
@@ -400,7 +424,7 @@ def build_book(b):
     body = f"""<p class="crumb"><a href="../index.html#{b['shelf']}">{e(s['name'])}</a>{"" if b["kind"] == "sach" else " · " + e(kind(b)[0]) + (f" · {e(b['venue'])}" if b.get("venue") else "") + (f" · {e(b['duration'])}" if b.get("duration") else "")}</p>
 <article class="book">{cover_html}
 <div><h1>{e(b['title'])}</h1>{f'<p class="orig">Tên gốc: <i>{e(b["orig_title"])}</i></p>' if b.get("orig_title") else ""}<p class="by">{e(authors(b))}{e(year)}</p>{vi}
-<p class="why">{e(b['note'])}</p>{incl}{review}<div class="cta">{cta}</div>
+<p class="why">{e(b['note'])}</p>{incl}{review}<div class="cta">{cta}</div>{vsum(b)}
 <h2 class="skip">Bạn được làm gì với {noun(b)} này</h2>
 <table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>{links}
 <p class="small">{"Sách còn bản quyền, có mặt trên Ludo Lab dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Lab kiểm tra giấy phép</a>.</p>{readers}{discuss(b)}</div></article>"""

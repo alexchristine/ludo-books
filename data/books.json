@@ -1109,9 +1109,14 @@
       "translatable": true,
       "source_name": "Wikisource tiếng Việt",
       "source_url": "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_phong_t%E1%BB%A5c",
-      "files": [],
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/viet-nam-phong-tuc/viet-nam-phong-tuc.epub"
+        }
+      ],
       "note": "Khảo cứu phong tục gia đình, làng xã, xã hội đầu thế kỷ 20, có phần về hội hè và trò chơi. Tư liệu gốc cho ai làm game lấy cảm hứng văn hóa Việt.",
-      "exceptions": "Phần chữ gõ lại trên Wikisource theo CC BY-SA; khi lưu bản sao cần ghi nguồn Wikisource.",
+      "exceptions": "Văn bản gốc thuộc phạm vi công cộng. Bản EPUB trên Ludo Lab xuất nguyên vẹn từ Wikisource tiếng Việt (công cụ WS Export, 13/12/2026); phần chữ gõ lại của Wikisource theo giấy phép CC BY-SA, danh sách người đóng góp nằm ở cuối sách. Khi chia sẻ lại bản này, giữ nguyên trang ghi công và giấy phép CC BY-SA.",
       "links": [
         {
           "label": "Open Library",
@@ -2394,7 +2399,17 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/41624"
-      }
+      },
+      "summary": {
+        "youtube": "WggIdtrqgKg",
+        "text": "Tại GDC 2012, Sid Meier triển khai quan niệm game về bản chất là \"một chuỗi những quyết định thú vị\" (0:28), và đưa ra khung để nhận diện, tạo ra và mài giũa các quyết định đó.\nĐặc điểm của quyết định thú vị:\n- **Đánh đổi:** cân nhắc được mất, như chọn tốc độ hay độ bám đường trong game đua xe, quân thủ hay quân công trong Civilization (7:23).\n- **Theo tình huống:** cùng một lựa chọn nhưng mang nghĩa khác tuỳ trạng thái game lúc đó (8:18).\n- **Cá nhân hoá:** cho người chơi thể hiện lối chơi riêng, thận trọng hay hung hăng, để họ gắn bó hơn (9:46).\n- **Độ bền tác động:** quyết định có tác động ngắn hay dài khác nhau, và người chơi cần được thông tin tương xứng (10:21).\nCác dạng quyết định: rủi ro và phần thưởng (11:51); lợi trước mắt và mục tiêu lâu dài (12:52); tuỳ biến nhỏ như đặt tên thành phố, chọn màu xe để người chơi gắn bó với thế giới game (17:45).\nTrình bày quyết định cho tốt:\n- **Quản lý thông tin:** đừng làm người chơi ngợp; thường ba đến năm lựa chọn là vừa (20:17).\n- **Quy ước thể loại:** tận dụng hiểu biết sẵn có của người chơi về thể loại rồi mới đổi mới trên nền đó (21:49).\n- **Phản hồi:** game phải đáp lại quyết định của người chơi bằng âm thanh, hình ảnh, lời thoại để họ thấy hành động của mình có ý nghĩa (25:14).\n- **Lặp lại:** mạnh tay bỏ cơ chế hay quyết định không làm game vui hơn, kể cả ở giai đoạn muộn (44:03).\nÔng kết lại: chi tiết của việc ra quyết định rất quan trọng, nhưng mục tiêu sau cùng là \"tái huyền bí hoá\" game, tạo ra một giấc mơ hoành tráng cuốn hút trí tưởng tượng người chơi (44:45)."
+      },
+      "links": [
+        {
+          "label": "Xem trên YouTube",
+          "url": "https://www.youtube.com/watch?v=WggIdtrqgKg"
+        }
+      ]
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2421,6 +2436,10 @@
         "source_name": "YouTube",
         "source_url": "https://www.youtube.com/watch?v=Fy0aCDmgnxg",
         "path": "assets/thumbs/juice-it-or-lose-it.jpg"
+      },
+      "summary": {
+        "youtube": "Fy0aCDmgnxg",
+        "text": "Martin Jonasson và Petri Purho giải thích khái niệm \"juiciness\" (độ \"mọng\") trong thiết kế game: thêm hiệu ứng hình, tiếng và phản hồi để game trở nên sống động, đáp lại từng thao tác của người chơi (0:19). Dùng một bản sao Breakout làm ví dụ, họ lần lượt trình diễn các kỹ thuật:\n- **Tweening và easing:** dùng hàm toán học tạo chuyển động, xoay, phóng to thu nhỏ mượt mà, không tuyến tính (3:00).\n- **Co giãn:** cho vật thể bóp lại, kéo dài khi di chuyển và va chạm (5:37).\n- **Âm thanh và nhạc:** cách rẻ nhất mà hiệu quả nhất để phản hồi, biến bản demo thành một game hoàn chỉnh (7:45).\n- **Hạt (particle):** khói, mảnh vỡ, giấy màu để đánh dấu sự kiện (9:33).\n- **Rung màn hình:** kỹ thuật mạnh để nhấn vào các cú va chạm (12:05).\n- **Thêm cá tính:** chỉ cần gắn đôi mắt cho vật thể là game có ngay nét duyên (12:49).\nCuối buổi, họ đặt bản gốc thô sơ cạnh bản đã \"mọng\" để thấy khác biệt rõ rệt (14:05)."
       }
     },
     {
@@ -2448,6 +2467,10 @@
         "source_name": "YouTube",
         "source_url": "https://www.youtube.com/watch?v=AJdEqssNZ-U",
         "path": "assets/thumbs/the-art-of-screenshake.jpg"
+      },
+      "summary": {
+        "youtube": "AJdEqssNZ-U",
+        "text": "Tại INDIGO Classes 2013, Jan Willem Nijman (Vlambeer) chia sẻ 30 mẹo nhỏ để game hành động có cảm giác mạnh và đã tay hơn. Không bàn lý thuyết hàn lâm, anh cho thấy những thay đổi nhỏ, làm dần từng bước, có thể cải thiện \"cảm giác game\" đến mức nào.\n- **Nền tảng:** hoạt ảnh cơ bản, hiệu ứng âm thanh (ví dụ làm bằng sfxr) và phản hồi tốt khi người chơi tác động vào thế giới game (8:25).\n- **Chiến đấu:** giảm máu kẻ địch, tăng tốc độ bắn, đạn to hơn, thêm chớp lửa đầu nòng để trận đánh dồn dập và sướng hơn (9:03).\n- **Phản hồi hình ảnh:** hiệu ứng trúng đòn, đẩy lùi kẻ địch và rung màn hình khiến mỗi hành động có sức nặng (11:43).\n- **Camera:** camera nội suy (lerp) và dịch theo diễn biến giúp trải nghiệm linh hoạt hơn (14:42).\n- **Dấu vết lâu dài:** vỏ đạn, gạch vụn, xác kẻ địch còn lại sau trận tạo cảm giác lịch sử cho màn chơi (13:07).\n- **Ý nghĩa:** ngoài mẹo kỹ thuật, game cần mục tiêu rõ ràng và trạng thái thua để người chơi thật sự quan tâm (28:16).\nAnh nhắc rằng người làm game thường là người thử game tệ nhất vì quá gần sản phẩm, nên hãy nhờ người khác chơi thử và lặp lại liên tục (31:02)."
       }
     },
     {
@@ -2477,7 +2500,17 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/90589"
-      }
+      },
+      "summary": {
+        "youtube": "PUv66718DII",
+        "text": "Bret Victor khuyên người làm công nghệ đừng chỉ đi theo lộ trình sự nghiệp hay giải những bài toán tuỳ hứng, mà hãy tìm một nguyên tắc dẫn đường, một niềm tin sâu sắc về điều gì đúng sai trên đời, rồi dành công việc của mình để đấu tranh cho nó (0:36).\nNguyên tắc của chính ông: **người sáng tạo cần kết nối tức thì với thứ mình tạo ra** (1:56), không có độ trễ hay quá trình ẩn giữa hành động và kết quả. Ông minh hoạ bằng nhiều công cụ:\n- Môi trường lập trình trực quan, mã đổi là kết quả đổi ngay (3:45).\n- Công cụ cho người làm game \"nhìn xuyên thời gian\" và chỉnh diễn biến tương lai (13:42).\n- Giao diện thiết kế mạch điện hiển thị dữ liệu thực thay cho ký hiệu tĩnh (27:10).\n- Ứng dụng iPad cho phép \"biểu diễn\" hoạt hình bằng tay như chơi nhạc cụ (33:50).\nÔng kể thêm những người làm việc theo nguyên tắc: Larry Tesler với \"không ai nên bị nhốt trong một chế độ\", người tạo ra cắt, chép, dán (39:52); Doug Engelbart với trí tuệ tập thể (44:56); Alan Kay với lập trình như một kỹ năng đọc viết cho trẻ em (45:39); Richard Stallman với phần mềm tự do (46:53).\nKết bài, ông thách khán giả thôi \"mộng du\" qua sự nghiệp, tự hỏi điều gì trên đời là sai, và định nghĩa bản thân bằng một lý tưởng dẫn đường (53:24)."
+      },
+      "links": [
+        {
+          "label": "Xem trên YouTube",
+          "url": "https://www.youtube.com/watch?v=PUv66718DII"
+        }
+      ]
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2732,6 +2765,10 @@
         "source_name": "YouTube",
         "source_url": "https://www.youtube.com/watch?v=dBmIkEvEBtA",
         "path": "assets/thumbs/super-mario-3d-world-4-step-level-design.jpg"
+      },
+      "summary": {
+        "youtube": "dBmIkEvEBtA",
+        "text": "Video phân tích triết lý thiết kế màn chơi của Super Mario 3D World: Nintendo giới thiệu và khai thác cơ chế mới gọn gàng trong những màn chỉ dài chừng năm phút.\nCấu trúc bốn bước, lấy cảm hứng từ khởi thừa chuyển hợp (kishōtenketsu) của thơ Trung Hoa và truyện tranh Nhật (1:51):\n- **Khởi:** giới thiệu ý tưởng mới trong môi trường an toàn, không rủi ro (0:56).\n- **Thừa:** phát triển cơ chế, lồng vào các đoạn nhảy khó hơn (1:12).\n- **Chuyển:** lật ngược hoặc kết hợp với cơ chế khác để thử thách độ thành thạo (1:20).\n- **Hợp:** khép màn, thường bằng cột cờ hoặc trùm, để người chơi thể hiện điều vừa học (1:39).\nCách làm này hình thành dần: Super Mario Galaxy còn là \"hổ lốn\" nhiều mánh trong một màn (2:51), Galaxy 2 bắt đầu chuyển sang một ý tưởng mỗi màn (3:32), đến 3D Land và 3D World thì hoàn thiện (3:47). Nhờ vậy Nintendo nhồi được rất nhiều ý tưởng mà không cần hướng dẫn dài dòng hay làm người chơi ngợp (4:52)."
       }
     },
     {
@@ -2786,6 +2823,10 @@
         "source_name": "YouTube",
         "source_url": "https://www.youtube.com/watch?v=CBrj4S24074",
         "path": "assets/thumbs/the-dragon-speech.jpg"
+      },
+      "summary": {
+        "youtube": "CBrj4S24074",
+        "text": "Bài nói năm 1993 của Chris Crawford tại Hội nghị Nhà phát triển Game Máy tính (CGDC), nơi ông nhìn lại sự nghiệp và \"giấc mơ\" về game máy tính như một loại hình nghệ thuật.\n- **Những năm đầu:** ông vào nghề từ thập niên 1970, dành sáu năm (1975–1981) học nền tảng kỹ thuật đồ hoạ và âm thanh trên những cỗ máy như Atari 800 (0:10).\n- **Học cách mơ:** được Alan Kay dìu dắt tại Atari, ông bắt đầu định hình tầm nhìn lớn hơn, phân biệt mộng tưởng đơn thuần với kiểu \"mơ\" có kỷ luật, bám vào thực tế, cần cho trải nghiệm tương tác có ý nghĩa (4:47).\n- **Tương tác là nghệ thuật:** điêu khắc hay âm nhạc mạnh mẽ nhưng thụ động; game máy tính mang tính cách mạng vì có tương tác, vừa hiệu quả về nghệ thuật vừa có sức lan toả của truyền thông đại chúng (12:53).\n- **Mâu thuẫn với ngành:** vấn đề cốt lõi là game thiếu chiều sâu con người. Ông kể chuyện game Balance of the Planet thất bại thương mại, vì ngành và người chơi chuộng \"vui\" hơn chiều sâu nghệ thuật (25:26).\n- **Con đường phía trước:** biết mục tiêu của mình đi ngược thị trường, ông tự ví mình với Don Quixote và tuyên bố tiếp tục theo đuổi tầm nhìn nghệ thuật, bất kể thành bại thương mại (39:12)."
       }
     },
     {
@@ -2812,6 +2853,10 @@
         "source_name": "YouTube",
         "source_url": "https://www.youtube.com/watch?v=u0OY1RDe8Yg",
         "path": "assets/thumbs/the-secret-of-psalm-46.jpg"
+      },
+      "summary": {
+        "youtube": "u0OY1RDe8Yg",
+        "text": "Brian Moriarty bàn về sức hút của những hình mẫu ẩn, mật mã và \"trứng phục sinh\" (Easter egg) xuyên suốt lịch sử, văn chương, âm nhạc và game.\n- **Bản chất của điều được giấu:** sức hấp dẫn phổ quát của truy tìm kho báu và thông điệp bí mật, từ Easter egg trong game máy tính thời đầu (10:38) đến thói quen của hoạ sĩ, nhà soạn nhạc, nhà văn.\n- **Câu đố trong âm nhạc:** J.S. Bach dùng phép gematria (gán số cho chữ cái) và các \"canon câu đố\" để cài chữ ký bí mật vào tác phẩm (13:19).\n- **Thuyết âm mưu văn chương:** cuộc tranh cãi ai thật sự viết kịch Shakespeare, và những nỗ lực tìm mật mã trong bản First Folio (25:56).\n- **Cảm giác kính sợ (awe):** những cuộc truy tìm ý nghĩa ẩn đầy ám ảnh xuất phát từ khao khát được trải qua cảm giác kính sợ, một rung động vượt lên trên thành tích cá nhân (42:26).\n- **Sự trùng hợp ở Thánh vịnh 46:** trong Kinh Thánh bản King James, từ thứ 46 tính từ đầu Thánh vịnh 46 là \"shake\", từ thứ 46 tính từ cuối là \"spear\" (54:09). Ông đặt điều này cạnh cuộc truy tìm kho báu có chủ ý mà Kit Williams giấu trong cuốn sách Masquerade (55:52).\nMoriarty kết luận rằng tác phẩm thật sự đáng kính sợ là tác phẩm hào phóng, không giấu giếm điều gì với khán giả (43:58)."
       }
     },
     {
@@ -2838,6 +2883,10 @@
         "source_name": "YouTube",
         "source_url": "https://www.youtube.com/watch?v=SqFu5O-oPmU",
         "path": "assets/thumbs/video-games-and-the-human-condition.jpg"
+      },
+      "summary": {
+        "youtube": "SqFu5O-oPmU",
+        "text": "Tại Đại học Rice, Jonathan Blow bàn về sự tiến hoá của thiết kế game, tâm lý người chơi và hệ quả đạo đức của cách làm game hiện đại.\n- **Thiết kế game đã đổi khác:** so sánh Pac-Man (6:08), Impossible Mission (7:08) với game hiện đại, ông chỉ ra \"hộp đồ nghề\" giữ chân người chơi: cốt truyện kịch bản sẵn, hiệu ứng bắt mắt bắt tai, cơ chế loot và nhiệm vụ (8:42).\n- **Thao túng tâm lý:** nhiều game dùng cơ chế giống hộp Skinner để tạo vòng lặp cưỡng bách (14:17), như kiểu ký sinh khai thác tâm lý con người để tối đa thời gian chơi và lợi nhuận (31:32).\n- **Phân tích dữ liệu:** thử nghiệm A/B cho phép tối ưu game cực nhanh và chính xác (48:17), biến thiết kế thành khoa học dựa trên số liệu, có thể đi ngược mục tiêu tạo trải nghiệm nghệ thuật có ý nghĩa (51:14).\n- **Trách nhiệm nghệ thuật:** game nên \"nói về thân phận con người\" (4:34); người nghệ sĩ có trách nhiệm trao cho khán giả điều họ cần, không chỉ chiều theo mong muốn giải trí tức thời (1:17:42).\nÔng kêu gọi làm game tôn trọng người chơi, tránh các mẫu thiết kế thao túng (1:01:28), và tự vấn xem \"vui\" thật ra là gì: lôi cuốn chưa chắc đã là niềm vui (1:16:30)."
       }
     },
     {
@@ -2865,7 +2914,11 @@
         "source_url": "https://www.youtube.com/watch?v=ZSRHeXYDLko",
         "path": "assets/thumbs/preventing-the-collapse-of-civilization.jpg"
       },
-      "note": "Tác giả Braid và The Witness lập luận rằng tiến bộ công nghệ không tự nhiên mà có: tri thức có thể thất truyền như từng xảy ra với các nền văn minh cổ. Từ đó ông chỉ ra phần mềm ngày nay ngày càng phức tạp, kém tin cậy, và người làm nghề đang mất dần năng lực hiểu tận gốc công cụ của mình."
+      "note": "Tác giả Braid và The Witness lập luận rằng tiến bộ công nghệ không tự nhiên mà có: tri thức có thể thất truyền như từng xảy ra với các nền văn minh cổ. Từ đó ông chỉ ra phần mềm ngày nay ngày càng phức tạp, kém tin cậy, và người làm nghề đang mất dần năng lực hiểu tận gốc công cụ của mình.",
+      "summary": {
+        "youtube": "ZSRHeXYDLko",
+        "text": "Tại DevGAMM, Jonathan Blow cho rằng ngành phần mềm đang trong giai đoạn \"suy thoái âm thầm\", tích tụ quá nhiều phức tạp không cần thiết. Nếu tiếp diễn, xu hướng này có thể dẫn tới sự thoái hoá lâu dài của năng lực công nghệ, giống những cuộc sụp đổ của các xã hội trong lịch sử (18:12).\n- **Phần mềm ăn theo phần cứng:** phần mềm không thật sự tốt lên, chỉ trông có vẻ tốt hơn nhờ phần cứng ngày càng mạnh (19:45).\n- **Mất năng lực và tri thức:** trừu tượng hoá quá mức và lệ thuộc vào công cụ phức tạp, mong manh khiến lập trình viên không còn hiểu phần cứng bên dưới; tri thức có thể thất truyền như cỗ máy Antikythera hay kỹ thuật làm thuỷ tinh La Mã (7:34).\n- **Hệ thống phức tạp thì mong manh:** lấy ví dụ cuộc sụp đổ cuối thời đồ đồng, ông cảnh báo các hệ thống chuyên môn hoá, liên kết chặt chẽ rất dễ vỡ khi gặp biến cố lớn (15:34).\n- **Lời kêu gọi đơn giản hoá:** người làm phần mềm cần lấy lại \"gu\" và chủ động tinh giản mọi tầng, từ trình biên dịch, hệ điều hành đến mã ứng dụng, vì sự bền vững của nền văn minh và cho chính đời sống nghề nghiệp của mình (53:00)."
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2892,6 +2945,10 @@
         "source_name": "YouTube",
         "source_url": "https://www.youtube.com/watch?v=JnX1UcQVh80",
         "path": "assets/thumbs/thiet-ke-game-nhan-ban.jpg"
+      },
+      "summary": {
+        "youtube": "JnX1UcQVh80",
+        "text": "Tại Saigon Build & Brew (tháng 5/2025), Vũ Trí Hùng trình bày một khung phân tích thiết kế game qua lăng kính trải nghiệm của người chơi.\n- **Phương pháp:** cách tiếp cận lấy trải nghiệm chơi làm trung tâm (play-driven), đặt cạnh cách tiếp cận dựa trên dữ liệu và dựa trên hệ thống (21:12). Hai cách kia vẫn hữu ích, nhưng lấy trải nghiệm làm gốc giúp người thiết kế rà soát từng khoảnh khắc trải nghiệm suốt cả game.\n- **Ba yếu tố cốt lõi:** mỗi trạng thái hay khoảnh khắc trong game được tách thành Muốn (người chơi mong gì lúc đó), Làm (tương tác và thao tác cụ thể) và Hiểu (người chơi nắm được gì về tình huống, mục tiêu, lựa chọn) (2:34:38).\n- **Hiện thân (embodiment):** tám dạng cần thiết kế để người chơi nhập vai: giao diện, camera, âm thanh, không gian và giới hạn, di chuyển, kiến trúc, nhân vật và đạo cụ, HUD (29:34).\n- **Xung đột và nhất quán:** rà soát từng khoảnh khắc giúp phát hiện xung đột giữa lối chơi, câu chuyện và động lực người chơi (2:10:43), với ví dụ kinh điển như Bioshock (2:16:34).\n- **Ứng dụng:** rà soát vòng lặp lối chơi cốt lõi như những keyframe trong hoạt hình, rồi lấp khoảng trống bằng các hệ thống phụ (2:35:23).\nBài nói dùng nhiều ví dụ, từ tác động cảm xúc của Brothers: A Tale of Two Sons (14:44) đến logic của cờ vua."
       }
     },
     {
@@ -2919,7 +2976,11 @@
         "source_url": "https://www.youtube.com/watch?v=zA_0_dSD3-Q",
         "path": "assets/thumbs/into-the-night-rohrer-crawford.jpg"
       },
-      "note": "Một ngày một đêm đi cùng hai thế hệ làm game: Chris Crawford, người đã rời ngành công nghiệp để theo đuổi kể chuyện tương tác, và Jason Rohrer, tác giả Passage. Họ chơi game của nhau, tranh luận về quá khứ, hiện tại và tương lai của thiết kế game."
+      "note": "Một ngày một đêm đi cùng hai thế hệ làm game: Chris Crawford, người đã rời ngành công nghiệp để theo đuổi kể chuyện tương tác, và Jason Rohrer, tác giả Passage. Họ chơi game của nhau, tranh luận về quá khứ, hiện tại và tương lai của thiết kế game.",
+      "summary": {
+        "youtube": "zA_0_dSD3-Q",
+        "text": "Cuộc trò chuyện giữa nhà làm game độc lập Jason Rohrer và người tiên phong Chris Crawford trong dịp GDC 2009, vừa đi khắp San Francisco vừa bàn về lịch sử, sự thay đổi và tương lai của thiết kế game.\n- **Game như phương tiện nghệ thuật:** cả hai bàn về khả năng game trở thành phương tiện biểu đạt nghệ thuật, đối lập với việc ngành chính thống chạy theo đồ hoạ 3D và hình ảnh hoành tráng (1:47).\n- **Kể chuyện tương tác:** Crawford kể về những game chiến thuật đầu tay như Balance of Power (22:08), nhấn mạnh cốt lõi của giải trí nằm ở cơ chế và tương tác chứ không ở phần trình bày, cùng thách thức làm game truyền tải được trải nghiệm và cảm xúc con người (3:26).\n- **Phê phán ngành:** Crawford bực bội vì ngành ngày nay chuộng đoạn phim không tương tác (41:45) và lối chơi rập khuôn, đánh mất tinh thần thử nghiệm của thời trước.\n- **Triết lý thiết kế:** bàn về \"ẩn dụ không gian\" trong game (4:40) và việc nên \"mô tả\" thay vì \"áp đặt\" khi thiết kế (46:45).\n- **Nhìn lại kinh điển:** cả hai nhắc tới M.U.L.E., kiệt tác lồng những bài học kinh tế xã hội phức tạp vào cơ chế chơi (48:47)."
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2946,7 +3007,12 @@
         "source_url": "https://www.youtube.com/playlist?list=PLXiBcyk0gtyePs2xOGUaFjglTvtsjeGW0",
         "path": "assets/thumbs/the-compass-puzzle-game-design.jpg"
       },
-      "note": "Khoá học về thiết kế game giải đố của tác giả Recursed, đi qua ba phần: thiết kế tổng thể, thiết kế câu đố, và cách sắp xếp, trình bày câu đố cho người chơi. Mỗi phần có một buổi hỏi đáp riêng."
+      "note": "Khoá học về thiết kế game giải đố của tác giả Recursed, đi qua ba phần: thiết kế tổng thể, thiết kế câu đố, và cách sắp xếp, trình bày câu đố cho người chơi. Mỗi phần có một buổi hỏi đáp riêng.",
+      "summary": {
+        "youtube": "85mAmP4k1Co",
+        "text": "Phần đầu của khoá The Compass, nối tiếp tinh thần bài giảng năm 2015 của Matthew VanDevander, tổng hợp những gì anh rút ra khi làm game Taiji (0:00).\n- **Triết lý thiết kế:** dựa trên bài nói năm 2011 của Jonathan Blow và Marc Ten Bosch, \"Designing to Reveal the Nature of the Universe\", đề cao sự phong phú, trọn vẹn, bất ngờ và tối thiểu gượng ép (1:37).\n- **Tạo chiều sâu:** chiều sâu đến từ sự bùng nổ tổ hợp giữa các luật. Trước khi thêm cơ chế mới dễ xung đột, hãy ưu tiên biến đổi cơ chế sẵn có bằng luật phụ (hành vi riêng trong ngữ cảnh cụ thể), biến thể (cơ chế hoạt động khác đi ở mọi tình huống) và siêu cơ chế (12:49).\n- **Xử lý bản mẫu:** khi bản mẫu chưa ổn, có ba hướng: đẩy tiếp (làm tốt hơn cách hiện thực ý tưởng), xoay hướng (điều chỉnh chính ý tưởng) hoặc bỏ. Cần tách bạch ý tưởng với cách hiện thực nó (24:10).\n- **Playtest:** mỗi vòng ít nhất ba đến năm người, có ghi hình. Đừng chiều theo cách giải riêng của người thử; người thử giỏi chỉ ra vấn đề hơn là đưa giải pháp (41:44).\n- **Thiết kế tổng thể:** tránh những yếu tố xung đột với toàn cục dù đứng riêng thì hay, từ cơ chế, câu chuyện đến hình ảnh, âm thanh (52:15).\n- **Nhịp độ:** đừng \"chôn mất điểm nhấn\"; đưa người chơi đến phần độc đáo nhất của game thật nhanh thay vì để họ loanh quanh ở \"chỗ nước nông\" (1:03:09).",
+        "label": "Tóm tắt phần 1: Thiết kế tổng thể"
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2973,7 +3039,11 @@
         "source_url": "https://www.youtube.com/watch?v=WJfVUnFH6m4",
         "path": "assets/thumbs/story-machines-vol-1.jpg"
       },
-      "note": "Tập mở đầu của loạt video essay đề xuất một mô hình mới cho quan hệ giữa game và tự sự: ngoài cốt truyện viết sẵn, game còn là những \"cỗ máy kể chuyện\" sinh ra câu chuyện từ chính cơ chế chơi."
+      "note": "Tập mở đầu của loạt video essay đề xuất một mô hình mới cho quan hệ giữa game và tự sự: ngoài cốt truyện viết sẵn, game còn là những \"cỗ máy kể chuyện\" sinh ra câu chuyện từ chính cơ chế chơi.",
+      "summary": {
+        "youtube": "WJfVUnFH6m4",
+        "text": "Tập đầu trong loạt bốn tập của kênh Games & Culture, bàn về cách game kể chuyện bằng chính cơ chế, chứ không chỉ qua đoạn phim hay chủ đề (0:00).\n- **Huyền thoại \"lối chơi không có tự sự\":** nhiều người coi câu chuyện tách rời lối chơi (0:43); video lập luận rằng sức mạnh tự sự thật sự của game thường nằm ở các thành phần cơ chế.\n- **Cốt truyện vô hình:** lấy Monopoly làm ví dụ, \"chủ đề\" bề ngoài thường che đi câu chuyện cơ chế thật sự của game (1:27). Như tiểu thuyết, cảm giác của một game chỉ lộ ra qua thời gian và sự tham gia (3:16).\n- **Kim tự tháp Freytag:** công cụ hình dung việc căng thẳng và hứng thú trong game được đẩy lên nhờ xung đột, thử thách và sự trì hoãn mục tiêu (3:32).\n- **Game là cỗ máy tạo khao khát:** bằng chướng ngại và luật lệ, game gieo vào người chơi mong muốn vượt qua, thu thập, tiến lên, và chính điều đó sinh ra các mạch truyện (7:13)."
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -3000,7 +3070,11 @@
         "source_url": "https://www.youtube.com/watch?v=Hs3P5UBD8oc",
         "path": "assets/thumbs/story-machines-vol-2.jpg"
       },
-      "note": "Tập tiếp theo của Story Machines, bàn về cách người chơi tự tìm ra ý nghĩa và mạch truyện từ những sự kiện mà hệ thống game tạo ra."
+      "note": "Tập tiếp theo của Story Machines, bàn về cách người chơi tự tìm ra ý nghĩa và mạch truyện từ những sự kiện mà hệ thống game tạo ra.",
+      "summary": {
+        "youtube": "Hs3P5UBD8oc",
+        "text": "Tập hai của loạt Story Machines, bàn về cách game kể chuyện qua \"cốt truyện tìm hiểu\" (sense-making plot) (2:09).\n- **Đồng cảm và tìm hiểu:** truyện truyền thống dựa vào sự đồng cảm với nhân vật (1:39), còn game thường cuốn người chơi bằng khao khát hiểu các hệ thống và luật lệ phức tạp (2:01).\n- **Kịch tính của việc diễn giải:** quá trình học và làm chủ thế giới game tự nó tạo thành một mạch truyện (6:57); người chơi thích thú lấp đầy \"không gian khả năng\" khi giải mã luật ngầm.\n- **Lạ hoá:** dựa trên Viktor Shklovsky, video giải thích nghệ thuật, kể cả game, có thể \"lạ hoá\" thế giới; những hệ thống xa lạ buộc ta xem lại cách hiểu sẵn có về thực tại (11:25).\n- **Sức mạnh của lặp lại:** tìm hiểu gắn liền với lặp lại. Như thám tử ghép manh mối (16:12), người chơi lặp lại hành động, màn chơi, lượt chơi để làm chủ game (17:08); lặp lại biến điều tưởng vô nghĩa thành trải nghiệm có ý nghĩa, một khoảng nghỉ khỏi dòng thời gian hối hả (20:15).\nKết luận: trong game ta có tự do lặp lại, và trong lặp lại ta tìm thấy ý nghĩa (21:53)."
+      }
     }
   ],
   "redirects": {

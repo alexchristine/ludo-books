@@ -185,3 +185,10 @@ Mỗi trang sách/tư liệu có khung "Thảo luận" dùng Giscus: bình luậ
    và mở http://localhost:8000. Trên Windows gõ `python` thay cho `python3`.
 
 Repo đã có `.gitattributes` giữ xuống dòng kiểu LF, nên sửa trên Mac và Windows xen kẽ không sinh thay đổi thừa.
+
+### Tóm tắt cho video và bài nói
+Mọi mục video, bài nói đều có phần "Tóm tắt nội dung". Cách làm: mở video trên YouTube, bấm nút **Ask** dưới video, chọn **Summarize the video**, dịch phần tóm tắt sang tiếng Việt rồi ghi vào mục đó trong `data/books.json`:
+```json
+"summary": {"youtube": "<mã video>", "text": "Đoạn mở đầu (0:28).\n- **Ý chính:** nội dung (7:23).\nĐoạn kết."}
+```
+Dòng bắt đầu bằng `- ` thành gạch đầu dòng, `**chữ**` thành chữ đậm, mốc thời gian dạng `(m:ss)` hoặc `(h:mm:ss)` tự thành link nhảy tới đúng đoạn trong video. Thêm `"label"` nếu muốn đổi tiêu đề (ví dụ khoá học nhiều video chỉ tóm tắt phần 1).
