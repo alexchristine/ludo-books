@@ -1,4 +1,4 @@
-"""Tuyển tập đầu tiên: "Có gì Great cho bọn làm game?" theo bài viết của Hùng Vũ (Facebook, 30/10/2026), và các mục mới trong đó."""
+"""Thêm các tư liệu Hùng Vũ nhắc tới trong bài "Có gì Great cho bọn làm game?" (30/10/2026). Phần COLL giữ lại làm ghi chú, không đưa lên site."""
 import json, pathlib
 C = dict(license="Bản quyền thuộc tác giả", license_url="", level="C", translatable=False, files=[], exceptions="")
 NEW = [
@@ -36,6 +36,5 @@ d = json.loads(p.read_text())
 have = {b["slug"] for b in d["books"]}
 for r in NEW:
     if r["slug"] not in have: d["books"].append({**C, **r})
-d["collections"] = [c for c in d.get("collections", []) if c["id"] != COLL["id"]] + [COLL]
 p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
-print(len(d["books"]), "mục,", len(d["collections"]), "tuyển tập")
+print(len(d["books"]), "mục")

@@ -2749,43 +2749,5 @@
       "source_url": "https://www.youtube.com/watch?v=SqFu5O-oPmU",
       "note": "Tác giả Braid đối chiếu cơ chế \"hộp Skinner\" trong tâm lý học với World of Warcraft và FarmVille, và hỏi game đang cho người chơi ý nghĩa hay đang lấy đi thời gian sống của họ."
     }
-  ],
-  "collections": [
-    {
-      "id": "great-reads-cho-nguoi-lam-game",
-      "title": "Có gì Great cho bọn làm game?",
-      "curator": "Hùng Vũ",
-      "source": {
-        "label": "Bài viết gốc trên newsletter Ludo School",
-        "url": "https://www.ludo.school/p/co-gi-great-cho-bon-lam-game"
-      },
-      "intro": [
-        "Nếu đã làm người thì nên đọc Plato, Khổng Tử, Truyện Kiều. Vậy nếu đã trót làm game thì phải đọc gì?",
-        "Game còn quá trẻ để có Great Books. Nhưng có lẽ ta có thể có Great Reads, hay hợp thời hơn, Great Listens: những bài viết và bài nói không lỗi thời sau vài năm như một bài postmortem, những lần người làm game dám đặt nghề mình cạnh kinh điển của nhân loại.",
-        "Đây là giáo trình tự soạn cho chính mình, không phải phán xét cho thiên hạ. Ai thấy có gì \"kinh điển\" tương tự, xin mời góp thêm."
-      ],
-      "items": [
-        {
-          "slug": "ai-da-giet-chet-game-cua-chung-ta",
-          "why": "Một chuỗi suy tưởng không khác gì của triết gia, giọng văn đanh thép như Nietzsche. Hùng đã đọc bản dịch của Diệp Đức Bình rất nhiều lần."
-        },
-        {
-          "slug": "the-dragon-speech",
-          "why": "Bài phát biểu hiếm hoi nơi người làm game dám ví mình với Don Quixote. Nó đánh dấu lúc Chris Crawford rời GDC và rời ngành game, và hình ảnh ông rút kiếm xông vào con rồng ở cuối bài khó ai quên."
-        },
-        {
-          "slug": "the-secret-of-psalm-46",
-          "why": "Lại một lần người làm game liên hệ với kinh điển, lần này là Kinh Thánh, dành gần hết thời lượng cho Bach, Shakespeare và The Beatles."
-        },
-        {
-          "slug": "video-games-and-the-human-condition",
-          "why": "Phần lớn ngành game đang dùng tâm lý học để chiếm thời gian sống của con người thay vì trao cho họ ý nghĩa."
-        },
-        {
-          "slug": "ludonarrative-dissonance",
-          "why": "Một trong những khái niệm học thuật gây tranh cãi nhất ngành game. Dù bị thách thức nhiều, mâu thuẫn giữa kể chuyện và gameplay mà nó nêu ra vẫn là một bài toán kinh điển."
-        }
-      ]
-    }
   ]
 }

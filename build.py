@@ -117,7 +117,7 @@ def og(title, desc, path, image, otype):
 
 
 def page(title, body, prefix="", current="", desc="", cls="", path="", image="assets/og/site.jpg", otype="website"):
-    nav = [("index.html", "Thư viện"), ("tuyen-tap.html", "Tuyển tập"), ("giay-phep.html", "Giấy phép"), ("gioi-thieu.html", "Giới thiệu")]
+    nav = [("index.html", "Thư viện"), ("giay-phep.html", "Giấy phép"), ("gioi-thieu.html", "Giới thiệu")]
     links = "".join(
         f'<a href="{prefix}{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in nav)
     return f"""<!DOCTYPE html>
@@ -432,7 +432,8 @@ def main():
     build_index()
     build_reader()
     build_static_pages()
-    build_collections()
+    if COLLS:
+        build_collections()
     (OUT / "CNAME").write_text("lab.ludo.school\n")
     (OUT / ".nojekyll").write_text("")
     print(f"Đã build {len(BOOKS)} mục vào {OUT}")
