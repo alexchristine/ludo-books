@@ -29,7 +29,7 @@ LEVEL_NAME = {"A": "Phạm vi công cộng", "B1": "Giấy phép mở, dịch đ
 e = html.escape
 # Bình luận qua Giscus (GitHub Discussions). Điền category_id sau khi bật Discussions và cài ứng dụng giscus cho repo;
 # để trống thì trang không hiện khung bình luận.
-GISCUS = {"repo": "alexchristine/ludo-books", "repo_id": "R_kgDOWRXJVg", "category": "Announcements", "category_id": ""}
+GISCUS = {"repo": "alexchristine/ludo-books", "repo_id": "R_kgDOWRXJVg", "category": "Announcements", "category_id": "DIC_kwDOWRXJVs4DNV4p"}
 
 ABOUT_DISCUSS = ('<h2>Thảo luận</h2><p>Mỗi mục trong thư viện có khung thảo luận ở cuối trang. Ai cũng đọc được, nhưng để viết bình luận '
                  'bạn cần một tài khoản GitHub (<a href="https://github.com/signup" rel="noopener">đăng ký miễn phí</a>). '
