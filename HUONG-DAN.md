@@ -66,6 +66,9 @@ Mở `data/books.json`, chép mẫu trong file `data/MAU-SACH.json`, dán vào t
 | `exceptions` | Ngoại lệ của giấy phép; với mức D ghi nhà xuất bản hoặc ghi chú bản quyền; không có thì `""` |
 | `review` | Bài giới thiệu của Ludo, mỗi đoạn là một chuỗi: `["Đoạn 1", "Đoạn 2"]`. **Bắt buộc với mức D**, các mức khác có thể có hoặc không |
 | `vi_translation` | (Không bắt buộc) Nếu sách đã có bản tiếng Việt, ghi người dịch, ví dụ `"Vũ Trí Hùng dịch cho VGDA"`. Sách sẽ hiện nhãn "Có bản tiếng Việt" |
+| `links` | (Không bắt buộc) Danh sách `{"label": ..., "url": ...}`: link mua sách, Goodreads, Wikipedia. Hiện ở mục "Tìm hiểu thêm và tìm mua" |
+| `cover` | (Không bắt buộc) `{"path": "assets/covers/<slug>.jpg", "source_name": "Open Library", "source_url": ...}`. Luôn ghi nguồn ảnh bìa |
+| `readers` | (Không bắt buộc) Mục "Độc giả nói gì?": `summary` (các đoạn tự viết, diễn đạt lại nhận xét, không chép nguyên văn), `ratings` (`site`, `value`, `count`, `url`), `checked` (ngày xem) |
 
 Thứ tự các cuốn trong file không quan trọng; site tự xếp theo kệ.
 

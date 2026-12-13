@@ -248,7 +248,7 @@ def build_book(b):
     readers = ""
     r = b.get("readers")
     if r:
-        rat = "".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["site"])}</a>: {e(x["value"])}' + (f' ({e(x["count"])})' if x.get("count") else "") + "</li>" for x in r.get("ratings", []))
+        rat = "".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["site"])}</a>' + (f': {e(x["value"])}' if x.get("value") else "") + (f' ({e(x["count"])})' if x.get("count") else "") + "</li>" for x in r.get("ratings", []))
         readers = ('<section class="readers"><h2>Độc giả nói gì?</h2>' + "".join(f"<p>{e(x)}</p>" for x in r.get("summary", []))
                    + (f'<ul class="rat">{rat}</ul>' if rat else "")
                    + f'<p class="small">Tổng hợp và diễn đạt lại từ nhận xét của độc giả trên các trang trên, cập nhật {e(r.get("checked", ""))}. Điểm số có thể đã thay đổi; bấm vào từng trang để đọc nhận xét gốc.</p></section>')

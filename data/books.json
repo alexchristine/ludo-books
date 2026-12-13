@@ -178,6 +178,21 @@
         "path": "assets/covers/making-games-with-python-and-pygame.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL17192140W"
+      },
+      "readers": {
+        "summary": [
+          "Người mới thấy sách dễ hiểu và giải thích tốt các phần cơ bản của Pygame qua từng game hoàn chỉnh.",
+          "Lời chê: tổ chức chưa gọn, không dùng lập trình hướng đối tượng, nên học vài chương rồi tự làm dự án sẽ hiệu quả hơn."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,94/5",
+            "count": "120 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/14425801-making-games-with-python-pygame"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -212,6 +227,21 @@
         "path": "assets/covers/invent-your-own-computer-games-with-python.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL17192139W"
+      },
+      "readers": {
+        "summary": [
+          "Được khen là cách học lập trình nhẹ nhàng, nhất là cho trẻ em và người sợ toán: mỗi chương là một game nhỏ kèm vài khái niệm mới.",
+          "Người đã biết lập trình thấy các \"game\" quá đơn giản."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,15/5",
+            "count": "253 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/8437138-invent-your-own-computer-games-with-python"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -250,6 +280,21 @@
         "path": "assets/covers/the-nature-of-code.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL20389247W"
+      },
+      "readers": {
+        "summary": [
+          "Được yêu thích vì giải thích mô phỏng tự nhiên (lực, hạt, bầy đàn, tự động hoá tế bào) bằng code đơn giản và đẹp. Hợp cho người học lập trình, vật lý, toán hay nghệ thuật.",
+          "Sách dài, nhiều người đọc theo từng phần chứ không đọc liền một mạch."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,57/5",
+            "count": "513 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/16123828-the-nature-of-code"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -284,6 +329,21 @@
         "path": "assets/covers/game-programming-patterns.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL19650342W"
+      },
+      "readers": {
+        "summary": [
+          "Rất được khen: giải thích rõ khi nào nên và không nên dùng từng mẫu thiết kế, viết có cá tính và dí dỏm. Người tự học lập trình thấy đặc biệt hữu ích.",
+          "Giá trị tuỳ vào việc bạn có làm lập trình hướng đối tượng nhiều không; hữu ích nhất với người viết C++."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,48/5",
+            "count": "1.632 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/15499449-game-programming-patterns"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -327,6 +387,20 @@
         "path": "assets/covers/artificial-intelligence-and-games.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL20824454W"
+      },
+      "readers": {
+        "summary": [
+          "Sách giáo khoa chuyên sâu nên có ít nhận xét công khai trên Goodreads; điểm trung bình khá nhưng số lượt chấm nhỏ."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,04/5",
+            "count": "26 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/38847744-artificial-intelligence-and-games"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -371,6 +445,20 @@
         "path": "assets/covers/ludotopia.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL25758102W"
+      },
+      "readers": {
+        "summary": [
+          "Sách tập hợp bài nghiên cứu nên ít nhận xét công khai; người đọc ghi nhận đây là nguồn tham khảo tốt về không gian trong game."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,5/5",
+            "count": "4 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/49075195-ludotopia"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -529,6 +617,21 @@
         "path": "assets/covers/little-wars.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL52197W"
+      },
+      "readers": {
+        "summary": [
+          "Độc giả trân trọng sách như tổ tiên của wargame và game nhập vai bàn cờ, từ Warhammer đến D&D. Đọc vui vì giọng văn của Wells và câu chuyện về việc chơi lính đồ chơi trên sàn nhà.",
+          "Bản chất là một bộ luật chơi, nên ai mong đọc văn chương có thể thấy khô."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,63/5",
+            "count": "355 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/378977.Little_Wars"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -576,6 +679,21 @@
         "path": "assets/covers/floor-games.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL52188W"
+      },
+      "readers": {
+        "summary": [
+          "Sách ngắn, vui, cho thấy Wells chơi dựng thế giới cùng các con bằng khối gỗ, đồ chơi và đồ vật trong nhà. Nhiều người thấy đây là lời bênh vực sớm cho trò chơi sáng tạo tự do.",
+          "Vì rất ngắn và mô tả những trò quen thuộc, một số người thấy ít điều mới."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,37/5",
+            "count": "102 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/29967.Floor_Games"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -623,6 +741,21 @@
         "path": "assets/covers/the-game-of-logic.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL151428W"
+      },
+      "readers": {
+        "summary": [
+          "Độc giả thích giọng văn hóm hỉnh của Lewis Carroll và cách biến logic thành một trò chơi có bàn và quân.",
+          "Lưu ý của nhiều người: bản điện tử kém thường làm mất bàn chơi; nên đọc bản có đủ hình, như bản trên Project Gutenberg mà Ludo Books dùng."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,57/5",
+            "count": "577 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/49585824-the-game-of-logic-by-lewis-carroll"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -670,6 +803,21 @@
         "path": "assets/covers/flatland.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL118388W"
+      },
+      "readers": {
+        "summary": [
+          "Được đọc như vừa là truyện khoa học viễn tưởng về chiều không gian, vừa là châm biếm xã hội thời Victoria. Nhiều người nói nó làm đầu óc \"bị bẻ cong\" theo cách thú vị.",
+          "Phần châm biếm về giai cấp và phụ nữ có thể gây khó chịu nếu không đặt vào bối cảnh năm 1884."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,81/5",
+            "count": "81.770 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/433567.Flatland"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -717,6 +865,21 @@
         "path": "assets/covers/the-book-of-tea.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL7095112W"
+      },
+      "readers": {
+        "summary": [
+          "Độc giả yêu văn phong thơ và triết lý: từ chén trà đến mỹ học Nhật Bản, Thiền và sự trân trọng cái chưa hoàn hảo.",
+          "Một số người mong nhiều kiến thức về trà hơn là triết lý."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,85/5",
+            "count": "19.120 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/904538.The_Book_of_Tea"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -760,6 +923,21 @@
         "path": "assets/covers/hopes-and-fears-for-art.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL47755W"
+      },
+      "readers": {
+        "summary": [
+          "Người đọc thấy lập luận của Morris về nghệ thuật, lao động và công bằng xã hội vẫn còn thời sự. Có nhiều câu đáng ghi nhớ.",
+          "Văn diễn thuyết thế kỷ 19 khá chậm; vài người thích các bài đầu hơn các bài sau."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,77/5",
+            "count": "35 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/124873328-hopes-and-fears-for-art-by-william-morris-1901-leather-bound"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -803,6 +981,20 @@
         "path": "assets/covers/aesthetical-essays.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL207613W"
+      },
+      "readers": {
+        "summary": [
+          "Ít nhận xét công khai; người đọc thấy ý tưởng của Schiller về \"xung lực chơi\" nối lý trí và cảm xúc rất đáng đọc nhưng đòi hỏi đọc chậm và phân tích kỹ."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4/5",
+            "count": "33 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/1788297.Aesthetical_and_Philosophical_Essays"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -831,7 +1023,21 @@
           "label": "Bas van Abel trên Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Bas_van_Abel"
         }
-      ]
+      ],
+      "readers": {
+        "summary": [
+          "Độc giả thấy đây là tuyển tập hữu ích về thiết kế mở, với nhiều định nghĩa, thách thức và công cụ, chủ yếu từ giới thiết kế công nghiệp Hà Lan."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,96/5",
+            "count": "46 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/11459196-open-design-now"
+          }
+        ],
+        "checked": "13/12/2026"
+      }
     },
     {
       "slug": "viet-nam-phong-tuc",
@@ -902,6 +1108,21 @@
         "path": "assets/covers/the-timeless-way-of-building.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL17431345W"
+      },
+      "readers": {
+        "summary": [
+          "Nhiều người đọc coi đây là một cuốn sách triết học hơn là sách kiến trúc: nó nói về vẻ đẹp, sự khiêm nhường và cảm giác \"sống động\" của nơi chốn. Không ít người kể rằng họ xúc động khi đọc, và đọc lại nhiều lần. Cách trình bày cho phép đọc lướt qua các đoạn in đậm cũng được khen.",
+          "Phần chê thường nhắm vào văn phong lặp, giọng gần như tôn giáo và cảm giác hoài cổ về một quá khứ lý tưởng hoá. Vài người thấy ý tưởng đẹp nhưng khó áp dụng ngay."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,36/5",
+            "count": "2.783 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/106728.The_Timeless_Way_of_Building"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -951,6 +1172,21 @@
         "path": "assets/covers/a-pattern-language.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL3923600W"
+      },
+      "readers": {
+        "summary": [
+          "Độc giả dùng cuốn này như một cuốn sách tra cứu để đọc dần, nhất là khi tự thiết kế hay sửa nhà. Nhiều người nói nó khiến họ bắt đầu quan tâm đến kiến trúc, và khen cách mỗi mẫu được nối với các mẫu khác.",
+          "Điểm trừ hay gặp: nội dung đã cũ và thiên về bối cảnh Bắc Mỹ, một số mẫu mang tính áp đặt, và người mong đợi một cuốn xã hội học dễ đọc có thể thấy hụt hẫng."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,42/5",
+            "count": "5.622 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/79766.A_Pattern_Language"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -998,6 +1234,21 @@
         "path": "assets/covers/rules-of-play.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL16923144W"
+      },
+      "readers": {
+        "summary": [
+          "Người làm game và giảng dạy đánh giá cao độ bao quát: sách lấy ý từ lý thuyết hệ thống, điều khiển học, xác suất để dựng một nền lý thuyết riêng cho thiết kế game. Nhiều người đọc lại khi quay về làm thiết kế và vẫn thấy hữu ích.",
+          "Những người không thích thấy sách khô, quá hàn lâm và dài. Một số cho rằng sách nói về trò chơi nói chung nhiều hơn là về game điện tử. Có người nhắc rằng đây là giáo trình, không phải sách đọc giải trí cho game thủ."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,99/5",
+            "count": "1.034 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/176698.Rules_of_Play"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1036,6 +1287,21 @@
         "path": "assets/covers/a-theory-of-fun-for-game-design.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/isbn/9781449363215"
+      },
+      "readers": {
+        "summary": [
+          "Người mới bắt đầu thích giọng văn thoải mái, ngắn gọn và các hình minh hoạ; ý chính về \"vui là học, là nhận ra quy luật\" được nhiều người nhớ.",
+          "Độc giả có kinh nghiệm chê sách mỏng ý, ít chiều sâu cả về học thuật lẫn thực hành, và một số ví dụ đã cũ. Điểm trung bình thấp hơn các sách kinh điển khác cùng kệ."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,89/5",
+            "count": "3.566 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/23384858-a-theory-of-fun-for-game-design"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1091,6 +1357,29 @@
         "path": "assets/covers/the-art-of-game-design.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL13618121W"
+      },
+      "readers": {
+        "summary": [
+          "Đa số khen đây là sách nhập môn đầy đủ nhất: các \"lăng kính\" giúp nhìn một game từ nhiều phía, từ cơ chế, câu chuyện, không gian đến làm việc nhóm và playtest. Nhiều người dùng nó như giáo trình tự học cả một học kỳ.",
+          "Phần chê gồm một số đoạn bị cho là khái quát hoá về giới tính, vài lời khuyên hiển nhiên, và độ dài. Người đã có nhiều kinh nghiệm có thể thấy ít điều thật sự mới."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,38/5",
+            "count": "3.523 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/3396933-the-art-of-game-design"
+          },
+          {
+            "site": "Game Developer: bài điểm sách của Daniel Cook",
+            "url": "https://www.gamedeveloper.com/design/book-review-the-art-of-game-design"
+          },
+          {
+            "site": "Liz England: bài điểm sách",
+            "url": "https://lizengland.com/blog/2014/12/review-the-art-of-game-design-by-jesse-schell/"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1138,6 +1427,21 @@
         "path": "assets/covers/advanced-game-design.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL20196507W"
+      },
+      "readers": {
+        "summary": [
+          "Độc giả đánh giá cao phần mở đầu về tư duy hệ thống: cách nhìn game như các vòng lặp và tương tác, và cảnh báo về lối nghĩ giản lược. Có người coi đó là tài liệu hay về tư duy hệ thống nói chung.",
+          "Điểm trừ: nửa sau bị cho là dàn trải, có lỗi và ví dụ chưa chín, chưa thật sự \"nâng cao\"; vài chương dựa nhiều vào sách của Adams và Dormans."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,24/5",
+            "count": "98 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/35135766-advanced-game-design"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1181,6 +1485,21 @@
         "path": "assets/covers/game-feel.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL12037852W"
+      },
+      "readers": {
+        "summary": [
+          "Người đọc thấy sách mở ra một chủ đề ít ai viết: vì sao điều khiển trong game có cảm giác \"nặng\", \"bồng bềnh\" hay \"chặt\", và cách tạo ra cảm giác đó. Nhiều người coi gần như là sách bắt buộc nếu làm về điều khiển và phản hồi.",
+          "Lời chê hay gặp là sách lặp ý, dài hơn cần thiết và đọc giống một luận văn khảo sát."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,9/5",
+            "count": "395 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/3385050-game-feel"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1227,6 +1546,21 @@
         "path": "assets/covers/homo-ludens.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL1141874W"
+      },
+      "readers": {
+        "summary": [
+          "Độc giả nói sách khó nhưng đáng: lập luận rằng chơi có trước văn hoá và thấm vào luật pháp, chiến tranh, nghệ thuật, triết học. Sự say mê của tác giả lôi cuốn người đọc.",
+          "Nhiều người cần thời gian vì sách dày đặc dẫn chứng lịch sử và ngôn ngữ học; một số thấy tác giả tìm \"chơi\" ở khắp mọi nơi."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,98/5",
+            "count": "3.210 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/233221.Homo_Ludens"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1273,6 +1607,21 @@
         "path": "assets/covers/man-play-and-games.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL10433592W"
+      },
+      "readers": {
+        "summary": [
+          "Cách chia trò chơi thành bốn loại (thi đấu, may rủi, nhập vai, chóng mặt) và trục từ chơi tự do đến chơi có luật được nhiều người thấy hấp dẫn và vẫn dùng được. Sách hay được đọc sau Homo Ludens như phần mở rộng và phản biện.",
+          "Một số độc giả thấy đoạn sau khô, và cách phân loại không bao quát hết mọi trò chơi."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,86/5",
+            "count": "578 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/338339.Man_Play_and_Games"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1319,6 +1668,21 @@
         "path": "assets/covers/understanding-comics.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL276032W"
+      },
+      "readers": {
+        "summary": [
+          "Rất được yêu thích: một cuốn truyện tranh giải thích truyện tranh, mà theo nhiều người thực chất là sách về nghệ thuật và cách con người đọc hình. Người làm game hay mượn các ý về khoảng trống giữa khung hình và mức độ trừu tượng của nhân vật.",
+          "Vài người thấy giọng văn đôi lúc tự đắc, hoặc mong sách đi sâu hơn vào kỹ thuật vẽ."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4/5",
+            "count": "137.391 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/102920.Understanding_Comics"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1361,6 +1725,21 @@
         "path": "assets/covers/the-craftsman.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL1870880W"
+      },
+      "readers": {
+        "summary": [
+          "Người đọc thích ý chính: làm tốt một việc vì chính nó là một nhu cầu cơ bản của con người, và tay với đầu gắn với nhau. Nhiều ví dụ lịch sử, từ thợ thủ công đến lập trình viên mã nguồn mở.",
+          "Lời chê gồm lập luận dàn trải, đôi chỗ thiếu chặt chẽ về khoa học, và cảm giác sách là phần đầu của một dự án lớn hơn."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,84/5",
+            "count": "2.099 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/1931426.The_Craftsman"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1399,6 +1778,21 @@
         "path": "assets/covers/the-aesthetic-of-play.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/isbn/9780262542630"
+      },
+      "readers": {
+        "summary": [
+          "Độc giả bất ngờ vì đây là một công trình nghiêm túc mà dễ áp dụng: khung lý thuyết về \"chơi\" dùng được cho cả game, truyện, kịch và âm nhạc. Một số gọi đây là sách thiết kế game hay nhất họ từng đọc.",
+          "Số lượt đánh giá còn ít; người tìm hướng dẫn thực hành cụ thể có thể thấy sách thiên lý thuyết."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,24/5",
+            "count": "80 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/23461342-the-aesthetic-of-play"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1441,6 +1835,21 @@
         "path": "assets/covers/situational-game-design.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL25745333W"
+      },
+      "readers": {
+        "summary": [
+          "Người làm thiết kế level và hệ thống khen cách tiếp cận từ trên xuống: bắt đầu từ tình huống mà người chơi sẽ gặp và quyết định họ phải đưa ra, thay vì từ cơ chế. Có người nói cuối cùng đã có một cuốn để giới thiệu cho đồng nghiệp.",
+          "Sách còn ít đánh giá công khai, chủ yếu từ người trong nghề."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,45/5",
+            "count": "41 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/34759584-situational-game-design"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1479,7 +1888,21 @@
           "label": "Goodreads",
           "url": "https://www.goodreads.com/search?q=The+Well-Read+Game+Tracy+Fullerton"
         }
-      ]
+      ],
+      "readers": {
+        "summary": [
+          "Sách ra năm 2025 nên chưa có nhiều nhận xét công khai; điểm Goodreads ban đầu cao nhưng mới dựa trên vài lượt chấm. Ludo Books sẽ cập nhật khi có thêm đánh giá."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,55/5",
+            "count": "11 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/215363452-the-well-read-game"
+          }
+        ],
+        "checked": "13/12/2026"
+      }
     },
     {
       "slug": "games-agency-as-art",
@@ -1521,6 +1944,21 @@
         "path": "assets/covers/games-agency-as-art.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL20749707W"
+      },
+      "readers": {
+        "summary": [
+          "Một trong những cuốn được khen nhiều nhất trên kệ: độc giả nói nó cho họ một ngôn ngữ mới để nghĩ về game như nghệ thuật của hành động, về động lực và sự tự chủ. Văn phong triết học mà dễ đọc, cấu trúc rõ.",
+          "Một số người thấy phần sau về nguy cơ của việc \"game hoá\" đời sống chưa thuyết phục bằng phần đầu."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,16/5",
+            "count": "484 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/48765399-games"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1552,7 +1990,22 @@
           "label": "Goodreads",
           "url": "https://www.goodreads.com/search?q=Characteristics+of+Games+George+Skaff+Elias"
         }
-      ]
+      ],
+      "readers": {
+        "summary": [
+          "Độc giả khen sách dễ đọc mà sâu, đặt tên rõ ràng cho các đặc điểm của trò chơi như lượng thông tin, may rủi, số người chơi, độ dài ván. Rất có ích để cả nhóm dùng chung thuật ngữ.",
+          "Có người thấy sách mô tả nhiều hơn khám phá, và mong có thêm ví dụ về game điện tử."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,1/5",
+            "count": "256 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/13183103-characteristics-of-games"
+          }
+        ],
+        "checked": "13/12/2026"
+      }
     },
     {
       "slug": "the-grasshopper",
@@ -1594,6 +2047,21 @@
         "path": "assets/covers/the-grasshopper.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL8563170W"
+      },
+      "readers": {
+        "summary": [
+          "Người đọc thích lối đối thoại kiểu Socrates và định nghĩa nổi tiếng về chơi game như nỗ lực tự nguyện vượt qua những trở ngại không cần thiết. Sách ngắn, dí dỏm, gây tranh luận.",
+          "Lối lập luận triết học chặt và nhiều phản biện chéo có thể làm người mới thấy mệt."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "4,07/5",
+            "count": "642 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/803547.The_Grasshopper"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     },
     {
@@ -1632,6 +2100,21 @@
         "path": "assets/covers/play-matters.jpg",
         "source_name": "Open Library",
         "source_url": "https://openlibrary.org/works/OL20228612W"
+      },
+      "readers": {
+        "summary": [
+          "Độc giả thấy ý tưởng về chơi như một cách hiện diện trong thế giới là thú vị, sách gọn và dễ mang theo.",
+          "Điểm thấp chủ yếu vì trải nghiệm đọc: chú thích rất nhiều, lập luận bị cho là thiếu hệ thống, và cách thấy \"chơi\" ở khắp nơi."
+        ],
+        "ratings": [
+          {
+            "site": "Goodreads",
+            "value": "3,57/5",
+            "count": "276 lượt chấm",
+            "url": "https://www.goodreads.com/book/show/22104573-play-matters"
+          }
+        ],
+        "checked": "13/12/2026"
       }
     }
   ]
