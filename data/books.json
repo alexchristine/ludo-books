@@ -34,7 +34,7 @@
     {
       "id": "viet-nam",
       "name": "Văn hoá và trò chơi Việt",
-      "blurb": "Tư liệu tiếng Việt đã thuộc phạm vi công cộng."
+      "blurb": "Trò chơi dân gian và đời sống giải trí của người Việt, từ tư liệu xưa đến nghiên cứu ngày nay."
     }
   ],
   "books": [
@@ -202,117 +202,6 @@
         "source_url": "https://www.artic.edu/artworks/512",
         "art": "Bài học âm nhạc, Gerard ter Borch Con (khoảng 1670)",
         "license": "CC0"
-      }
-    },
-    {
-      "slug": "making-games-with-python-and-pygame",
-      "title": "Making Games with Python & Pygame",
-      "authors": [
-        "Al Sweigart"
-      ],
-      "year": "2012",
-      "lang": "en",
-      "shelf": "lap-trinh",
-      "license": "CC BY-NC-SA 3.0 US",
-      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
-      "level": "B1",
-      "translatable": true,
-      "source_name": "Invent with Python",
-      "source_url": "https://inventwithpython.com/pygame/",
-      "files": [
-        {
-          "type": "pdf",
-          "path": "files/making-games-with-python-and-pygame/making-games-with-python-and-pygame.pdf"
-        }
-      ],
-      "note": "Mỗi chương là một game nhỏ hoàn chỉnh kèm mã nguồn: Memory Puzzle, Slide Puzzle, Tetromino… Cách nhanh để đi từ biết Python đến làm ra game có hình.",
-      "exceptions": "",
-      "links": [
-        {
-          "label": "Goodreads",
-          "url": "https://www.goodreads.com/search?q=Making+Games+with+Python+%26+Pygame+Al+Sweigart"
-        },
-        {
-          "label": "Open Library",
-          "url": "https://openlibrary.org/works/OL17192140W"
-        }
-      ],
-      "cover": {
-        "path": "assets/covers/making-games-with-python-and-pygame.jpg",
-        "source_name": "Open Library",
-        "source_url": "https://openlibrary.org/works/OL17192140W"
-      },
-      "readers": {
-        "summary": [
-          "Người mới thấy sách dễ hiểu và giải thích tốt các phần cơ bản của Pygame qua từng game hoàn chỉnh.",
-          "Lời chê: tổ chức chưa gọn, không dùng lập trình hướng đối tượng, nên học vài chương rồi tự làm dự án sẽ hiệu quả hơn."
-        ],
-        "ratings": [
-          {
-            "site": "Goodreads",
-            "value": "3,94/5",
-            "count": "120 lượt chấm",
-            "url": "https://www.goodreads.com/book/show/14425801-making-games-with-python-pygame"
-          }
-        ],
-        "checked": "13/12/2026"
-      }
-    },
-    {
-      "slug": "invent-your-own-computer-games-with-python",
-      "title": "Invent Your Own Computer Games with Python",
-      "authors": [
-        "Al Sweigart"
-      ],
-      "year": "2010",
-      "lang": "en",
-      "shelf": "lap-trinh",
-      "license": "CC BY-NC-SA 3.0 US",
-      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
-      "level": "B1",
-      "translatable": true,
-      "source_name": "Invent with Python",
-      "source_url": "https://inventwithpython.com",
-      "files": [],
-      "note": "Học lập trình từ con số 0 bằng cách viết game chữ: đoán số, Hangman, Tic-tac-toe. Giấy phép ghi ở đây là của bản thứ 2.",
-      "exceptions": "Giấy phép đã kiểm tra cho bản thứ 2 (2010); bản mới hơn cần kiểm tra riêng.",
-      "links": [
-        {
-          "label": "Goodreads",
-          "url": "https://www.goodreads.com/search?q=Invent+Your+Own+Computer+Games+with+Python+Al+Sweigart"
-        },
-        {
-          "label": "Open Library",
-          "url": "https://openlibrary.org/works/OL17192139W"
-        }
-      ],
-      "cover": {
-        "path": "assets/covers/invent-your-own-computer-games-with-python.jpg",
-        "source_name": "Open Library",
-        "source_url": "https://openlibrary.org/works/OL17192139W"
-      },
-      "readers": {
-        "summary": [
-          "Được khen là cách học lập trình nhẹ nhàng, nhất là cho trẻ em và người sợ toán: mỗi chương là một game nhỏ kèm vài khái niệm mới.",
-          "Người đã biết lập trình thấy các \"game\" quá đơn giản."
-        ],
-        "ratings": [
-          {
-            "site": "Goodreads",
-            "value": "4,15/5",
-            "count": "253 lượt chấm",
-            "url": "https://www.goodreads.com/book/show/8437138-invent-your-own-computer-games-with-python"
-          }
-        ],
-        "checked": "13/12/2026",
-        "quotes": [
-          {
-            "text": "Một cuốn sách tuyệt vời để dạy trẻ em bắt đầu học lập trình.",
-            "who": "Một độc giả",
-            "site": "Goodreads",
-            "url": "https://www.goodreads.com/book/show/8437138-invent-your-own-computer-games-with-python"
-          }
-        ]
       }
     },
     {
@@ -1215,6 +1104,74 @@
         "source_url": "https://www.artic.edu/artworks/41628",
         "art": "Hũ gốm có nắp, gốm Việt Nam (thế kỷ 15)",
         "license": "CC0"
+      }
+    },
+    {
+      "slug": "tro-choi-cua-tre-em-o-bac-ky",
+      "title": "Trò chơi của trẻ em ở Bắc Kỳ",
+      "authors": [
+        "Ngô Quý Sơn"
+      ],
+      "year": "2022",
+      "lang": "vi",
+      "shelf": "viet-nam",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "Nhã Nam",
+      "source_url": "https://nhanam.vn/tro-choi-cua-tre-em-o-bac-ky",
+      "files": [],
+      "note": "Hơn trăm năm trước, trẻ con Bắc Kỳ chơi gì và chơi thế nào? Một bản ghi chép tỉ mỉ, bằng tiếng Pháp, về luật chơi của những trò chơi dân gian nay gần như đã mất.",
+      "exceptions": "Bản dịch tiếng Việt của Phùng Hồng Minh, Nhã Nam phát hành năm 2022, khoảng 230 trang. Nguyên tác tiếng Pháp: Activités de la société enfantine annamite du Tonkin.",
+      "review": [
+        "Ngô Quý Sơn ghi chép bằng tiếng Pháp, vào nửa đầu thế kỷ 20, những trò chơi của trẻ em miền Bắc dưới thời thuộc địa. Điều làm cuốn sách quý là nó tả cách chơi chứ không kể lịch sử: luật, số người, dụng cụ, cách tính thắng thua. Các trò được xếp thành từng nhóm: trò vận động thân thể, trò chơi với que và sỏi, đánh quay, thả diều, trò may rủi, trò ảo thuật, trò chơi chữ và đồng dao.",
+        "Theo lời giới thiệu của nhà phát hành, nhiều trò trong sách còn phổ biến đến những năm 1970 rồi dần biến mất. Với người làm game, đây là một kho luật chơi đã được hàng thế hệ trẻ em \"playtest\": đơn giản, chơi được ngay với những thứ có sẵn quanh nhà, và luôn có chỗ cho sự khéo tay lẫn may rủi. Nên đọc cùng Trò chơi và thú tiêu khiển của người Huế để thấy trò chơi Việt biến đổi thế nào từ Bắc vào Nam."
+      ],
+      "links": [
+        {
+          "label": "Nhã Nam",
+          "url": "https://nhanam.vn/tro-choi-cua-tre-em-o-bac-ky"
+        }
+      ],
+      "cover": {
+        "path": "assets/covers/tro-choi-cua-tre-em-o-bac-ky.jpg",
+        "source_name": "Nhã Nam",
+        "source_url": "https://nhanam.vn/tro-choi-cua-tre-em-o-bac-ky"
+      }
+    },
+    {
+      "slug": "tro-choi-va-thu-tieu-khien-cua-nguoi-hue",
+      "title": "Trò chơi và thú tiêu khiển của người Huế",
+      "authors": [
+        "Trần Đức Anh Sơn"
+      ],
+      "year": "2018",
+      "lang": "vi",
+      "shelf": "viet-nam",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "Fahasa",
+      "source_url": "https://www.fahasa.com/tro-choi-va-thu-tieu-khien-cua-nguoi-hue.html",
+      "files": [],
+      "note": "Người Huế chơi gì khi rảnh rỗi, từ hội làng đến cuộc chơi một mình? Một công trình nghiên cứu về trò chơi và thú tiêu khiển của đất cố đô.",
+      "exceptions": "NXB Dân Trí và Alpha Books (Omega+), 2018, khoảng 300 trang.",
+      "review": [
+        "Trần Đức Anh Sơn chia các trò chơi và thú tiêu khiển của người Huế thành ba nhóm: những cuộc chơi của cả cộng đồng, của từng nhóm người, và của cá nhân. Sáu phụ lục bàn thêm về ca Huế, các lối chơi thơ, đố và trò chơi của trẻ em.",
+        "Luận điểm đáng chú ý của tác giả là phần lớn các thú chơi này theo chân người Việt từ đồng bằng sông Hồng vào Nam, rồi được bồi đắp lại cho hợp với đất, trời và lịch sử của Huế. Với người làm game, sách cho thấy một điều quen thuộc: luật chơi luôn được người chơi \"mod\" lại theo nơi chốn và văn hoá của mình. Sách nằm trong loạt nghiên cứu về Huế và triều Nguyễn của cùng tác giả."
+      ],
+      "links": [
+        {
+          "label": "Fahasa",
+          "url": "https://www.fahasa.com/tro-choi-va-thu-tieu-khien-cua-nguoi-hue.html"
+        }
+      ],
+      "cover": {
+        "path": "assets/covers/tro-choi-va-thu-tieu-khien-cua-nguoi-hue.jpg",
+        "source_name": "Fahasa",
+        "source_url": "https://www.fahasa.com/tro-choi-va-thu-tieu-khien-cua-nguoi-hue.html"
       }
     },
     {
@@ -3027,6 +2984,8 @@
     }
   ],
   "redirects": {
-    "sach/cac-khai-niem-thiet-ke-game.html": "sach/game-design-concepts.html"
+    "sach/cac-khai-niem-thiet-ke-game.html": "sach/game-design-concepts.html",
+    "sach/making-games-with-python-and-pygame.html": "index.html",
+    "sach/invent-your-own-computer-games-with-python.html": "index.html"
   }
 }

@@ -364,7 +364,7 @@ def build_book(b):
             cta += f'<a class="btn" href="../{f["path"]}" download>Tải {f["type"].upper()}</a>'
         cta += f'<a class="btn" href="{e(b["source_url"])}" rel="noopener">Xem tại nguồn</a>'
     elif b["level"] == "D":
-        cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">Tìm ở thư viện gần bạn</a>'
+        cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">{"Tìm ở thư viện gần bạn" if "WorldCat" in b["source_name"] else "Mua tại " + e(b["source_name"])}</a>'
     else:
         cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại {e(b["source_name"])}</a>'
     if b.get("cover"):
