@@ -36,7 +36,7 @@ def shadow(base, im, x, y):
 def brand(dr):
     f = lit(28, 600); dr.text((70, 572), "Ludo Books", font=f, fill=INK, anchor="ls")
     dr.text((70 + dr.textlength("Ludo Books ", font=f), 572), "· Ludo School · books.ludo.school", font=bvp(21, False), fill=MUTED, anchor="ls")
-out = R / "assets/og"
+out = R / "assets/og"; out.mkdir(parents=True, exist_ok=True)
 # trang chủ
 img = Image.new("RGB", (1200, 630), BG); dr = ImageDraw.Draw(img)
 y = 80
