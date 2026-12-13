@@ -6,6 +6,20 @@ spec = importlib.util.spec_from_file_location("gf", pathlib.Path(__file__).with_
 raw = (D / sys.argv[1]).read_text()
 
 
+def fix_code(e, t):
+    """Gemini làm mất khoảng trắng đầu dòng trong khối ```text: lấy lại thụt lề từ bản gốc, dòng theo dòng."""
+    if not e.startswith("```"): return t
+    if not re.search(r"[A-Za-z]{2,}", re.sub(r"```text|```", "", e)): return e   # sơ đồ thuần (chỉ khung, số, x y m): giữ nguyên bản gốc
+    if not t.startswith("```"): return t
+    el = [l for l in e.split("\n")]; tl = [l for l in t.split("\n")]
+    strip_blank = lambda ls: [l for i, l in enumerate(ls) if l.strip() or (0 < i < len(ls) - 1 and any(x.strip() for x in ls[i:]) and ls[i + 1].strip() != "```")]
+    tl = [l for l in tl if l.strip() or l == ""]
+    while len(tl) > len(el) and "" in tl: tl.remove("")
+    if len(tl) != len(el):
+        return e if [l.strip() for l in el if l.strip()] == [l.strip() for l in tl if l.strip()] else t
+    return "\n".join((el[i][:len(el[i]) - len(el[i].lstrip())] + tl[i].lstrip()) if tl[i].strip() else el[i] for i in range(len(el)))
+
+
 def lw_fix(t):
     t = re.sub(r'\$(\w{1,3})\$', r'(\1)', t)          # Gemini biến "\(3\)" thành công thức "$3$"
     t = t.replace('\\(', '(').replace('\\)', ')')
@@ -30,6 +44,7 @@ for i in range(1, len(chunks), 2):
     out, probs = [f"# {k}", ""], []
     for n in sorted(E):
         e, t = E[n], lw_fix(gf.fix(V.get(n, "(THIẾU)")))
+        t = fix_code(e, t)
         if n not in V: probs.append(f"THIẾU {n}")
         m = re.match(r'(#+ )', e)
         if m and not t.startswith("#"): t = m.group(1) + t
