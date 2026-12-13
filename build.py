@@ -36,7 +36,22 @@ ABOUT_DISCUSS = ('<h2>Thảo luận</h2><p>Mỗi mục trong thư viện có khu
                  'bạn cần một tài khoản GitHub (<a href="https://github.com/signup" rel="noopener">đăng ký miễn phí</a>). '
                  'Ludo Lab dùng cách này để chặn spam. Bình luận lưu công khai trong mục Discussions của '
                  '<a href="https://github.com/alexchristine/ludo-books/discussions" rel="noopener">kho mã Ludo Lab</a>; '
-                 'bình luận lạc đề, quảng cáo hoặc thiếu tôn trọng sẽ bị gỡ.</p>')
+                 'bình luận lạc đề, quảng cáo hoặc thiếu tôn trọng sẽ bị gỡ.</p>'
+                 '<p>Bạn cũng có thể bàn về các tư liệu trong kênh <b>#ludo-lab</b> trên '
+                 '<a href="https://community.ludo.school" rel="noopener">Discord của Ludo School</a>, '
+                 'nơi mỗi tuần có thêm một bài "Level của tuần" để cùng đọc <i>Các khái niệm thiết kế game</i>.</p>')
+
+DISCORD_INVITE = "https://community.ludo.school"
+DISCORD_GUILD = "https://discord.com/channels/1444347005198667980/"
+
+
+def discord_line(b):
+    """Dòng mời bàn trên Discord. Mục có trường "discord" (id post trong kênh #ludo-lab) thì dẫn thẳng tới post đó."""
+    if b.get("discord"):
+        return (f'<p class="discord-cta"><a class="btn" href="{DISCORD_GUILD}{e(b["discord"])}" rel="noopener">Thảo luận trên Discord</a> '
+                f'<span class="small">Chưa ở trong cộng đồng? <a href="{DISCORD_INVITE}" rel="noopener">Tham gia Discord của Ludo School</a> trước.</span></p>')
+    return (f'<p class="small">Muốn bàn nhanh hơn? Hãy vào kênh <b>#ludo-lab</b> trên '
+            f'<a href="{DISCORD_INVITE}" rel="noopener">Discord của Ludo School</a>.</p>')
 
 
 
@@ -66,7 +81,7 @@ def vsum(b):
 def discuss(b):
     if not GISCUS["category_id"]:
         return ""
-    return (f'<section class="discuss" id="thao-luan"><h2>Thảo luận</h2>'
+    return (f'<section class="discuss" id="thao-luan"><h2>Thảo luận</h2>{discord_line(b)}'
             f'<p class="small">Ai cũng đọc được các bình luận. Để <b>viết bình luận</b>, bạn cần đăng nhập bằng tài khoản GitHub: '
             f'nếu chưa có, hãy <a href="https://github.com/signup" rel="noopener">đăng ký tài khoản GitHub</a> (miễn phí, khoảng hai phút), '
             f'rồi bấm "Sign in with GitHub" trong khung bên dưới. Ludo Lab dùng cách này để hạn chế spam. '
