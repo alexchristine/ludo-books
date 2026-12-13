@@ -27,6 +27,7 @@ Sau khi push, khoảng 1–2 phút là site cập nhật. Theo dõi ở tab **Ac
 | `B1` | Creative Commons **không có ND**: CC BY, BY-SA, BY-NC, BY-NC-SA | Có | Có, trừ khi sách ghi giữ riêng quyền dịch |
 | `B2` | Creative Commons **có ND**: CC BY-ND, BY-NC-ND | Có, nguyên bản | Không |
 | `C` | Đọc miễn phí nhưng tác giả vẫn giữ bản quyền | Không, chỉ dẫn link | Không |
+| `D` | Sách hay nhưng còn bản quyền, không có bản đọc miễn phí: Ludo viết bài giới thiệu | Không | Không |
 
 Còn phân vân thì xếp mức chặt hơn, hoặc không đưa lên.
 
@@ -53,7 +54,7 @@ Mở `data/books.json`, chép mẫu trong file `data/MAU-SACH.json`, dán vào t
 | `authors` | Danh sách tác giả, ví dụ `["Ian Schreiber"]`; chủ biên thì ghi `"Tên (chủ biên)"` |
 | `year` | Năm xuất bản, để `""` nếu không chắc |
 | `lang` | `"vi"` hoặc `"en"` |
-| `shelf` | Một trong: `thiet-ke`, `lap-trinh`, `nghien-cuu`, `kinh-dien`, `lien-nganh`, `viet-nam` |
+| `shelf` | Một trong: `tieng-viet`, `thiet-ke`, `lap-trinh`, `nghien-cuu`, `kinh-dien`, `lien-nganh`, `viet-nam` |
 | `license` | Tên giấy phép, ví dụ `"CC BY-NC-ND 4.0"` hoặc `"Public domain"` |
 | `license_url` | Link văn bản giấy phép (bảng ở cuối file này); mức C để `""` |
 | `level` | `"A"`, `"B1"`, `"B2"` hoặc `"C"` |
@@ -62,7 +63,9 @@ Mở `data/books.json`, chép mẫu trong file `data/MAU-SACH.json`, dán vào t
 | `source_url` | Link trang nguồn chính thức |
 | `files` | Danh sách file, ví dụ `[{"type": "epub", "path": "files/little-wars/little-wars.epub"}]`; mức C để `[]` |
 | `note` | 1–2 câu tiếng Việt: vì sao người làm game hay người làm sáng tạo nên đọc |
-| `exceptions` | Ngoại lệ của giấy phép; không có thì `""` |
+| `exceptions` | Ngoại lệ của giấy phép; với mức D ghi nhà xuất bản hoặc ghi chú bản quyền; không có thì `""` |
+| `review` | Bài giới thiệu của Ludo, mỗi đoạn là một chuỗi: `["Đoạn 1", "Đoạn 2"]`. **Bắt buộc với mức D**, các mức khác có thể có hoặc không |
+| `vi_translation` | (Không bắt buộc) Nếu sách đã có bản tiếng Việt, ghi người dịch, ví dụ `"Vũ Trí Hùng dịch cho VGDA"`. Sách sẽ hiện nhãn "Có bản tiếng Việt" |
 
 Thứ tự các cuốn trong file không quan trọng; site tự xếp theo kệ.
 
@@ -73,6 +76,10 @@ Thứ tự các cuốn trong file không quan trọng; site tự xếp theo kệ
 **Bằng github.com:** vào repo → mở `data/books.json` → bấm biểu tượng bút chì → sửa → Commit changes. Để thêm file sách: vào thư mục `files` → Add file → Upload files (tối đa 25 MB mỗi file khi tải qua web).
 
 ---
+
+### 2.5. Thêm sách mức D (Ludo giới thiệu)
+
+Dùng cho sách hay nhưng còn bản quyền. Không đặt file sách, `files` để `[]`, `translatable` để `false`, `license` ghi `"Còn bản quyền"`, `license_url` để `""`. `source_url` là nơi tìm sách: trang nhà xuất bản, hiệu sách, hoặc link tìm trên WorldCat dạng `https://search.worldcat.org/search?q=Ten+sach+Tac+gia`. Phần quan trọng nhất là `review`: 2–3 đoạn, nói sách bàn về gì, ý chính, và ai nên đọc. Không chép nguyên văn đoạn nào trong sách quá một câu ngắn.
 
 ## 3. Sửa hoặc gỡ một cuốn
 

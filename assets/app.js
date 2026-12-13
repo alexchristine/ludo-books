@@ -20,14 +20,15 @@
       var ok = (!term || norm(r.dataset.q).indexOf(term) !== -1) &&
         (!active.hosted || r.dataset.hosted === '1') &&
         (!active.tr || r.dataset.tr === '1') &&
-        (!active.vi || r.dataset.lang === 'vi');
+        (!active.vi || r.dataset.lang === 'vi') &&
+        (!active.cur || r.dataset.cur === '1');
       r.hidden = !ok;
       if (ok) { shown[r.dataset.slug] = 1; n++; }
     });
     sections.forEach(function (s) {
       s.hidden = !s.querySelector('.row:not([hidden])');
     });
-    var filtering = term || active.hosted || active.tr || active.vi;
+    var filtering = term || active.hosted || active.tr || active.vi || active.cur;
     spines.forEach(function (sp) {
       sp.classList.toggle('dim', !!filtering && !shown[sp.dataset.slug]);
     });

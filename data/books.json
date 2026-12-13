@@ -1,18 +1,49 @@
 {
   "checked": "2026-12-13",
   "shelves": [
-    {"id": "thiet-ke", "name": "Thiết kế game", "blurb": "Nền móng của nghề: luật chơi, vòng lặp, thử nghiệm."},
-    {"id": "lap-trinh", "name": "Lập trình game và creative coding", "blurb": "Khi ý tưởng phải chạy được trên máy."},
-    {"id": "nghien-cuu", "name": "Nghiên cứu game", "blurb": "Game nhìn từ học thuật: không gian, văn hóa, phương pháp."},
-    {"id": "kinh-dien", "name": "Kinh điển về chơi", "blurb": "Những cuốn sách về trò chơi viết từ trước khi có máy tính."},
-    {"id": "lien-nganh", "name": "Thủ công, mỹ học và liên ngành", "blurb": "Craftsmanship, cái đẹp, và những cây cầu giữa các ngành."},
-    {"id": "viet-nam", "name": "Văn hóa và trò chơi Việt", "blurb": "Tư liệu tiếng Việt đã thuộc phạm vi công cộng."}
+    {
+      "id": "tieng-viet",
+      "name": "Sách game tiếng Việt",
+      "blurb": "Sách thiết kế game đã có bản tiếng Việt, và các bản dịch của Ludo School."
+    },
+    {
+      "id": "thiet-ke",
+      "name": "Thiết kế game",
+      "blurb": "Nền móng của nghề: luật chơi, vòng lặp, thử nghiệm."
+    },
+    {
+      "id": "lap-trinh",
+      "name": "Lập trình game và creative coding",
+      "blurb": "Khi ý tưởng phải chạy được trên máy."
+    },
+    {
+      "id": "nghien-cuu",
+      "name": "Nghiên cứu game",
+      "blurb": "Game nhìn từ học thuật: không gian, văn hóa, phương pháp."
+    },
+    {
+      "id": "kinh-dien",
+      "name": "Kinh điển về chơi",
+      "blurb": "Những cuốn sách về trò chơi viết từ trước khi có máy tính."
+    },
+    {
+      "id": "lien-nganh",
+      "name": "Thủ công, mỹ học và liên ngành",
+      "blurb": "Craftsmanship, cái đẹp, và những cây cầu giữa các ngành."
+    },
+    {
+      "id": "viet-nam",
+      "name": "Văn hoá và trò chơi Việt",
+      "blurb": "Tư liệu tiếng Việt đã thuộc phạm vi công cộng."
+    }
   ],
   "books": [
     {
       "slug": "game-design-concepts",
       "title": "Game Design Concepts",
-      "authors": ["Ian Schreiber"],
+      "authors": [
+        "Ian Schreiber"
+      ],
       "year": "2009",
       "lang": "en",
       "shelf": "thiet-ke",
@@ -29,7 +60,9 @@
     {
       "slug": "creating-games",
       "title": "Creating Games",
-      "authors": ["Cathie LeBlanc"],
+      "authors": [
+        "Cathie LeBlanc"
+      ],
       "year": "",
       "lang": "en",
       "shelf": "thiet-ke",
@@ -46,7 +79,9 @@
     {
       "slug": "game-design-snacks",
       "title": "Game Design Snacks",
-      "authors": ["José P. Zagal"],
+      "authors": [
+        "José P. Zagal"
+      ],
       "year": "2019",
       "lang": "en",
       "shelf": "thiet-ke",
@@ -63,7 +98,13 @@
     {
       "slug": "game-based-and-adaptive-learning-strategies",
       "title": "Game-Based and Adaptive Learning Strategies",
-      "authors": ["Carrie Lewis Miller", "Odbayar Batsaikhan", "Yilin (Leon) Chen", "Elizabeth Pluskwik", "Jeffrey R. Pribyl"],
+      "authors": [
+        "Carrie Lewis Miller",
+        "Odbayar Batsaikhan",
+        "Yilin (Leon) Chen",
+        "Elizabeth Pluskwik",
+        "Jeffrey R. Pribyl"
+      ],
       "year": "2021",
       "lang": "en",
       "shelf": "thiet-ke",
@@ -80,7 +121,9 @@
     {
       "slug": "making-games-with-python-and-pygame",
       "title": "Making Games with Python & Pygame",
-      "authors": ["Al Sweigart"],
+      "authors": [
+        "Al Sweigart"
+      ],
       "year": "2012",
       "lang": "en",
       "shelf": "lap-trinh",
@@ -90,14 +133,21 @@
       "translatable": true,
       "source_name": "Invent with Python",
       "source_url": "https://inventwithpython.com/pygame/",
-      "files": [{"type": "pdf", "path": "files/making-games-with-python-and-pygame/making-games-with-python-and-pygame.pdf"}],
+      "files": [
+        {
+          "type": "pdf",
+          "path": "files/making-games-with-python-and-pygame/making-games-with-python-and-pygame.pdf"
+        }
+      ],
       "note": "Mỗi chương là một game nhỏ hoàn chỉnh kèm mã nguồn: Memory Puzzle, Slide Puzzle, Tetromino… Cách nhanh để đi từ biết Python đến làm ra game có hình.",
       "exceptions": ""
     },
     {
       "slug": "invent-your-own-computer-games-with-python",
       "title": "Invent Your Own Computer Games with Python",
-      "authors": ["Al Sweigart"],
+      "authors": [
+        "Al Sweigart"
+      ],
       "year": "2010",
       "lang": "en",
       "shelf": "lap-trinh",
@@ -114,7 +164,9 @@
     {
       "slug": "the-nature-of-code",
       "title": "The Nature of Code",
-      "authors": ["Daniel Shiffman"],
+      "authors": [
+        "Daniel Shiffman"
+      ],
       "year": "2024",
       "lang": "en",
       "shelf": "lap-trinh",
@@ -131,7 +183,9 @@
     {
       "slug": "game-programming-patterns",
       "title": "Game Programming Patterns",
-      "authors": ["Robert Nystrom"],
+      "authors": [
+        "Robert Nystrom"
+      ],
       "year": "2014",
       "lang": "en",
       "shelf": "lap-trinh",
@@ -148,7 +202,10 @@
     {
       "slug": "artificial-intelligence-and-games",
       "title": "Artificial Intelligence and Games",
-      "authors": ["Georgios N. Yannakakis", "Julian Togelius"],
+      "authors": [
+        "Georgios N. Yannakakis",
+        "Julian Togelius"
+      ],
       "year": "2018",
       "lang": "en",
       "shelf": "lap-trinh",
@@ -165,7 +222,10 @@
     {
       "slug": "ludotopia",
       "title": "Ludotopia: Spaces, Places and Territories in Computer Games",
-      "authors": ["Espen Aarseth (chủ biên)", "Stephan Günzel (chủ biên)"],
+      "authors": [
+        "Espen Aarseth (chủ biên)",
+        "Stephan Günzel (chủ biên)"
+      ],
       "year": "2019",
       "lang": "en",
       "shelf": "nghien-cuu",
@@ -175,14 +235,22 @@
       "translatable": false,
       "source_name": "OAPEN Library, transcript Verlag",
       "source_url": "https://library.oapen.org/handle/20.500.12657/53550",
-      "files": [{"type": "pdf", "path": "files/ludotopia/ludotopia.pdf"}],
+      "files": [
+        {
+          "type": "pdf",
+          "path": "files/ludotopia/ludotopia.pdf"
+        }
+      ],
       "note": "Game \"diễn ra\" ở đâu? Tuyển tập về không gian, nơi chốn và lãnh thổ trong game, từ Castle Wolfenstein đến thế giới mở. Nền tảng cho ai làm level design có tư duy.",
       "exceptions": "Hình, bảng, trích đoạn không gốc từ ấn phẩm không thuộc giấy phép CC. Dịch hoặc chuyển thể cần xin phép transcript."
     },
     {
       "slug": "game-research-methods",
       "title": "Game Research Methods: An Overview",
-      "authors": ["Petri Lankoski (chủ biên)", "Staffan Björk (chủ biên)"],
+      "authors": [
+        "Petri Lankoski (chủ biên)",
+        "Staffan Björk (chủ biên)"
+      ],
       "year": "2015",
       "lang": "en",
       "shelf": "nghien-cuu",
@@ -199,7 +267,10 @@
     {
       "slug": "game-design-research",
       "title": "Game Design Research: An Introduction to Theory & Practice",
-      "authors": ["Petri Lankoski (chủ biên)", "Jussi Holopainen (chủ biên)"],
+      "authors": [
+        "Petri Lankoski (chủ biên)",
+        "Jussi Holopainen (chủ biên)"
+      ],
       "year": "2017",
       "lang": "en",
       "shelf": "nghien-cuu",
@@ -216,7 +287,9 @@
     {
       "slug": "playing-at-a-distance",
       "title": "Playing at a Distance: Borderlands of Video Game Aesthetic",
-      "authors": ["Sonia Fizek"],
+      "authors": [
+        "Sonia Fizek"
+      ],
       "year": "2022",
       "lang": "en",
       "shelf": "nghien-cuu",
@@ -233,7 +306,10 @@
     {
       "slug": "cultural-game-studies",
       "title": "Cultural Game Studies: Critical Approaches",
-      "authors": ["Frans Mäyrä (chủ biên)", "Raine Koskimaa (chủ biên)"],
+      "authors": [
+        "Frans Mäyrä (chủ biên)",
+        "Raine Koskimaa (chủ biên)"
+      ],
       "year": "",
       "lang": "en",
       "shelf": "nghien-cuu",
@@ -250,7 +326,9 @@
     {
       "slug": "little-wars",
       "title": "Little Wars",
-      "authors": ["H. G. Wells"],
+      "authors": [
+        "H. G. Wells"
+      ],
       "year": "1913",
       "lang": "en",
       "shelf": "kinh-dien",
@@ -260,14 +338,21 @@
       "translatable": true,
       "source_name": "Project Gutenberg #3691",
       "source_url": "https://www.gutenberg.org/ebooks/3691",
-      "files": [{"type": "epub", "path": "files/little-wars/little-wars.epub"}],
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/little-wars/little-wars.epub"
+        }
+      ],
       "note": "Bộ luật wargame với lính đồ chơi do tác giả Chiến tranh giữa các thế giới viết. Một văn bản thiết kế game sớm: có luật, có cân bằng, có cả nhật ký playtest.",
       "exceptions": ""
     },
     {
       "slug": "floor-games",
       "title": "Floor Games",
-      "authors": ["H. G. Wells"],
+      "authors": [
+        "H. G. Wells"
+      ],
       "year": "1911",
       "lang": "en",
       "shelf": "kinh-dien",
@@ -277,14 +362,21 @@
       "translatable": true,
       "source_name": "Project Gutenberg #3690",
       "source_url": "https://www.gutenberg.org/ebooks/3690",
-      "files": [{"type": "epub", "path": "files/floor-games/floor-games.epub"}],
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/floor-games/floor-games.epub"
+        }
+      ],
       "note": "Wells và hai con trai dựng thành phố, đảo, đường ray trên sàn nhà. Tổ tiên của sandbox game và city builder.",
       "exceptions": ""
     },
     {
       "slug": "the-game-of-logic",
       "title": "The Game of Logic",
-      "authors": ["Lewis Carroll"],
+      "authors": [
+        "Lewis Carroll"
+      ],
       "year": "1886",
       "lang": "en",
       "shelf": "kinh-dien",
@@ -294,14 +386,21 @@
       "translatable": true,
       "source_name": "Project Gutenberg #4763",
       "source_url": "https://www.gutenberg.org/ebooks/4763",
-      "files": [{"type": "epub", "path": "files/the-game-of-logic/the-game-of-logic.epub"}],
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/the-game-of-logic/the-game-of-logic.epub"
+        }
+      ],
       "note": "Tác giả Alice ở xứ sở thần tiên biến tam đoạn luận thành trò chơi trên bàn cờ với quân đỏ và xám. Một ví dụ sớm của game giáo dục.",
       "exceptions": ""
     },
     {
       "slug": "flatland",
       "title": "Flatland: A Romance of Many Dimensions",
-      "authors": ["Edwin A. Abbott"],
+      "authors": [
+        "Edwin A. Abbott"
+      ],
       "year": "1884",
       "lang": "en",
       "shelf": "lien-nganh",
@@ -311,14 +410,21 @@
       "translatable": true,
       "source_name": "Project Gutenberg #201",
       "source_url": "https://www.gutenberg.org/ebooks/201",
-      "files": [{"type": "epub", "path": "files/flatland/flatland.epub"}],
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/flatland/flatland.epub"
+        }
+      ],
       "note": "Một hình vuông sống trong thế giới hai chiều gặp một quả cầu. Hình học, châm biếm xã hội và worldbuilding trong cùng một cuốn sách mỏng.",
       "exceptions": ""
     },
     {
       "slug": "the-book-of-tea",
       "title": "The Book of Tea",
-      "authors": ["Okakura Kakuzō"],
+      "authors": [
+        "Okakura Kakuzō"
+      ],
       "year": "1906",
       "lang": "en",
       "shelf": "lien-nganh",
@@ -328,14 +434,21 @@
       "translatable": true,
       "source_name": "Project Gutenberg #769",
       "source_url": "https://www.gutenberg.org/ebooks/769",
-      "files": [{"type": "epub", "path": "files/the-book-of-tea/the-book-of-tea.epub"}],
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/the-book-of-tea/the-book-of-tea.epub"
+        }
+      ],
       "note": "Trà đạo như một nghệ thuật sống: sự không hoàn hảo, khoảng trống, nghi thức. Đọc như một bài học về trải nghiệm được thiết kế.",
       "exceptions": ""
     },
     {
       "slug": "hopes-and-fears-for-art",
       "title": "Hopes and Fears for Art",
-      "authors": ["William Morris"],
+      "authors": [
+        "William Morris"
+      ],
       "year": "1882",
       "lang": "en",
       "shelf": "lien-nganh",
@@ -345,14 +458,21 @@
       "translatable": true,
       "source_name": "Project Gutenberg #3773",
       "source_url": "https://www.gutenberg.org/ebooks/3773",
-      "files": [{"type": "epub", "path": "files/hopes-and-fears-for-art/hopes-and-fears-for-art.epub"}],
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/hopes-and-fears-for-art/hopes-and-fears-for-art.epub"
+        }
+      ],
       "note": "Năm bài diễn thuyết của người khởi xướng phong trào Arts and Crafts về nghệ thuật trang trí và niềm vui trong lao động thủ công.",
       "exceptions": ""
     },
     {
       "slug": "aesthetical-essays",
       "title": "Aesthetical Essays",
-      "authors": ["Friedrich Schiller"],
+      "authors": [
+        "Friedrich Schiller"
+      ],
       "year": "thế kỷ 18",
       "lang": "en",
       "shelf": "lien-nganh",
@@ -362,14 +482,24 @@
       "translatable": true,
       "source_name": "Project Gutenberg #6798",
       "source_url": "https://www.gutenberg.org/ebooks/6798",
-      "files": [{"type": "epub", "path": "files/aesthetical-essays/aesthetical-essays.epub"}],
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/aesthetical-essays/aesthetical-essays.epub"
+        }
+      ],
       "note": "Gồm các lá thư về giáo dục thẩm mỹ, nơi Schiller viết rằng con người chỉ trọn vẹn là người khi chơi. Gốc triết học của nhiều lý thuyết về chơi sau này.",
       "exceptions": "Bản dịch tiếng Anh thế kỷ 19; đã thuộc phạm vi công cộng."
     },
     {
       "slug": "open-design-now",
       "title": "Open Design Now: Why Design Cannot Remain Exclusive",
-      "authors": ["Bas van Abel", "Lucas Evers", "Roel Klaassen", "Peter Troxler"],
+      "authors": [
+        "Bas van Abel",
+        "Lucas Evers",
+        "Roel Klaassen",
+        "Peter Troxler"
+      ],
       "year": "2011",
       "lang": "en",
       "shelf": "lien-nganh",
@@ -386,7 +516,9 @@
     {
       "slug": "viet-nam-phong-tuc",
       "title": "Việt Nam phong tục",
-      "authors": ["Phan Kế Bính"],
+      "authors": [
+        "Phan Kế Bính"
+      ],
       "year": "1915",
       "lang": "vi",
       "shelf": "viet-nam",
@@ -399,6 +531,430 @@
       "files": [],
       "note": "Khảo cứu phong tục gia đình, làng xã, xã hội đầu thế kỷ 20, có phần về hội hè và trò chơi. Tư liệu gốc cho ai làm game lấy cảm hứng văn hóa Việt.",
       "exceptions": "Phần chữ gõ lại trên Wikisource theo CC BY-SA; khi lưu bản sao cần ghi nguồn Wikisource."
+    },
+    {
+      "slug": "the-timeless-way-of-building",
+      "title": "The Timeless Way of Building",
+      "authors": [
+        "Christopher Alexander"
+      ],
+      "year": "1979",
+      "lang": "en",
+      "shelf": "lien-nganh",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=The%20Timeless%20Way%20of%20Building%20Christopher%20Alexander",
+      "files": [],
+      "note": "Vì sao có những ngôi nhà, con phố khiến ta thấy mình đang sống, còn nơi khác thì không? Một cuốn sách về kiến trúc đã ảnh hưởng tới cách làm phần mềm và thiết kế game.",
+      "exceptions": "Oxford University Press. Tác giả mất năm 2022; tại Việt Nam sách còn được bảo hộ đến hết năm 2072.",
+      "review": [
+        "Christopher Alexander gọi phẩm chất khiến một nơi chốn trở nên sống động là \"phẩm chất không tên\" (the quality without a name). Ông cho rằng phẩm chất ấy không đến từ một kiến trúc sư thiên tài, mà từ một quy trình: người dân dùng chung một \"ngôn ngữ mẫu\" (pattern language) để từng bước tạo dựng nơi mình sống. Văn phong của sách gần với thơ và suy tưởng hơn là sách giáo khoa kiến trúc.",
+        "Người làm game sẽ nhận ra nhiều điều quen thuộc: trải nghiệm tốt nảy sinh từ những cấu trúc nhỏ ăn khớp với nhau, chứ không từ một bản vẽ áp đặt từ trên xuống. Ý tưởng \"mẫu\" của Alexander về sau trở thành nền móng cho phong trào design patterns trong lập trình, và cho các bộ mẫu thiết kế game. Nên đọc cùng A Pattern Language."
+      ]
+    },
+    {
+      "slug": "a-pattern-language",
+      "title": "A Pattern Language: Towns, Buildings, Construction",
+      "authors": [
+        "Christopher Alexander",
+        "Sara Ishikawa",
+        "Murray Silverstein",
+        "và cộng sự"
+      ],
+      "year": "1977",
+      "lang": "en",
+      "shelf": "lien-nganh",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=A%20Pattern%20Language%20Christopher%20Alexander",
+      "files": [],
+      "note": "Một \"ngôn ngữ\" gồm hàng trăm mẫu thiết kế, từ quy mô một vùng tới chiếc ghế cạnh cửa sổ. Cuốn sách mẫu mực về cách đóng gói kinh nghiệm thiết kế để người khác dùng lại.",
+      "exceptions": "Oxford University Press.",
+      "review": [
+        "Mỗi mẫu trong sách được viết theo cùng một cấu trúc: bối cảnh, vấn đề, lời giải, và các mẫu liên quan ở quy mô lớn hơn và nhỏ hơn. Nhờ vậy các mẫu nối với nhau thành một mạng lưới, đi từ quy hoạch vùng, khu phố, ngôi nhà tới từng chi tiết xây dựng.",
+        "Với người làm game, đây là bài học về cách ghi lại tri thức thiết kế sao cho người khác dùng được: đặt tên cho một giải pháp lặp lại, nói rõ nó giải quyết vấn đề gì, và nó nằm ở đâu trong một hệ thống lớn hơn. Hướng tiếp cận này đã được áp dụng trực tiếp trong nghiên cứu về mẫu thiết kế game."
+      ]
+    },
+    {
+      "slug": "rules-of-play",
+      "title": "Rules of Play: Game Design Fundamentals",
+      "authors": [
+        "Katie Salen",
+        "Eric Zimmerman"
+      ],
+      "year": "2003",
+      "lang": "en",
+      "shelf": "thiet-ke",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=Rules%20of%20Play%20Katie%20Salen",
+      "files": [],
+      "note": "Bộ khung lý thuyết đồ sộ nhất về thiết kế game: nhìn game qua ba lăng kính luật chơi, trải nghiệm chơi và văn hoá.",
+      "exceptions": "MIT Press.",
+      "review": [
+        "Salen và Zimmerman tổng hợp các định nghĩa về game của nhiều tác giả đi trước (Huizinga, Caillois, Suits, Crawford, Costikyan…) rồi đề xuất định nghĩa của riêng mình. Phần lớn cuốn sách tổ chức theo các \"lược đồ\" (schemas): game như hệ thống, như trải nghiệm, như văn bản văn hoá. Mỗi phần đi kèm các game ví dụ nhỏ.",
+        "Đây là sách tra cứu hơn là sách đọc một mạch: dày, nhiều khái niệm, rất hữu ích khi bạn cần một thuật ngữ chính xác để phân tích. Bài Level 1 của Game Design Concepts trên thư viện này dẫn trực tiếp các định nghĩa từ cuốn sách."
+      ]
+    },
+    {
+      "slug": "a-theory-of-fun-for-game-design",
+      "title": "A Theory of Fun for Game Design",
+      "authors": [
+        "Raph Koster"
+      ],
+      "year": "2004",
+      "lang": "en",
+      "shelf": "thiet-ke",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=A%20Theory%20of%20Fun%20for%20Game%20Design%20Raph%20Koster",
+      "files": [],
+      "note": "\"Vui\" là gì và vì sao game lại hết vui? Một cuốn sách mỏng, nửa chữ nửa tranh, trả lời bằng ý tưởng: vui chính là học.",
+      "exceptions": "",
+      "review": [
+        "Raph Koster cho rằng niềm vui khi chơi đến từ việc não bộ nhận ra và làm chủ các khuôn mẫu. Khi ta đã làm chủ hết, game trở nên nhàm chán; khi khuôn mẫu quá rối, game trở nên khó chịu. Mỗi trang chữ đi kèm một trang tranh minh hoạ do chính tác giả vẽ, nên sách đọc rất nhanh.",
+        "Cuốn sách hợp cho người mới bắt đầu và cả người làm lâu năm muốn có một cách nghĩ gọn về động lực chơi. Bản kỷ niệm 10 năm (2013) có thêm chú thích cập nhật của tác giả."
+      ]
+    },
+    {
+      "slug": "the-art-of-game-design",
+      "title": "The Art of Game Design: A Book of Lenses",
+      "authors": [
+        "Jesse Schell"
+      ],
+      "year": "2008",
+      "lang": "en",
+      "shelf": "tieng-viet",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=The%20Art%20of%20Game%20Design%20Jesse%20Schell",
+      "files": [],
+      "note": "Cuốn sách nhập môn thiết kế game được dùng rộng rãi nhất, xây quanh các \"lăng kính\": những bộ câu hỏi để nhìn game từ nhiều phía. Có bản tiếng Việt.",
+      "exceptions": "",
+      "review": [
+        "Jesse Schell, giảng viên tại Entertainment Technology Center (Carnegie Mellon) và người sáng lập Schell Games, đi từ trải nghiệm của người chơi tới từng thành phần: cơ chế, câu chuyện, thẩm mỹ, công nghệ, đội ngũ, khách hàng. Mỗi ý chính được đóng gói thành một \"lăng kính\", tức một nhóm câu hỏi bạn có thể mang ra soi vào game của mình.",
+        "Sách có bản tiếng Việt do Vũ Trí Hùng, người sáng lập Ludo School, dịch cho VGDA. Nếu chỉ đọc một cuốn về thiết kế game, đây là lựa chọn an toàn nhất."
+      ],
+      "vi_translation": "Vũ Trí Hùng dịch cho VGDA"
+    },
+    {
+      "slug": "advanced-game-design",
+      "title": "Advanced Game Design: A Systems Approach",
+      "authors": [
+        "Michael Sellers"
+      ],
+      "year": "",
+      "lang": "en",
+      "shelf": "tieng-viet",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=Advanced%20Game%20Design%20Michael%20Sellers",
+      "files": [],
+      "note": "Thiết kế game nhìn từ tư duy hệ thống: vòng lặp, cân bằng, nổi sinh. Cuốn sách cho ai đã qua giai đoạn nhập môn. Có bản tiếng Việt.",
+      "exceptions": "",
+      "review": [
+        "Michael Sellers bắt đầu từ lý thuyết hệ thống chung (các phần tử, quan hệ, vòng phản hồi) rồi áp dụng vào game: vòng lặp cốt lõi, kinh tế trong game, cân bằng, và cách các luật đơn giản sinh ra hành vi phức tạp. Sách viết cho người muốn thiết kế có phương pháp thay vì dựa vào cảm tính.",
+        "Sách có bản tiếng Việt do Vũ Trí Hùng dịch cho VGDA. Nên đọc sau The Art of Game Design."
+      ],
+      "vi_translation": "Vũ Trí Hùng dịch cho VGDA"
+    },
+    {
+      "slug": "game-feel",
+      "title": "Game Feel: A Game Designer's Guide to Virtual Sensation",
+      "authors": [
+        "Steve Swink"
+      ],
+      "year": "2008",
+      "lang": "en",
+      "shelf": "tieng-viet",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=Game%20Feel%20Steve%20Swink",
+      "files": [],
+      "note": "Vì sao nhảy trong một game này thì \"đã tay\", game kia thì \"cứng\"? Cuốn sách đầu tiên mổ xẻ cảm giác điều khiển trong game. Có bản tiếng Việt.",
+      "exceptions": "",
+      "review": [
+        "Steve Swink chia cảm giác game thành các thành phần đo được: điều khiển theo thời gian thực, không gian mô phỏng, và phần \"đánh bóng\" (hiệu ứng, âm thanh, rung màn hình). Sách phân tích nhiều game kinh điển để chỉ ra từng thông số tạo nên cảm giác.",
+        "Hữu ích cho cả designer lẫn lập trình viên gameplay, nhất là khi làm game hành động hay platformer. Sách có bản tiếng Việt do Vũ Trí Hùng dịch."
+      ],
+      "vi_translation": "Vũ Trí Hùng dịch cho VGDA"
+    },
+    {
+      "slug": "homo-ludens",
+      "title": "Homo Ludens: A Study of the Play-Element in Culture",
+      "authors": [
+        "Johan Huizinga"
+      ],
+      "year": "1938",
+      "lang": "en",
+      "shelf": "kinh-dien",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=Homo%20Ludens%20Johan%20Huizinga",
+      "files": [],
+      "note": "Con người là loài biết chơi. Tác phẩm khai sinh ra ngành nghiên cứu về chơi, và là nơi khái niệm \"vòng tròn ma thuật\" bắt nguồn.",
+      "exceptions": "Nguyên tác tiếng Hà Lan (1938) đã thuộc phạm vi công cộng tại Việt Nam vì tác giả mất năm 1945; các bản dịch tiếng Anh vẫn còn bản quyền.",
+      "review": [
+        "Nhà sử học Hà Lan Johan Huizinga cho rằng chơi có trước văn hoá, và nhiều thiết chế của văn hoá như luật pháp, chiến tranh, thơ ca, triết học đều mang yếu tố chơi. Ông mô tả chơi là hoạt động tự nguyện, tách khỏi đời sống thường nhật, diễn ra trong một không gian và thời gian riêng có luật lệ riêng.",
+        "Hầu hết sách thiết kế game hiện đại đều dẫn lại Huizinga, đặc biệt là ý tưởng \"vòng tròn ma thuật\" mà Level 1 của Game Design Concepts nhắc tới."
+      ]
+    },
+    {
+      "slug": "man-play-and-games",
+      "title": "Man, Play and Games",
+      "authors": [
+        "Roger Caillois"
+      ],
+      "year": "1958",
+      "lang": "en",
+      "shelf": "kinh-dien",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=Man%2C%20Play%20and%20Games%20Roger%20Caillois",
+      "files": [],
+      "note": "Bốn kiểu chơi: thi đấu, may rủi, nhập vai, chóng mặt. Bộ phân loại kinh điển mà người làm game vẫn dùng để hiểu người chơi.",
+      "exceptions": "",
+      "review": [
+        "Nhà xã hội học Pháp Roger Caillois phát triển tiếp Huizinga và chia trò chơi thành bốn loại: agôn (thi đấu), alea (may rủi), mimicry (đóng vai, mô phỏng) và ilinx (cảm giác chóng mặt, choáng ngợp). Ông còn đặt các trò chơi trên một trục từ paidia (chơi tự do, ngẫu hứng) tới ludus (chơi có luật, có kỹ năng).",
+        "Nguyên tác tiếng Pháp tên là Les Jeux et les Hommes. Sáu đặc tính của game mà Caillois nêu được trích trong Level 1 của Game Design Concepts."
+      ]
+    },
+    {
+      "slug": "understanding-comics",
+      "title": "Understanding Comics: The Invisible Art",
+      "authors": [
+        "Scott McCloud"
+      ],
+      "year": "1993",
+      "lang": "en",
+      "shelf": "lien-nganh",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=Understanding%20Comics%20Scott%20McCloud",
+      "files": [],
+      "note": "Một cuốn truyện tranh giải thích truyện tranh, và là một trong những cuốn sách hay nhất về cách một phương tiện truyền thông tạo ra nghĩa.",
+      "exceptions": "",
+      "review": [
+        "Scott McCloud dùng chính ngôn ngữ truyện tranh để phân tích nó: khoảng trống giữa các khung tranh nơi người đọc tự lấp đầy câu chuyện, mức độ trừu tượng của hình vẽ và lý do ta dễ nhập vai vào nhân vật vẽ đơn giản, cách khung tranh điều khiển thời gian.",
+        "Với người làm game, đây là mẫu mực về cách hiểu một phương tiện từ bên trong. Loạt Flash game Understanding Games trong Level 1 của Game Design Concepts đặt tên theo cuốn sách này."
+      ]
+    },
+    {
+      "slug": "the-craftsman",
+      "title": "The Craftsman",
+      "authors": [
+        "Richard Sennett"
+      ],
+      "year": "2008",
+      "lang": "en",
+      "shelf": "lien-nganh",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=The%20Craftsman%20Richard%20Sennett",
+      "files": [],
+      "note": "Tay nghề là mong muốn làm tốt một việc vì chính việc đó. Một cuốn sách về người thợ, từ xưởng gốm thời trung cổ tới lập trình viên mã nguồn mở.",
+      "exceptions": "",
+      "review": [
+        "Nhà xã hội học Richard Sennett theo dõi sự gắn kết giữa bàn tay và cái đầu qua nhiều nghề: thợ thủ công, nhạc công, bác sĩ, kỹ sư, lập trình viên. Ông cho rằng kỹ năng được tích luỹ qua luyện tập lặp lại và qua việc đối mặt với sự kháng cự của vật liệu, và rằng làm tốt một việc là một giá trị đạo đức chứ không chỉ là năng suất.",
+        "Đây là cuốn sách nền cho tinh thần craftsmanship mà Ludo School theo đuổi: chơi và làm với thái độ nghiêm cẩn."
+      ]
+    },
+    {
+      "slug": "the-aesthetic-of-play",
+      "title": "The Aesthetic of Play",
+      "authors": [
+        "Brian Upton"
+      ],
+      "year": "2015",
+      "lang": "en",
+      "shelf": "nghien-cuu",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=The%20Aesthetic%20of%20Play%20Brian%20Upton",
+      "files": [],
+      "note": "Một nhà thiết kế game từng làm Rainbow Six đi tìm câu trả lời cho câu hỏi lớn: chơi là gì, và một game có nghĩa là gì?",
+      "exceptions": "MIT Press.",
+      "review": [
+        "Brian Upton cho rằng giới làm game giỏi trả lời câu hỏi nhỏ (\"vì sao trận đánh này chán?\") hơn câu hỏi lớn (\"game này có nghĩa gì?\"). Ông xây một khung lý thuyết về trải nghiệm chơi: chơi diễn ra từng khoảnh khắc như thế nào, và luật chơi giới hạn diễn tiến ấy ra sao. Ví dụ trải từ Monopoly, Dungeons & Dragons tới Guitar Hero.",
+        "Nửa đầu sách dùng được ngay cho người thiết kế: các khái niệm như ràng buộc, nước đi diễn giải, sự chờ đợi và cảm giác làm chủ. Nửa sau đi xa hơn vào nhận thức luận, ký hiệu học và tự sự. Nên đọc trước Situational Game Design, cuốn sách thực hành của cùng tác giả."
+      ]
+    },
+    {
+      "slug": "situational-game-design",
+      "title": "Situational Game Design",
+      "authors": [
+        "Brian Upton"
+      ],
+      "year": "2017",
+      "lang": "en",
+      "shelf": "thiet-ke",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=Situational%20Game%20Design%20Brian%20Upton",
+      "files": [],
+      "note": "Thiết kế game xoay quanh trải nghiệm từng khoảnh khắc của người chơi, thay vì xem game như một hệ thống hình thức. Mỏng, thực hành, đọc trong một buổi.",
+      "exceptions": "A K Peters/CRC Press.",
+      "review": [
+        "Upton, đồng sáng lập Red Storm Entertainment và người thiết kế bản Rainbow Six và Ghost Recon đầu tiên, cho rằng tính vui chơi không nằm trong bản thân game, mà ở chỗ game gặp đúng người chơi. Từ các khái niệm đơn giản như tình huống, ràng buộc và nước đi, sách dựng dần một bộ công cụ để thiết kế những tình huống chơi lấy người chơi làm trung tâm.",
+        "Sách có phần riêng về thiết kế không gian chơi không tương tác, game như một màn trình diễn, và cách game tạo ra ý nghĩa. Hợp với ai làm narrative game, walking sim hay game có nhịp chậm."
+      ]
+    },
+    {
+      "slug": "the-well-read-game",
+      "title": "The Well-Read Game: On Playing Thoughtfully",
+      "authors": [
+        "Tracy Fullerton",
+        "Matthew Farber"
+      ],
+      "year": "2025",
+      "lang": "en",
+      "shelf": "nghien-cuu",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=The%20Well-Read%20Game%20Tracy%20Fullerton",
+      "files": [],
+      "note": "Đọc một game như đọc một cuốn sách hay: chậm, sâu, và để nó chạm tới mình. Cuốn sách về cách chơi có suy ngẫm.",
+      "exceptions": "MIT Press, bộ sách Playful Thinking.",
+      "review": [
+        "Tracy Fullerton (tác giả Game Design Workshop, người làm Walden, a game) và Matthew Farber đề xuất một lý thuyết về phản hồi của người chơi: những ý nghĩa riêng tư, chủ quan mà mỗi người tự tạo ra khi chơi. Một game được trải nghiệm theo cách ấy có thể gọi là được \"đọc kỹ\" chứ không chỉ được \"chơi giỏi\".",
+        "Các chương đi từ đọc game theo góc nhìn thẩm mỹ, chơi kỹ, đọc sâu, tới trình diễn một game, suy ngẫm sau khi chơi và chơi ngược lại ý đồ của game. Sách viết dễ đọc, hợp cho lớp học và cho người ngoài ngành muốn chơi một cách có suy nghĩ hơn."
+      ]
+    },
+    {
+      "slug": "games-agency-as-art",
+      "title": "Games: Agency as Art",
+      "authors": [
+        "C. Thi Nguyen"
+      ],
+      "year": "2020",
+      "lang": "en",
+      "shelf": "lien-nganh",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=Games%20C.%20Thi%20Nguyen",
+      "files": [],
+      "note": "Một triết gia lập luận rằng game là loại hình nghệ thuật dùng chính hành động của ta làm chất liệu: game designer không chỉ thiết kế thế giới, mà thiết kế cả con người ta sẽ trở thành khi chơi.",
+      "exceptions": "Oxford University Press.",
+      "review": [
+        "C. Thi Nguyen cho rằng khi chơi, ta tạm khoác lên mình một mục tiêu do game đặt ra, cùng những năng lực mà game cho phép. Vì vậy game là một cách ghi lại và truyền đạt các dạng \"năng động\" (agency), giống như tiểu thuyết ghi lại các câu chuyện. Ông cũng phân biệt người chơi để thắng với người chơi vì quá trình vất vả để thắng.",
+        "Sách viết rõ ràng, nhiều ví dụ từ board game, leo núi và game điện tử. Chương cuối bàn về mặt trái khi lối nghĩ của game tràn sang đời sống, chẳng hạn khi ta chạy theo các con số đo lường đơn giản hoá."
+      ]
+    },
+    {
+      "slug": "characteristics-of-games",
+      "title": "Characteristics of Games",
+      "authors": [
+        "George Skaff Elias",
+        "Richard Garfield",
+        "K. Robert Gutschera"
+      ],
+      "year": "2012",
+      "lang": "en",
+      "shelf": "thiet-ke",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=Characteristics%20of%20Games%20George%20Skaff%20Elias",
+      "files": [],
+      "note": "Từ điển các đặc tính để so sánh mọi loại game, viết bởi ba người làm game có cả người tạo ra Magic: The Gathering.",
+      "exceptions": "MIT Press.",
+      "review": [
+        "Thay vì định nghĩa game là gì, ba tác giả đưa ra một loạt trục để mô tả và so sánh game: số người chơi, độ dài, vai trò của may rủi và kỹ năng, lượng thông tin công khai, cách game kết thúc, khoảng cách giữa người thắng và người thua. Ví dụ trải từ cờ vây, poker, thể thao tới game điện tử.",
+        "Đây là sách cho người muốn nhìn game một cách phân tích: dùng tốt khi cần chẩn đoán vì sao một thiết kế chạy hay không chạy."
+      ]
+    },
+    {
+      "slug": "the-grasshopper",
+      "title": "The Grasshopper: Games, Life and Utopia",
+      "authors": [
+        "Bernard Suits"
+      ],
+      "year": "1978",
+      "lang": "en",
+      "shelf": "kinh-dien",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=The%20Grasshopper%20Bernard%20Suits",
+      "files": [],
+      "note": "Định nghĩa \"chơi game là nỗ lực tự nguyện vượt qua những chướng ngại không cần thiết\" đến từ cuốn sách triết học vui tính này.",
+      "exceptions": "",
+      "review": [
+        "Bernard Suits viết dưới dạng đối thoại giữa chú châu chấu trong ngụ ngôn \"Châu chấu và kiến\" và các học trò của nó. Qua đó ông xây dựng và bảo vệ định nghĩa nổi tiếng về chơi game, rồi đặt câu hỏi: trong một xã hội không tưởng nơi mọi nhu cầu đã được đáp ứng, con người sẽ làm gì ngoài chơi?",
+        "Định nghĩa của Suits được trích trong Level 1 của Game Design Concepts và trong hầu hết sách nhập môn thiết kế game. Cuốn sách ngắn, dí dỏm và đọc được cho người không học triết."
+      ]
+    },
+    {
+      "slug": "play-matters",
+      "title": "Play Matters",
+      "authors": [
+        "Miguel Sicart"
+      ],
+      "year": "2014",
+      "lang": "en",
+      "shelf": "nghien-cuu",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "source_name": "WorldCat, tìm ở thư viện gần bạn",
+      "source_url": "https://search.worldcat.org/search?q=Play%20Matters%20Miguel%20Sicart",
+      "files": [],
+      "note": "Chơi không chỉ dành cho game. Một tuyên ngôn ngắn về chơi như một cách hiện diện trong thế giới: trong thành phố, trong kiến trúc, trong công nghệ.",
+      "exceptions": "MIT Press, bộ sách Playful Thinking.",
+      "review": [
+        "Miguel Sicart tách khái niệm chơi khỏi game và đồ chơi, xem chơi là một hoạt động có thể chiếm lấy bất kỳ bối cảnh nào, và tính \"vui chơi\" (playfulness) là thái độ mang tinh thần ấy vào các hoạt động khác. Các chương ngắn bàn về đồ chơi, không gian chơi, thiết kế cho sự vui chơi, chơi và chính trị, chơi và cái đẹp.",
+        "Sách mỏng, thuộc bộ Playful Thinking của MIT Press, hợp với người làm thiết kế tương tác, gamification và nghệ thuật công cộng."
+      ]
     }
   ]
 }
