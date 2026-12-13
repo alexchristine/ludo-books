@@ -15,7 +15,7 @@ def lw_fix(t):
 raw = re.sub(r'^\[(\d+)\] *\n\n\$\$(.*?)\$\$', lambda m: f'[{m.group(1)}] [{m.group(2).replace(chr(92) + "*", "*")}]', raw, flags=re.M | re.S)  # chú thích "[* ...]" bị Gemini biến thành công thức
 chunks = re.split(r'^=+\s*FILE\s+([a-z]+-\d+)(?:\.txt)?\s*=+\s*$', raw, flags=re.M)
 if len(chunks) == 1: chunks = ["", sys.argv[2], raw]
-P = lambda t: {int(m.group(1)): m.group(2).strip() for m in re.finditer(r'^(?:- |#+ )?\\?\[(\d+)\\?\] ?(.*?)(?=\n\n|\n!\[|\Z)', t, re.M | re.S)}
+P = lambda t: {int(m.group(1)): m.group(2).strip() for m in re.finditer(r'^(?:- |#+ )?\\?\[(\d+)\\?\] ?(.*?)(?=\n\n\\?\[\d+\\?\]|\n\n!\[|\n!\[|\Z)', t, re.M | re.S)}
 for i in range(1, len(chunks), 2):
     k, v = chunks[i], chunks[i + 1]
     en = (D / f"{k}.en.md").read_text(); E, V = P(en), P(v)

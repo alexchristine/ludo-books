@@ -11,14 +11,14 @@
 
   if (!book) {
     $('rt').textContent = 'Không tìm thấy sách';
-    viewer.innerHTML = '<div class="rmsg"><p>Đường dẫn này không trỏ tới cuốn sách nào đọc được trên Ludo Books.</p><p><a href="index.html">Quay lại kệ sách</a></p></div>';
+    viewer.innerHTML = '<div class="rmsg"><p>Đường dẫn này không trỏ tới cuốn sách nào đọc được trên Ludo Books.</p><p><a href="./">Quay lại kệ sách</a></p></div>';
     $('dl').hidden = true;
     return;
   }
 
   document.title = book.title + ' · Ludo Books';
   $('rt').textContent = book.title;
-  $('back').href = 'sach/' + slug + '.html';
+  $('back').href = 'sach/' + slug;
   var file = book.files[0];
   $('dl').href = file.path;
   $('dl').textContent = 'Tải ' + file.type.toUpperCase();

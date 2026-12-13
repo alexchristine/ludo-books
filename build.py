@@ -3,7 +3,7 @@
 
 Chạy: python3 build.py
 """
-import hashlib, html, json, shutil
+import hashlib, html, json, re, shutil
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -457,6 +457,22 @@ def build_static_pages():
     (OUT / "404.html").write_text(page("Không tìm thấy · Ludo Lab", nf), encoding="utf-8")
 
 
+
+def clean_urls():
+    """Đường dẫn gọn: bỏ đuôi .html và index.html trong mọi liên kết nội bộ (GitHub Pages tự phục vụ x.html khi gọi /x)."""
+    def fix(u):
+        if re.match(r"(https?:(?!//lab\.ludo\.school)|mailto:|#|data:)", u) or "files/" in u or "assets/" in u:
+            return u
+        m = re.match(r"([^?#]*)(.*)", u); path, rest = m.group(1), m.group(2)
+        if path.endswith("index.html"): path = path[:-10] or "./"
+        elif path.endswith(".html"): path = path[:-5]
+        return path + rest
+    for f in OUT.rglob("*.html"):
+        t = f.read_text(encoding="utf-8")
+        t2 = re.sub(r'(href|content)="([^"]*)"', lambda m: f'{m.group(1)}="{fix(m.group(2))}"' if m.group(1) == "href" or m.group(2).startswith(SITE) else m.group(0), t)
+        t2 = re.sub(r'url=(https://lab\.ludo\.school/[^"]*)"', lambda m: f'url={fix(m.group(1))}"', t2)
+        if t2 != t: f.write_text(t2, encoding="utf-8")
+
 def main():
     validate()
     if OUT.exists():
@@ -476,6 +492,7 @@ def main():
     for old, new in DATA.get("redirects", {}).items():  # đường dẫn cũ chuyển sang trang mới
         (OUT / old).parent.mkdir(parents=True, exist_ok=True)
         (OUT / old).write_text(f'<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={SITE}{new}"><link rel="canonical" href="{SITE}{new}"><a href="{SITE}{new}">{SITE}{new}</a>', encoding="utf-8")
+    clean_urls()
     print(f"Đã build {len(BOOKS)} mục vào {OUT}")
 
 
