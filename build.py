@@ -126,7 +126,7 @@ def page(title, body, prefix="", current="", desc="", cls="", path="", image="as
 {og(title, desc, path, image, otype)}
 <link rel="stylesheet" href="{prefix}assets/style.css"></head>
 <body class="{cls}"><a class="skip" href="#main">Bỏ qua tới nội dung</a>
-<div class="wrap"><header class="top"><a class="mark" href="{prefix}index.html">Ludo Lab <span>· Ludo School</span></a><nav class="nav" aria-label="Chính">{links}</nav></header>
+<div class="wrap"><header class="top"><a class="mark" href="{prefix}index.html" aria-label="Ludo Lab, thư viện mở của Ludo School"><img src="{prefix}assets/brand/logo.png" alt="LUDO SCHOOL" width="150" height="30"><span>LAB</span></a><nav class="nav" aria-label="Chính">{links}</nav></header>
 <main id="main">{body}</main>
 <footer class="foot"><span>Ludo Lab là dự án phi lợi nhuận của <a href="https://ludo.school">Ludo School</a>.</span><span>Giấy phép kiểm tra lần cuối ngày {DATA['checked']}.</span><a href="{prefix}giay-phep.html#go-bo">Báo sai giấy phép hoặc yêu cầu gỡ sách</a></footer></div>
 </body></html>"""

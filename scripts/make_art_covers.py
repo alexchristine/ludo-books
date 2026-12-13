@@ -16,12 +16,12 @@ NAMES = {  # tên tranh tiếng Việt, hoạ sĩ, năm
  "the-well-read-game": ("Cô gái đọc sách", "Jean Honoré Fragonard", "khoảng 1769"),
  "characteristics-of-games": ("Những người chơi bài", "Paul Cézanne", "khoảng 1890"),
 }
-SH = {"thiet-ke": "#2f5d50", "lap-trinh": "#2c4fa3", "nghien-cuu": "#6b4e71", "kinh-dien": "#8c2f39", "lien-nganh": "#b58a2e", "viet-nam": "#2f6f78", "tieng-viet": "#a2412e"}
+SH = {"thiet-ke": "#c84e00", "lap-trinh": "#1614f4", "nghien-cuu": "#983a34", "kinh-dien": "#ca0013", "lien-nganh": "#57514a", "viet-nam": "#000072", "tieng-viet": "#a64200"}
 meta = json.loads((SRC / "meta.json").read_text())
 p = R / "data/books.json"; d = json.loads(p.read_text())
-def lit(sz, w=600):
-    f = ImageFont.truetype(str(F / "Literata.ttf"), sz)
-    try: f.set_variation_by_axes([36, w])
+def lit(sz, w=700):
+    f = ImageFont.truetype(str(F / "Montserrat.ttf"), sz)
+    try: f.set_variation_by_axes([w])
     except Exception: pass
     return f
 def wrap(dr, text, font, width):
@@ -40,14 +40,14 @@ for b in d["books"]:
     im = Image.open(SRC / f"{s}.jpg").convert("RGB")
     sc = max(W / im.width, H / im.height); im = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)
     x = (im.width - W) // 2; y = (im.height - H) // 3; im = im.crop((x, y, x + W, y + H))
-    dr = ImageDraw.Draw(im); title = b.get("vi_title") or b["title"].split(":")[0]
-    f = lit(46 if len(title) < 28 else 38); lines = wrap(dr, title, f, W - 80)
+    dr = ImageDraw.Draw(im); title = (b.get("vi_title") or b["title"].split(":")[0]).upper()
+    f = lit(40 if len(title) < 28 else 32); lines = wrap(dr, title, f, W - 80)
     band = 70 + len(lines) * int(f.size * 1.3) + 40
-    dr.rectangle((0, H - band, W, H), fill=SH[b["shelf"]])
+    dr.rectangle((0, H - band, W, H), fill="#efe9dd"); dr.rectangle((0, H - band, W, H - band + 10), fill=SH[b["shelf"]])
     yy = H - band + 40
-    for ln in lines: dr.text((40, yy), ln, font=f, fill="#f4f1ea"); yy += int(f.size * 1.3)
+    for ln in lines: dr.text((40, yy), ln, font=f, fill="#1a1a1a"); yy += int(f.size * 1.3)
     a = ImageFont.truetype(str(F / "BeVietnamPro-Regular.ttf"), 22)
-    dr.text((40, yy + 8), ", ".join(b["authors"])[:48], font=a, fill="#e6e2d6")
+    dr.text((40, yy + 8), ", ".join(b["authors"])[:48], font=a, fill="#57514a")
     out = R / "assets/covers" / f"{s}.jpg"; im.save(out, quality=86)
     nm, ar, yr = NAMES[s]; m = meta[s]
     b["cover"] = {"path": f"assets/covers/{s}.jpg", "source_name": "Wikimedia Commons", "source_url": m["page"],
