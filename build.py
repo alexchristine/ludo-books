@@ -190,7 +190,7 @@ def build_static_pages():
 <h2>Quy trình với mỗi cuốn</h2>
 <p>Chúng tôi đọc trang bản quyền trong chính file sách, ghi lại giấy phép và phiên bản, đường dẫn nguồn, ngày kiểm tra và các ngoại lệ (thường là hình ảnh không thuộc giấy phép mở). Nếu hai nguồn ghi khác nhau, chúng tôi theo giấy phép chặt hơn. File lưu trên Ludo Books được tải từ nguồn chính thức, không qua trang trung gian.</p>
 <h2 id="go-bo">Báo sai giấy phép hoặc yêu cầu gỡ sách</h2>
-<p>Nếu bạn là tác giả hoặc bên giữ quyền và thấy thông tin chưa đúng, hãy gửi email tới <a href="mailto:hung.1101@enotion.io?subject=Ludo%20Books%3A%20gi%E1%BA%A5y%20ph%C3%A9p">hung.1101@enotion.io</a> kèm tên sách. Chúng tôi tạm gỡ cuốn sách trong lúc kiểm tra lại.</p>
+<p>Nếu bạn là tác giả hoặc bên giữ quyền và thấy thông tin chưa đúng, hãy gửi email tới <a href="mailto:contact@ludo.school?subject=Ludo%20Books%3A%20gi%E1%BA%A5y%20ph%C3%A9p">contact@ludo.school</a> kèm tên sách. Chúng tôi tạm gỡ cuốn sách trong lúc kiểm tra lại.</p>
 <p class="small">Trang này là hướng dẫn vận hành của thư viện, không phải tư vấn pháp lý.</p></div>"""
     (OUT / "giay-phep.html").write_text(page("Giấy phép · Ludo Books", lic, current="giay-phep.html"), encoding="utf-8")
     about = f"""<div class="prose"><h1>Giới thiệu Ludo Books</h1>
