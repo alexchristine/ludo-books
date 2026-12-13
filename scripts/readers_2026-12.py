@@ -65,7 +65,7 @@ R = {
   "Sách còn ít đánh giá công khai, chủ yếu từ người trong nghề."],
   [gr("34759584-situational-game-design", "4,45", 41)]),
 "the-well-read-game": ([
-  "Sách ra năm 2025 nên chưa có nhiều nhận xét công khai; điểm Goodreads ban đầu cao nhưng mới dựa trên vài lượt chấm. Ludo Books sẽ cập nhật khi có thêm đánh giá."],
+  "Sách ra năm 2025 nên chưa có nhiều nhận xét công khai; điểm Goodreads ban đầu cao nhưng mới dựa trên vài lượt chấm. Ludo Lab sẽ cập nhật khi có thêm đánh giá."],
   [gr("215363452-the-well-read-game", "4,55", 11)]),
 "games-agency-as-art": ([
   "Một trong những cuốn được khen nhiều nhất trên kệ: độc giả nói nó cho họ một ngôn ngữ mới để nghĩ về game như nghệ thuật của hành động, về động lực và sự tự chủ. Văn phong triết học mà dễ đọc, cấu trúc rõ.",
@@ -112,7 +112,7 @@ R = {
   [gr("29967.Floor_Games", "3,37", 102)]),
 "the-game-of-logic": ([
   "Độc giả thích giọng văn hóm hỉnh của Lewis Carroll và cách biến logic thành một trò chơi có bàn và quân.",
-  "Lưu ý của nhiều người: bản điện tử kém thường làm mất bàn chơi; nên đọc bản có đủ hình, như bản trên Project Gutenberg mà Ludo Books dùng."],
+  "Lưu ý của nhiều người: bản điện tử kém thường làm mất bàn chơi; nên đọc bản có đủ hình, như bản trên Project Gutenberg mà Ludo Lab dùng."],
   [gr("49585824-the-game-of-logic-by-lewis-carroll", "3,57", 577)]),
 "flatland": ([
   "Được đọc như vừa là truyện khoa học viễn tưởng về chiều không gian, vừa là châm biếm xã hội thời Victoria. Nhiều người nói nó làm đầu óc \"bị bẻ cong\" theo cách thú vị.",

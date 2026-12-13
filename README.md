@@ -1,4 +1,4 @@
-# Ludo Books — books.ludo.school
+# Ludo Lab — lab.ludo.school
 
 Thư viện sách mở, miễn phí và hợp pháp của Ludo School.
 

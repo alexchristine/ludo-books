@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sinh site tĩnh Ludo Books vào docs/ từ data/books.json.
+"""Sinh site tĩnh Ludo Lab vào docs/ từ data/books.json (sách, bài viết, bài báo, video, bài nói).
 
 Chạy: python3 build.py
 """
@@ -15,7 +15,16 @@ for _b in BOOKS:  # sách đã có bản tiếng Việt: hiện tên tiếng Vi�
     if _b.get("vi_title"):
         _b["orig_title"], _b["title"] = _b["title"], _b["vi_title"]
 LIGHT_SHELVES = {"lien-nganh"}
-LEVEL_NAME = {"A": "Phạm vi công cộng", "B1": "Giấy phép mở, dịch được", "B2": "Giấy phép mở, giữ nguyên bản", "C": "Chỉ đọc tại nguồn", "D": "Ludo giới thiệu"}
+# Loại tư liệu: (tên, đơn vị đếm, động từ khi mở tại nguồn, thư mục trang)
+KINDS = {"sach": ("Sách", "cuốn sách", "Đọc", "sach"), "bai-viet": ("Bài viết", "bài viết", "Đọc", "tu-lieu"),
+         "bai-bao": ("Bài báo nghiên cứu", "bài báo", "Đọc", "tu-lieu"), "video": ("Video essay", "video", "Xem", "tu-lieu"),
+         "bai-noi": ("Bài nói", "bài nói", "Xem", "tu-lieu")}
+for _b in BOOKS:
+    _b.setdefault("kind", "sach")
+kind = lambda b: KINDS[b["kind"]]
+url = lambda b: f'{kind(b)[3]}/{b["slug"]}.html'
+noun = lambda b: "cuốn sách" if b["kind"] == "sach" else "tư liệu"
+LEVEL_NAME = {"A": "Phạm vi công cộng", "B1": "Giấy phép mở, dịch được", "B2": "Giấy phép mở, giữ nguyên bản", "C": "Miễn phí tại nguồn", "D": "Ludo giới thiệu"}
 e = html.escape
 
 
@@ -27,7 +36,9 @@ def validate():
     """Kiểm tra data/books.json trước khi build. Báo lỗi bằng tiếng Việt và dừng nếu có lỗi."""
     errs, seen = [], set()
     for i, b in enumerate(BOOKS, 1):
-        name = b.get("title") or f"sách thứ {i}"
+        name = b.get("title") or f"mục thứ {i}"
+        if b.get("kind", "sach") not in KINDS:
+            errs.append(f"«{name}»: kind phải là một trong {', '.join(KINDS)}")
         missing = [k for k in REQUIRED if k not in b]
         if missing:
             errs.append(f"«{name}»: thiếu trường {', '.join(missing)}")
@@ -73,7 +84,7 @@ def validate():
             elif (ROOT / f["path"]).stat().st_size > 95 * 1024 * 1024:
                 errs.append(f"«{name}»: file {f['path']} lớn hơn 95 MB, GitHub không nhận")
     if errs:
-        print("Dữ liệu sách có lỗi, chưa build:")
+        print("Dữ liệu có lỗi, chưa build:")
         for x in errs:
             print("  -", x)
         raise SystemExit(1)
@@ -87,15 +98,15 @@ def hosted(b):
     return bool(b["files"])
 
 
-SITE = "https://books.ludo.school/"
-DEFAULT_DESC = "Thư viện sách cho người chơi, làm và nghĩ về game: sách mở đọc và tải miễn phí, cùng những cuốn kinh điển được Ludo School giới thiệu."
+SITE = "https://lab.ludo.school/"
+DEFAULT_DESC = "Ludo Lab: thư viện mở cho người chơi, làm và nghĩ về game. Sách, bài viết, bài báo, video essay và bài nói đáng học, chọn lọc và kiểm tra bản quyền bởi Ludo School."
 
 
 def og(title, desc, path, image, otype):
     d = e(desc or DEFAULT_DESC); u = SITE + path; img = SITE + image
     return (f'<link rel="canonical" href="{u}"><link rel="icon" href="{SITE}assets/favicon.svg" type="image/svg+xml">'
             f'<meta name="theme-color" content="#e9ede8">'
-            f'<meta property="og:site_name" content="Ludo Books · Ludo School"><meta property="og:locale" content="vi_VN">'
+            f'<meta property="og:site_name" content="Ludo Lab · Ludo School"><meta property="og:locale" content="vi_VN">'
             f'<meta property="og:type" content="{otype}"><meta property="og:title" content="{e(title)}">'
             f'<meta property="og:description" content="{d}"><meta property="og:url" content="{u}">'
             f'<meta property="og:image" content="{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
@@ -105,18 +116,18 @@ def og(title, desc, path, image, otype):
 
 
 def page(title, body, prefix="", current="", desc="", cls="", path="", image="assets/og/site.jpg", otype="website"):
-    nav = [("index.html", "Kệ sách"), ("giay-phep.html", "Giấy phép"), ("gioi-thieu.html", "Giới thiệu")]
+    nav = [("index.html", "Thư viện"), ("giay-phep.html", "Giấy phép"), ("gioi-thieu.html", "Giới thiệu")]
     links = "".join(
         f'<a href="{prefix}{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in nav)
     return f"""<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title><meta name="claude:search" content="Ludo Books, thư viện sách mở miễn phí của Ludo School về thiết kế game, lập trình game, nghiên cứu game và sáng tạo liên ngành. Người đọc duyệt kệ sách dạng gáy sách màu, lọc theo giấy phép, đọc EPUB ngay trên trình duyệt và tải sách về."><meta name="description" content="{e(desc or DEFAULT_DESC)}">
+<title>{e(title)}</title><meta name="claude:search" content="Ludo Lab, thư viện mở của Ludo School: sách, bài viết, bài báo nghiên cứu, video essay và bài nói về thiết kế game, lập trình game, nghiên cứu game và sáng tạo liên ngành. Sách mở đọc EPUB ngay trên trình duyệt và tải về; tư liệu còn bản quyền dẫn về nguồn gốc."><meta name="description" content="{e(desc or DEFAULT_DESC)}">
 {og(title, desc, path, image, otype)}
 <link rel="stylesheet" href="{prefix}assets/style.css"></head>
 <body class="{cls}"><a class="skip" href="#main">Bỏ qua tới nội dung</a>
-<div class="wrap"><header class="top"><a class="mark" href="{prefix}index.html">Ludo Books <span>· Ludo School</span></a><nav class="nav" aria-label="Chính">{links}</nav></header>
+<div class="wrap"><header class="top"><a class="mark" href="{prefix}index.html">Ludo Lab <span>· Ludo School</span></a><nav class="nav" aria-label="Chính">{links}</nav></header>
 <main id="main">{body}</main>
-<footer class="foot"><span>Ludo Books là dự án phi lợi nhuận của <a href="https://ludo.school">Ludo School</a>.</span><span>Giấy phép kiểm tra lần cuối ngày {DATA['checked']}.</span><a href="{prefix}giay-phep.html#go-bo">Báo sai giấy phép hoặc yêu cầu gỡ sách</a></footer></div>
+<footer class="foot"><span>Ludo Lab là dự án phi lợi nhuận của <a href="https://ludo.school">Ludo School</a>.</span><span>Giấy phép kiểm tra lần cuối ngày {DATA['checked']}.</span><a href="{prefix}giay-phep.html#go-bo">Báo sai giấy phép hoặc yêu cầu gỡ sách</a></footer></div>
 </body></html>"""
 
 
@@ -124,22 +135,23 @@ def mini_cover(b, prefix="", cls="fc"):
     """Bìa nhỏ: ảnh bìa nếu có, nếu không thì bìa chữ theo màu kệ."""
     light = " light" if b["shelf"] in LIGHT_SHELVES else ""
     if b.get("cover"):
-        return f'<img class="{cls}" src="{prefix}{b["cover"]["path"]}" alt="Bìa sách {e(b["title"])}" loading="lazy">'
-    return f'<span class="{cls} tc{light}" style="background:var(--s-{b["shelf"]})"><b>{e(b["title"].split(":")[0])}</b></span>'
+        return f'<img class="{cls}" src="{prefix}{b["cover"]["path"]}" alt="Bìa {e(b["title"])}" loading="lazy">'
+    k = "" if b["kind"] == "sach" else f'<i>{e(kind(b)[0])}</i>'
+    return f'<span class="{cls} tc{light}" style="background:var(--s-{b["shelf"]})">{k}<b>{e(b["title"].split(":")[0])}</b></span>'
 
 
 def spine(b, prefix=""):
     cur = " cur" if b["level"] == "D" else ""
-    return (f'<a class="face{cur}" href="{prefix}sach/{b["slug"]}.html" data-slug="{b["slug"]}" '
+    return (f'<a class="face{cur}" href="{prefix}{url(b)}" data-slug="{b["slug"]}" '
             f'title="{e(b["title"])} — {e(authors(b))}">{mini_cover(b, prefix)}</a>')
 
 
 def row(b):
     meta = authors(b) + (f", {b['year']}" if b["year"] else "")
     lang = "Tiếng Việt" if b["lang"] == "vi" else "Tiếng Anh"
-    tags = [f'<span class="tag lv lv-{b["level"]}">{LEVEL_NAME[b["level"]]}</span>']
+    tags = ([] if b["kind"] == "sach" else [f'<span class="tag kd">{e(kind(b)[0])}</span>']) + [f'<span class="tag lv lv-{b["level"]}">{LEVEL_NAME[b["level"]]}</span>']
     if b["level"] != "D":
-        tags.append(f'<span class="tag">{e(b["license"])}</span>')
+        tags.append(f'<span class="tag">{e(b["license"])}</span>') if b["level"] != "C" else None
     tags.append(f'<span class="tag">{lang}</span>')
     if b["translatable"]:
         tags.append('<span class="tag">Dịch được</span>')
@@ -149,13 +161,13 @@ def row(b):
         f = b["files"][0]
         acts = f'<a href="doc.html?b={b["slug"]}">Đọc ngay</a><a href="{f["path"]}" download>Tải {f["type"].upper()}</a>'
     elif b["level"] == "D":
-        acts = f'<a href="sach/{b["slug"]}.html">Đọc giới thiệu</a>'
+        acts = f'<a href="{url(b)}">Đọc giới thiệu</a>'
     else:
-        acts = f'<a href="{e(b["source_url"])}" rel="noopener">Đọc tại nguồn</a>'
-    return (f'<div class="row" data-slug="{b["slug"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if b.get("vi_translation") else b["lang"]}" '
+        acts = f'<a href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại nguồn</a>'
+    return (f'<div class="row" data-slug="{b["slug"]}" data-kind="{b["kind"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if b.get("vi_translation") else b["lang"]}" '
             f'data-q="{e((b["title"] + " " + b.get("orig_title", "") + " " + authors(b) + " " + b["note"]).lower())}">'
-            f'<a class="thumb" href="sach/{b["slug"]}.html" tabindex="-1" aria-hidden="true">{mini_cover(b, "", "fc sm")}</a>'
-            f'<div><h3><a href="sach/{b["slug"]}.html">{e(b["title"])}</a></h3><div class="meta">{e(meta)}</div></div>'
+            f'<a class="thumb" href="{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, "", "fc sm")}</a>'
+            f'<div><h3><a href="{url(b)}">{e(b["title"])}</a></h3><div class="meta">{e(meta)}</div></div>'
             f'<div class="acts">{acts}</div><div class="tags">{"".join(tags)}</div></div>')
 
 
@@ -168,18 +180,21 @@ def build_index():
         sections += f'<section class="section" style="--c:var(--s-{sid})" data-shelf="{sid}"><h2 id="{sid}">{e(s["name"])}</h2><p>{e(s["blurb"])}</p>{rows}</section>'
     n_host = sum(hosted(b) for b in BOOKS)
     n_cur = sum(b["level"] == "D" for b in BOOKS)
-    n_free = len(BOOKS) - n_cur
+    cnt = {k: sum(b["kind"] == k for b in BOOKS) for k in KINDS}
+    parts = [f"{cnt[k]} {KINDS[k][1]}" for k in KINDS if cnt[k]]
+    mix = ", ".join(parts[:-1]) + (" và " + parts[-1] if len(parts) > 1 else parts[0])
     body = f"""
-<section class="hero"><h1>Thư viện sách cho người chơi, làm và nghĩ về game.</h1>
-<p>{len(BOOKS)} cuốn về game, thiết kế, nghề thủ công và tư duy liên ngành. {n_host} cuốn đọc ngay và tải về tại đây; {n_free - n_host} cuốn đọc miễn phí trên trang của tác giả hoặc nhà xuất bản; {n_cur} cuốn còn bản quyền được Ludo School giới thiệu, kèm chỗ mua hoặc mượn.</p>
-<form class="search" role="search" onsubmit="return false"><label for="q" class="skip">Tìm sách</label><input id="q" type="search" placeholder="Tìm theo tên sách, tác giả, chủ đề" autocomplete="off"></form>
-<div class="shelf" aria-label="Kệ sách"><div class="spines">{spines}</div><div class="plank"></div></div>
+<section class="hero"><h1>Thư viện mở cho người chơi, làm và nghĩ về game.</h1>
+<p>{mix} về game, thiết kế, nghề thủ công và tư duy liên ngành. {n_host} cuốn đọc ngay và tải về tại đây; phần lớn còn lại miễn phí tại nơi tác giả đăng; {n_cur} cuốn còn bản quyền được Ludo School giới thiệu, kèm chỗ mua hoặc mượn.</p>
+<form class="search" role="search" onsubmit="return false"><label for="q" class="skip">Tìm tư liệu</label><input id="q" type="search" placeholder="Tìm theo tên, tác giả, chủ đề" autocomplete="off"></form>
+<div class="shelf" aria-label="Kệ tư liệu"><div class="spines">{spines}</div><div class="plank"></div></div>
 <ul class="legend">{legend}</ul></section>
-<div class="filters" role="group" aria-label="Lọc"><button class="chip" data-f="hosted" aria-pressed="false">Đọc ngay trên trang</button><button class="chip" data-f="tr" aria-pressed="false">Dịch được sang tiếng Việt</button><button class="chip" data-f="vi" aria-pressed="false">Sách tiếng Việt</button><button class="chip" data-f="cur" aria-pressed="false">Ludo giới thiệu</button><span class="count" id="count" aria-live="polite"></span></div>
+<div class="filters kinds" role="group" aria-label="Loại tư liệu"><button class="chip" data-k="" aria-pressed="true">Tất cả</button>{"".join(f'<button class="chip" data-k="{k}" aria-pressed="false">{e(v[0])}</button>' for k, v in KINDS.items() if cnt[k])}</div>
+<div class="filters" role="group" aria-label="Lọc"><button class="chip" data-f="hosted" aria-pressed="false">Đọc ngay trên trang</button><button class="chip" data-f="tr" aria-pressed="false">Dịch được sang tiếng Việt</button><button class="chip" data-f="vi" aria-pressed="false">Tiếng Việt</button><button class="chip" data-f="cur" aria-pressed="false">Ludo giới thiệu</button><span class="count" id="count" aria-live="polite"></span></div>
 {sections}
-<p class="empty" id="empty" hidden>Không có cuốn nào khớp. Thử bỏ bớt bộ lọc hoặc tìm từ khác.</p>
+<p class="empty" id="empty" hidden>Không có mục nào khớp. Thử bỏ bớt bộ lọc hoặc tìm từ khác.</p>
 <script src="assets/app.js"></script>"""
-    (OUT / "index.html").write_text(page("Ludo Books · Thư viện sách của Ludo School", body, current="index.html"), encoding="utf-8")
+    (OUT / "index.html").write_text(page("Ludo Lab · Thư viện mở của Ludo School", body, current="index.html"), encoding="utf-8")
 
 
 def yes(t):
@@ -191,7 +206,7 @@ def no(t):
 
 
 def rights_d(b):
-    r = [("Đọc trên Ludo Books", no("Sách còn bản quyền. Ludo Books chỉ giới thiệu.")),
+    r = [("Đọc trên Ludo Lab", no("Sách còn bản quyền. Ludo Lab chỉ giới thiệu.")),
          ("Tải về, lưu bản sao", no("Hãy mua sách hoặc mượn ở thư viện.")),
          ("Chia sẻ", yes("Chia sẻ trang giới thiệu này; không chia sẻ file sách.")),
          ("Dịch, chuyển thể", no("Cần xin phép nhà xuất bản.")),
@@ -208,8 +223,8 @@ def rights(b):
     lv, lic = b["level"], b["license"]
     nc, sa = "NC" in lic, "SA" in lic
     r = []
-    r.append(("Đọc trên Ludo Books", yes("Có bản đọc ngay trên trang.") if hosted(b) else no("Đọc miễn phí tại trang nguồn.")))
-    r.append(("Tải về, lưu bản sao", no("Chỉ đọc tại trang của tác giả hoặc nhà xuất bản.") if lv == "C" else yes("Miễn phí.")))
+    r.append((f"{kind(b)[2]} trên Ludo Lab", yes("Có bản đọc ngay trên trang.") if hosted(b) else no(f"{kind(b)[2]} miễn phí tại trang nguồn.")))
+    r.append(("Tải về, lưu bản sao", no("Chỉ có tại trang nguồn.") if lv == "C" else yes("Miễn phí.")))
     if lv == "A":
         share = yes("Không giới hạn.")
     elif lv == "C":
@@ -254,14 +269,14 @@ def build_book(b):
     elif b["level"] == "D":
         cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">Tìm ở thư viện gần bạn</a>'
     else:
-        cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">Đọc tại {e(b["source_name"])}</a>'
+        cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại {e(b["source_name"])}</a>'
     if b.get("cover"):
         c = b["cover"]
-        cover_html = (f'<figure class="cimg"><img src="../{c["path"]}" alt="Bìa sách {e(b["title"])}">'
-                      + (f'<figcaption>Bìa do Ludo Books dựng từ tranh <i>{e(c["art"])}</i>, {e(c.get("license", ""))}, qua <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>' if c.get("art") else f'<figcaption>Ảnh bìa: <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>'))
+        cover_html = (f'<figure class="cimg"><img src="../{c["path"]}" alt="Bìa {e(b["title"])}">'
+                      + (f'<figcaption>Bìa do Ludo Lab dựng từ tranh <i>{e(c["art"])}</i>, {e(c.get("license", ""))}, qua <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>' if c.get("art") else f'<figcaption>Ảnh bìa: <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>'))
     else:
         cover_html = (f'<div class="cover{light}" style="--c:var(--s-{b["shelf"]})" aria-hidden="true"><div class="ct">{e(b["title"])}</div>'
-                      f'<div><div class="ca">{e(authors(b))}</div><div class="cl">Ludo Books</div></div></div>')
+                      f'<div><div class="ca">{e(authors(b))}</div><div class="cl">{"Ludo Lab" if b["kind"] == "sach" else e(kind(b)[0])}</div></div></div>')
     links = ""
     if b.get("links"):
         links = '<section class="more"><h2>Tìm hiểu thêm và tìm mua</h2><ul>' + "".join(
@@ -270,7 +285,7 @@ def build_book(b):
     r = b.get("readers")
     if r:
         rat = "".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["site"])}</a>' + (f': {e(x["value"])}' if x.get("value") else "") + (f' ({e(x["count"])})' if x.get("count") else "") + "</li>" for x in r.get("ratings", []))
-        quotes = "".join(f'<figure class="rq"><blockquote><p>“{e(q["text"])}”</p></blockquote><figcaption>{e(q["who"])}, <a href="{e(q["url"])}" rel="noopener">{e(q["site"])}</a> (Ludo Books dịch)</figcaption></figure>' for q in r.get("quotes", []))
+        quotes = "".join(f'<figure class="rq"><blockquote><p>“{e(q["text"])}”</p></blockquote><figcaption>{e(q["who"])}, <a href="{e(q["url"])}" rel="noopener">{e(q["site"])}</a> (Ludo Lab dịch)</figcaption></figure>' for q in r.get("quotes", []))
         readers = ('<section class="readers"><h2>Độc giả nói gì?</h2>' + quotes + "".join(f"<p>{e(x)}</p>" for x in r.get("summary", []))
                    + (f'<ul class="rat">{rat}</ul>' if rat else "")
                    + f'<p class="small">Tổng hợp và diễn đạt lại từ nhận xét của độc giả trên các trang trên, cập nhật {e(r.get("checked", ""))}. Điểm số có thể đã thay đổi; bấm vào từng trang để đọc nhận xét gốc.</p></section>')
@@ -279,23 +294,23 @@ def build_book(b):
     if b.get("review"):
         review = '<section class="review"><h2>Ludo giới thiệu</h2>' + "".join(f"<p>{e(x)}</p>" for x in b["review"]) + "</section>"
     year = f", {b['year']}" if b["year"] else ""
-    body = f"""<p class="crumb"><a href="../index.html#{b['shelf']}">{e(s['name'])}</a></p>
+    body = f"""<p class="crumb"><a href="../index.html#{b['shelf']}">{e(s['name'])}</a>{"" if b["kind"] == "sach" else " · " + e(kind(b)[0]) + (f" · {e(b['venue'])}" if b.get("venue") else "") + (f" · {e(b['duration'])}" if b.get("duration") else "")}</p>
 <article class="book">{cover_html}
 <div><h1>{e(b['title'])}</h1>{f'<p class="orig">Tên gốc: <i>{e(b["orig_title"])}</i></p>' if b.get("orig_title") else ""}<p class="by">{e(authors(b))}{e(year)}</p>{vi}
 <p class="why">{e(b['note'])}</p>{review}<div class="cta">{cta}</div>
-<h2 class="skip">Bạn được làm gì với cuốn sách này</h2>
+<h2 class="skip">Bạn được làm gì với {noun(b)} này</h2>
 <table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>{links}
-<p class="small">{"Sách còn bản quyền, có mặt trên Ludo Books dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Books kiểm tra giấy phép</a>.</p>{readers}</div></article>"""
-    (OUT / "sach" / f"{b['slug']}.html").write_text(page(f"{b['title']} · Ludo Books", body, prefix="../", desc=b["note"], path=f"sach/{b['slug']}.html", image=(f"assets/og/{b['slug']}.jpg" if (ROOT / "assets/og" / f"{b['slug']}.jpg").exists() else "assets/og/site.jpg"), otype="book"), encoding="utf-8")
+<p class="small">{"Sách còn bản quyền, có mặt trên Ludo Lab dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Lab kiểm tra giấy phép</a>.</p>{readers}</div></article>"""
+    (OUT / url(b)).write_text(page(f"{b['title']} · Ludo Lab", body, prefix="../", desc=b["note"], path=url(b), image=(f"assets/og/{b['slug']}.jpg" if (ROOT / "assets/og" / f"{b['slug']}.jpg").exists() else "assets/og/site.jpg"), otype="book" if b["kind"] == "sach" else ("video.other" if b["kind"] in ("video", "bai-noi") else "article")), encoding="utf-8")
 
 
 def build_reader():
     data = {b["slug"]: {"title": b["title"], "files": b["files"]} for b in BOOKS if hosted(b)}
     html_ = f"""<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Đọc sách · Ludo Books</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/style.css"></head>
+<title>Đọc sách · Ludo Lab</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/style.css"></head>
 <body class="reader">
-<div class="rbar"><a href="index.html" id="back">Kệ sách</a><span class="rt" id="rt">Đang mở sách…</span>
+<div class="rbar"><a href="index.html" id="back">Thư viện</a><span class="rt" id="rt">Đang mở sách…</span>
 <select id="toc" aria-label="Mục lục" hidden></select>
 <button id="mode" aria-pressed="false" hidden>Cuộn dọc</button>
 <button id="smaller" aria-label="Chữ nhỏ hơn" hidden>A−</button><button id="bigger" aria-label="Chữ lớn hơn" hidden>A+</button>
@@ -312,38 +327,39 @@ def build_reader():
 def build_static_pages():
     rows = "".join(f"<tr><td>{lv}</td><td>{LEVEL_NAME[lv]}</td></tr>" for lv in LEVEL_NAME)
     lic = f"""<div class="prose"><h1>Giấy phép và cách chúng tôi kiểm tra</h1>
-<p>Ludo Books chỉ lưu bản sao những cuốn sách mà giấy phép cho phép chia sẻ lại. Sách chỉ được đọc miễn phí tại trang của tác giả hoặc nhà xuất bản thì chúng tôi dẫn link, không lưu bản sao.</p>
+<p>Ludo Lab chỉ lưu bản sao những tác phẩm mà giấy phép cho phép chia sẻ lại. Sách, bài viết, video hay bài nói chỉ được xem miễn phí tại trang của tác giả, nhà xuất bản hoặc nơi tổ chức thì chúng tôi dẫn link, không lưu bản sao, không tải lại video.</p>
 <h2>Năm mức</h2>
 <table><thead><tr><th>Mức</th><th>Ý nghĩa</th></tr></thead><tbody>{rows}</tbody></table>
 <p><strong>A, phạm vi công cộng:</strong> tác phẩm đã hết thời hạn bảo hộ. Ở Việt Nam, quyền tài sản với sách được bảo hộ suốt đời tác giả và 50 năm tiếp theo năm tác giả mất (Điều 27 Luật Sở hữu trí tuệ). Bản dịch của một tác phẩm đã hết bảo hộ vẫn có thể còn bản quyền riêng.</p>
 <p><strong>B1, giấy phép Creative Commons không có điều khoản ND:</strong> được chia sẻ và dịch, kèm điều kiện ghi công; NC là không dùng để kiếm tiền; SA là bản phái sinh giữ nguyên giấy phép. Một số sách loại trừ riêng quyền dịch, trang sách sẽ ghi rõ.</p>
 <p><strong>B2, giấy phép Creative Commons có điều khoản ND:</strong> được chia sẻ nguyên bản, không được dịch hay chỉnh sửa nếu chưa xin phép.</p>
-<p><strong>C, đọc tại nguồn:</strong> tác giả cho đọc miễn phí nhưng vẫn giữ bản quyền.</p>
-<p><strong>D, Ludo giới thiệu:</strong> sách hay nhưng còn bản quyền và không có bản đọc miễn phí. Ludo Books không lưu và không dịch những cuốn này, mà viết bài giới thiệu và chỉ chỗ tìm sách: hiệu sách, nhà xuất bản, hoặc thư viện gần bạn.</p>
-<h2>Quy trình với mỗi cuốn</h2>
-<p>Chúng tôi đọc trang bản quyền trong chính file sách, ghi lại giấy phép và phiên bản, đường dẫn nguồn, ngày kiểm tra và các ngoại lệ (thường là hình ảnh không thuộc giấy phép mở). Nếu hai nguồn ghi khác nhau, chúng tôi theo giấy phép chặt hơn. File lưu trên Ludo Books được tải từ nguồn chính thức, không qua trang trung gian.</p>
-<h2 id="go-bo">Báo sai giấy phép hoặc yêu cầu gỡ sách</h2>
-<p>Nếu bạn là tác giả hoặc bên giữ quyền và thấy thông tin chưa đúng, hãy gửi email tới <a href="mailto:contact@ludo.school?subject=Ludo%20Books%3A%20gi%E1%BA%A5y%20ph%C3%A9p">contact@ludo.school</a> kèm tên sách. Chúng tôi tạm gỡ cuốn sách trong lúc kiểm tra lại.</p>
+<p><strong>C, miễn phí tại nguồn:</strong> tác giả hoặc nơi tổ chức cho đọc, xem miễn phí nhưng vẫn giữ bản quyền. Phần lớn bài viết, video và bài nói thuộc mức này.</p>
+<p><strong>D, Ludo giới thiệu:</strong> sách hay nhưng còn bản quyền và không có bản đọc miễn phí. Ludo Lab không lưu và không dịch những cuốn này, mà viết bài giới thiệu và chỉ chỗ tìm sách: hiệu sách, nhà xuất bản, hoặc thư viện gần bạn.</p>
+<h2>Quy trình với mỗi mục</h2>
+<p>Chúng tôi đọc trang bản quyền trong chính file sách, ghi lại giấy phép và phiên bản, đường dẫn nguồn, ngày kiểm tra và các ngoại lệ (thường là hình ảnh không thuộc giấy phép mở). Nếu hai nguồn ghi khác nhau, chúng tôi theo giấy phép chặt hơn. File lưu trên Ludo Lab được tải từ nguồn chính thức, không qua trang trung gian.</p>
+<h2 id="go-bo">Báo sai giấy phép hoặc yêu cầu gỡ</h2>
+<p>Nếu bạn là tác giả hoặc bên giữ quyền và thấy thông tin chưa đúng, hãy gửi email tới <a href="mailto:contact@ludo.school?subject=Ludo%20Lab%3A%20gi%E1%BA%A5y%20ph%C3%A9p">contact@ludo.school</a> kèm tên tác phẩm. Chúng tôi tạm gỡ mục đó trong lúc kiểm tra lại.</p>
 <p class="small">Trang này là hướng dẫn vận hành của thư viện, không phải tư vấn pháp lý.</p></div>"""
-    (OUT / "giay-phep.html").write_text(page("Giấy phép · Ludo Books", lic, current="giay-phep.html", path="giay-phep.html", desc="Cách Ludo Books kiểm tra giấy phép: năm mức từ phạm vi công cộng đến sách còn bản quyền được giới thiệu."), encoding="utf-8")
-    about = f"""<div class="prose"><h1>Giới thiệu Ludo Books</h1>
-<p>Ludo Books là kệ sách chung của cộng đồng <a href="https://ludo.school">Ludo School</a>: sách tiếng Việt và tiếng Anh cho người chơi game, làm game, làm việc và nghiên cứu trong ngành game, và rộng hơn là những người làm sáng tạo, quý tay nghề và thích nối các ngành với nhau.</p>
+    (OUT / "giay-phep.html").write_text(page("Giấy phép · Ludo Lab", lic, current="giay-phep.html", path="giay-phep.html", desc="Cách Ludo Lab kiểm tra giấy phép: năm mức từ phạm vi công cộng đến sách còn bản quyền được giới thiệu."), encoding="utf-8")
+    about = f"""<div class="prose"><h1>Giới thiệu Ludo Lab</h1>
+<p>Ludo Lab là thư viện mở của cộng đồng <a href="https://ludo.school">Ludo School</a>, dành cho người chơi game, làm game, làm việc và nghiên cứu trong ngành game, và rộng hơn là những người làm sáng tạo, quý tay nghề và thích nối các ngành với nhau.</p>
+<p>Ở đây có sách, bài viết, bài báo nghiên cứu, video essay và bài nói đáng học, bằng tiếng Việt và tiếng Anh. Mỗi mục đều được kiểm tra bản quyền: tác phẩm có giấy phép mở thì đọc và tải ngay tại đây, tác phẩm còn bản quyền thì dẫn về nơi tác giả đăng hoặc chỗ mua.</p>
 <h2>Vì sao có cả Wells, Okakura và Morris</h2>
 <p>Game không bắt đầu từ máy tính. Một bộ luật wargame năm 1913, một cuốn sách về trà đạo, một bài diễn thuyết về niềm vui lao động thủ công đều dạy những điều người làm game cần: luật chơi, trải nghiệm, và sự tận tâm với nghề.</p>
 <h2>Đọc thế nào</h2>
-<p>Sách EPUB đọc ngay trên trình duyệt: lật trang hoặc cuộn dọc, đổi cỡ chữ, chọn nền sáng, nền giấy hoặc nền tối. Sách PDF mở bằng trình xem của trình duyệt. Cuốn nào lưu trên Ludo Books cũng tải về được.</p>
-<h2>Sắp tới</h2>
-<p>Bản dịch tiếng Việt của những cuốn có giấy phép cho phép dịch, bắt đầu với Game Design Concepts của Ian Schreiber.</p></div>"""
-    (OUT / "gioi-thieu.html").write_text(page("Giới thiệu · Ludo Books", about, current="gioi-thieu.html", path="gioi-thieu.html"), encoding="utf-8")
-    nf = '<div class="prose"><h1>Không tìm thấy trang này</h1><p>Đường dẫn có thể đã đổi. <a href="index.html">Quay lại kệ sách</a>.</p></div>'
-    (OUT / "404.html").write_text(page("Không tìm thấy · Ludo Books", nf), encoding="utf-8")
+<p>Sách EPUB đọc ngay trên trình duyệt: lật trang hoặc cuộn dọc, đổi cỡ chữ, chọn nền sáng, nền giấy hoặc nền tối. Sách PDF mở bằng trình xem của trình duyệt. Cuốn nào lưu trên Ludo Lab cũng tải về được. Bài viết, video và bài nói mở tại trang gốc.</p>
+<h2>Bản dịch của Ludo School</h2>
+<p>Với tác phẩm có giấy phép cho phép dịch, Ludo School dịch sang tiếng Việt. Bản đầu tiên là <a href="sach/cac-khai-niem-thiet-ke-game.html">Các khái niệm thiết kế game</a>, bản dịch trọn bộ khoá Game Design Concepts của Ian Schreiber.</p></div>"""
+    (OUT / "gioi-thieu.html").write_text(page("Giới thiệu · Ludo Lab", about, current="gioi-thieu.html", path="gioi-thieu.html"), encoding="utf-8")
+    nf = '<div class="prose"><h1>Không tìm thấy trang này</h1><p>Đường dẫn có thể đã đổi. <a href="index.html">Quay lại thư viện</a>.</p></div>'
+    (OUT / "404.html").write_text(page("Không tìm thấy · Ludo Lab", nf), encoding="utf-8")
 
 
 def main():
     validate()
     if OUT.exists():
         shutil.rmtree(OUT)
-    (OUT / "sach").mkdir(parents=True)
+    (OUT / "sach").mkdir(parents=True); (OUT / "tu-lieu").mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
     shutil.copytree(ROOT / "files", OUT / "files")
     for b in BOOKS:
@@ -351,9 +367,9 @@ def main():
     build_index()
     build_reader()
     build_static_pages()
-    (OUT / "CNAME").write_text("books.ludo.school\n")
+    (OUT / "CNAME").write_text("lab.ludo.school\n")
     (OUT / ".nojekyll").write_text("")
-    print(f"Đã build {len(BOOKS)} sách vào {OUT}")
+    print(f"Đã build {len(BOOKS)} mục vào {OUT}")
 
 
 if __name__ == "__main__":

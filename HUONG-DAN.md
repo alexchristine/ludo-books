@@ -1,6 +1,6 @@
-# Hướng dẫn tự quản lý Ludo Books
+# Hướng dẫn tự quản lý Ludo Lab
 
-Site books.ludo.school được GitHub tự build và đăng lại mỗi khi có thay đổi trên nhánh `main`. Bạn không cần cài Python hay chạy lệnh gì trên máy. Mọi thay đổi chỉ là sửa file `data/books.json` và thêm file sách vào thư mục `files/`, rồi commit và push.
+Site lab.ludo.school được GitHub tự build và đăng lại mỗi khi có thay đổi trên nhánh `main`. Bạn không cần cài Python hay chạy lệnh gì trên máy. Mọi thay đổi chỉ là sửa file `data/books.json` và thêm file sách vào thư mục `files/`, rồi commit và push.
 
 Có hai cách làm:
 
@@ -37,7 +37,7 @@ Còn phân vân thì xếp mức chặt hơn, hoặc không đưa lên.
 
 ### 2.1. Đặt slug
 
-Slug là tên ngắn của cuốn sách trong đường dẫn: chữ thường, không dấu, nối bằng gạch ngang. Ví dụ "Việt Nam phong tục" → `viet-nam-phong-tuc`. Trang sách sẽ nằm ở `books.ludo.school/sach/<slug>.html`. **Đã đăng rồi thì không đổi slug**, vì link cũ sẽ chết.
+Slug là tên ngắn của cuốn sách trong đường dẫn: chữ thường, không dấu, nối bằng gạch ngang. Ví dụ "Việt Nam phong tục" → `viet-nam-phong-tuc`. Trang sách sẽ nằm ở `lab.ludo.school/sach/<slug>.html`. **Đã đăng rồi thì không đổi slug**, vì link cũ sẽ chết.
 
 ### 2.2. Đặt file sách (chỉ mức A, B1, B2)
 
@@ -83,6 +83,22 @@ Thứ tự các cuốn trong file không quan trọng; site tự xếp theo kệ
 ### 2.5. Thêm sách mức D (Ludo giới thiệu)
 
 Dùng cho sách hay nhưng còn bản quyền. Không đặt file sách, `files` để `[]`, `translatable` để `false`, `license` ghi `"Còn bản quyền"`, `license_url` để `""`. `source_url` là nơi tìm sách: trang nhà xuất bản, hiệu sách, hoặc link tìm trên WorldCat dạng `https://search.worldcat.org/search?q=Ten+sach+Tac+gia`. Phần quan trọng nhất là `review`: 2–3 đoạn, nói sách bàn về gì, ý chính, và ai nên đọc. Không chép nguyên văn đoạn nào trong sách quá một câu ngắn.
+
+### 2.6. Thêm bài viết, bài báo, video essay hoặc bài nói
+
+Ludo Lab không chỉ có sách. Mỗi mục trong `data/books.json` có trường `kind`:
+
+| `kind` | Loại | Trang nằm ở |
+|---|---|---|
+| `sach` (mặc định, có thể bỏ trống) | Sách | `sach/<slug>.html` |
+| `bai-viet` | Bài viết, bài luận, bài blog | `tu-lieu/<slug>.html` |
+| `bai-bao` | Bài báo nghiên cứu, luận văn | `tu-lieu/<slug>.html` |
+| `video` | Video essay | `tu-lieu/<slug>.html` |
+| `bai-noi` | Bài nói, diễn văn, bài giảng hội thảo | `tu-lieu/<slug>.html` |
+
+Thêm hai trường không bắt buộc: `venue` (nơi đăng hoặc nơi nói, ví dụ `"GDC 2012"`) và `duration` (thời lượng, ví dụ `"khoảng 40 phút"`).
+
+Phần lớn bài viết, video và bài nói còn bản quyền nhưng được xem miễn phí tại nguồn: dùng mức `C`, `license` là `"Bản quyền thuộc tác giả"`, `license_url` để trống, `files` để `[]`, `source_url` là link gốc (YouTube, GDC Vault, trang của tác giả). Không tải video về và không đăng lại toàn văn. Ví dụ mẫu: xem các mục trong `scripts/add_resources_2026-12.py`.
 
 ## 3. Sửa hoặc gỡ một cuốn
 

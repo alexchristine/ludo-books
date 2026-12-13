@@ -34,17 +34,17 @@ def shadow(base, im, x, y):
     s = Image.new("RGBA", (im.width + 40, im.height + 40), (0, 0, 0, 0)); ImageDraw.Draw(s).rectangle((20, 26, im.width + 20, im.height + 26), fill=(20, 30, 40, 90))
     base.paste(s.filter(ImageFilter.GaussianBlur(10)), (x - 20, y - 20), s.filter(ImageFilter.GaussianBlur(10))); base.paste(im, (x, y))
 def brand(dr):
-    f = lit(28, 600); dr.text((70, 572), "Ludo Books", font=f, fill=INK, anchor="ls")
-    dr.text((70 + dr.textlength("Ludo Books ", font=f), 572), "· Ludo School · books.ludo.school", font=bvp(21, False), fill=MUTED, anchor="ls")
+    f = lit(28, 600); dr.text((70, 572), "Ludo Lab", font=f, fill=INK, anchor="ls")
+    dr.text((70 + dr.textlength("Ludo Lab ", font=f), 572), "· Ludo School · lab.ludo.school", font=bvp(21, False), fill=MUTED, anchor="ls")
 out = R / "assets/og"; out.mkdir(parents=True, exist_ok=True)
 # trang chủ
 img = Image.new("RGB", (1200, 630), BG); dr = ImageDraw.Draw(img)
 y = 80
-for ln in wrap(dr, "Thư viện sách cho người chơi, làm và nghĩ về game.", lit(58, 500), 560):
+for ln in wrap(dr, "Thư viện mở cho người chơi, làm và nghĩ về game.", lit(58, 500), 560):
     dr.text((70, y), ln, font=lit(58, 500), fill=INK); y += 72
 n_host = sum(bool(b["files"]) for b in d["books"]); n_cur = sum(b["level"] == "D" for b in d["books"])
 y += 20
-for ln in wrap(dr, f"{len(d['books'])} cuốn về game, thiết kế, nghề thủ công và tư duy liên ngành. {n_host} cuốn đọc và tải miễn phí ngay trên trang.", bvp(24, False), 540):
+for ln in wrap(dr, f"Sách, bài viết, bài báo, video essay và bài nói về game, thiết kế, nghề thủ công và tư duy liên ngành. {n_host} cuốn đọc và tải miễn phí ngay trên trang.", bvp(24, False), 540):
     dr.text((70, y), ln, font=bvp(24, False), fill=MUTED); y += 36
 by = {b["slug"]: b for b in d["books"]}
 picks = [by[k] for k in ["the-art-of-game-design", "rules-of-play", "the-nature-of-code", "flatland"] if by[k].get("cover")]
@@ -68,7 +68,7 @@ for b in d["books"]:
     au = ", ".join(b["authors"]) + (f", {b['year']}" if b["year"] else "")
     for ln in wrap(dr, au, lit(28, 400), tw)[:2]:
         dr.text((tx, y + 14), ln, font=lit(28, 400), fill=MUTED); y += 38
-    tag = {"A": "Đọc và tải miễn phí", "B1": "Sách mở, đọc miễn phí", "B2": "Sách mở, đọc miễn phí", "C": "Đọc miễn phí tại nguồn", "D": "Ludo giới thiệu"}[b["level"]]
+    tag = {"A": "Đọc và tải miễn phí", "B1": "Sách mở, đọc miễn phí", "B2": "Sách mở, đọc miễn phí", "C": ("Xem miễn phí tại nguồn" if b.get("kind") in ("video", "bai-noi") else "Đọc miễn phí tại nguồn"), "D": "Ludo giới thiệu"}[b["level"]]
     if b["files"]: tag = "Đọc ngay và tải về miễn phí"
     f = bvp(22); tw2 = dr.textlength(tag, font=f)
     dr.rounded_rectangle((tx, y + 40, tx + tw2 + 36, y + 84), 22, fill=SH[b["shelf"]]); dr.text((tx + 18, y + 49), tag, font=f, fill="#f4f1ea")

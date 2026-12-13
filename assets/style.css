@@ -162,3 +162,9 @@ body.reader.sepia{--paper:#f1e7d3;--ink:#3b2f22;--muted:#6f604c;--rule:#d8c9ab}
 .rq blockquote p{font-family:Literata,serif;font-size:1.08rem;line-height:1.6;margin:0 0 .35rem}
 .rq figcaption{font-size:.85rem;color:#5a6475}
 .orig{margin:.2rem 0 .4rem;color:#5a6475}
+.tag.kd{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fc.tc i{font:500 10px/1.2 var(--sans);font-style:normal;opacity:.8;margin-bottom:6px;display:block}
+.fc.sm.tc i{font-size:7px;margin-bottom:2px}
+.filters.kinds{margin-bottom:-8px}
+.fc.tc{flex-direction:column}
+[hidden]{display:none!important}
