@@ -298,3 +298,30 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .tfig{margin:0}
 .tfig figcaption{font-size:13px;color:var(--muted);margin-top:8px;max-width:340px}
 .mt.im{object-fit:cover;width:84px;height:48px;margin-top:18px;border:0;padding:0;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+
+/* Thẻ tư liệu cỡ vừa, mọi thẻ cùng kích thước (13/12/2026) */
+.tile{width:220px;height:236px}
+.ti{flex:0 0 auto;aspect-ratio:16/9;height:124px}
+.tt{flex:1 1 auto;min-height:0;height:112px;padding:10px 12px 12px;overflow:hidden}
+.tt .sk{font-size:10.5px;margin-bottom:6px}
+.tt b{font-size:14px;line-height:1.3;-webkit-line-clamp:3;margin-bottom:6px}
+.tt .sm{font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ti .play{width:28px;height:28px;left:10px;bottom:10px}
+.ti .play::after{left:11px;top:8px;border-left-width:9px;border-top-width:6px;border-bottom-width:6px}
+.strip{gap:14px}
+.tile.big{width:100%;max-width:340px;height:auto}
+.tile.big .ti{height:auto}
+.tile.big .tt{height:auto}
+.mt.im{width:84px;height:47px;aspect-ratio:16/9}
+/* Bìa sách cùng khung 2:3, không to nhỏ khác nhau */
+.fc{width:112px;max-width:none;height:168px;object-fit:cover;object-position:center top}
+.fc.sm{width:56px;height:84px;max-width:none}
+.fc.tc{width:112px}.fc.sm.tc{width:56px}
+/* Thẻ tư liệu: tiêu đề tối đa 2 dòng, không bị cắt giữa chữ */
+.tt b{-webkit-line-clamp:2;line-height:1.3;max-height:calc(2em*1.3);flex:0 0 auto}
+.tt .sm{margin-top:auto}
+.tile{height:226px}.tt{height:102px}
+.fc{width:122px;object-position:center}
+.fc.tc{width:122px}
+/* Hàng trong danh sách: mọi ảnh nhỏ cùng khung 60x84 */
+.fc.sm,.fc.sm.tc,.mt.im,.mt{width:60px;height:84px;margin-top:0;object-fit:cover}

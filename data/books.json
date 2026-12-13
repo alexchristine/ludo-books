@@ -2419,9 +2419,9 @@
       "source_url": "https://www.youtube.com/watch?v=Fy0aCDmgnxg",
       "note": "Hai nhà làm game indie biến một bản Breakout nhạt nhẽo thành trò chơi sống động chỉ bằng những phản hồi nhỏ: âm thanh, chuyển động, rung màn hình. Bài học trực quan nhất về \"juice\".",
       "thumb": {
-        "url": "https://i.ytimg.com/vi/Fy0aCDmgnxg/hqdefault.jpg",
         "source_name": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=Fy0aCDmgnxg"
+        "source_url": "https://www.youtube.com/watch?v=Fy0aCDmgnxg",
+        "path": "assets/thumbs/juice-it-or-lose-it.jpg"
       }
     },
     {
@@ -2446,9 +2446,9 @@
       "source_url": "https://www.youtube.com/watch?v=AJdEqssNZ-U",
       "note": "Đồng sáng lập Vlambeer thêm lần lượt hàng chục chỉnh sửa nhỏ vào một game bắn súng đơn giản để cho thấy cảm giác tay (game feel) được làm nên từ đâu. Xem cùng cuốn Game Feel.",
       "thumb": {
-        "url": "https://i.ytimg.com/vi/AJdEqssNZ-U/hqdefault.jpg",
         "source_name": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=AJdEqssNZ-U"
+        "source_url": "https://www.youtube.com/watch?v=AJdEqssNZ-U",
+        "path": "assets/thumbs/the-art-of-screenshake.jpg"
       }
     },
     {
@@ -2507,9 +2507,9 @@
       ],
       "note": "Tác giả A Pattern Language nói với giới lập trình về con đường từ mẫu hình kiến trúc tới phần mềm, và trách nhiệm tạo ra một thế giới sống động. Đọc cùng The Timeless Way of Building.",
       "thumb": {
-        "url": "https://i.ytimg.com/vi/98LdFA-_zfA/hqdefault.jpg",
         "source_name": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=98LdFA-_zfA"
+        "source_url": "https://www.youtube.com/watch?v=98LdFA-_zfA",
+        "path": "assets/thumbs/origins-of-pattern-theory.jpg"
       }
     },
     {
@@ -2730,9 +2730,9 @@
       "source_url": "https://www.youtube.com/watch?v=dBmIkEvEBtA",
       "note": "Video essay về cách Nintendo dựng mỗi màn chơi quanh một ý tưởng: giới thiệu, phát triển, bất ngờ, kết. Một bài nhập môn level design gọn và rõ.",
       "thumb": {
-        "url": "https://i.ytimg.com/vi/dBmIkEvEBtA/hqdefault.jpg",
         "source_name": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=dBmIkEvEBtA"
+        "source_url": "https://www.youtube.com/watch?v=dBmIkEvEBtA",
+        "path": "assets/thumbs/super-mario-3d-world-4-step-level-design.jpg"
       }
     },
     {
@@ -2784,9 +2784,9 @@
       "source_url": "https://www.youtube.com/watch?v=CBrj4S24074",
       "note": "Bài phát biểu nổi tiếng về game như một loại hình nghệ thuật, nơi Chris Crawford ví mình với Don Quixote trước cối xay gió, rồi rút kiếm lao vào con rồng và rời ngành game thương mại.",
       "thumb": {
-        "url": "https://i.ytimg.com/vi/CBrj4S24074/hqdefault.jpg",
         "source_name": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=CBrj4S24074"
+        "source_url": "https://www.youtube.com/watch?v=CBrj4S24074",
+        "path": "assets/thumbs/the-dragon-speech.jpg"
       }
     },
     {
@@ -2810,9 +2810,9 @@
       "source_url": "https://www.youtube.com/watch?v=u0OY1RDe8Yg",
       "note": "Một bài nói dám đặt game cạnh kinh điển: Kinh Thánh, Bach, Shakespeare, The Beatles. Phần lớn thời lượng nói về những bí mật ẩn trong tác phẩm, trước khi quay về với người làm game.",
       "thumb": {
-        "url": "https://i.ytimg.com/vi/u0OY1RDe8Yg/hqdefault.jpg",
         "source_name": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=u0OY1RDe8Yg"
+        "source_url": "https://www.youtube.com/watch?v=u0OY1RDe8Yg",
+        "path": "assets/thumbs/the-secret-of-psalm-46.jpg"
       }
     },
     {
@@ -2836,9 +2836,9 @@
       "source_url": "https://www.youtube.com/watch?v=SqFu5O-oPmU",
       "note": "Tác giả Braid đối chiếu cơ chế \"hộp Skinner\" trong tâm lý học với World of Warcraft và FarmVille, và hỏi game đang cho người chơi ý nghĩa hay đang lấy đi thời gian sống của họ.",
       "thumb": {
-        "url": "https://i.ytimg.com/vi/SqFu5O-oPmU/hqdefault.jpg",
         "source_name": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=SqFu5O-oPmU"
+        "source_url": "https://www.youtube.com/watch?v=SqFu5O-oPmU",
+        "path": "assets/thumbs/video-games-and-the-human-condition.jpg"
       }
     },
     {
@@ -2862,9 +2862,9 @@
       "shelf": "lap-trinh",
       "source_url": "https://www.youtube.com/watch?v=ZSRHeXYDLko",
       "thumb": {
-        "url": "https://i.ytimg.com/vi/ZSRHeXYDLko/hqdefault.jpg",
         "source_name": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=ZSRHeXYDLko"
+        "source_url": "https://www.youtube.com/watch?v=ZSRHeXYDLko",
+        "path": "assets/thumbs/preventing-the-collapse-of-civilization.jpg"
       },
       "note": "Tác giả Braid và The Witness lập luận rằng tiến bộ công nghệ không tự nhiên mà có: tri thức có thể thất truyền như từng xảy ra với các nền văn minh cổ. Từ đó ông chỉ ra phần mềm ngày nay ngày càng phức tạp, kém tin cậy, và người làm nghề đang mất dần năng lực hiểu tận gốc công cụ của mình."
     },
@@ -2889,9 +2889,9 @@
       "shelf": "kinh-dien",
       "source_url": "https://www.youtube.com/watch?v=zA_0_dSD3-Q",
       "thumb": {
-        "url": "https://i.ytimg.com/vi/zA_0_dSD3-Q/hqdefault.jpg",
         "source_name": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=zA_0_dSD3-Q"
+        "source_url": "https://www.youtube.com/watch?v=zA_0_dSD3-Q",
+        "path": "assets/thumbs/into-the-night-rohrer-crawford.jpg"
       },
       "note": "Một ngày một đêm đi cùng hai thế hệ làm game: Chris Crawford, người đã rời ngành công nghiệp để theo đuổi kể chuyện tương tác, và Jason Rohrer, tác giả Passage. Họ chơi game của nhau, tranh luận về quá khứ, hiện tại và tương lai của thiết kế game."
     },
@@ -2916,9 +2916,9 @@
       "shelf": "thiet-ke",
       "source_url": "https://www.youtube.com/playlist?list=PLXiBcyk0gtyePs2xOGUaFjglTvtsjeGW0",
       "thumb": {
-        "url": "https://i.ytimg.com/vi/85mAmP4k1Co/hqdefault.jpg",
         "source_name": "YouTube",
-        "source_url": "https://www.youtube.com/playlist?list=PLXiBcyk0gtyePs2xOGUaFjglTvtsjeGW0"
+        "source_url": "https://www.youtube.com/playlist?list=PLXiBcyk0gtyePs2xOGUaFjglTvtsjeGW0",
+        "path": "assets/thumbs/the-compass-puzzle-game-design.jpg"
       },
       "note": "Khoá học về thiết kế game giải đố của tác giả Recursed, đi qua ba phần: thiết kế tổng thể, thiết kế câu đố, và cách sắp xếp, trình bày câu đố cho người chơi. Mỗi phần có một buổi hỏi đáp riêng."
     },
@@ -2943,9 +2943,9 @@
       "shelf": "nghien-cuu",
       "source_url": "https://www.youtube.com/watch?v=WJfVUnFH6m4",
       "thumb": {
-        "url": "https://i.ytimg.com/vi/WJfVUnFH6m4/hqdefault.jpg",
         "source_name": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=WJfVUnFH6m4"
+        "source_url": "https://www.youtube.com/watch?v=WJfVUnFH6m4",
+        "path": "assets/thumbs/story-machines-vol-1.jpg"
       },
       "note": "Tập mở đầu của loạt video essay đề xuất một mô hình mới cho quan hệ giữa game và tự sự: ngoài cốt truyện viết sẵn, game còn là những \"cỗ máy kể chuyện\" sinh ra câu chuyện từ chính cơ chế chơi."
     },
@@ -2970,9 +2970,9 @@
       "shelf": "nghien-cuu",
       "source_url": "https://www.youtube.com/watch?v=Hs3P5UBD8oc",
       "thumb": {
-        "url": "https://i.ytimg.com/vi/Hs3P5UBD8oc/hqdefault.jpg",
         "source_name": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=Hs3P5UBD8oc"
+        "source_url": "https://www.youtube.com/watch?v=Hs3P5UBD8oc",
+        "path": "assets/thumbs/story-machines-vol-2.jpg"
       },
       "note": "Tập tiếp theo của Story Machines, bàn về cách người chơi tự tìm ra ý nghĩa và mạch truyện từ những sự kiện mà hệ thống game tạo ra."
     }
