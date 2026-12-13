@@ -662,7 +662,7 @@
       ],
       "year": "1911",
       "lang": "en",
-      "shelf": "kinh-dien",
+      "shelf": "tieng-viet",
       "license": "Public domain",
       "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
       "level": "A",
@@ -672,10 +672,14 @@
       "files": [
         {
           "type": "epub",
-          "path": "files/floor-games/floor-games.epub"
+          "path": "files/floor-games-vi/tro-choi-tren-san-nha.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/floor-games-vi/tro-choi-tren-san-nha.pdf"
         }
       ],
-      "note": "Wells và hai con trai dựng thành phố, đảo, đường ray trên sàn nhà. Tổ tiên của sandbox game và city builder.",
+      "note": "Bản dịch tiếng Việt trọn vẹn cuốn sách năm 1911, kể chuyện Wells cùng hai con trai dựng đảo, thành phố, đường ray trên sàn nhà. Tổ tiên của sandbox game và city builder, đọc cùng Những cuộc chiến tí hon.",
       "exceptions": "",
       "links": [
         {
@@ -696,9 +700,9 @@
         }
       ],
       "cover": {
-        "path": "assets/covers/floor-games.jpg",
-        "source_name": "Open Library",
-        "source_url": "https://openlibrary.org/works/OL52188W"
+        "path": "assets/covers/floor-games-vi.jpg",
+        "source_name": "Ludo Lab",
+        "source_url": "https://lab.ludo.school"
       },
       "readers": {
         "summary": [
@@ -722,7 +726,9 @@
             "url": "https://www.goodreads.com/book/show/29967.Floor_Games"
           }
         ]
-      }
+      },
+      "vi_title": "Trò chơi trên sàn nhà",
+      "vi_translation": "Ludo School dịch, 2026"
     },
     {
       "slug": "the-game-of-logic",
