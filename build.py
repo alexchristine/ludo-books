@@ -51,6 +51,11 @@ def validate():
                 errs.append(f"«{name}»: sách mức D cần có bài giới thiệu (trường review)")
         if "review" in b and not (isinstance(b["review"], list) and all(isinstance(x, str) for x in b["review"])):
             errs.append(f"«{name}»: review phải là danh sách các đoạn văn, ví dụ [\"Đoạn 1\", \"Đoạn 2\"]")
+        for x in b.get("links", []):
+            if not str(x.get("url", "")).startswith("http") or not x.get("label"):
+                errs.append(f"«{name}»: mỗi link cần label và url http(s)")
+        if b.get("cover") and not (ROOT / b["cover"].get("path", "")).exists():
+            errs.append(f"«{name}»: không thấy ảnh bìa {b['cover'].get('path')}")
         if b["level"] == "B2" and b["translatable"]:
             errs.append(f"«{name}»: sách mức B2 (có ND) không thể đánh dấu dịch được")
         if b["level"] in ("A", "B1", "B2") and not b["license_url"]:
@@ -94,17 +99,18 @@ def page(title, body, prefix="", current="", desc="", cls=""):
 </body></html>"""
 
 
-def spine(b, prefix=""):
-    h = int(hashlib.md5(b["slug"].encode()).hexdigest(), 16)
-    width = 30 + min(len(b["title"]), 40) // 2 + h % 9
-    height = 168 + (h >> 4) % 74
-    band = 14 + (h >> 9) % 30
+def mini_cover(b, prefix="", cls="fc"):
+    """Bìa nhỏ: ảnh bìa nếu có, nếu không thì bìa chữ theo màu kệ."""
     light = " light" if b["shelf"] in LIGHT_SHELVES else ""
-    short = b["title"].split(":")[0]
+    if b.get("cover"):
+        return f'<img class="{cls}" src="{prefix}{b["cover"]["path"]}" alt="Bìa sách {e(b["title"])}" loading="lazy">'
+    return f'<span class="{cls} tc{light}" style="background:var(--s-{b["shelf"]})"><b>{e(b["title"].split(":")[0])}</b></span>'
+
+
+def spine(b, prefix=""):
     cur = " cur" if b["level"] == "D" else ""
-    return (f'<a class="spine{light}{cur}" href="{prefix}sach/{b["slug"]}.html" data-slug="{b["slug"]}" '
-            f'style="width:{width}px;height:{height}px;background:var(--s-{b["shelf"]})" '
-            f'title="{e(b["title"])} — {e(authors(b))}"><i style="top:{band}px"></i><b>{e(short)}</b></a>')
+    return (f'<a class="face{cur}" href="{prefix}sach/{b["slug"]}.html" data-slug="{b["slug"]}" '
+            f'title="{e(b["title"])} — {e(authors(b))}">{mini_cover(b, prefix)}</a>')
 
 
 def row(b):
@@ -127,6 +133,7 @@ def row(b):
         acts = f'<a href="{e(b["source_url"])}" rel="noopener">Đọc tại nguồn</a>'
     return (f'<div class="row" data-slug="{b["slug"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if b.get("vi_translation") else b["lang"]}" '
             f'data-q="{e((b["title"] + " " + authors(b) + " " + b["note"]).lower())}">'
+            f'<a class="thumb" href="sach/{b["slug"]}.html" tabindex="-1" aria-hidden="true">{mini_cover(b, "", "fc sm")}</a>'
             f'<div><h3><a href="sach/{b["slug"]}.html">{e(b["title"])}</a></h3><div class="meta">{e(meta)}</div></div>'
             f'<div class="acts">{acts}</div><div class="tags">{"".join(tags)}</div></div>')
 
@@ -227,17 +234,35 @@ def build_book(b):
         cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">Tìm ở thư viện gần bạn</a>'
     else:
         cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">Đọc tại {e(b["source_name"])}</a>'
+    if b.get("cover"):
+        c = b["cover"]
+        cover_html = (f'<figure class="cimg"><img src="../{c["path"]}" alt="Bìa sách {e(b["title"])}">'
+                      f'<figcaption>Ảnh bìa: <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>')
+    else:
+        cover_html = (f'<div class="cover{light}" style="--c:var(--s-{b["shelf"]})" aria-hidden="true"><div class="ct">{e(b["title"])}</div>'
+                      f'<div><div class="ca">{e(authors(b))}</div><div class="cl">Ludo Books</div></div></div>')
+    links = ""
+    if b.get("links"):
+        links = '<section class="more"><h2>Tìm hiểu thêm và tìm mua</h2><ul>' + "".join(
+            f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["label"])}</a></li>' for x in b["links"]) + "</ul></section>"
+    readers = ""
+    r = b.get("readers")
+    if r:
+        rat = "".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["site"])}</a>: {e(x["value"])}' + (f' ({e(x["count"])})' if x.get("count") else "") + "</li>" for x in r.get("ratings", []))
+        readers = ('<section class="readers"><h2>Độc giả nói gì?</h2>' + "".join(f"<p>{e(x)}</p>" for x in r.get("summary", []))
+                   + (f'<ul class="rat">{rat}</ul>' if rat else "")
+                   + f'<p class="small">Tổng hợp và diễn đạt lại từ nhận xét của độc giả trên các trang trên, cập nhật {e(r.get("checked", ""))}. Điểm số có thể đã thay đổi; bấm vào từng trang để đọc nhận xét gốc.</p></section>')
     vi = f'<p class="small">Bản tiếng Việt: {e(b["vi_translation"])}.</p>' if b.get("vi_translation") else ""
     review = ""
     if b.get("review"):
         review = '<section class="review"><h2>Ludo giới thiệu</h2>' + "".join(f"<p>{e(x)}</p>" for x in b["review"]) + "</section>"
     year = f", {b['year']}" if b["year"] else ""
     body = f"""<p class="crumb"><a href="../index.html#{b['shelf']}">{e(s['name'])}</a></p>
-<article class="book"><div class="cover{light}" style="--c:var(--s-{b['shelf']})" aria-hidden="true"><div class="ct">{e(b['title'])}</div><div><div class="ca">{e(authors(b))}</div><div class="cl">Ludo Books</div></div></div>
+<article class="book">{cover_html}
 <div><h1>{e(b['title'])}</h1><p class="by">{e(authors(b))}{e(year)}</p>{vi}
-<p class="why">{e(b['note'])}</p>{review}<div class="cta">{cta}</div>
+<p class="why">{e(b['note'])}</p>{review}{readers}<div class="cta">{cta}</div>
 <h2 class="skip">Bạn được làm gì với cuốn sách này</h2>
-<table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>
+<table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>{links}
 <p class="small">{"Sách còn bản quyền, có mặt trên Ludo Books dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Books kiểm tra giấy phép</a>.</p></div></article>"""
     (OUT / "sach" / f"{b['slug']}.html").write_text(page(f"{b['title']} · Ludo Books", body, prefix="../", desc=b["note"]), encoding="utf-8")
 

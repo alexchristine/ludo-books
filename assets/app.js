@@ -2,7 +2,7 @@
   var q = document.getElementById('q');
   var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
   var rows = Array.prototype.slice.call(document.querySelectorAll('.row'));
-  var spines = Array.prototype.slice.call(document.querySelectorAll('.spine'));
+  var spines = Array.prototype.slice.call(document.querySelectorAll('.face'));
   var sections = Array.prototype.slice.call(document.querySelectorAll('.section'));
   var count = document.getElementById('count');
   var empty = document.getElementById('empty');
