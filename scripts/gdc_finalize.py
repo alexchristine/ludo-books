@@ -2,7 +2,7 @@
 Dùng: python3 gdc_finalize.py NN"""
 import re, sys, pathlib, urllib.parse
 n = int(sys.argv[1]); D = pathlib.Path(__file__).resolve().parents[1] / 'translations/game-design-concepts'
-en = (D / f'level-{n:02d}.en.md').read_text(); raw = (D / f'raw/gemini-level-{n:02d}.md').read_text()
+en = (D / f'level-{n:02d}.en.md').read_text(encoding="utf-8"); raw = (D / f'raw/gemini-level-{n:02d}.md').read_text(encoding="utf-8")
 def paras(t):
     out = {}
     for m in re.finditer(r'^(?:- |#+ )?\[(\d+)\] ?(.*?)(?=\n\n|\n(?:- |#+ )?\[\d+\]|\Z)', t, re.M | re.S):
@@ -52,7 +52,7 @@ for k in sorted(E):
     if le > 80 and not (0.85 < lv / le < 1.9): probs.append(f'ĐỘ DÀI đoạn {k}: {lv}/{le}')
 extra = set(V) - set(E)
 if extra: probs.append(f'Đoạn thừa: {sorted(extra)}')
-(D / f'level-{n:02d}.vi.md').write_text('\n'.join(out).rstrip() + '\n')
+(D / f'level-{n:02d}.vi.md').write_text('\n'.join(out).rstrip() + '\n', encoding="utf-8")
 print(f'Level {n}: {len(E)} đoạn gốc, {len(V)} đoạn dịch, {sum(len(x) for x in imgs.values())} hình')
 print('\n'.join(probs) or 'Không có cảnh báo')
 rv = D / f'review-level-{n:02d}.md'
@@ -66,4 +66,4 @@ Kiểm tra tự động: {len(V)}/{len(E)} đoạn; {sum(len(x) for x in imgs.va
 Sửa tự động: chính tả "khoá/hoá/tuỳ", "tựa game" → "game", "mỹ cảm" → "thẩm mỹ", tiêu đề mục theo bản gốc.
 
 ## Ghi chú đối chiếu
-''')
+''', encoding="utf-8")

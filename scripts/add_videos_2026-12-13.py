@@ -21,7 +21,7 @@ NEW = [
       note="Tập tiếp theo của Story Machines, bàn về cách người chơi tự tìm ra ý nghĩa và mạch truyện từ những sự kiện mà hệ thống game tạo ra."),
 ]
 p = pathlib.Path(__file__).resolve().parents[1] / "data/books.json"
-d = json.loads(p.read_text()); have = {b["slug"] for b in d["books"]}
+d = json.loads(p.read_text(encoding="utf-8")); have = {b["slug"] for b in d["books"]}
 for r in NEW:
     if r["slug"] not in have: d["books"].append({**C, **r})
-p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n"); print(len(d["books"]), "mục")
+p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"); print(len(d["books"]), "mục")

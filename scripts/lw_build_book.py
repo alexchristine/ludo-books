@@ -22,7 +22,7 @@ CAP = {
 }
 parts = []
 for n in range(1, 5):
-    body = "\n".join((T / f"lw-{n:02d}.vi.md").read_text().split("\n")[1:])
+    body = "\n".join((T / f"lw-{n:02d}.vi.md").read_text(encoding="utf-8").split("\n")[1:])
     body = re.sub(r"^\[\d+\] ", "", body, flags=re.M)
     body = re.sub(r"!\[[^\]]*\]\(img/([^)]+)\)", lambda m: f"![{CAP[m.group(1)]}](img/{m.group(1)})", body)
     parts.append(body)
@@ -58,7 +58,7 @@ Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu v�
 
 Nguyên tác: Project Gutenberg #3691, https://www.gutenberg.org/ebooks/3691
 """
-md = T / "book.vi.md"; md.write_text(front + "\n\n" + book)
+md = T / "book.vi.md"; md.write_text(front + "\n\n" + book, encoding="utf-8")
 # Bìa: dùng hình 1 của chính cuốn sách (phạm vi công cộng)
 F = R / "scripts/fonts"
 def mont(sz):
@@ -83,7 +83,7 @@ css = R / "scripts/book.css"
 epub = OUT / "nhung-cuoc-chien-ti-hon.epub"
 subprocess.run(["pandoc", str(md), "-o", str(epub), "--toc", "--toc-depth=1", "--split-level=1", f"--css={css}",
                 f"--epub-cover-image={coverp}", f"--epub-embed-font={F / 'Literata.ttf'}", "--resource-path", str(T)], check=True)
-pcss = T / "pdf.css"; pcss.write_text(css.read_text().replace('url("../fonts/Literata.ttf")', 'url("' + (F / 'Literata.ttf').as_uri() + '")'))
+pcss = T / "pdf.css"; pcss.write_text(css.read_text(encoding="utf-8").replace('url("../fonts/Literata.ttf")', 'url("' + (F / 'Literata.ttf').as_uri() + '")'))
 html = T / "book.vi.html"
 subprocess.run(["pandoc", str(md), "-s", "-o", str(html), "--toc", "--toc-depth=1", f"--css={pcss}",
                 "--resource-path", str(T), "--metadata", f"pagetitle={TITLE}"], check=True)

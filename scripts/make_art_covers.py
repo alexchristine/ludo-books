@@ -17,8 +17,8 @@ NAMES = {  # tên tranh tiếng Việt, hoạ sĩ, năm
  "characteristics-of-games": ("Những người chơi bài", "Paul Cézanne", "khoảng 1890"),
 }
 SH = {"thiet-ke": "#c84e00", "lap-trinh": "#1614f4", "nghien-cuu": "#983a34", "kinh-dien": "#ca0013", "lien-nganh": "#57514a", "viet-nam": "#000072", "tieng-viet": "#a64200"}
-meta = json.loads((SRC / "meta.json").read_text())
-p = R / "data/books.json"; d = json.loads(p.read_text())
+meta = json.loads((SRC / "meta.json").read_text(encoding="utf-8"))
+p = R / "data/books.json"; d = json.loads(p.read_text(encoding="utf-8"))
 def lit(sz, w=700):
     f = ImageFont.truetype(str(F / "Montserrat.ttf"), sz)
     try: f.set_variation_by_axes([w])
@@ -53,5 +53,5 @@ for b in d["books"]:
     b["cover"] = {"path": f"assets/covers/{s}.jpg", "source_name": ("Art Institute of Chicago" if "artic.edu" in m["page"] else "Wikimedia Commons"), "source_url": m["page"],
                   "art": f"{nm}, {ar}" + (f" ({yr})" if yr else ""), "license": m["license"]}
     n += 1
-p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
+p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(n, "bìa tranh")

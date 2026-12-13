@@ -3,7 +3,7 @@ Dùng: python3 scripts/lw_finalize.py raw/<file>.md [lw-NN nếu file chỉ có 
 import re, sys, pathlib, importlib.util
 D = pathlib.Path(__file__).resolve().parents[1] / "translations/little-wars"
 spec = importlib.util.spec_from_file_location("gf", pathlib.Path(__file__).with_name("gdc_fix.py")); gf = importlib.util.module_from_spec(spec); spec.loader.exec_module(gf)
-raw = (D / sys.argv[1]).read_text()
+raw = (D / sys.argv[1]).read_text(encoding="utf-8")
 
 
 def lw_fix(t):
@@ -18,7 +18,7 @@ if len(chunks) == 1: chunks = ["", sys.argv[2], raw]
 P = lambda t: {int(m.group(1)): m.group(2).strip() for m in re.finditer(r'^(?:- |#+ )?\\?\[(\d+)\\?\] ?(.*?)(?=\n\n|\n!\[|\Z)', t, re.M | re.S)}
 for i in range(1, len(chunks), 2):
     k, v = chunks[i], chunks[i + 1]
-    en = (D / f"{k}.en.md").read_text(); E, V = P(en), P(v)
+    en = (D / f"{k}.en.md").read_text(encoding="utf-8"); E, V = P(en), P(v)
     alt_vi = {m.group(2): m.group(1) for m in re.finditer(r'!\[([^\]]*)\]\((img/[^)]+)\)', v)}
     imgs, last = {}, 0
     for line in en.split("\n"):
@@ -40,5 +40,5 @@ for i in range(1, len(chunks), 2):
         if len(e) > 80 and not (0.8 < len(t) / len(e) < 1.9): probs.append(f"ĐỘ DÀI {n}: {len(t)}/{len(e)}")
     extra = set(V) - set(E)
     if extra: probs.append(f"THỪA {sorted(extra)}")
-    (D / f"{k}.vi.md").write_text("\n".join(out).rstrip() + "\n")
+    (D / f"{k}.vi.md").write_text("\n".join(out).rstrip() + "\n", encoding="utf-8")
     print(k, f"{len(V)}/{len(E)} đoạn;", "; ".join(probs) or "không cảnh báo")

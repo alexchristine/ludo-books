@@ -8,7 +8,7 @@ TITLE = "Làm Game"
 parts = []
 PARTS = {1: "Phần I. Tư duy sáng tạo", 2: "Phần II. Game là gì?", 3: "Phần III. Phân tích game cho người thiết kế game", 4: "Phần IV. Thiết kế game", 6: "Phần V. Sinh viên nói gì"}
 for n in range(1, 7):
-    t = (T / f"cg-{n:02d}.vi.md").read_text()
+    t = (T / f"cg-{n:02d}.vi.md").read_text(encoding="utf-8")
     body = "\n".join(t.split("\n")[1:])
     body = re.sub(r"^(- |#+ )?\[\d+\] ", lambda m: m.group(1) or "", body, flags=re.M)   # bỏ số đoạn, giữ tiêu đề
     body = re.sub(r"^## ", "### ", body, flags=re.M)
@@ -44,13 +44,13 @@ Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu v�
 
 Nguyên tác: https://pressbooks.usnh.edu/creatinggames/ · Giấy phép: https://creativecommons.org/licenses/by/4.0/
 """
-md = T / "book.vi.md"; md.write_text(front + "\n\n" + "\n\n".join(parts))
+md = T / "book.vi.md"; md.write_text(front + "\n\n" + "\n\n".join(parts), encoding="utf-8")
 css = R / "scripts/book.css"
 cover = R / "assets/covers/creating-games-vi.jpg"
 epub = OUT / "lam-game.epub"
 subprocess.run(["pandoc", str(md), "-o", str(epub), "--toc", "--toc-depth=1", "--split-level=1", f"--css={css}",
                 f"--epub-cover-image={cover}", f"--epub-embed-font={R / 'scripts/fonts/Literata.ttf'}", "--resource-path", str(T)] , check=True)
-pcss = T / "pdf.css"; pcss.write_text(css.read_text().replace('url("../fonts/Literata.ttf")', 'url("' + (R / 'scripts/fonts/Literata.ttf').as_uri() + '")'))
+pcss = T / "pdf.css"; pcss.write_text(css.read_text(encoding="utf-8").replace('url("../fonts/Literata.ttf")', 'url("' + (R / 'scripts/fonts/Literata.ttf').as_uri() + '")'))
 html = T / "book.vi.html"
 subprocess.run(["pandoc", str(md), "-s", "-o", str(html), "--toc", "--toc-depth=1", f"--css={pcss}",
                 "--resource-path", str(T), "--metadata", f"pagetitle={TITLE}"], check=True)

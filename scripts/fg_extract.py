@@ -27,6 +27,6 @@ for i, part in enumerate(parts, 1):
         if p.startswith("!["):
             out += [p, ""]; continue
         n += 1; out += [f"[{n}] {p}", ""]
-    (D / f"fg-{i:02d}.en.md").write_text("\n".join(out))
-    (D / f"fg-{i:02d}.txt").write_text("\n".join(out))
+    (D / f"fg-{i:02d}.en.md").write_text("\n".join(out), encoding="utf-8")
+    (D / f"fg-{i:02d}.txt").write_text("\n".join(out), encoding="utf-8")
     print(i, sum(len(p.split()) for p in part), "từ", len([p for p in part if not p.startswith('![')]), "đoạn")

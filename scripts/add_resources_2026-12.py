@@ -44,10 +44,10 @@ R = [
       note="Video essay về cách Nintendo dựng mỗi màn chơi quanh một ý tưởng: giới thiệu, phát triển, bất ngờ, kết. Một bài nhập môn level design gọn và rõ."),
 ]
 p = pathlib.Path(__file__).resolve().parents[1] / "data/books.json"
-d = json.loads(p.read_text())
+d = json.loads(p.read_text(encoding="utf-8"))
 have = {b["slug"] for b in d["books"]}
 for r in R:
     if r["slug"] in have: continue
     d["books"].append({**C, **r})
-p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
+p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(len(d["books"]))

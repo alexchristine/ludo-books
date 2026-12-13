@@ -2,6 +2,7 @@
 Chạy lại an toàn: chỉ xử lý các mục có thumb.url trỏ tới i.ytimg.com."""
 import json, pathlib, io, re, urllib.request
 from PIL import Image
+import sys as _sys; _sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # cửa sổ lệnh Windows
 R = pathlib.Path(__file__).resolve().parents[1]
 P = R / "data/books.json"; OUT = R / "assets/thumbs"; OUT.mkdir(parents=True, exist_ok=True)
 
@@ -28,7 +29,7 @@ def fit169(im):
     else: nh = int(w * 9 / 16); im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
     return im.resize((800, 450), Image.LANCZOS)
 
-d = json.loads(P.read_text())
+d = json.loads(P.read_text(encoding="utf-8"))
 for b in d["books"]:
     t = b.get("thumb") or {}
     m = re.search(r"i\.ytimg\.com/vi/([\w-]+)/", t.get("url", ""))
@@ -39,4 +40,4 @@ for b in d["books"]:
     fit169(trim(im)).save(OUT / f"{b['slug']}.jpg", quality=86)
     t.pop("url"); t["path"] = f"assets/thumbs/{b['slug']}.jpg"; b["thumb"] = t
     print("ok", b["slug"], im.size)
-P.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
+P.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

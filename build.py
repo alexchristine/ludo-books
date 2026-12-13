@@ -5,6 +5,7 @@ Chạy: python3 build.py
 """
 import hashlib, html, json, re, shutil
 from pathlib import Path
+import sys as _sys; _sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # cửa sổ lệnh Windows
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "docs"
@@ -487,8 +488,8 @@ def main():
     build_static_pages()
     if COLLS:
         build_collections()
-    (OUT / "CNAME").write_text("lab.ludo.school\n")
-    (OUT / ".nojekyll").write_text("")
+    (OUT / "CNAME").write_text("lab.ludo.school\n", encoding="utf-8")
+    (OUT / ".nojekyll").write_text("", encoding="utf-8")
     for old, new in DATA.get("redirects", {}).items():  # đường dẫn cũ chuyển sang trang mới
         (OUT / old).parent.mkdir(parents=True, exist_ok=True)
         (OUT / old).write_text(f'<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={SITE}{new}"><link rel="canonical" href="{SITE}{new}"><a href="{SITE}{new}">{SITE}{new}</a>', encoding="utf-8")

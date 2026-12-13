@@ -32,9 +32,9 @@ COLL = {
    {"slug": "ludonarrative-dissonance", "why": "Một trong những khái niệm học thuật gây tranh cãi nhất ngành game. Dù bị thách thức nhiều, mâu thuẫn giữa kể chuyện và gameplay mà nó nêu ra vẫn là một bài toán kinh điển."}],
 }
 p = pathlib.Path(__file__).resolve().parents[1] / "data/books.json"
-d = json.loads(p.read_text())
+d = json.loads(p.read_text(encoding="utf-8"))
 have = {b["slug"] for b in d["books"]}
 for r in NEW:
     if r["slug"] not in have: d["books"].append({**C, **r})
-p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
+p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(len(d["books"]), "mục")

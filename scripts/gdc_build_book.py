@@ -7,7 +7,7 @@ IMG.mkdir(exist_ok=True); OUT.mkdir(parents=True, exist_ok=True)
 TITLE = "Các khái niệm thiết kế game"
 parts = []
 for n in range(1, 21):
-    t = (T / f"level-{n:02d}.vi.md").read_text()
+    t = (T / f"level-{n:02d}.vi.md").read_text(encoding="utf-8")
     lines = t.split("\n")
     head = lines[0].lstrip("# ").strip()
     body = "\n".join(lines[1:])
@@ -41,13 +41,13 @@ Một vài thuật ngữ giữ nguyên tiếng Anh vì đã quen dùng trong gi�
 
 Nguyên tác: https://gamedesignconcepts.wordpress.com · Giấy phép: https://creativecommons.org/licenses/by/3.0/
 """
-md = T / "book.vi.md"; md.write_text(front + "\n\n" + "\n\n".join(parts))
+md = T / "book.vi.md"; md.write_text(front + "\n\n" + "\n\n".join(parts), encoding="utf-8")
 css = R / "scripts/book.css"
 cover = R / "assets/covers/game-design-concepts-vi.jpg"
 epub = OUT / "cac-khai-niem-thiet-ke-game.epub"
 subprocess.run(["pandoc", str(md), "-o", str(epub), "--toc", "--toc-depth=1", "--split-level=1", f"--css={css}",
                 f"--epub-cover-image={cover}", f"--epub-embed-font={R / 'scripts/fonts/Literata.ttf'}", "--resource-path", str(T)] , check=True)
-pcss = T / "pdf.css"; pcss.write_text(css.read_text().replace('url("../fonts/Literata.ttf")', 'url("' + (R / 'scripts/fonts/Literata.ttf').as_uri() + '")'))
+pcss = T / "pdf.css"; pcss.write_text(css.read_text(encoding="utf-8").replace('url("../fonts/Literata.ttf")', 'url("' + (R / 'scripts/fonts/Literata.ttf').as_uri() + '")'))
 html = T / "book.vi.html"
 subprocess.run(["pandoc", str(md), "-s", "-o", str(html), "--toc", "--toc-depth=1", f"--css={pcss}",
                 "--resource-path", str(T), "--metadata", f"pagetitle={TITLE}"], check=True)

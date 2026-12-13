@@ -25,5 +25,5 @@ for p in outp:
     if p.startswith('!['): lines.append(p)
     else: k += 1; lines.append(f'[{k}] {p}')
 num = '\n\n'.join(lines)
-open(out, 'w').write(f'# {title}\n\nNguồn: {url} (Ian Schreiber, CC BY 3.0)\n\n{num}\n')
+open(out, 'w', encoding="utf-8").write(f'# {title}\n\nNguồn: {url} (Ian Schreiber, CC BY 3.0)\n\n{num}\n')
 print(title, k, sum(len(p.split()) for p in outp), 'imgs:', imgs)

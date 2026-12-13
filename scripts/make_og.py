@@ -3,8 +3,9 @@ GitHub Actions tự chạy script này mỗi lần đẩy thay đổi, nên số
 Font: Literata (biến thiên) và Be Vietnam Pro, bản TTF từ Google Fonts."""
 import json, sys, pathlib, textwrap
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+import sys as _sys; _sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # cửa sổ lệnh Windows
 R = pathlib.Path(__file__).resolve().parents[1]; F = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else R / "scripts/fonts"
-d = json.loads((R / "data/books.json").read_text())
+d = json.loads((R / "data/books.json").read_text(encoding="utf-8"))
 SH = {"thiet-ke": "#c84e00", "lap-trinh": "#1614f4", "nghien-cuu": "#983a34", "kinh-dien": "#ca0013", "lien-nganh": "#57514a", "viet-nam": "#000072", "tieng-viet": "#a64200"}
 BG, INK, MUTED, ACC = "#efe9dd", "#1a1a1a", "#57514a", "#c84e00"
 def lit(sz, w=700):

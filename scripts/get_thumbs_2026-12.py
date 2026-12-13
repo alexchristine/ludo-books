@@ -34,7 +34,7 @@ def crop(im, ratio):
     w, h = im.size
     if w / h > ratio: nw = int(h * ratio); x = (w - nw) // 2; return im.crop((x, 0, x + nw, h))
     nh = int(w / ratio); y = (h - nh) // 3; return im.crop((0, y, w, y + nh))
-p = R / "data/books.json"; d = json.loads(p.read_text()); B = {b["slug"]: b for b in d["books"]}
+p = R / "data/books.json"; d = json.loads(p.read_text(encoding="utf-8")); B = {b["slug"]: b for b in d["books"]}
 for s, (aid, iid, nm, ar, yr) in AIC.items():
     f = OUT / f"{s}.jpg"
     if not f.exists():
@@ -53,4 +53,4 @@ for s, (fn, nm, ar, yr) in WM.items():
         print("ok", s)
     except Exception as ex:
         print("lỗi", s, ex)
-p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
+p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

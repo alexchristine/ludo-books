@@ -36,5 +36,5 @@ for i, part in enumerate(parts, 1):
     for b in part:
         n += 1; out += [f"[{n}] {b}", ""]
     for ext in ("en.md", "txt"):
-        (D / f"gol-{i:02d}.{ext}").write_text("\n".join(out))
+        (D / f"gol-{i:02d}.{ext}").write_text("\n".join(out), encoding="utf-8")
     print(i, sum(len(b.split()) for b in part), "từ", len(part), "đoạn", sum(1 for b in part if b.startswith("```")), "sơ đồ")
