@@ -27,7 +27,7 @@ out = [f'# {title_vi}', '',
        f'Nguyên tác: *Game Design Concepts*, {title_en}, Ian Schreiber, 2009. {url} · Giấy phép CC BY 3.0. Bản dịch tiếng Việt: Ludo School (Gemini dịch, Claude đối chiếu và biên tập), cùng giấy phép CC BY 3.0.', '']
 probs = []
 ALT = {'greencircle': 'Vòng tròn xanh lá: mức dễ', 'bluesquare': 'Ô vuông xanh dương: mức vừa', 'blackdiamond': 'Kim cương đen: mức khó',
-       'skiingsymbols': 'Ba ký hiệu độ khó trên đường trượt tuyết: vòng tròn xanh lá (dễ), ô vuông xanh dương (vừa), kim cương đen (khó)'}
+       'czikszentmihalyi': 'Biểu đồ dòng chảy của Csikszentmihalyi: thử thách so với kỹ năng', 'skiingsymbols': 'Ba ký hiệu độ khó trên đường trượt tuyết: vòng tròn xanh lá (dễ), ô vuông xanh dương (vừa), kim cương đen (khó)'}
 for k in sorted(E):
     e, v = E[k], V.get(k)
     if v is None: probs.append(f'THIẾU đoạn {k}'); v = '(THIẾU)'
