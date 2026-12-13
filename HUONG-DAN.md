@@ -1,0 +1,128 @@
+# Hướng dẫn tự quản lý Ludo Books
+
+Site books.ludo.school được GitHub tự build và đăng lại mỗi khi có thay đổi trên nhánh `main`. Bạn không cần cài Python hay chạy lệnh gì trên máy. Mọi thay đổi chỉ là sửa file `data/books.json` và thêm file sách vào thư mục `files/`, rồi commit và push.
+
+Có hai cách làm:
+
+- **Cách A: dùng Fork trên máy.** Hợp khi thêm file sách lớn hoặc sửa nhiều cuốn cùng lúc.
+- **Cách B: sửa thẳng trên github.com.** Hợp khi chỉ sửa vài chữ, không cần mở máy tính có Fork.
+
+Sau khi push, khoảng 1–2 phút là site cập nhật. Theo dõi ở tab **Actions** của repo: dấu tích xanh là đã lên site, dấu X đỏ là dữ liệu có lỗi (xem mục "Khi build báo lỗi" ở cuối).
+
+---
+
+## 1. Trước khi thêm một cuốn: kiểm tra giấy phép
+
+Đây là bước quan trọng nhất. Làm đủ 5 việc:
+
+1. Mở **chính file sách** (PDF, EPUB hoặc trang web chính thức), tìm trang bản quyền (copyright page). Không tin trang tổng hợp, không tin mô tả trên Amazon hay Goodreads.
+2. Ghi lại giấy phép **kèm phiên bản**, ví dụ `CC BY-NC-ND 4.0`.
+3. Ghi lại các ngoại lệ, thường gặp: "hình ảnh không thuộc giấy phép CC", "quyền dịch do nhà xuất bản giữ".
+4. Xếp mức theo bảng dưới.
+5. Chỉ tải file từ **nguồn chính thức** (trang tác giả, nhà xuất bản, Project Gutenberg, OAPEN…). Không lấy từ Z-Library, LibGen, Anna's Archive, Scribd, trang mirror.
+
+| Mức | Khi nào | Được lưu file trên site? | Dịch được? |
+|---|---|---|---|
+| `A` | Phạm vi công cộng: ở Việt Nam là tác giả mất đủ 50 năm, tính đến hết 31/12 của năm thứ 50 | Có | Có |
+| `B1` | Creative Commons **không có ND**: CC BY, BY-SA, BY-NC, BY-NC-SA | Có | Có, trừ khi sách ghi giữ riêng quyền dịch |
+| `B2` | Creative Commons **có ND**: CC BY-ND, BY-NC-ND | Có, nguyên bản | Không |
+| `C` | Đọc miễn phí nhưng tác giả vẫn giữ bản quyền | Không, chỉ dẫn link | Không |
+
+Còn phân vân thì xếp mức chặt hơn, hoặc không đưa lên.
+
+---
+
+## 2. Thêm một cuốn sách
+
+### 2.1. Đặt slug
+
+Slug là tên ngắn của cuốn sách trong đường dẫn: chữ thường, không dấu, nối bằng gạch ngang. Ví dụ "Việt Nam phong tục" → `viet-nam-phong-tuc`. Trang sách sẽ nằm ở `books.ludo.school/sach/<slug>.html`. **Đã đăng rồi thì không đổi slug**, vì link cũ sẽ chết.
+
+### 2.2. Đặt file sách (chỉ mức A, B1, B2)
+
+Tạo thư mục `files/<slug>/` và đặt file vào, đặt tên `<slug>.epub` hoặc `<slug>.pdf`. Ưu tiên EPUB vì đọc trên điện thoại tốt hơn. Mỗi file phải dưới 95 MB.
+
+### 2.3. Thêm mục vào `data/books.json`
+
+Mở `data/books.json`, chép mẫu trong file `data/MAU-SACH.json`, dán vào trong danh sách `"books"` (nhớ dấu phẩy giữa hai mục), rồi điền:
+
+| Trường | Điền gì |
+|---|---|
+| `slug` | Như mục 2.1 |
+| `title` | Tên sách đúng như trên bìa |
+| `authors` | Danh sách tác giả, ví dụ `["Ian Schreiber"]`; chủ biên thì ghi `"Tên (chủ biên)"` |
+| `year` | Năm xuất bản, để `""` nếu không chắc |
+| `lang` | `"vi"` hoặc `"en"` |
+| `shelf` | Một trong: `thiet-ke`, `lap-trinh`, `nghien-cuu`, `kinh-dien`, `lien-nganh`, `viet-nam` |
+| `license` | Tên giấy phép, ví dụ `"CC BY-NC-ND 4.0"` hoặc `"Public domain"` |
+| `license_url` | Link văn bản giấy phép (bảng ở cuối file này); mức C để `""` |
+| `level` | `"A"`, `"B1"`, `"B2"` hoặc `"C"` |
+| `translatable` | `true` nếu dịch được (mức A, hoặc B1 không giữ quyền dịch), ngược lại `false` |
+| `source_name` | Tên nguồn, ví dụ `"Project Gutenberg #3691"` |
+| `source_url` | Link trang nguồn chính thức |
+| `files` | Danh sách file, ví dụ `[{"type": "epub", "path": "files/little-wars/little-wars.epub"}]`; mức C để `[]` |
+| `note` | 1–2 câu tiếng Việt: vì sao người làm game hay người làm sáng tạo nên đọc |
+| `exceptions` | Ngoại lệ của giấy phép; không có thì `""` |
+
+Thứ tự các cuốn trong file không quan trọng; site tự xếp theo kệ.
+
+### 2.4. Commit và push
+
+**Bằng Fork:** mở repo ludo-books → tab Local Changes → tick các file đã đổi → viết mô tả ngắn, ví dụ "Thêm sách Little Wars" → Commit → bấm Push.
+
+**Bằng github.com:** vào repo → mở `data/books.json` → bấm biểu tượng bút chì → sửa → Commit changes. Để thêm file sách: vào thư mục `files` → Add file → Upload files (tối đa 25 MB mỗi file khi tải qua web).
+
+---
+
+## 3. Sửa hoặc gỡ một cuốn
+
+- **Sửa thông tin:** sửa mục đó trong `data/books.json`, commit, push.
+- **Gỡ sách** (ví dụ có yêu cầu từ bên giữ quyền): xoá mục đó trong `data/books.json` và xoá thư mục `files/<slug>/`, commit với mô tả "Gỡ sách … theo yêu cầu", push. Trả lời người yêu cầu qua contact@ludo.school.
+
+## 4. Thêm hoặc đổi tên kệ
+
+Kệ nằm ở đầu `data/books.json`, phần `"shelves"`: mỗi kệ có `id`, `name`, `blurb`. Thêm kệ mới thì cần thêm cả màu trong `assets/style.css`, dòng `--s-<id>:#mã-màu;` trong phần `:root`.
+
+## 5. Khi build báo lỗi
+
+Vào tab **Actions** → bấm vào lần chạy có dấu X đỏ → bước "Kiểm tra dữ liệu và build". Lỗi được ghi bằng tiếng Việt, kèm tên cuốn sách, ví dụ:
+
+```
+Dữ liệu sách có lỗi, chưa build:
+  - «Creating Games»: kệ "abc" không có. Kệ hợp lệ: thiet-ke, lap-trinh, ...
+```
+
+Sửa đúng chỗ đó, commit và push lại. Trong lúc có lỗi, site vẫn giữ bản đúng gần nhất, không bị hỏng.
+
+Lỗi hay gặp nhất là sai cú pháp JSON: thiếu dấu phẩy giữa hai mục, thừa dấu phẩy sau mục cuối, quên đóng ngoặc kép. Dán nội dung file vào jsonlint.com để tìm dòng sai.
+
+## 6. Xem thử trên máy trước khi push (không bắt buộc)
+
+Nếu máy có Python 3, mở Terminal tại thư mục repo và chạy:
+
+```
+python3 build.py
+python3 -m http.server -d docs 8000
+```
+
+rồi mở http://localhost:8000. Thư mục `docs/` chỉ để xem thử, không được commit (đã có trong `.gitignore`).
+
+---
+
+## Link giấy phép hay dùng
+
+| Giấy phép | `license_url` |
+|---|---|
+| Public domain | https://creativecommons.org/publicdomain/mark/1.0/ |
+| CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/ |
+| CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/ |
+| CC BY-NC 4.0 | https://creativecommons.org/licenses/by-nc/4.0/ |
+| CC BY-NC-SA 4.0 | https://creativecommons.org/licenses/by-nc-sa/4.0/ |
+| CC BY-ND 4.0 | https://creativecommons.org/licenses/by-nd/4.0/ |
+| CC BY-NC-ND 4.0 | https://creativecommons.org/licenses/by-nc-nd/4.0/ |
+
+Phiên bản cũ (3.0, 2.5…) chỉ cần đổi số trong link, ví dụ `.../licenses/by/3.0/`.
+
+## Nguồn sách đáng tin cậy
+
+Project Gutenberg, Standard Ebooks, Wikisource tiếng Việt (vi.wikisource.org), ETC Press (press.etc.cmu.edu), OAPEN (library.oapen.org), DOAB (directory.doabooks.org), MIT Press Direct (mục open access), Open Textbook Library (open.umn.edu/opentextbooks), Pressbooks, Gallica (gallica.bnf.fr).

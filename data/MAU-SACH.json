@@ -1,0 +1,17 @@
+{
+  "slug": "ten-sach-khong-dau",
+  "title": "Tên sách",
+  "authors": ["Tên tác giả"],
+  "year": "2024",
+  "lang": "en",
+  "shelf": "thiet-ke",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "level": "B1",
+  "translatable": true,
+  "source_name": "Tên nguồn",
+  "source_url": "https://...",
+  "files": [{"type": "epub", "path": "files/ten-sach-khong-dau/ten-sach-khong-dau.epub"}],
+  "note": "Một hai câu: vì sao người làm game hay người làm sáng tạo nên đọc.",
+  "exceptions": ""
+}

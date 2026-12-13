@@ -16,6 +16,52 @@ LEVEL_NAME = {"A": "Phạm vi công cộng", "B1": "Giấy phép mở, dịch đ
 e = html.escape
 
 
+REQUIRED = ["slug", "title", "authors", "year", "lang", "shelf", "license", "license_url", "level",
+            "translatable", "source_name", "source_url", "files", "note", "exceptions"]
+
+
+def validate():
+    """Kiểm tra data/books.json trước khi build. Báo lỗi bằng tiếng Việt và dừng nếu có lỗi."""
+    errs, seen = [], set()
+    for i, b in enumerate(BOOKS, 1):
+        name = b.get("title") or f"sách thứ {i}"
+        missing = [k for k in REQUIRED if k not in b]
+        if missing:
+            errs.append(f"«{name}»: thiếu trường {', '.join(missing)}")
+            continue
+        if b["slug"] in seen:
+            errs.append(f"«{name}»: slug \"{b['slug']}\" bị trùng với một cuốn khác")
+        seen.add(b["slug"])
+        if not b["slug"] or b["slug"] != b["slug"].lower() or " " in b["slug"]:
+            errs.append(f"«{name}»: slug chỉ dùng chữ thường không dấu, số và dấu gạch ngang")
+        if b["shelf"] not in SHELVES:
+            errs.append(f"«{name}»: kệ \"{b['shelf']}\" không có. Kệ hợp lệ: {', '.join(SHELVES)}")
+        if b["level"] not in LEVEL_NAME:
+            errs.append(f"«{name}»: mức \"{b['level']}\" không hợp lệ. Chỉ dùng A, B1, B2, C")
+        if b["lang"] not in ("vi", "en"):
+            errs.append(f"«{name}»: lang chỉ là \"vi\" hoặc \"en\"")
+        if b["level"] == "C" and b["files"]:
+            errs.append(f"«{name}»: sách mức C (chỉ đọc tại nguồn) không được có file lưu trên site")
+        if b["level"] == "B2" and b["translatable"]:
+            errs.append(f"«{name}»: sách mức B2 (có ND) không thể đánh dấu dịch được")
+        if b["level"] in ("A", "B1", "B2") and not b["license_url"]:
+            errs.append(f"«{name}»: thiếu link giấy phép (license_url)")
+        if not str(b["source_url"]).startswith("http"):
+            errs.append(f"«{name}»: source_url phải là một đường dẫn http(s)")
+        for f in b["files"]:
+            if f.get("type") not in ("epub", "pdf"):
+                errs.append(f"«{name}»: file chỉ nhận loại epub hoặc pdf")
+            if not (ROOT / f.get("path", "")).exists():
+                errs.append(f"«{name}»: không thấy file {f.get('path')} trong repo")
+            elif (ROOT / f["path"]).stat().st_size > 95 * 1024 * 1024:
+                errs.append(f"«{name}»: file {f['path']} lớn hơn 95 MB, GitHub không nhận")
+    if errs:
+        print("Dữ liệu sách có lỗi, chưa build:")
+        for x in errs:
+            print("  -", x)
+        raise SystemExit(1)
+
+
 def authors(b):
     return ", ".join(b["authors"])
 
@@ -207,14 +253,13 @@ def build_static_pages():
 
 
 def main():
+    validate()
     if OUT.exists():
         shutil.rmtree(OUT)
     (OUT / "sach").mkdir(parents=True)
     shutil.copytree(ROOT / "assets", OUT / "assets")
     shutil.copytree(ROOT / "files", OUT / "files")
     for b in BOOKS:
-        for f in b["files"]:
-            assert (ROOT / f["path"]).exists(), f["path"]
         build_book(b)
     build_index()
     build_reader()
