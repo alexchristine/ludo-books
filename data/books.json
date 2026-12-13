@@ -45,26 +45,45 @@
         "Ian Schreiber"
       ],
       "year": "2009",
-      "lang": "en",
-      "shelf": "thiet-ke",
+      "lang": "vi",
+      "shelf": "tieng-viet",
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0/",
       "level": "B1",
       "translatable": true,
-      "source_name": "Blog khoá học của tác giả",
+      "source_name": "Nguyên tác tiếng Anh (blog của tác giả)",
       "source_url": "https://gamedesignconcepts.wordpress.com",
-      "files": [],
-      "note": "Một khoá thiết kế game nhập môn trọn vẹn, chia thành các \"level\" từ định nghĩa game đến làm thử board game. Giấy phép CC BY cho phép dịch và dùng trong lớp học, chỉ cần ghi công tác giả.",
-      "exceptions": "",
-      "links": [],
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/game-design-concepts-vi/cac-khai-niem-thiet-ke-game.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/game-design-concepts-vi/cac-khai-niem-thiet-ke-game.pdf"
+        }
+      ],
+      "note": "Bản dịch tiếng Việt trọn 20 Level của khoá thiết kế game nhập môn Game Design Concepts: từ định nghĩa game, vòng lặp thiết kế, cơ chế và động lực, tới playtest, cân bằng và giao diện.",
+      "exceptions": "Đường dẫn trong sách trỏ về tài liệu gốc năm 2009; một số trang có thể đã không còn. Hai ảnh có bản quyền riêng trong bài gốc không được đưa vào.",
+      "links": [
+        {
+          "label": "Nguyên tác tiếng Anh (blog của tác giả)",
+          "url": "https://gamedesignconcepts.wordpress.com"
+        },
+        {
+          "label": "Bản dịch từng Level và biên bản soát (GitHub)",
+          "url": "https://github.com/alexchristine/ludo-books/tree/main/translations/game-design-concepts"
+        }
+      ],
       "cover": {
-        "path": "assets/covers/game-design-concepts.jpg",
+        "path": "assets/covers/game-design-concepts-vi.jpg",
         "source_name": "Wikimedia Commons",
         "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg",
         "art": "Trò chơi của trẻ em, Pieter Bruegel Cha (1560)",
         "license": "Public domain"
       },
-      "vi_translation": "Có bản dịch tiếng Việt trọn bộ của Ludo School: Các khái niệm thiết kế game"
+      "vi_translation": "Ludo School dịch (Gemini dịch lượt đầu, Claude đối chiếu và biên tập), 2026",
+      "vi_title": "Các khái niệm thiết kế game"
     },
     {
       "slug": "creating-games",
@@ -1660,52 +1679,6 @@
       "vi_title": "Thiết kế game: Cảm nhận và tương tác"
     },
     {
-      "slug": "cac-khai-niem-thiet-ke-game",
-      "title": "Các khái niệm thiết kế game",
-      "authors": [
-        "Ian Schreiber"
-      ],
-      "year": "2009",
-      "lang": "vi",
-      "shelf": "tieng-viet",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0/",
-      "level": "B1",
-      "translatable": true,
-      "source_name": "Bản dịch của Ludo School (kho mã nguồn Ludo Books)",
-      "source_url": "https://github.com/alexchristine/ludo-books/tree/main/translations/game-design-concepts",
-      "files": [
-        {
-          "type": "epub",
-          "path": "files/game-design-concepts-vi/cac-khai-niem-thiet-ke-game.epub"
-        },
-        {
-          "type": "pdf",
-          "path": "files/game-design-concepts-vi/cac-khai-niem-thiet-ke-game.pdf"
-        }
-      ],
-      "note": "Bản dịch tiếng Việt trọn 20 Level của khoá thiết kế game nhập môn Game Design Concepts: từ định nghĩa game, vòng lặp thiết kế, cơ chế và động lực, tới playtest, cân bằng và giao diện.",
-      "exceptions": "Đường dẫn trong sách trỏ về tài liệu gốc năm 2009; một số trang có thể đã không còn. Hai ảnh có bản quyền riêng trong bài gốc không được đưa vào.",
-      "vi_translation": "Ludo School dịch (Gemini dịch lượt đầu, Claude đối chiếu và biên tập), 2026",
-      "cover": {
-        "path": "assets/covers/game-design-concepts-vi.jpg",
-        "source_name": "Wikimedia Commons",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg",
-        "art": "Trò chơi của trẻ em, Pieter Bruegel Cha (1560)",
-        "license": "Public domain"
-      },
-      "links": [
-        {
-          "label": "Nguyên tác tiếng Anh (blog của tác giả)",
-          "url": "https://gamedesignconcepts.wordpress.com"
-        },
-        {
-          "label": "Bản dịch từng Level và biên bản soát (GitHub)",
-          "url": "https://github.com/alexchristine/ludo-books/tree/main/translations/game-design-concepts"
-        }
-      ]
-    },
-    {
       "slug": "homo-ludens",
       "title": "Homo Ludens: A Study of the Play-Element in Culture",
       "authors": [
@@ -2749,5 +2722,8 @@
       "source_url": "https://www.youtube.com/watch?v=SqFu5O-oPmU",
       "note": "Tác giả Braid đối chiếu cơ chế \"hộp Skinner\" trong tâm lý học với World of Warcraft và FarmVille, và hỏi game đang cho người chơi ý nghĩa hay đang lấy đi thời gian sống của họ."
     }
-  ]
+  ],
+  "redirects": {
+    "sach/cac-khai-niem-thiet-ke-game.html": "sach/game-design-concepts.html"
+  }
 }

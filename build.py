@@ -414,7 +414,7 @@ def build_static_pages():
 <h2>Đọc thế nào</h2>
 <p>Sách EPUB đọc ngay trên trình duyệt: lật trang hoặc cuộn dọc, đổi cỡ chữ, chọn nền sáng, nền giấy hoặc nền tối. Sách PDF mở bằng trình xem của trình duyệt. Cuốn nào lưu trên Ludo Lab cũng tải về được. Bài viết, video và bài nói mở tại trang gốc.</p>
 <h2>Bản dịch của Ludo School</h2>
-<p>Với tác phẩm có giấy phép cho phép dịch, Ludo School dịch sang tiếng Việt. Bản đầu tiên là <a href="sach/cac-khai-niem-thiet-ke-game.html">Các khái niệm thiết kế game</a>, bản dịch trọn bộ khoá Game Design Concepts của Ian Schreiber.</p></div>"""
+<p>Với tác phẩm có giấy phép cho phép dịch, Ludo School dịch sang tiếng Việt. Bản đầu tiên là <a href="sach/game-design-concepts.html">Các khái niệm thiết kế game</a>, bản dịch trọn bộ khoá Game Design Concepts của Ian Schreiber.</p></div>"""
     (OUT / "gioi-thieu.html").write_text(page("Giới thiệu · Ludo Lab", about, current="gioi-thieu.html", path="gioi-thieu.html"), encoding="utf-8")
     nf = '<div class="prose"><h1>Không tìm thấy trang này</h1><p>Đường dẫn có thể đã đổi. <a href="index.html">Quay lại thư viện</a>.</p></div>'
     (OUT / "404.html").write_text(page("Không tìm thấy · Ludo Lab", nf), encoding="utf-8")
@@ -436,6 +436,9 @@ def main():
         build_collections()
     (OUT / "CNAME").write_text("lab.ludo.school\n")
     (OUT / ".nojekyll").write_text("")
+    for old, new in DATA.get("redirects", {}).items():  # đường dẫn cũ chuyển sang trang mới
+        (OUT / old).parent.mkdir(parents=True, exist_ok=True)
+        (OUT / old).write_text(f'<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={SITE}{new}"><link rel="canonical" href="{SITE}{new}"><a href="{SITE}{new}">{SITE}{new}</a>', encoding="utf-8")
     print(f"Đã build {len(BOOKS)} mục vào {OUT}")
 
 

@@ -84,6 +84,10 @@ Thứ tự các cuốn trong file không quan trọng; site tự xếp theo kệ
 
 Dùng cho sách hay nhưng còn bản quyền. Không đặt file sách, `files` để `[]`, `translatable` để `false`, `license` ghi `"Còn bản quyền"`, `license_url` để `""`. `source_url` là nơi tìm sách: trang nhà xuất bản, hiệu sách, hoặc link tìm trên WorldCat dạng `https://search.worldcat.org/search?q=Ten+sach+Tac+gia`. Phần quan trọng nhất là `review`: 2–3 đoạn, nói sách bàn về gì, ý chính, và ai nên đọc. Không chép nguyên văn đoạn nào trong sách quá một câu ngắn.
 
+### 2.5b. Sách đã có bản tiếng Việt
+
+Mỗi tác phẩm chỉ có **một** mục. Khi đã có bản tiếng Việt (do Ludo School dịch hay đã xuất bản), sửa ngay mục cũ: thêm `vi_title` (tên tiếng Việt, hiện làm tên chính; tên gốc tự ghi bên trong trang), `vi_translation` (người dịch, nhà xuất bản), đổi `lang` thành `"vi"`, đổi bìa và file sang bản tiếng Việt nếu có. Không tạo mục mới. Nếu lỡ đã đăng một trang riêng, thêm đường dẫn cũ vào `redirects` ở cuối `data/books.json` để link cũ vẫn chạy.
+
 ### 2.6. Thêm bài viết, bài báo, video essay hoặc bài nói
 
 Ludo Lab không chỉ có sách. Mỗi mục trong `data/books.json` có trường `kind`:
