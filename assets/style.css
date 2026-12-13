@@ -156,3 +156,9 @@ body.reader.sepia{--paper:#f1e7d3;--ink:#3b2f22;--muted:#6f604c;--rule:#d8c9ab}
 .review h2{font:500 20px/1.3 var(--serif);margin:0 0 10px}
 .review p{font:400 17px/1.75 var(--serif);margin:0 0 14px}
 .spine.cur{opacity:.72}
+.readers{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid rgba(27,36,51,.18)}
+.rq{margin:0 0 1.25rem;padding:0 0 0 1rem;border-left:3px solid var(--accent,#2c4fa3)}
+.rq blockquote{margin:0}
+.rq blockquote p{font-family:Literata,serif;font-size:1.08rem;line-height:1.6;margin:0 0 .35rem}
+.rq figcaption{font-size:.85rem;color:#5a6475}
+.orig{margin:.2rem 0 .4rem;color:#5a6475}

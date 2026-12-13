@@ -241,7 +241,15 @@
             "url": "https://www.goodreads.com/book/show/8437138-invent-your-own-computer-games-with-python"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Một cuốn sách tuyệt vời để dạy trẻ em bắt đầu học lập trình.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/8437138-invent-your-own-computer-games-with-python"
+          }
+        ]
       }
     },
     {
@@ -294,7 +302,15 @@
             "url": "https://www.goodreads.com/book/show/16123828-the-nature-of-code"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Giản dị và thanh nhã khi mô tả các quy luật của tự nhiên bằng code.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/16123828-the-nature-of-code"
+          }
+        ]
       }
     },
     {
@@ -343,7 +359,15 @@
             "url": "https://www.goodreads.com/book/show/15499449-game-programming-patterns"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Viết bằng tình yêu lập trình, đầy cá tính và duyên dáng.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/15499449-game-programming-patterns"
+          }
+        ]
       }
     },
     {
@@ -631,7 +655,15 @@
             "url": "https://www.goodreads.com/book/show/378977.Little_Wars"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Cuốn sách nhỏ này nằm ở gốc rễ của mọi wargame và game nhập vai.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/378977.Little_Wars"
+          }
+        ]
       }
     },
     {
@@ -693,7 +725,15 @@
             "url": "https://www.goodreads.com/book/show/29967.Floor_Games"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Đây là Wells ở lúc tinh nghịch nhất, theo đúng nghĩa đen.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/29967.Floor_Games"
+          }
+        ]
       }
     },
     {
@@ -879,7 +919,15 @@
             "url": "https://www.goodreads.com/book/show/904538.The_Book_of_Tea"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Được viết theo lối rất thơ và rất triết lý.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/904538.The_Book_of_Tea"
+          }
+        ]
       }
     },
     {
@@ -1122,7 +1170,15 @@
             "url": "https://www.goodreads.com/book/show/106728.The_Timeless_Way_of_Building"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Một bản tụng ca cho cái đẹp và sự khiêm nhường, nói với tâm hồn.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/106728.The_Timeless_Way_of_Building"
+          }
+        ]
       }
     },
     {
@@ -1186,7 +1242,15 @@
             "url": "https://www.goodreads.com/book/show/79766.A_Pattern_Language"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Đây là cuốn sách đã khơi dậy niềm say mê kiến trúc và thiết kế nhà ở trong tôi.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/79766.A_Pattern_Language"
+          }
+        ]
       }
     },
     {
@@ -1248,7 +1312,15 @@
             "url": "https://www.goodreads.com/book/show/176698.Rules_of_Play"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Dựng nên một lý thuyết đầy đủ cho thiết kế game, như một lĩnh vực riêng.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/176698.Rules_of_Play"
+          }
+        ]
       }
     },
     {
@@ -1379,8 +1451,17 @@
             "url": "https://lizengland.com/blog/2014/12/review-the-art-of-game-design-by-jesse-schell/"
           }
         ],
-        "checked": "13/12/2026"
-      }
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Một tác phẩm viết bằng tình yêu, của người hiểu rõ vì sao game vui.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/3396933-the-art-of-game-design"
+          }
+        ]
+      },
+      "vi_title": "Nghệ thuật thiết kế game"
     },
     {
       "slug": "advanced-game-design",
@@ -1441,7 +1522,15 @@
             "url": "https://www.goodreads.com/book/show/35135766-advanced-game-design"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Tài liệu tuyệt vời về tư duy hệ thống nói chung.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/35135766-advanced-game-design"
+          }
+        ]
       }
     },
     {
@@ -1499,7 +1588,15 @@
             "url": "https://www.goodreads.com/book/show/3385050-game-feel"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Một cái nhìn thú vị về chuyện điều khiển trong game có “cảm giác”.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/3385050-game-feel"
+          }
+        ]
       }
     },
     {
@@ -1560,7 +1657,15 @@
             "url": "https://www.goodreads.com/book/show/233221.Homo_Ludens"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Niềm say mê của tác giả cuốn lấy trí tưởng tượng của bạn.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/233221.Homo_Ludens"
+          }
+        ]
       }
     },
     {
@@ -1682,7 +1787,15 @@
             "url": "https://www.goodreads.com/book/show/102920.Understanding_Comics"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Một cuốn sách về nghệ thuật và triết học, cải trang thành sách về truyện tranh.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/102920.Understanding_Comics"
+          }
+        ]
       }
     },
     {
@@ -1792,7 +1905,15 @@
             "url": "https://www.goodreads.com/book/show/23461342-the-aesthetic-of-play"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Upton đập tan lối nghĩ rằng game không thể là nghệ thuật.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/23461342-the-aesthetic-of-play"
+          }
+        ]
       }
     },
     {
@@ -1849,7 +1970,15 @@
             "url": "https://www.goodreads.com/book/show/34759584-situational-game-design"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Cuối cùng tôi đã tìm được một cuốn để giới thiệu cách thiết kế từ trên xuống.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/34759584-situational-game-design"
+          }
+        ]
       }
     },
     {
@@ -1958,7 +2087,15 @@
             "url": "https://www.goodreads.com/book/show/48765399-games"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Nó cho tôi một ngôn ngữ hoàn toàn mới để nghĩ về nghệ thuật, cái đẹp, quyền chủ động.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/48765399-games"
+          }
+        ]
       }
     },
     {
@@ -2004,7 +2141,15 @@
             "url": "https://www.goodreads.com/book/show/13183103-characteristics-of-games"
           }
         ],
-        "checked": "13/12/2026"
+        "checked": "13/12/2026",
+        "quotes": [
+          {
+            "text": "Bàn sâu về một chủ đề đơn giản mà không hề đơn giản hoá.",
+            "who": "Một độc giả",
+            "site": "Goodreads",
+            "url": "https://www.goodreads.com/book/show/13183103-characteristics-of-games"
+          }
+        ]
       }
     },
     {
