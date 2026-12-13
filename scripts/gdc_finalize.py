@@ -1,6 +1,6 @@
 """Ghép bản dịch Gemini (raw/gemini-level-NN.md) với bản gốc (level-NN.en.md) thành level-NN.vi.md và kiểm tra tự động.
 Dùng: python3 gdc_finalize.py NN"""
-import re, sys, pathlib
+import re, sys, pathlib, urllib.parse
 n = int(sys.argv[1]); D = pathlib.Path(__file__).resolve().parents[1] / 'translations/game-design-concepts'
 en = (D / f'level-{n:02d}.en.md').read_text(); raw = (D / f'raw/gemini-level-{n:02d}.md').read_text()
 def paras(t):
@@ -19,6 +19,7 @@ for line in en.split('\n'):
     if m: last = int(m.group(1))
     elif line.startswith('!['): imgs.setdefault(last, []).append(line)
 def fix(t):
+    t = re.sub(r'\(https://www\.google\.com/search\?q=(mailto%3A[^)&]+)[^)]*\)', lambda m: '(' + urllib.parse.unquote(m.group(1)) + ')', t)  # Gemini đổi link mailto thành link tìm kiếm khi chép
     for a, b in [('khóa', 'khoá'), ('Khóa', 'Khoá'), ('hóa', 'hoá'), ('Hóa', 'Hoá'), ('tùy', 'tuỳ'), ('Tùy', 'Tuỳ'), ('thúy', 'thuý'), ('hòa', 'hoà'), ('Hòa', 'Hoà'), ('họa', 'hoạ'), ('Họa', 'Hoạ'), ('thỏa', 'thoả'), ('xóa', 'xoá'), ('Xóa', 'Xoá'), ('lòa', 'loà'), ('tòa', 'toà'), ('khỏe', 'khoẻ'), ('quý', 'quý'), ('tựa game', 'game'), ('Tựa game', 'Game'), ('mỹ cảm', 'thẩm mỹ'), ('Mỹ cảm', 'Thẩm mỹ'), ('Thông báo của khoá học', 'Thông báo khoá học'), ('Black Diamond', 'Kim cương đen'), ('Blue Square', 'Ô vuông xanh dương'), ('Green Circle', 'Vòng tròn xanh lá'), ('*Chess*', 'cờ vua'), ('*Basketball*', 'bóng rổ'), ('*Go*', 'cờ vây')]:
         t = t.replace(a, b)
     t = re.sub(r'(^|[.!?:]\s+|- )(cờ|bóng) ', lambda m: m.group(1) + m.group(2).capitalize() + ' ', t)
