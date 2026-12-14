@@ -57,7 +57,7 @@ aw, ah = art.size; tw, th = W, H - band
 cw = int(aw * 0.894); ch = int(cw * th / tw); x0 = (aw - cw) // 2; y0 = int(ah * 0.08)
 art = art.crop((x0, y0, x0 + cw, y0 + ch)).resize((tw, th), Image.LANCZOS)
 cover.paste(art, (0, 0))
-dr.rectangle((0, H - band, W, H - band + 10), fill="#a64200")
+dr.rectangle((0, H - band, W, H - band + 10), fill="#57514a")   # màu kệ lien-nganh
 yy = H - band + 40
 dr.text((40, yy), "TRÀ THƯ", font=tf, fill="#1a1a1a"); yy += int(tf.size * 1.3)
 dr.text((40, yy + 8), "Okakura Kakuzō", font=ImageFont.truetype(str(F / "BeVietnamPro-Regular.ttf"), 22), fill="#57514a")
