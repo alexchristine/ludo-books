@@ -811,7 +811,7 @@
       ],
       "year": "1884",
       "lang": "en",
-      "shelf": "lien-nganh",
+      "shelf": "tieng-viet",
       "license": "Public domain",
       "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
       "level": "A",
@@ -821,12 +821,20 @@
       "files": [
         {
           "type": "epub",
-          "path": "files/flatland/flatland.epub"
+          "path": "files/flatland-vi/xu-phang.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/flatland-vi/xu-phang.pdf"
         }
       ],
-      "note": "Một hình vuông sống trong thế giới hai chiều gặp một quả cầu. Hình học, châm biếm xã hội và worldbuilding trong cùng một cuốn sách mỏng.",
+      "note": "Bản dịch tiếng Việt trọn vẹn cuốn tiểu thuyết năm 1884, kèm 12 hình vẽ của tác giả. Một Hình Vuông sống trong thế giới hai chiều được một Quả Cầu mở mắt cho thấy chiều thứ ba. Bài tập worldbuilding mẫu mực: từ một luật hình học, Abbott suy ra cả kiến trúc, giai cấp, tôn giáo và cách người ta nhìn thấy nhau.",
       "exceptions": "",
       "links": [
+        {
+          "label": "Bản in tiếng Việt: Xứ Phẳng: Du hành vào cõi đa chiều (Hồ Hồng Đăng dịch, Nhã Nam, 2020) tại Fahasa",
+          "url": "https://www.fahasa.com/xu-phang-du-hanh-vao-coi-da-chieu.html"
+        },
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Flatland"
@@ -845,9 +853,11 @@
         }
       ],
       "cover": {
-        "path": "assets/covers/flatland.jpg",
-        "source_name": "Open Library",
-        "source_url": "https://openlibrary.org/works/OL118388W"
+        "path": "assets/covers/flatland-vi.jpg",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/28260",
+        "art": "Melencolia I, Albrecht Dürer (1514)",
+        "license": "CC0"
       },
       "readers": {
         "summary": [
@@ -863,7 +873,9 @@
           }
         ],
         "checked": "13/12/2026"
-      }
+      },
+      "vi_title": "Xứ Phẳng",
+      "vi_translation": "Ludo School dịch, 2026"
     },
     {
       "slug": "the-book-of-tea",
