@@ -7,4 +7,4 @@
 - Thuật ngữ: Teaism = Trà đạo; tea-room = trà thất; tea-master = trà sư; the Imperfect = cái Không toàn vẹn; the Vacuum = Hư không; Zennism = Thiền tông; Chaking = Trà Kinh. Tên Trung Hoa theo âm Hán Việt (Lão Tử, Trang Tử, Lục Vũ, Liệt Tử); tên Nhật theo phiên âm Latinh hiện đại (Rikyū, Kobori Enshū); giữ nguyên *tokonoma*, *roji*, *machiai*, *kakemono*. Đã kiểm tra không còn sót cách viết cũ (Rikiu, Laotse, Luwuh, Enshiu).
 - Phần "Về bản dịch" ghi chú bối cảnh 1906 (so sánh Đông và Tây theo cách nhìn của thời ấy), bản dịch giữ nguyên.
 - Bìa chữ theo nhận diện Ludo School, hình chén trà (`scripts/bot_build_book.py`). EPUB và PDF A5 75 trang.
-- Tên sách tiếng Việt và duyệt cuối: chờ Hùng Vũ.
+- Tên sách "Trà thư" và bản dịch: Hùng Vũ duyệt ngày 14/12/2026.
