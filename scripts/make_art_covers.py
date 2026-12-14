@@ -15,6 +15,8 @@ NAMES = {  # tên tranh tiếng Việt, hoạ sĩ, năm
  "viet-nam-phong-tuc": ("Hũ gốm có nắp", "gốm Việt Nam", "thế kỷ 15"),
  "the-well-read-game": ("Cô gái đọc sách", "Jean Honoré Fragonard", "khoảng 1769"),
  "characteristics-of-games": ("Những người chơi bài", "Paul Cézanne", "khoảng 1890"),
+ "iee-vol-1-shape-language": ("Một chiều Chủ nhật trên đảo La Grande Jatte", "Georges Seurat", "1884–1886"),
+ "iee-vol-2-method-walkthrough": ("Những vũ công áo vàng (Trong cánh gà)", "Edgar Degas", "1874–1876"),
 }
 SH = {"thiet-ke": "#c84e00", "lap-trinh": "#1614f4", "nghien-cuu": "#983a34", "kinh-dien": "#ca0013", "lien-nganh": "#57514a", "viet-nam": "#000072", "tieng-viet": "#a64200"}
 meta = json.loads((SRC / "meta.json").read_text(encoding="utf-8"))
@@ -26,7 +28,7 @@ def lit(sz, w=700):
     return f
 def wrap(dr, text, font, width):
     out, cur = [], ""
-    for w in text.split():
+    for w in text.split(" "):
         t = (cur + " " + w).strip()
         if dr.textlength(t, font=font) <= width: cur = t
         else: out.append(cur); cur = w
@@ -40,7 +42,7 @@ for b in d["books"]:
     im = Image.open(SRC / f"{s}.jpg").convert("RGB")
     sc = max(W / im.width, H / im.height); im = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)
     x = (im.width - W) // 2; y = (im.height - H) // 3; im = im.crop((x, y, x + W, y + H))
-    dr = ImageDraw.Draw(im); title = (b.get("vi_title") or b["title"].split(":")[0]).upper()
+    dr = ImageDraw.Draw(im); title = (b.get("vi_title") or b["title"].split(":")[0]).upper().replace("VOL. ", "VOL.\u00a0")   # giữ "VOL. 2" trên một dòng
     f = lit(40 if len(title) < 28 else 32); lines = wrap(dr, title, f, W - 80)
     band = 70 + len(lines) * int(f.size * 1.3) + 40
     dr.rectangle((0, H - band, W, H), fill="#efe9dd"); dr.rectangle((0, H - band, W, H - band + 10), fill=SH[b["shelf"]])

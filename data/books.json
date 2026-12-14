@@ -2294,6 +2294,86 @@
       }
     },
     {
+      "slug": "iee-vol-1-shape-language",
+      "title": "Interactive Empathy and Embodiment Method, Vol. 1: Shape Language and Composition Fundamentals",
+      "lang": "en",
+      "shelf": "thiet-ke",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "source_name": "Gumroad (Solarski Studio)",
+      "source_url": "https://solarskistudio.gumroad.com/l/RHZVpM",
+      "authors": [
+        "Chris Solarski"
+      ],
+      "year": "2021",
+      "exceptions": "Solarski Studio tự phát hành dạng PDF, bán theo bộ 2 tập (15 USD).",
+      "note": "Tập nền của phương pháp IEE: ngôn ngữ hình khối và bố cục, học từ hội hoạ cổ điển rồi áp vào màn chơi, nhân vật và chuyển động trong game. 91 trang.",
+      "review": [
+        "Chris Solarski bắt đầu nghề ở London Studio của Sony Computer Entertainment với vai trò hoạ sĩ nhân vật và môi trường, rồi rẽ sang vẽ sơn dầu chân dung. Tập 1 là phần nền cho phương pháp Interactive Empathy and Embodiment (IEE) của ông: nhìn lại di sản hội hoạ mà game thừa hưởng, và học cách hình tròn, hình vuông, hình tam giác cùng các đường bố cục gợi ra cảm giác trong người xem.",
+        "Sách ngắn, nhiều hình, đi từ tranh cổ điển tới ảnh concept của game hiện đại. Hợp với hoạ sĩ, level designer và bất kỳ ai muốn có từ vựng thị giác để nói về cảm giác mà một khung hình tạo ra. Nên đọc trước tập 2."
+      ],
+      "links": [
+        {
+          "label": "Tập 2: Method Walkthrough",
+          "url": "https://lab.ludo.school/sach/iee-vol-2-method-walkthrough"
+        },
+        {
+          "label": "Các sách khác của tác giả (Solarski Studio)",
+          "url": "https://www.solarskistudio.com/books"
+        }
+      ],
+      "cover": {
+        "path": "assets/covers/iee-vol-1-shape-language.jpg",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/27992",
+        "art": "Một chiều Chủ nhật trên đảo La Grande Jatte, Georges Seurat (1884–1886)",
+        "license": "CC0"
+      }
+    },
+    {
+      "slug": "iee-vol-2-method-walkthrough",
+      "title": "Interactive Empathy and Embodiment Method, Vol. 2: Method Walkthrough",
+      "lang": "en",
+      "shelf": "thiet-ke",
+      "license": "Còn bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "source_name": "Gumroad (Solarski Studio)",
+      "source_url": "https://solarskistudio.gumroad.com/l/RHZVpM",
+      "authors": [
+        "Chris Solarski"
+      ],
+      "year": "2021",
+      "exceptions": "Solarski Studio tự phát hành dạng PDF, bán theo bộ 2 tập (15 USD).",
+      "note": "Hướng dẫn từng bước thiết kế game và trải nghiệm tương tác lấy sự thấu cảm qua cơ thể làm nguyên tắc tổ chức, từ ý tưởng tới làm mẫu. Có bài tập thực hành. 241 trang.",
+      "review": [
+        "Câu hỏi xuất phát của Solarski: nếu thấu cảm, chứ không phải xung đột, là nguyên tắc tổ chức của thiết kế game thì sao? Phương pháp đi \"từ trong ra ngoài\": trước hết xác định trạng thái cơ thể và cảm giác vận động mà người chơi cần trải qua, rồi mới thiết kế cơ chế, chuyển động, hình khối và âm thanh để gợi ra trạng thái ấy. Ông dựa trên lý thuyết diễn xuất, khoa học thần kinh, tâm lý học và mỹ học về khuyết tật, cùng nghề vẽ truyền thống.",
+        "Tập 2 viết như một sách bài tập, có nhiều bài thực hành và link video, âm thanh, dùng được cho lớp học hay đào tạo nội bộ ở studio. Tác giả nói rõ đây là phương pháp còn đang thử nghiệm và hoàn thiện. Hợp với người làm game nhịp chậm, game kể chuyện, VR/AR, và những ai đang đi tìm cách thiết kế cảm xúc ngoài vòng lặp thắng thua."
+      ],
+      "links": [
+        {
+          "label": "Tập 1: Shape Language and Composition Fundamentals",
+          "url": "https://lab.ludo.school/sach/iee-vol-1-shape-language"
+        },
+        {
+          "label": "Các sách khác của tác giả (Solarski Studio)",
+          "url": "https://www.solarskistudio.com/books"
+        }
+      ],
+      "cover": {
+        "path": "assets/covers/iee-vol-2-method-walkthrough.jpg",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/18951",
+        "art": "Những vũ công áo vàng (Trong cánh gà), Edgar Degas (1874–1876)",
+        "license": "CC0"
+      }
+    },
+    {
       "slug": "the-grasshopper",
       "title": "The Grasshopper: Games, Life and Utopia",
       "authors": [
