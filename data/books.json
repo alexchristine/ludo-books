@@ -2668,6 +2668,34 @@
       "files": [],
       "exceptions": "",
       "lang": "en",
+      "slug": "conceptualizing-coziness",
+      "kind": "bai-bao",
+      "title": "Conceptualizing Coziness: Sonic Iyashikei, Furusato, and Musical Topics in Cozy Video Games",
+      "authors": [
+        "Adriana L. Ezekiel"
+      ],
+      "year": "2024",
+      "venue": "Luận văn thạc sĩ âm nhạc, Đại học Alabama",
+      "shelf": "nghien-cuu",
+      "source_name": "Kho lưu trữ Đại học Alabama",
+      "source_url": "https://ir.ua.edu/items/31d61c2f-50a4-4f8f-873d-8e11f167e9d4",
+      "note": "Vì sao nhạc của cozy game nghe \"ấm\"? Tác giả phân tích hơn 145 bản nhạc từ 27 cozy game, từ Harvest Moon tới Stardew Valley, và nối chúng với iyashikei (dòng truyện, phim \"chữa lành\" của Nhật), chất đồng quê và nỗi nhớ cố hương (furusato). Khi nhạc rời bỏ những đặc điểm ấy cũng là lúc cảm giác an toàn trong game bị phá vỡ.",
+      "thumb": {
+        "path": "assets/thumbs/conceptualizing-coziness.jpg",
+        "art": "Miyanokoshi, trong loạt Sáu mươi chín trạm đường Kisokaido, Utagawa Hiroshige (khoảng 1835–1838)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/11050"
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
       "slug": "formal-abstract-design-tools",
       "kind": "bai-viet",
       "title": "Formal Abstract Design Tools",
