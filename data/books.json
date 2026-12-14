@@ -873,7 +873,7 @@
       ],
       "year": "1906",
       "lang": "en",
-      "shelf": "lien-nganh",
+      "shelf": "tieng-viet",
       "license": "Public domain",
       "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
       "level": "A",
@@ -883,10 +883,14 @@
       "files": [
         {
           "type": "epub",
-          "path": "files/the-book-of-tea/the-book-of-tea.epub"
+          "path": "files/the-book-of-tea-vi/tra-thu.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/the-book-of-tea-vi/tra-thu.pdf"
         }
       ],
-      "note": "Trà đạo như một nghệ thuật sống: sự không hoàn hảo, khoảng trống, nghi thức. Đọc như một bài học về trải nghiệm được thiết kế.",
+      "note": "Bản dịch tiếng Việt trọn vẹn cuốn sách năm 1906. Từ chén trà, Okakura đi qua Đạo giáo, Thiền tông, trà thất, nghệ thuật cắm hoa và các trà sư để nói về sống như một nghệ thuật. Đọc như một bài học về trải nghiệm được thiết kế: khoảng trống, sự gợi mở, cái Không toàn vẹn.",
       "exceptions": "",
       "links": [
         {
@@ -907,9 +911,9 @@
         }
       ],
       "cover": {
-        "path": "assets/covers/the-book-of-tea.jpg",
-        "source_name": "Open Library",
-        "source_url": "https://openlibrary.org/works/OL7095112W"
+        "path": "assets/covers/the-book-of-tea-vi.jpg",
+        "source_name": "Ludo Lab",
+        "source_url": "https://lab.ludo.school"
       },
       "readers": {
         "summary": [
@@ -933,7 +937,9 @@
             "url": "https://www.goodreads.com/book/show/904538.The_Book_of_Tea"
           }
         ]
-      }
+      },
+      "vi_title": "Trà thư",
+      "vi_translation": "Ludo School dịch, 2026"
     },
     {
       "slug": "hopes-and-fears-for-art",
