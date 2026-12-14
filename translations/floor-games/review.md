@@ -5,4 +5,4 @@
 - Soát mẫu theo câu với bản gốc (đoạn 7, 20 và các đoạn đầu mỗi chương): không thấy sai nghĩa. Đơn vị đo giữ nguyên.
 - Phần "Về bản dịch" có ghi chú về cách gọi chủng tộc, thuộc địa mang định kiến của năm 1911, bản dịch giữ nguyên.
 - Bìa chữ theo nhận diện Ludo School (`scripts/fg_build_book.py`).
-- Tên sách tiếng Việt và duyệt cuối: chờ Hùng Vũ.
+- Tên sách tiếng Việt và bản dịch: Hùng Vũ duyệt ngày 14/12/2026.

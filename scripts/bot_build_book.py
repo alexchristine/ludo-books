@@ -40,34 +40,28 @@ Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu v�
 Nguyên tác: Project Gutenberg #769, https://www.gutenberg.org/ebooks/769
 """
 md = T / "book.vi.md"; md.write_text(front + "\n\n" + book + "\n", encoding="utf-8")
-# Bìa: chữ trên nền giấy, theo nhận diện Ludo School, vẽ một chén trà
+# Bìa: tranh cổ điển thuộc phạm vi công cộng, theo kiểu bìa của scripts/make_art_covers.py (dải tên sách ở chân bìa).
+# Tranh: Katsushika Hokusai, "Nhà sư bán chổi đánh trà" (khoảng 1802), Art Institute of Chicago, CC0: https://www.artic.edu/artworks/23983
+# Tranh đặt phía trên dải tên để không che nhà sư ở cuối cuộn tranh.
 F = R / "scripts/fonts"
 def mont(sz):
     f = ImageFont.truetype(str(F / "Montserrat.ttf"), sz)
     try: f.set_variation_by_axes([700])
     except Exception: pass
     return f
-W, H, S = 600, 900, 3   # vẽ to gấp 3 rồi thu nhỏ cho mịn
-big = Image.new("RGB", (W * S, H * S), "#efe9dd"); d = ImageDraw.Draw(big)
-cx, cy = 300 * S, 400 * S
-d.ellipse((cx - 190 * S, cy - 250 * S, cx + 190 * S, cy + 130 * S), fill="#e4dccb")                 # vầng sáng
-d.pieslice((cx - 170 * S, cy - 150 * S, cx + 170 * S, cy + 150 * S), 0, 180, fill="#57514a")      # thân chén
-d.ellipse((cx - 170 * S, cy - 30 * S, cx + 170 * S, cy + 30 * S), fill="#a64200")                  # miệng chén
-d.ellipse((cx - 150 * S, cy - 20 * S, cx + 150 * S, cy + 20 * S), fill="#c84e00")                  # nước trà
-d.rectangle((cx - 60 * S, cy + 148 * S, cx + 60 * S, cy + 162 * S), fill="#57514a")                # chân chén
-import math
-for i, dx in enumerate((-55, 0, 55)):                                                              # làn hơi: ba đường cong
-    pts = [(cx + dx * S + 16 * S * math.sin(t / 18 + i * 2), cy - 55 * S - t * S) for t in range(0, 160 - 30 * (i % 2), 2)]
-    d.line(pts, fill="#ff751f", width=7 * S, joint="curve")
-cover = big.resize((W, H), Image.LANCZOS); dr = ImageDraw.Draw(cover)
-dr.rectangle((0, 640, W, 650), fill="#a64200")
-y = 640 + 36
-dr.text((40, y), "TRÀ THƯ", font=mont(52), fill="#1a1a1a"); y += 66
-s_ = ImageFont.truetype(str(F / "BeVietnamPro-Regular.ttf"), 21)
-dr.text((40, y + 6), "Bản dịch tiếng Việt của The Book of Tea", font=s_, fill="#57514a"); y += 40
-dr.text((40, y), "Okakura Kakuzō", font=ImageFont.truetype(str(F / "BeVietnamPro-Medium.ttf"), 21), fill="#1a1a1a"); y += 36
-dr.text((40, y), "LUDO SCHOOL", font=mont(16), fill="#a64200")
-coverp = R / "assets/covers/the-book-of-tea-vi.jpg"; cover.save(coverp, quality=88)
+W, H = 600, 900
+cover = Image.new("RGB", (W, H), "#efe9dd"); dr = ImageDraw.Draw(cover)
+tf = mont(40); band = 70 + int(tf.size * 1.3) + 40
+art = Image.open(T / "img/cover-source.jpg").convert("RGB")
+aw, ah = art.size; tw, th = W, H - band
+cw = int(aw * 0.894); ch = int(cw * th / tw); x0 = (aw - cw) // 2; y0 = int(ah * 0.08)
+art = art.crop((x0, y0, x0 + cw, y0 + ch)).resize((tw, th), Image.LANCZOS)
+cover.paste(art, (0, 0))
+dr.rectangle((0, H - band, W, H - band + 10), fill="#a64200")
+yy = H - band + 40
+dr.text((40, yy), "TRÀ THƯ", font=tf, fill="#1a1a1a"); yy += int(tf.size * 1.3)
+dr.text((40, yy + 8), "Okakura Kakuzō", font=ImageFont.truetype(str(F / "BeVietnamPro-Regular.ttf"), 22), fill="#57514a")
+coverp = R / "assets/covers/the-book-of-tea-vi.jpg"; cover.save(coverp, quality=86)
 css = R / "scripts/book.css"
 epub = OUT / "tra-thu.epub"
 subprocess.run(["pandoc", str(md), "-o", str(epub), "--toc", "--toc-depth=1", "--split-level=1", f"--css={css}",

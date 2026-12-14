@@ -6,4 +6,4 @@
 - Thuật ngữ: Proposition = Mệnh đề; Attribute = Thuộc tính; Term = Hạng từ; Subject = Chủ từ; Predicate = Vị từ; Syllogism = Tam đoạn luận; Premiss = Tiền đề; Conclusion = Kết luận; Universe = Vũ trụ; counter = quân (đỏ, xám); compartment = ô.
 - Bài thơ đề tặng dạng acrostic không giữ được chữ đầu dòng khi dịch; có ghi chú trong phần "Về bản dịch".
 - Bìa chữ theo nhận diện Ludo School (`scripts/gol_build_book.py`).
-- Tên sách tiếng Việt và duyệt cuối: chờ Hùng Vũ.
+- Tên sách tiếng Việt và bản dịch: Hùng Vũ duyệt ngày 14/12/2026.

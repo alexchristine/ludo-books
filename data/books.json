@@ -912,8 +912,10 @@
       ],
       "cover": {
         "path": "assets/covers/the-book-of-tea-vi.jpg",
-        "source_name": "Ludo Lab",
-        "source_url": "https://lab.ludo.school"
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/23983",
+        "art": "Nhà sư bán chổi đánh trà, Katsushika Hokusai (khoảng 1802)",
+        "license": "CC0"
       },
       "readers": {
         "summary": [

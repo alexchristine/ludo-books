@@ -6,5 +6,5 @@
 - Soát mẫu theo câu với bản gốc (đoạn 4–20, 30, 47, 88, 103, 120 và 3 bài thơ ở đoạn 62, 64, 125): không thấy sai nghĩa.
 - Thuật ngữ: Teaism = Trà đạo; tea-room = trà thất; tea-master = trà sư; the Imperfect = cái Không toàn vẹn; the Vacuum = Hư không; Zennism = Thiền tông; Chaking = Trà Kinh. Tên Trung Hoa theo âm Hán Việt (Lão Tử, Trang Tử, Lục Vũ, Liệt Tử); tên Nhật theo phiên âm Latinh hiện đại (Rikyū, Kobori Enshū); giữ nguyên *tokonoma*, *roji*, *machiai*, *kakemono*. Đã kiểm tra không còn sót cách viết cũ (Rikiu, Laotse, Luwuh, Enshiu).
 - Phần "Về bản dịch" ghi chú bối cảnh 1906 (so sánh Đông và Tây theo cách nhìn của thời ấy), bản dịch giữ nguyên.
-- Bìa chữ theo nhận diện Ludo School, hình chén trà (`scripts/bot_build_book.py`). EPUB và PDF A5 75 trang.
+- Bìa từ tranh "Nhà sư bán chổi đánh trà" của Katsushika Hokusai (khoảng 1802), Art Institute of Chicago, CC0 (`scripts/bot_build_book.py`). EPUB và PDF A5 75 trang.
 - Tên sách "Trà thư" và bản dịch: Hùng Vũ duyệt ngày 14/12/2026.
