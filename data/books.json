@@ -2748,20 +2748,21 @@
       "files": [],
       "exceptions": "",
       "lang": "en",
-      "slug": "conceptualizing-coziness",
+      "slug": "iyashikei-in-game-design",
       "kind": "bai-bao",
-      "title": "Conceptualizing Coziness: Sonic Iyashikei, Furusato, and Musical Topics in Cozy Video Games",
+      "title": "Exploring and defining iyashikei in terms of game design",
       "authors": [
-        "Adriana L. Ezekiel"
+        "Samantha Keller",
+        "Fleur Neerings"
       ],
-      "year": "2024",
-      "venue": "Luận văn thạc sĩ âm nhạc, Đại học Alabama",
-      "shelf": "nghien-cuu",
-      "source_name": "Kho lưu trữ Đại học Alabama",
-      "source_url": "https://ir.ua.edu/items/31d61c2f-50a4-4f8f-873d-8e11f167e9d4",
-      "note": "Vì sao nhạc của cozy game nghe \"ấm\"? Tác giả phân tích hơn 145 bản nhạc từ 27 cozy game, từ Harvest Moon tới Stardew Valley, và nối chúng với iyashikei (dòng truyện, phim \"chữa lành\" của Nhật), chất đồng quê và nỗi nhớ cố hương (furusato). Khi nhạc rời bỏ những đặc điểm ấy cũng là lúc cảm giác an toàn trong game bị phá vỡ.",
+      "year": "2021",
+      "venue": "Khoá luận cử nhân, Học viện Công nghệ Blekinge (Thuỵ Điển)",
+      "shelf": "thiet-ke",
+      "source_name": "DiVA, kho luận văn Bắc Âu",
+      "source_url": "https://urn.kb.se/resolve?urn=urn:nbn:se:bth-21645",
+      "note": "Làm sao thiết kế một game \"chữa lành\" theo tinh thần iyashikei, dòng anime và manga êm dịu của Nhật? Hai tác giả rút từ Kiki's Delivery Service, Flying Witch, Laid-Back Camp và Rilakkuma and Kaoru ra một phương pháp: ba trụ cột thiên nhiên, đời thường, bầu bạn; ba trụ phụ thong thả, \"cứ là mình\", sự sống; màu pastel; và một quy tắc: mọi quyết định thiết kế đều phải hỏi \"người chơi sẽ cảm thấy thế nào?\". Sau đó họ dùng nó để làm một game cắm trại, câu cá nhỏ.",
       "thumb": {
-        "path": "assets/thumbs/conceptualizing-coziness.jpg",
+        "path": "assets/thumbs/iyashikei-in-game-design.jpg",
         "art": "Miyanokoshi, trong loạt Sáu mươi chín trạm đường Kisokaido, Utagawa Hiroshige (khoảng 1835–1838)",
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
@@ -3218,6 +3219,7 @@
   "redirects": {
     "sach/cac-khai-niem-thiet-ke-game.html": "sach/game-design-concepts.html",
     "sach/making-games-with-python-and-pygame.html": "index.html",
-    "sach/invent-your-own-computer-games-with-python.html": "index.html"
+    "sach/invent-your-own-computer-games-with-python.html": "index.html",
+    "tu-lieu/conceptualizing-coziness.html": "index.html"
   }
 }

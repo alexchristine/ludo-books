@@ -15,7 +15,7 @@ AIC = {  # slug: (artwork id, image id, tên tranh tiếng Việt, tác giả, n
  "ludonarrative-dissonance": (89856, "ea632771-07fe-0c80-a565-ef1624b28465", "Diễn viên Bando Mitsugoro II", "Tōshūsai Sharaku", "1794"),
  "makers-schedule-managers-schedule": (250184, "74f1d26d-7087-5676-1e0f-49f32f37f880", "Người thợ mộc trong xưởng", "khuyết danh", "1864"),
  "ai-da-giet-chet-game-cua-chung-ta": (150406, "7739a403-99b6-d151-c892-e93a0b17e4ef", "Phong cảnh với các tiên nhân chơi cờ vây", "Đới Tiến (Dai Jin)", "thế kỷ 15–16"),
- "conceptualizing-coziness": (11050, "0c3cfa88-eaac-afd5-63eb-c74e7b4d9382", "Miyanokoshi, trong loạt Sáu mươi chín trạm đường Kisokaido", "Utagawa Hiroshige", "khoảng 1835–1838"),
+ "iyashikei-in-game-design": (11050, "0c3cfa88-eaac-afd5-63eb-c74e7b4d9382", "Miyanokoshi, trong loạt Sáu mươi chín trạm đường Kisokaido", "Utagawa Hiroshige", "khoảng 1835–1838"),
 }
 YT = {"juice-it-or-lose-it": "Fy0aCDmgnxg", "the-art-of-screenshake": "AJdEqssNZ-U", "super-mario-3d-world-4-step-level-design": "dBmIkEvEBtA",
       "the-dragon-speech": "CBrj4S24074", "the-secret-of-psalm-46": "u0OY1RDe8Yg", "video-games-and-the-human-condition": "SqFu5O-oPmU",
