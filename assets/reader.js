@@ -40,7 +40,7 @@
   var scrolled = store('mode') === 'scroll';
   var theme = store('theme') || '';
   var epub = ePub(file.path, { openAs: 'epub' });
-  var rendition;
+  var rendition, lastCfi = null;
 
   var themes = {
     '': { color: '#1a1a1a', background: '#fbfaf7', link: '#a64200' },
@@ -62,7 +62,7 @@
     viewer.classList.toggle('scrolled', scrolled);
     rendition = epub.renderTo(viewer, {
       width: '100%', height: '100%', spread: scrolled ? 'none' : 'auto', minSpreadWidth: 1000,
-      flow: scrolled ? 'scrolled-doc' : 'paginated', manager: scrolled ? 'continuous' : 'default'
+      flow: scrolled ? 'scrolled-doc' : 'paginated', manager: 'default'
     });
     rendition.themes.default({ body: { 'font-family': 'Literata, Georgia, serif', 'line-height': '1.65', padding: '0 4% !important' }, img: { 'max-width': '100%' }, a: { color: 'inherit' } });
     rendition.themes.fontSize(size + '%');
@@ -71,21 +71,39 @@
     rendition.hooks.content.register(function (contents) {
       var doc = contents.document;
       doc.addEventListener('wheel', wheel, { passive: true });
+      // Vị trí điểm chạm tính theo khung nhìn thật (iframe của epub.js rộng hơn màn hình rất nhiều)
+      function side(clientX) {
+        var fr = contents.window.frameElement, vr = viewer.getBoundingClientRect();
+        var x = (fr ? fr.getBoundingClientRect().left : vr.left) + clientX - vr.left, w = vr.width;
+        if (wide()) { var half = w / 2, px = x % half; return x < half ? (px < half * 0.3 ? -1 : 0) : (px > half * 0.7 ? 1 : 0); }
+        return x < w * 0.3 ? -1 : (x > w * 0.7 ? 1 : 0);
+      }
       doc.addEventListener('click', function (ev) {
         if (scrolled || ev.target.closest('a') || (doc.getSelection() && String(doc.getSelection()))) return;
-        var w = contents.window.innerWidth, x = ev.clientX % (wide() ? w / 2 : w), pw = wide() ? w / 2 : w;
-        var page = ev.clientX < w / 2 ? 'left' : 'right';
-        if (wide() ? (page === 'left' && x < pw * 0.3) : x < pw * 0.3) rendition.prev();
-        else if (wide() ? (page === 'right' && x > pw * 0.7) : x > pw * 0.7) rendition.next();
+        var d = side(ev.clientX);
+        if (d < 0) rendition.prev(); else if (d > 0) rendition.next();
       });
+      // Vuốt ngang để lật trang trên điện thoại
+      var tx = null, ty = 0;
+      doc.addEventListener('touchstart', function (ev) { if (ev.touches.length === 1) { tx = ev.touches[0].clientX; ty = ev.touches[0].clientY; } }, { passive: true });
+      doc.addEventListener('touchend', function (ev) {
+        if (scrolled || tx === null) return;
+        var dx = ev.changedTouches[0].clientX - tx, dy = ev.changedTouches[0].clientY - ty; tx = null;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) { if (dx < 0) rendition.next(); else rendition.prev(); }
+      }, { passive: true });
     });
     rendition.on('relocated', function (loc) {
+      lastCfi = loc.start.cfi;
       store('pos:' + slug, loc.start.cfi);
       var pct = epub.locations.length() ? Math.round(epub.locations.percentageFromCfi(loc.start.cfi) * 100) + '%' : '';
       $('pos').textContent = pct;
     });
     rendition.on('keyup', key);
-    rendition.display(cfi || store('pos:' + slug) || undefined);
+    var target = cfi || store('pos:' + slug) || undefined;
+    // Ở chế độ cuộn dọc, epub.js có khi chỉ mở đầu chương: nhảy lại đúng vị trí sau khi trang dựng xong
+    rendition.display(target).then(function () {
+      if (target && scrolled) setTimeout(function () { rendition.display(target); }, 350);
+    });
   }
 
   function key(e) {
@@ -150,7 +168,7 @@
   $('bigger').addEventListener('click', function () { size = Math.min(size + 10, 180); store('size', size); rendition.themes.fontSize(size + '%'); });
   $('smaller').addEventListener('click', function () { size = Math.max(size - 10, 70); store('size', size); rendition.themes.fontSize(size + '%'); });
   $('mode').addEventListener('click', function () {
-    var cfi = rendition.currentLocation() && rendition.currentLocation().start && rendition.currentLocation().start.cfi;
+    var cur = rendition.currentLocation(), cfi = (cur && cur.start && cur.start.cfi) || lastCfi;
     scrolled = !scrolled; store('mode', scrolled ? 'scroll' : 'page'); setMode(); render(cfi);
   });
   $('theme').addEventListener('change', function () { theme = this.value; store('theme', theme); applyTheme(); });
