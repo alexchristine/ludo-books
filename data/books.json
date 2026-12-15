@@ -975,10 +975,14 @@
       "files": [
         {
           "type": "epub",
-          "path": "files/hopes-and-fears-for-art/hopes-and-fears-for-art.epub"
+          "path": "files/hopes-and-fears-for-art-vi/hy-vong-va-au-lo-cho-nghe-thuat.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/hopes-and-fears-for-art-vi/hy-vong-va-au-lo-cho-nghe-thuat.pdf"
         }
       ],
-      "note": "Năm bài diễn thuyết của người khởi xướng phong trào Arts and Crafts về nghệ thuật trang trí và niềm vui trong lao động thủ công.",
+      "note": "Bản dịch tiếng Việt trọn vẹn năm bài diễn thuyết (1877–1881) của William Morris, người khởi xướng phong trào Thủ công Mỹ nghệ. Morris bảo vệ \"các nghệ thuật nhỏ\" làm nên đồ dùng hằng ngày và lập luận rằng nghệ thuật chỉ sống được khi người làm ra nó vui với lao động của mình. Lời khuyên nổi tiếng \"đừng giữ trong nhà thứ gì bạn không biết là hữu ích hay tin là đẹp\" nằm ở bài thứ ba.",
       "exceptions": "",
       "links": [
         {
@@ -995,9 +999,11 @@
         }
       ],
       "cover": {
-        "path": "assets/covers/hopes-and-fears-for-art.jpg",
-        "source_name": "Open Library",
-        "source_url": "https://openlibrary.org/works/OL47755W"
+        "path": "assets/covers/hopes-and-fears-for-art-vi.jpg",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/103918",
+        "art": "Mẫu vải Peacock and Dragon, William Morris (thiết kế 1878)",
+        "license": "CC0"
       },
       "readers": {
         "summary": [
@@ -1013,7 +1019,9 @@
           }
         ],
         "checked": "13/12/2026"
-      }
+      },
+      "vi_title": "Hy vọng và âu lo cho nghệ thuật",
+      "vi_translation": "Ludo School dịch, 2026"
     },
     {
       "slug": "aesthetical-essays",
