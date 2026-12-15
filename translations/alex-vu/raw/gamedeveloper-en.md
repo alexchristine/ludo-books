@@ -86,9 +86,7 @@ Tác giả: Alex Vu (Hùng Vũ) · Game Developer, 24/10/2018 · https://www.gam
 
 [Alex Vu is a game designer, pixel artist and junior developer currently working for Hanoi-based Fine Monkeys studio.]
 
-The problem of difficulty in games has been debated to great depths for a long time. Various alternatives to the traditional approach with different difficulty modes at the beginning of a particular game have been proposed, analyzed and implemented. And yet, as much as they patch up the errors of the traditional approach, within them arise numerous inherent problems and difficulties. As such, I
-
-would like to propose another alternative–not so much a mechanical solution that requires implementation, but rather a different approach to difficulty design.
+The problem of difficulty in games has been debated to great depths for a long time. Various alternatives to the traditional approach with different difficulty modes at the beginning of a particular game have been proposed, analyzed and implemented. And yet, as much as they patch up the errors of the traditional approach, within them arise numerous inherent problems and difficulties. As such, I would like to propose another alternative–not so much a mechanical solution that requires implementation, but rather a different approach to difficulty design.
 
 One thing I’d like to stress is that, this has been applied in various games quite successfully before, and I’ll mention them later on, but not to the extent to which it can deservedly become a central design philosophy, in my opinion. This I presume is due to a lack of a rather clear and deliberate approach to difficulty design.
 
