@@ -2947,6 +2947,84 @@
       }
     },
     {
+      "license": "Bản quyền thuộc tác giả; Ludo Lab đăng bản dịch với sự đồng ý của tác giả",
+      "license_url": "",
+      "level": "E",
+      "translatable": true,
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/design-for-theorycrafting-vi/design-for-theorycrafting.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/design-for-theorycrafting-vi/design-for-theorycrafting.pdf"
+        }
+      ],
+      "exceptions": "",
+      "lang": "en",
+      "slug": "design-for-theorycrafting",
+      "kind": "bai-viet",
+      "title": "Design for Theorycrafting",
+      "authors": [
+        "Alex Vu (Hùng Vũ)"
+      ],
+      "year": "2017",
+      "venue": "Game Developer",
+      "shelf": "thiet-ke",
+      "source_name": "Game Developer",
+      "source_url": "https://www.gamedeveloper.com/design/design-for-theorycrafting",
+      "note": "Bài viết của Hùng Vũ, nhà sáng lập Ludo School. Internet khiến bí mật trong game bị đào bới sạch chỉ sau vài ngày, nên thay vì giấu thêm bí mật, bài đề xuất thiết kế để người chơi cùng nhau mổ xẻ chiến thuật: bớt cầm tay chỉ việc, bớt tuyến tính và giữ cho lối chơi luôn đòi hỏi suy tính.",
+      "vi_title": "Thiết kế cho theorycrafting",
+      "vi_translation": "Ludo School dịch, 2026",
+      "thumb": {
+        "path": "assets/thumbs/design-for-theorycrafting.jpg",
+        "art": "Game of Chess, George Cruikshank (1814)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/90197"
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả; Ludo Lab đăng bản dịch với sự đồng ý của tác giả",
+      "license_url": "",
+      "level": "E",
+      "translatable": true,
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/a-different-approach-to-difficulty-vi/a-different-approach-to-difficulty.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/a-different-approach-to-difficulty-vi/a-different-approach-to-difficulty.pdf"
+        }
+      ],
+      "exceptions": "",
+      "lang": "en",
+      "slug": "a-different-approach-to-difficulty",
+      "kind": "bai-viet",
+      "title": "A Different Approach to Difficulty",
+      "authors": [
+        "Alex Vu (Hùng Vũ)"
+      ],
+      "year": "2018",
+      "venue": "Game Developer",
+      "shelf": "thiet-ke",
+      "source_name": "Game Developer",
+      "source_url": "https://www.gamedeveloper.com/design/a-different-approach-to-difficulty",
+      "note": "Bài viết của Hùng Vũ, nhà sáng lập Ludo School. Bài điểm lại chế độ độ khó, độ khó động (DDA) và Flow, rồi đề xuất độ khó \"hữu cơ\": người chơi tự điều chỉnh thử thách qua cách chơi, dựa trên phổ Hiệu quả – Ludoaesthetics và cửa sổ thành công, với ví dụ từ Dark Souls, XCOM và Metal Gear Solid V.",
+      "vi_title": "Một hướng tiếp cận khác về độ khó",
+      "vi_translation": "Ludo School dịch, 2026",
+      "thumb": {
+        "path": "assets/thumbs/a-different-approach-to-difficulty.jpg",
+        "art": "Mê cung xứ Crete, Hieronymus Cock (1558)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/268119"
+      }
+    },
+    {
       "license": "Bản quyền thuộc tác giả",
       "license_url": "",
       "level": "C",

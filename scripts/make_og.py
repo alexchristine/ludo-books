@@ -72,7 +72,7 @@ for b in d["books"]:
     au = ", ".join(b["authors"]) + (f", {b['year']}" if b["year"] else "")
     for ln in wrap(dr, au, bvp(26, False), tw)[:2]:
         dr.text((tx, y + 14), ln, font=bvp(26, False), fill=MUTED); y += 38
-    tag = {"A": "Đọc và tải miễn phí", "B1": "Sách mở, đọc miễn phí", "B2": "Sách mở, đọc miễn phí", "C": ("Xem miễn phí tại nguồn" if b.get("kind") in ("video", "bai-noi") else "Đọc miễn phí tại nguồn"), "D": "Ludo giới thiệu"}[b["level"]]
+    tag = {"A": "Đọc và tải miễn phí", "B1": "Sách mở, đọc miễn phí", "B2": "Sách mở, đọc miễn phí", "C": ("Xem miễn phí tại nguồn" if b.get("kind") in ("video", "bai-noi") else "Đọc miễn phí tại nguồn"), "D": "Ludo giới thiệu", "E": "Đọc miễn phí, tác giả cho phép đăng"}[b["level"]]
     if b["files"]: tag = "Đọc ngay và tải về miễn phí"
     f = bvp(22); tw2 = dr.textlength(tag, font=f)
     dr.rounded_rectangle((tx, y + 40, tx + tw2 + 36, y + 84), 8, fill="#ff751f"); dr.text((tx + 18, y + 49), tag, font=f, fill=INK)

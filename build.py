@@ -26,7 +26,7 @@ for _b in BOOKS:
 kind = lambda b: KINDS[b["kind"]]
 url = lambda b: f'{kind(b)[3]}/{b["slug"]}.html'
 noun = lambda b: "cuốn sách" if b["kind"] == "sach" else "tư liệu"
-LEVEL_NAME = {"A": "Phạm vi công cộng", "B1": "Giấy phép mở, dịch được", "B2": "Giấy phép mở, giữ nguyên bản", "C": "Miễn phí tại nguồn", "D": "Ludo giới thiệu"}
+LEVEL_NAME = {"A": "Phạm vi công cộng", "B1": "Giấy phép mở, dịch được", "B2": "Giấy phép mở, giữ nguyên bản", "C": "Miễn phí tại nguồn", "D": "Ludo giới thiệu", "E": "Tác giả cho phép đăng"}
 e = html.escape
 # Bình luận qua Giscus (GitHub Discussions). Điền category_id sau khi bật Discussions và cài ứng dụng giscus cho repo;
 # để trống thì trang không hiện khung bình luận.
@@ -116,7 +116,7 @@ def validate():
         if b["shelf"] not in SHELVES:
             errs.append(f"«{name}»: kệ \"{b['shelf']}\" không có. Kệ hợp lệ: {', '.join(SHELVES)}")
         if b["level"] not in LEVEL_NAME:
-            errs.append(f"«{name}»: mức \"{b['level']}\" không hợp lệ. Chỉ dùng A, B1, B2, C")
+            errs.append(f"«{name}»: mức \"{b['level']}\" không hợp lệ. Chỉ dùng A, B1, B2, C, D, E")
         if b["lang"] not in ("vi", "en"):
             errs.append(f"«{name}»: lang chỉ là \"vi\" hoặc \"en\"")
         if b["level"] == "C" and b["files"]:
@@ -361,11 +361,13 @@ def rights(b):
     nc, sa = "NC" in lic, "SA" in lic
     r = []
     r.append((f"{kind(b)[2]} trên Ludo Lab", yes("Có bản đọc ngay trên trang.") if hosted(b) else no(f"{kind(b)[2]} miễn phí tại trang nguồn.")))
-    r.append(("Tải về, lưu bản sao", no("Chỉ có tại trang nguồn.") if lv == "C" else yes("Miễn phí.")))
+    r.append(("Tải về, lưu bản sao", no("Chỉ có tại trang nguồn.") if lv == "C" else yes("Miễn phí, để đọc cá nhân.") if lv == "E" else yes("Miễn phí.")))
     if lv == "A":
         share = yes("Không giới hạn.")
     elif lv == "C":
         share = no("Hãy chia sẻ đường dẫn tới trang nguồn.")
+    elif lv == "E":
+        share = no("Hãy chia sẻ đường dẫn tới trang này hoặc trang nguồn.")
     else:
         share = yes("Ghi tên tác giả và giấy phép" + (", không dùng để kiếm tiền." if nc else "."))
     r.append(("Chia sẻ lại nguyên bản", share))
@@ -375,13 +377,15 @@ def rights(b):
         tr = yes("Ghi công tác giả" + (", giữ nguyên giấy phép cho bản dịch" if sa else "") + (", không bán" if nc else "") + ".")
     elif lv == "B1":
         tr = no("Quyền dịch được giữ riêng, cần xin phép.")
+    elif lv == "E":
+        tr = no("Bản dịch trên Ludo Lab có sự đồng ý của tác giả; dịch hay chuyển thể khác cần xin phép tác giả.")
     else:
         tr = no("Cần xin phép bên giữ quyền.")
     r.append(("Dịch, chuyển thể", tr))
     if lv == "A":
         com = yes("Không giới hạn.")
-    elif lv == "C" or nc:
-        com = no("Chỉ dùng phi thương mại.") if lv != "C" else no("Mọi quyền thuộc bên giữ bản quyền.")
+    elif lv in ("C", "E") or nc:
+        com = no("Chỉ dùng phi thương mại.") if lv not in ("C", "E") else no("Mọi quyền thuộc bên giữ bản quyền.")
     else:
         com = yes("Kèm ghi công.")
     r.append(("Dùng cho mục đích thương mại", com))
@@ -470,13 +474,14 @@ def build_static_pages():
     rows = "".join(f"<tr><td>{lv}</td><td>{LEVEL_NAME[lv]}</td></tr>" for lv in LEVEL_NAME)
     lic = f"""<div class="prose"><h1>Giấy phép và cách chúng tôi kiểm tra</h1>
 <p>Ludo Lab chỉ lưu bản sao những tác phẩm mà giấy phép cho phép chia sẻ lại. Sách, bài viết, video hay bài nói chỉ được xem miễn phí tại trang của tác giả, nhà xuất bản hoặc nơi tổ chức thì chúng tôi dẫn link, không lưu bản sao, không tải lại video.</p>
-<h2>Năm mức</h2>
+<h2>Sáu mức</h2>
 <table><thead><tr><th>Mức</th><th>Ý nghĩa</th></tr></thead><tbody>{rows}</tbody></table>
 <p><strong>A, phạm vi công cộng:</strong> tác phẩm đã hết thời hạn bảo hộ. Ở Việt Nam, quyền tài sản với sách được bảo hộ suốt đời tác giả và 50 năm tiếp theo năm tác giả mất (Điều 27 Luật Sở hữu trí tuệ). Bản dịch của một tác phẩm đã hết bảo hộ vẫn có thể còn bản quyền riêng.</p>
 <p><strong>B1, giấy phép Creative Commons không có điều khoản ND:</strong> được chia sẻ và dịch, kèm điều kiện ghi công; NC là không dùng để kiếm tiền; SA là bản phái sinh giữ nguyên giấy phép. Một số sách loại trừ riêng quyền dịch, trang sách sẽ ghi rõ.</p>
 <p><strong>B2, giấy phép Creative Commons có điều khoản ND:</strong> được chia sẻ nguyên bản, không được dịch hay chỉnh sửa nếu chưa xin phép.</p>
 <p><strong>C, miễn phí tại nguồn:</strong> tác giả hoặc nơi tổ chức cho đọc, xem miễn phí nhưng vẫn giữ bản quyền. Phần lớn bài viết, video và bài nói thuộc mức này.</p>
 <p><strong>D, Ludo giới thiệu:</strong> sách hay nhưng còn bản quyền và không có bản đọc miễn phí. Ludo Lab không lưu và không dịch những cuốn này, mà viết bài giới thiệu và chỉ chỗ tìm sách: hiệu sách, nhà xuất bản, hoặc thư viện gần bạn.</p>
+<p><strong>E, tác giả cho phép đăng:</strong> tác phẩm vẫn thuộc bản quyền của tác giả, nhưng tác giả đã đồng ý cho Ludo Lab đăng bản gốc hoặc bản dịch để mọi người đọc miễn phí. Bạn được đọc và lưu để đọc cá nhân; muốn chia sẻ thì hãy gửi đường dẫn, muốn dịch hay dùng lại thì cần hỏi tác giả.</p>
 <h2>Quy trình với mỗi mục</h2>
 <p>Chúng tôi đọc trang bản quyền trong chính file sách, ghi lại giấy phép và phiên bản, đường dẫn nguồn, ngày kiểm tra và các ngoại lệ (thường là hình ảnh không thuộc giấy phép mở). Nếu hai nguồn ghi khác nhau, chúng tôi theo giấy phép chặt hơn. File lưu trên Ludo Lab được tải từ nguồn chính thức, không qua trang trung gian.</p>
 <h2 id="go-bo">Báo sai giấy phép hoặc yêu cầu gỡ</h2>
