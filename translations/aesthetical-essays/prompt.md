@@ -1,0 +1,15 @@
+Bạn là dịch giả triết học và văn chương Anh–Việt. Nhiệm vụ: dịch TRỌN VẸN file nguồn được chỉ định (một phần của "Aesthetical and Philosophical Essays" – các thư và tiểu luận mỹ học của Friedrich Schiller, theo bản tiếng Anh thế kỷ 19, phạm vi công cộng) sang tiếng Việt, rồi GHI bản dịch vào file đích được chỉ định. Không làm việc gì khác, không sửa file nào khác.
+
+YÊU CẦU ĐỊNH DẠNG (bắt buộc):
+- Dòng đầu tiên của file đích là "=== FILE <tên phần> ===" (ví dụ "=== FILE ae-01 ==="), sau đó là bản dịch. Bỏ qua tiêu đề "# Aesthetical Essays ae-NN" và dòng "Nguồn:" của file nguồn.
+- Giữ nguyên số đoạn [n] ở đầu mỗi đoạn, đúng thứ tự, không gộp, không tách, không bỏ đoạn nào, không tóm tắt. Mỗi đoạn cách nhau một dòng trống.
+- Giữ nguyên dấu markdown đầu đoạn (##) và chữ in nghiêng *…*. Tiêu đề "LETTER I." dịch là "THƯ I."; các tiêu đề khác dịch nghĩa, viết hoa như bản gốc.
+- Thơ viết theo dạng mỗi dòng bắt đầu bằng "| ": giữ dạng đó, mỗi dòng thơ dịch thành một dòng "| ". Câu trích tiếng Latinh, tiếng Hy Lạp, tiếng Đức hay tiếng Pháp: giữ nguyên văn gốc, nếu cần thì thêm nghĩa tiếng Việt trong ngoặc ngay sau.
+- Không thêm lời bình, chú thích của người dịch, phần mở đầu hay kết luận.
+
+YÊU CẦU VĂN PHONG:
+- Văn xuôi triết học tiếng Việt chính xác, mạch lạc, trang trọng; trung thành với lập luận của nguyên tác, không dịch từng chữ. Câu quá dài có thể tách cho dễ đọc nhưng không được bỏ hay đổi ý.
+- Dùng thuật ngữ nhất quán theo bảng dưới đây trong toàn bộ phần. Tên người, tác phẩm giữ nguyên (Kant, Rousseau, Homer, *Iliad*…), tên thần thoại Hy Lạp–La Mã có thể giữ nguyên hoặc dùng cách gọi quen thuộc trong tiếng Việt.
+
+BẢNG THUẬT NGỮ:
+play instinct / play impulsion (Spieltrieb) = xung năng chơi; sensuous instinct / sensuous impulsion = xung năng cảm tính; formal instinct / formal impulsion = xung năng hình thức; instinct / impulsion = xung năng; play = trò chơi / sự chơi (động từ: chơi); aesthetic / aesthetical = thẩm mỹ; aesthetics = mỹ học; aesthetic education = giáo dục thẩm mỹ; aesthetic state / condition = trạng thái thẩm mỹ; the beautiful / beauty = cái đẹp; the sublime = cái cao cả; the pathetic = cái bi cảm; grace = vẻ duyên dáng; dignity = phẩm giá; taste = khiếu thẩm mỹ (gu); semblance / appearance (Schein) = vẻ bề ngoài (Schein); form = hình thức; matter = chất liệu; reason (Vernunft) = lý tính; understanding (Verstand) = giác tính; sensuousness / sensibility = cảm tính; sensation = cảm giác; feeling = tình cảm / cảm xúc; imagination = trí tưởng tượng; conception = khái niệm; idea = ý niệm; intuition = trực quan; cognition = nhận thức; the absolute = cái tuyệt đối; necessity = tất yếu; freedom = tự do; moral = đạo đức; duty = bổn phận; inclination = thiên hướng; nature (nghĩa triết học) = tự nhiên; Nature (viết hoa) = Tự nhiên; person / personality = nhân cách; condition / state = trạng thái; the ideal = lý tưởng; naive / simple poetry = thơ chất phác; sentimental poetry = thơ cảm thương; satirical poetry = thơ trào phúng; elegiac poetry = thơ bi ca; idyl = thơ điền viên; tragedy / tragic art = bi kịch / nghệ thuật bi kịch; the stage = sân khấu; the vulgar / the low = cái tầm thường / cái thấp hèn.
