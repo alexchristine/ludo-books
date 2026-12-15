@@ -18,7 +18,7 @@
 
   document.title = book.title + ' · Ludo Lab';
   $('rt').textContent = book.title;
-  $('back').href = 'sach/' + slug;
+  $('back').href = book.page || ('sach/' + slug);
   var file = book.files[0];
   $('dl').href = file.path;
   $('dl').textContent = 'Tải ' + file.type.toUpperCase();

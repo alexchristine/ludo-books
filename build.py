@@ -451,7 +451,7 @@ def build_book(b):
 
 
 def build_reader():
-    data = {b["slug"]: {"title": b["title"], "files": b["files"]} for b in BOOKS if hosted(b)}
+    data = {b["slug"]: {"title": b["title"], "files": b["files"], "page": url(b)[:-5]} for b in BOOKS if hosted(b)}
     html_ = f"""<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Đọc sách · Ludo Lab</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/style.css"></head>
