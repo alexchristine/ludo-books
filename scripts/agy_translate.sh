@@ -12,7 +12,7 @@ RAW="https://raw.githubusercontent.com/alexchristine/ludo-books/main/translation
 command -v agy >/dev/null || { echo "Không thấy lệnh agy. Cài Antigravity CLI rồi chạy 'agy' một lần để đăng nhập."; exit 1; }
 mkdir -p "$DIR" && cd "$DIR" || exit 1
 curl -fsSL "$RAW/prompt.md" -o prompt.md || { echo "Không tải được prompt.md"; exit 1; }
-for i in $(seq -w 1 "$N"); do
+for i in $(seq -f "%02g" 1 "$N"); do
   [ -s "$PRE-$i.txt" ] || curl -fsSL "$RAW/$PRE-$i.txt" -o "$PRE-$i.txt" || { echo "Không tải được $PRE-$i.txt"; exit 1; }
 done
 echo "Đã tải $N phần nguồn vào $(pwd). Bắt đầu dịch, mỗi lượt $PAR phần..."
@@ -26,7 +26,7 @@ File đích: $k.vi.raw.md (ghi đè nếu có). Tên phần: $k
 Hãy đọc file nguồn, dịch toàn bộ và ghi bản dịch vào file đích. Khi xong, chỉ trả lời: XONG $k"
   if [ -s "$k.vi.raw.md" ]; then echo "  $k: xong ($(grep -c '^\[[0-9]*\]' "$k.vi.raw.md") đoạn / nguồn $(grep -c '^\[[0-9]*\]' "$k.txt"))"; else echo "  $k: CHƯA có bản dịch, chạy lại để thử lần nữa"; fi
 }
-for i in $(seq -w 1 "$N"); do
+for i in $(seq -f "%02g" 1 "$N"); do
   echo "→ Đang dịch $PRE-$i ($(date +%H:%M))"
   if [ "$PAR" -gt 1 ]; then
     run_one "$i" &
