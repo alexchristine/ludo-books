@@ -208,3 +208,6 @@ Mọi mục đều có trường `about`, hiện trên trang của mục thành 
           "vi_sao": [{"doi_tuong": "Người làm game", "ly_do": "Vì sao tác phẩm quan trọng với nhóm này"}]}
 ```
 Video, bài nói đã có "Tóm tắt nội dung" từ YouTube thì chỉ cần `vi_sao`.
+
+### Trình phát YouTube trên trang video
+Mục `video` và `bai-noi` có link YouTube (video hoặc playlist) tự hiện trình phát nhúng (youtube-nocookie) ngay dưới phần giới thiệu. Video vẫn nằm trên YouTube, Ludo Lab không lưu bản sao. Mốc thời gian trong "Tóm tắt nội dung" bấm vào sẽ tua trình phát tới đúng đoạn.

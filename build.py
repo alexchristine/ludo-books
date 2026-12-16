@@ -57,6 +57,24 @@ def discord_line(b):
 
 
 
+def yt_embed(b):
+    """Nhúng trình phát YouTube (youtube-nocookie) cho video và bài nói có bản trên YouTube."""
+    if b.get("kind") not in ("video", "bai-noi"): return ""
+    blob = json.dumps(b, ensure_ascii=False)
+    vid = (b.get("summary") or {}).get("youtube")
+    if not vid:
+        m = re.search(r"(?:youtube\.com/watch\?v=|youtu\.be/)([\w-]{11})", blob)
+        vid = m.group(1) if m else None
+    lst = re.search(r"youtube\.com/playlist\?list=([\w-]+)", blob)
+    if not vid and not lst: return ""
+    src = f"https://www.youtube-nocookie.com/embed/{vid or 'videoseries'}?enablejsapi=1&amp;rel=0" + (f"&amp;list={lst.group(1)}" if lst else "")
+    return (f'<div class="ytwrap"><iframe id="yt" src="{src}" title="{e(b["title"])}" loading="lazy" '
+            'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
+            'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
+            """<script>document.addEventListener('click',function(ev){var a=ev.target.closest('a[data-t]'),f=document.getElementById('yt');if(!a||!f)return;ev.preventDefault();
+var c=function(fn,args){f.contentWindow.postMessage(JSON.stringify({event:'command',func:fn,args:args||[]}),'*')};c('seekTo',[+a.dataset.t,true]);c('playVideo');f.scrollIntoView({behavior:'smooth',block:'center'});});</script>""")
+
+
 def vsum(b):
     """Tóm tắt video: lấy từ công cụ AI của YouTube (nút Ask > Summarize the video), dịch sang tiếng Việt.
     Mốc thời gian dạng (m:ss) hoặc (h:mm:ss) thành link nhảy tới đúng đoạn trong video."""
@@ -66,7 +84,7 @@ def vsum(b):
     def ts(m):
         parts = [int(x) for x in m.group(1).split(":")]
         sec = sum(v * 60 ** i for i, v in enumerate(reversed(parts)))
-        return f' (<a href="https://www.youtube.com/watch?v={vid}&amp;t={sec}s" rel="noopener">{m.group(1)}</a>)'
+        return f' (<a href="https://www.youtube.com/watch?v={vid}&amp;t={sec}s" data-t="{sec}" rel="noopener">{m.group(1)}</a>)'
     def fmt(t):
         t = e(t)
         t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
@@ -78,7 +96,7 @@ def vsum(b):
         if line.strip(): out.append(f"<p>{fmt(line)}</p>")
     if ul: out.append("<ul>" + "".join(ul) + "</ul>")
     return (f'<section class="vsum"><h2>{e(sm.get("label", "Tóm tắt nội dung"))}</h2>' + "".join(out) +
-            f'<p class="small">Tóm tắt do công cụ AI của YouTube tạo, Ludo Lab dịch sang tiếng Việt; có thể có sai sót. Bấm vào mốc thời gian để xem đúng đoạn đó trong <a href="https://www.youtube.com/watch?v={vid}" rel="noopener">video</a>.</p></section>')
+            f'<p class="small">Tóm tắt do công cụ AI của YouTube tạo, Ludo Lab dịch sang tiếng Việt; có thể có sai sót. Bấm vào mốc thời gian để phát đúng đoạn đó trong trình phát phía trên, hoặc mở <a href="https://www.youtube.com/watch?v={vid}" rel="noopener">video</a>.</p></section>')
 
 def discuss(b):
     if not GISCUS["category_id"]:
@@ -470,9 +488,9 @@ def build_book(b):
     incl = "".join(f'<p class="incoll">Có trong tuyển tập <a href="../tuyen-tap/{c["id"]}.html">{e(c["title"])}</a> của {e(c["curator"])}: {e(next(x["why"] for x in c["items"] if x["slug"] == b["slug"]))}</p>' for c in inc)
     year = f", {b['year']}" if b["year"] else ""
     body = f"""<p class="crumb"><a href="../index.html#{b['shelf']}">{e(s['name'])}</a>{"" if b["kind"] == "sach" else " · " + e(kind(b)[0]) + (f" · {e(b['venue'])}" if b.get("venue") else "") + (f" · {e(b['duration'])}" if b.get("duration") else "")}</p>
-<article class="book">{cover_html}
+<article class="book{' hasyt' if yt_embed(b) else ''}">{cover_html}
 <div><h1>{e(b['title'])}</h1>{f'<p class="orig">Tên gốc: <i>{e(b["orig_title"])}</i></p>' if b.get("orig_title") else ""}<p class="by">{e(authors(b))}{e(year)}</p>{vi}
-<p class="why">{e(b['note'])}</p>{incl}<div class="cta">{cta}</div>{about}{review}{vsum(b)}
+<p class="why">{e(b['note'])}</p>{yt_embed(b)}{incl}<div class="cta">{cta}</div>{about}{review}{vsum(b)}
 <h2 class="skip">Bạn được làm gì với {noun(b)} này</h2>
 <table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>{links}
 <p class="small">{"Sách còn bản quyền, có mặt trên Ludo Lab dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Lab kiểm tra giấy phép</a>.</p>{readers}{discuss(b)}</div></article>"""
