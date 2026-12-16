@@ -354,3 +354,9 @@ body.reader .rbar a,body.reader .rbar .rt{color:var(--ink)}
 body.reader{height:100vh;height:100dvh}
 .rnav{flex:0 0 auto;padding-bottom:max(8px,env(safe-area-inset-bottom))}
 @media (max-width:600px){.rbar{gap:6px;padding:8px 10px}.rbar .rt{flex-basis:100%;font-size:15px}.rbar button,.rbar select{padding:5px 8px;font-size:13px}#toc{max-width:140px}}
+/* Nội dung chính và Vì sao đáng đọc (16/12/2026) */
+.about{margin:26px 0 4px}
+.about h2{font-size:15px;margin:0 0 8px}
+.about p,.about li{font-size:15.5px;line-height:1.65}
+.whyfor{padding-left:20px;margin:6px 0}
+.whyfor li{margin:6px 0}

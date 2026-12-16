@@ -457,13 +457,22 @@ def build_book(b):
     review = ""
     if b.get("review"):
         review = '<section class="review"><h2>Giới thiệu</h2>' + "".join(f"<p>{e(x)}</p>" for x in b["review"]) + "</section>"
+    about = ""
+    if b.get("about"):
+        ab = b["about"]
+        verb = "xem" if b["kind"] in ("video", "bai-noi") and b.get("summary") or b["kind"] == "video" else "đọc"
+        if ab.get("tom_tat"):
+            about += '<section class="about"><h2>Nội dung chính</h2>' + "".join(f"<p>{e(x)}</p>" for x in ab["tom_tat"]) + "</section>"
+        if ab.get("vi_sao"):
+            about += (f'<section class="about"><h2>Vì sao đáng {verb}</h2><ul class="whyfor">' +
+                      "".join(f'<li><b>{e(x["doi_tuong"])}:</b> {e(x["ly_do"])}</li>' for x in ab["vi_sao"]) + "</ul></section>")
     inc = [c for c in COLLS if any(x["slug"] == b["slug"] for x in c["items"])]
     incl = "".join(f'<p class="incoll">Có trong tuyển tập <a href="../tuyen-tap/{c["id"]}.html">{e(c["title"])}</a> của {e(c["curator"])}: {e(next(x["why"] for x in c["items"] if x["slug"] == b["slug"]))}</p>' for c in inc)
     year = f", {b['year']}" if b["year"] else ""
     body = f"""<p class="crumb"><a href="../index.html#{b['shelf']}">{e(s['name'])}</a>{"" if b["kind"] == "sach" else " · " + e(kind(b)[0]) + (f" · {e(b['venue'])}" if b.get("venue") else "") + (f" · {e(b['duration'])}" if b.get("duration") else "")}</p>
 <article class="book">{cover_html}
 <div><h1>{e(b['title'])}</h1>{f'<p class="orig">Tên gốc: <i>{e(b["orig_title"])}</i></p>' if b.get("orig_title") else ""}<p class="by">{e(authors(b))}{e(year)}</p>{vi}
-<p class="why">{e(b['note'])}</p>{incl}{review}<div class="cta">{cta}</div>{vsum(b)}
+<p class="why">{e(b['note'])}</p>{incl}<div class="cta">{cta}</div>{about}{review}{vsum(b)}
 <h2 class="skip">Bạn được làm gì với {noun(b)} này</h2>
 <table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>{links}
 <p class="small">{"Sách còn bản quyền, có mặt trên Ludo Lab dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Lab kiểm tra giấy phép</a>.</p>{readers}{discuss(b)}</div></article>"""

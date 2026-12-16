@@ -84,7 +84,23 @@
       },
       "vi_translation": "Ludo School dịch, 2026",
       "vi_title": "Các khái niệm thiết kế game",
-      "discord": "1581722068284870747"
+      "discord": "1581722068284870747",
+      "about": {
+        "tom_tat": [
+          "Khoá học trực tuyến miễn phí Ian Schreiber mở trên blog vào mùa hè 2009, gồm 20 bài gọi là Level. Mười Level đầu dựng nền: định nghĩa game, các yếu tố hình thức, vòng lặp thiết kế lặp đi lặp lại, làm mẫu trên giấy và playtest. Mười Level sau đi vào những việc cụ thể hơn: luật chơi và hệ thống, tính bất định và xác suất, cân bằng, game nhiều người chơi, cốt truyện, giao diện, và cách viết tài liệu thiết kế.",
+          "Mỗi Level có phần đọc, phần thảo luận và một \"bài chơi về nhà\": người học phải tự làm, sửa và cho người khác chơi thử một board game hay card game nhỏ. Vì thế đây là một khoá học thực hành hơn là một cuốn sách lý thuyết."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người mới học làm game",
+            "ly_do": "Lộ trình trọn vẹn từ con số không, không cần biết lập trình, và buộc bạn làm ra game thật ngay từ tuần đầu thay vì chỉ đọc."
+          },
+          {
+            "doi_tuong": "Người dạy thiết kế game",
+            "ly_do": "Cấu trúc 20 buổi có sẵn bài tập, dùng được gần như nguyên vẹn cho một học phần đại học hay một câu lạc bộ."
+          }
+        ]
+      }
     },
     {
       "slug": "creating-games",
@@ -137,7 +153,23 @@
       },
       "vi_title": "Làm Game",
       "vi_translation": "Ludo School dịch, 2026",
-      "discord": "1581722283179901069"
+      "discord": "1581722283179901069",
+      "about": {
+        "tom_tat": [
+          "Giáo trình của Cathie LeBlanc (Đại học Plymouth State, Mỹ), chia năm phần: tư duy sáng tạo; game là gì (định nghĩa của Costikyan, các yếu tố hình thức, chất lượng của quyết định); phân tích game (game như hệ thống, MDA, điều gì làm game vui, các kiểu người chơi); quy trình thiết kế (ý tưởng, làm mẫu, playtest, sở hữu trí tuệ); và các bài phân tích Go Fish, War do sinh viên viết.",
+          "Phần lớn nội dung được phối lại từ Game Design Concepts, nhưng sắp xếp gọn hơn thành 25 chương cho một học phần giáo dục đại cương, và thêm phần về sáng tạo."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người mới học làm game",
+            "ly_do": "Bản rút gọn, dễ theo của Game Design Concepts, đọc xong trong vài tuần."
+          },
+          {
+            "doi_tuong": "Giáo viên, giảng viên",
+            "ly_do": "Mẫu một môn học về game cho sinh viên không chuyên, kèm ví dụ bài phân tích của chính sinh viên để làm chuẩn chấm."
+          }
+        ]
+      }
     },
     {
       "slug": "game-design-snacks",
@@ -173,6 +205,22 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Sim%C3%A9on_Chardin,_The_House_of_Cards,_probably_1737,_NGA_97.jpg",
         "art": "Lâu đài bài, Jean Siméon Chardin (khoảng 1737)",
         "license": "CC0"
+      },
+      "about": {
+        "tom_tat": [
+          "Tập hợp các hoạt động ngắn do José P. Zagal, nhà nghiên cứu và giảng viên thiết kế game, soạn để mở đầu buổi học. Mỗi \"món ăn nhẹ\" là một bài tập vài chục phút: sửa luật một trò quen thuộc, phân tích một khoảnh khắc chơi, tranh luận về một khái niệm.",
+          "Sách do ETC Press phát hành theo giấy phép mở, có thể tải miễn phí."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người dạy và người tổ chức workshop",
+            "ly_do": "Kho bài khởi động có sẵn, giúp lớp học bắt tay vào nghĩ như người thiết kế ngay từ phút đầu."
+          },
+          {
+            "doi_tuong": "Nhóm tự học",
+            "ly_do": "Mỗi bài đủ ngắn để làm cùng nhau trong một buổi tối, không cần chuẩn bị nhiều."
+          }
+        ]
       }
     },
     {
@@ -204,6 +252,22 @@
         "source_url": "https://www.artic.edu/artworks/512",
         "art": "Bài học âm nhạc, Gerard ter Borch Con (khoảng 1670)",
         "license": "CC0"
+      },
+      "about": {
+        "tom_tat": [
+          "Giáo trình cho người thiết kế khoá học, viết ban đầu cho chương trình thạc sĩ Learner Experience Design của Đại học Brandeis. Bảy chương đi qua học qua game, học thích ứng, dạy học phân hoá và cá nhân hoá; game kỹ thuật số, game nghiêm túc, board game và game thương mại trong lớp học; mô phỏng; game hoá, huy hiệu, escape room; thế giới ảo, VR và AR.",
+          "Chương 6 là các ví dụ thật từ giảng viên (escape room trong ngành kỹ thuật, game mô phỏng đầu tư cho sinh viên kinh doanh, card game học danh pháp hoá học), chương 7 là bộ bài tập thiết kế cho người học."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Giáo viên và người làm đào tạo",
+            "ly_do": "Bức tranh rõ ràng về những gì game có thể và không thể làm trong lớp học, kèm cách bắt tay thiết kế."
+          },
+          {
+            "doi_tuong": "Người làm game giáo dục",
+            "ly_do": "Hiểu ngôn ngữ và mối quan tâm của phía giáo dục: mục tiêu học tập, đánh giá, sự khác nhau giữa game hoá và học qua game."
+          }
+        ]
       }
     },
     {
@@ -265,6 +329,22 @@
             "url": "https://www.goodreads.com/book/show/16123828-the-nature-of-code"
           }
         ]
+      },
+      "about": {
+        "tom_tat": [
+          "Daniel Shiffman dạy cách mô phỏng thế giới tự nhiên bằng code, dùng p5.js: số ngẫu nhiên và nhiễu Perlin, vector, lực, dao động, hệ hạt, thư viện vật lý, tác tử tự hành và bầy đàn, automat tế bào, fractal, thuật toán di truyền, mạng nơ-ron và neuroevolution.",
+          "Mỗi chương đi từ một hiện tượng quen thuộc tới công thức, rồi tới đoạn code chạy được ngay trong trình duyệt, kèm bài tập mở cho người đọc tự biến tấu."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Lập trình viên game",
+            "ly_do": "Nền tảng để tự viết chuyển động, va chạm, hành vi bầy đàn và những hệ thống \"sống\" mà không phụ thuộc engine."
+          },
+          {
+            "doi_tuong": "Người làm nghệ thuật sáng tạo bằng code",
+            "ly_do": "Cuốn sách nhập môn creative coding được dùng rộng rãi nhất, biến toán phổ thông thành thứ nhìn thấy và chơi được."
+          }
+        ]
       }
     },
     {
@@ -320,6 +400,22 @@
             "who": "Một độc giả",
             "site": "Goodreads",
             "url": "https://www.goodreads.com/book/show/15499449-game-programming-patterns"
+          }
+        ]
+      },
+      "about": {
+        "tom_tat": [
+          "Robert Nystrom, từng làm engine ở Electronic Arts, trình bày lại các mẫu thiết kế phần mềm kinh điển (Command, Flyweight, Observer, Prototype, Singleton, State) dưới góc nhìn làm game, rồi thêm các mẫu riêng của game: game loop, update method, double buffer, component, event queue, service locator, data locality, dirty flag, object pool, spatial partition.",
+          "Mỗi chương nêu vấn đề có thật, cách giải, cái giá phải trả, và khi nào không nên dùng. Toàn bộ sách đọc miễn phí trên trang của tác giả."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Lập trình viên game",
+            "ly_do": "Giúp code game bớt rối khi dự án lớn dần, và cho bạn từ vựng chung để bàn kiến trúc với đồng đội."
+          },
+          {
+            "doi_tuong": "Người làm game indie",
+            "ly_do": "Hiểu vì sao engine bạn đang dùng được thiết kế như vậy, để dùng nó đúng cách thay vì chống lại nó."
           }
         ]
       }
@@ -379,6 +475,22 @@
           }
         ],
         "checked": "13/12/2026"
+      },
+      "about": {
+        "tom_tat": [
+          "Giáo trình của Georgios Yannakakis và Julian Togelius, hai nhà nghiên cứu hàng đầu về AI cho game. Sách chia ba mảng lớn: AI chơi game (từ cây hành vi, tìm kiếm tới học tăng cường), sinh nội dung theo thủ tục (màn chơi, luật chơi, đồ hoạ), và mô hình hoá người chơi (đo cảm xúc, hành vi, sở thích).",
+          "Phần cuối bàn cách các mảng này kết hợp trong game thật và những hướng nghiên cứu còn mở."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Lập trình viên và nhà thiết kế hệ thống",
+            "ly_do": "Bản đồ đầy đủ những gì AI làm được cho game, phân biệt rõ AI để thắng và AI để làm người chơi vui."
+          },
+          {
+            "doi_tuong": "Sinh viên, nhà nghiên cứu",
+            "ly_do": "Giáo trình chuẩn của ngành, đi kèm danh mục tài liệu tham khảo dày để đọc tiếp."
+          }
+        ]
       }
     },
     {
@@ -437,6 +549,22 @@
           }
         ],
         "checked": "13/12/2026"
+      },
+      "about": {
+        "tom_tat": [
+          "Tuyển tập do Espen Aarseth và Stephan Günzel chủ biên về không gian trong game: game \"diễn ra\" ở đâu, nơi chốn khác không gian thế nào, lãnh thổ được tạo ra và tranh chấp ra sao. Các bài viết đi từ lý thuyết bản đồ, kiến trúc, địa lý văn hoá tới phân tích các game cụ thể, từ Castle Wolfenstein tới thế giới mở.",
+          "Sách thuộc nhánh nghiên cứu game châu Âu và có bản truy cập mở."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Level designer",
+            "ly_do": "Cho bạn khái niệm để nói về cảm giác nơi chốn, hướng đi và vùng lãnh thổ, những thứ thường chỉ được làm theo cảm tính."
+          },
+          {
+            "doi_tuong": "Người nghiên cứu game",
+            "ly_do": "Một tuyển tập nền tảng về không gian, chủ đề trung tâm của game nhưng ít được viết thành hệ thống."
+          }
+        ]
       }
     },
     {
@@ -470,6 +598,22 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
         "art": "Nhà thiên văn, Johannes Vermeer (1668)",
         "license": "Public domain"
+      },
+      "about": {
+        "tom_tat": [
+          "Petri Lankoski và Staffan Björk tập hợp khoảng hai mươi chương, mỗi chương giới thiệu một phương pháp nghiên cứu game: phân tích hình thức, phân tích văn bản, phỏng vấn, quan sát, khảo sát, thống kê, thực nghiệm, đo sinh lý, phân tích dữ liệu chơi, nghiên cứu thông qua thiết kế.",
+          "Mỗi chương nói phương pháp trả lời được câu hỏi gì, cách làm, cạm bẫy thường gặp và tài liệu đọc thêm."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Sinh viên làm khoá luận về game",
+            "ly_do": "Chọn được phương pháp phù hợp với câu hỏi của mình thay vì chọn đại một khảo sát."
+          },
+          {
+            "doi_tuong": "Người làm game muốn đo trải nghiệm người chơi",
+            "ly_do": "Hiểu playtest và phân tích dữ liệu một cách có phương pháp, bớt dựa vào cảm giác."
+          }
+        ]
       }
     },
     {
@@ -503,6 +647,22 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Geographer_-_Google_Art_Project.jpg",
         "art": "Nhà địa lý, Johannes Vermeer (1668–1669)",
         "license": "Public domain"
+      },
+      "about": {
+        "tom_tat": [
+          "Tuyển tập do Petri Lankoski và Jussi Holopainen chủ biên về \"nghiên cứu thông qua thiết kế\": làm game như một cách tạo ra tri thức. Các chương bàn mối quan hệ giữa lý thuyết và thực hành, cách ghi chép quá trình thiết kế, cách đánh giá một game nghiên cứu, và các ví dụ dự án cụ thể.",
+          "Sách giúp nối hai thế giới hay tách rời nhau: người làm game và người viết về game."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người vừa làm game vừa nghiên cứu",
+            "ly_do": "Cung cấp cách biến dự án thiết kế thành đóng góp học thuật có giá trị."
+          },
+          {
+            "doi_tuong": "Giảng viên thiết kế game",
+            "ly_do": "Khung để hướng dẫn đồ án sinh viên vừa là sản phẩm vừa là nghiên cứu."
+          }
+        ]
       }
     },
     {
@@ -539,6 +699,22 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
         "art": "Kẻ lữ hành trên biển sương, Caspar David Friedrich (khoảng 1817)",
         "license": "Public domain"
+      },
+      "about": {
+        "tom_tat": [
+          "Sonia Fizek đặt câu hỏi: nếu chơi không nhất thiết là bấm nút liên tục thì sao? Sách khảo sát những kiểu chơi \"từ xa\": chơi thụ động, chơi bao quanh (ambient), chơi tự động như idle game và bot, chơi qua việc xem người khác stream.",
+          "Từ đó tác giả lập luận rằng mỹ học của game rộng hơn tính tương tác, và ranh giới giữa chơi với xem đang dịch chuyển."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người thiết kế game idle, game mobile",
+            "ly_do": "Hiểu sức hút của những game \"tự chơi\" một cách nghiêm túc, không xem đó là thể loại hạng hai."
+          },
+          {
+            "doi_tuong": "Người nghiên cứu và người quan tâm văn hoá game",
+            "ly_do": "Một cách nghĩ mới về chơi trong thời của stream và tự động hoá."
+          }
+        ]
       }
     },
     {
@@ -576,6 +752,22 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:The_Fight_Between_Carnival_and_Lent.jpg",
         "art": "Cuộc chiến giữa Lễ hội và Mùa chay, Pieter Bruegel Cha (1559)",
         "license": "Public domain"
+      },
+      "about": {
+        "tom_tat": [
+          "Frans Mäyrä và Raine Koskimaa chủ biên tuyển tập về game như hiện tượng văn hoá: bản sắc người chơi, cộng đồng, sản xuất game, game jam, báo chí game, bảo tồn và lưu trữ game, cùng các cách đọc phê bình.",
+          "Các tác giả phần lớn từ trường phái nghiên cứu game Bắc Âu."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người nghiên cứu và sinh viên ngành truyền thông, văn hoá",
+            "ly_do": "Bức tranh rộng về cách nghiên cứu game ngoài thiết kế và kỹ thuật."
+          },
+          {
+            "doi_tuong": "Người làm game",
+            "ly_do": "Nhìn sản phẩm của mình như một phần của văn hoá: ai chơi, chơi ở đâu, và game được nhớ lại thế nào."
+          }
+        ]
       }
     },
     {
@@ -655,7 +847,23 @@
       },
       "vi_title": "Những cuộc chiến tí hon",
       "vi_translation": "Ludo School dịch, 2026",
-      "discord": "1581722420509941972"
+      "discord": "1581722420509941972",
+      "about": {
+        "tom_tat": [
+          "Năm 1913, H. G. Wells, tác giả Chiến tranh giữa các thế giới, viết bộ luật chơi trận giả với lính đồ chơi và súng đại bác bắn đạn gỗ trên sàn nhà. Sách kể cách luật ra đời qua nhiều lần chơi thử với bạn bè, giải thích từng luật di chuyển, bắn, cận chiến, bắt tù binh, và kèm biên bản một trận đấu mẫu.",
+          "Lời kết là một đoạn phản chiến: so trò chơi \"chiến tranh nhỏ\" vui vẻ với sự ngu xuẩn của \"chiến tranh lớn\", một năm trước Thế chiến thứ nhất."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm board game và wargame",
+            "ly_do": "Tổ tiên trực tiếp của wargame hiện đại, và là ví dụ sớm về playtest, cân bằng và viết luật cho người khác đọc."
+          },
+          {
+            "doi_tuong": "Người quan tâm lịch sử game",
+            "ly_do": "Cho thấy thiết kế game đã là một nghề tư duy nghiêm túc từ trước khi có máy tính."
+          }
+        ]
+      }
     },
     {
       "slug": "floor-games",
@@ -732,7 +940,23 @@
       },
       "vi_title": "Trò chơi trên sàn nhà",
       "vi_translation": "Ludo School dịch, 2026",
-      "discord": "1581722457746833438"
+      "discord": "1581722457746833438",
+      "about": {
+        "tom_tat": [
+          "Cuốn sách nhỏ năm 1911 của H. G. Wells kể cách ông và hai con trai dựng cả thế giới trên sàn nhà bằng gạch gỗ, tấm ván, đường ray và đồ chơi: hòn đảo có thổ dân, thành phố có chợ, đền và bảo tàng.",
+          "Wells giải thích nên mua đồ chơi gì, cất giữ ra sao, và nhất là để trẻ tự đặt luật và tự kể chuyện cho thế giới mình dựng."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm sandbox, city builder và game sáng tạo",
+            "ly_do": "Một mô tả sớm và sống động về niềm vui xây dựng thế giới, thứ các game như Minecraft khai thác sau này."
+          },
+          {
+            "doi_tuong": "Phụ huynh và nhà giáo dục",
+            "ly_do": "Lời khuyên vẫn đúng về cách chơi cùng trẻ: cho vật liệu mở, đừng cho kịch bản sẵn."
+          }
+        ]
+      }
     },
     {
       "slug": "the-game-of-logic",
@@ -801,7 +1025,23 @@
       },
       "vi_title": "Trò chơi Logic",
       "vi_translation": "Ludo School dịch, 2026",
-      "discord": "1581722589209038920"
+      "discord": "1581722589209038920",
+      "about": {
+        "tom_tat": [
+          "Lewis Carroll, nhà toán học kiêm tác giả Alice ở xứ sở thần tiên, biến môn logic tam đoạn luận thành trò chơi trên bàn: một sơ đồ ô vuông và chín quân đỏ, xám. Người học đặt quân theo các tiền đề rồi đọc kết luận ra từ bàn cờ.",
+          "Sách có các câu đố từ dễ tới khó, với ví dụ vui kiểu Carroll về mèo, bánh pudding và người già cáu kỉnh, cùng lời giải."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game giáo dục",
+            "ly_do": "Ví dụ kinh điển về việc biến một kiến thức trừu tượng thành thao tác tay và hình ảnh, chứ không chỉ gắn điểm số lên bài tập."
+          },
+          {
+            "doi_tuong": "Người yêu câu đố",
+            "ly_do": "Một bộ puzzle logic còn chơi được đến hôm nay."
+          }
+        ]
+      }
     },
     {
       "slug": "flatland",
@@ -876,7 +1116,23 @@
       },
       "vi_title": "Xứ Phẳng",
       "vi_translation": "Ludo School dịch, 2026",
-      "discord": "1582053491344408688"
+      "discord": "1582053491344408688",
+      "about": {
+        "tom_tat": [
+          "Tiểu thuyết năm 1884 kể về Hình Vuông, cư dân của Xứ Phẳng, thế giới chỉ có hai chiều. Nửa đầu mô tả xã hội nơi đây: giai cấp tính theo số cạnh, phụ nữ là những đoạn thẳng, nhận ra nhau bằng cảm giác và ánh sáng.",
+          "Nửa sau, Hình Vuông gặp một Quả Cầu đến từ thế giới ba chiều, được mở mắt, rồi bị chính xã hội mình bỏ tù vì dám nói về chiều thứ ba. Sách vừa là nhập môn hình học nhiều chiều vừa là bài châm biếm xã hội Victoria."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người xây dựng thế giới cho game và truyện",
+            "ly_do": "Mẫu mực về cách suy ra cả một xã hội, giác quan và chính trị từ một luật vật lý duy nhất."
+          },
+          {
+            "doi_tuong": "Người làm puzzle game",
+            "ly_do": "Nguồn cảm hứng trực tiếp cho những game chơi với chiều không gian như Fez hay Miegakure."
+          }
+        ]
+      }
     },
     {
       "slug": "the-book-of-tea",
@@ -955,7 +1211,23 @@
       },
       "vi_title": "Trà thư",
       "vi_translation": "Ludo School dịch, 2026",
-      "discord": "1582047810939912263"
+      "discord": "1582047810939912263",
+      "about": {
+        "tom_tat": [
+          "Okakura Kakuzō viết cuốn sách này bằng tiếng Anh năm 1906 để giải thích văn hoá Nhật cho phương Tây qua chén trà. Ông đi từ lịch sử trà ở Trung Hoa, qua Đạo giáo và Thiền tông, tới trà thất, nghệ thuật thưởng thức, cắm hoa và các trà sư như Sen no Rikyū.",
+          "Cốt lõi là \"trà đạo\": thờ cái đẹp trong những điều vụn vặt của đời thường, tôn trọng cái chưa hoàn thiện, và để khoảng trống cho người thưởng ngoạn tự hoàn tất tác phẩm."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người thiết kế trải nghiệm",
+            "ly_do": "Trà đạo là một trải nghiệm được thiết kế đến từng bước chân; đọc để thấy nghi thức, nhịp độ và khoảng trống tạo ra ý nghĩa thế nào."
+          },
+          {
+            "doi_tuong": "Người làm game cozy, game chậm",
+            "ly_do": "Nền thẩm mỹ cho những game đề cao sự tĩnh lặng và chú tâm thay vì kích thích liên tục."
+          }
+        ]
+      }
     },
     {
       "slug": "hopes-and-fears-for-art",
@@ -1021,7 +1293,23 @@
         "checked": "13/12/2026"
       },
       "vi_title": "Hy vọng và âu lo cho nghệ thuật",
-      "vi_translation": "Ludo School dịch, 2026"
+      "vi_translation": "Ludo School dịch, 2026",
+      "about": {
+        "tom_tat": [
+          "Năm bài diễn thuyết William Morris đọc từ 1877 đến 1881: Các nghệ thuật nhỏ, Nghệ thuật của nhân dân, Vẻ đẹp của đời sống, Làm sao để làm ra điều tốt đẹp nhất, và Triển vọng của kiến trúc trong văn minh.",
+          "Morris, người khởi xướng phong trào Thủ công Mỹ nghệ, lập luận rằng nghệ thuật không chỉ nằm trong bảo tàng mà trong đồ dùng hằng ngày, và chỉ sống được khi người làm ra nó được vui với công việc. Ông phê phán sản xuất chạy theo lợi nhuận đã biến người thợ thành cỗ máy."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm nghề sáng tạo trong công nghiệp",
+            "ly_do": "Một tiếng nói sớm về câu hỏi vẫn nóng trong ngành game: tốc độ, crunch và niềm vui nghề."
+          },
+          {
+            "doi_tuong": "Người thiết kế",
+            "ly_do": "Nguồn gốc của nhiều ý tưởng về thiết kế đồ dùng, thủ công và cái đẹp gắn với công năng."
+          }
+        ]
+      }
     },
     {
       "slug": "aesthetical-essays",
@@ -1086,7 +1374,23 @@
         "checked": "13/12/2026"
       },
       "vi_title": "Tiểu luận mỹ học và triết học",
-      "vi_translation": "Ludo School dịch, 2026"
+      "vi_translation": "Ludo School dịch, 2026",
+      "about": {
+        "tom_tat": [
+          "Trung tâm cuốn sách là 27 bức thư Về giáo dục thẩm mỹ cho con người (1795), nơi Schiller đặt giữa xung năng cảm tính và xung năng hình thức một \"xung năng chơi\", và viết rằng con người chỉ hoàn toàn là người khi chơi.",
+          "Đi kèm là các tiểu luận về cái cao cả, cái bi cảm, vẻ duyên dáng và phẩm giá, thơ chất phác và thơ cảm thương, sân khấu như thiết chế đạo đức, và nghệ thuật bi kịch."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người nghiên cứu về chơi",
+            "ly_do": "Gốc triết học mà Huizinga, Caillois và nhiều lý thuyết game sau này đều nhắc lại."
+          },
+          {
+            "doi_tuong": "Người làm game kể chuyện",
+            "ly_do": "Các tiểu luận về bi kịch, cảm xúc và đồng cảm trả lời những câu hỏi người viết kịch bản game vẫn gặp."
+          }
+        ]
+      }
     },
     {
       "slug": "open-design-now",
@@ -1135,6 +1439,22 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Morris_Strawberry_Thief_1883.jpg",
         "art": "Kẻ trộm dâu (mẫu vải), William Morris (1883)",
         "license": "Public domain"
+      },
+      "about": {
+        "tom_tat": [
+          "Tuyển tập tiểu luận, tình huống và hướng dẫn về thiết kế mở: khi bản vẽ, mã nguồn và quy trình được chia sẻ để người khác dùng lại, sửa và làm theo. Sách bàn về giấy phép mở, xưởng chế tạo cộng đồng (fablab), in 3D, đồng sáng tạo với người dùng, và mô hình kinh doanh khi thiết kế không còn độc quyền.",
+          "Có phần hướng dẫn thực hành cho nhà thiết kế, doanh nghiệp và tổ chức giáo dục."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game và cộng đồng mod",
+            "ly_do": "Hiểu nền văn hoá chia sẻ đứng sau mod, asset mở và game mã nguồn mở."
+          },
+          {
+            "doi_tuong": "Người làm dự án cộng đồng như Ludo Lab",
+            "ly_do": "Lý lẽ và công cụ cho việc làm ra tri thức để mọi người dùng chung."
+          }
+        ]
       }
     },
     {
@@ -1172,6 +1492,22 @@
         "source_url": "https://www.artic.edu/artworks/41628",
         "art": "Hũ gốm có nắp, gốm Việt Nam (thế kỷ 15)",
         "license": "CC0"
+      },
+      "about": {
+        "tom_tat": [
+          "Công trình khảo cứu của Phan Kế Bính, đăng trên Đông Dương tạp chí rồi in thành sách năm 1915. Sách chia ba phần: phong tục trong gia tộc (cha mẹ, anh em, hôn lễ, tang lễ, giỗ tết), phong tục hương đảng (làng xã, đình đám, hội hè, khoán ước), và phong tục xã hội (tôn giáo, học hành, nghề nghiệp, lễ tết).",
+          "Mỗi tục lệ được tả cụ thể rồi kèm lời bình của tác giả về điều nên giữ, điều nên bỏ."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game lấy cảm hứng văn hoá Việt",
+            "ly_do": "Nguồn tư liệu gốc, chi tiết về đời sống, lễ hội và trò chơi để dựng bối cảnh đúng thay vì dựa vào ấn tượng."
+          },
+          {
+            "doi_tuong": "Người viết và người làm nội dung",
+            "ly_do": "Một tác phẩm kinh điển, đọc được miễn phí, để hiểu nguồn gốc nhiều tập quán vẫn còn hôm nay."
+          }
+        ]
       }
     },
     {
@@ -1206,6 +1542,22 @@
         "path": "assets/covers/tro-choi-cua-tre-em-o-bac-ky.jpg",
         "source_name": "Nhã Nam",
         "source_url": "https://nhanam.vn/tro-choi-cua-tre-em-o-bac-ky"
+      },
+      "about": {
+        "tom_tat": [
+          "Ngô Quý Sơn ghi chép bằng tiếng Pháp các trò chơi của trẻ em Bắc Kỳ đầu thế kỷ 20: trò chơi vận động, trò chơi với đồ vật, trò chơi kèm đồng dao, trò chơi theo mùa. Mỗi trò có luật chơi, cách chia phe, cách tính thắng thua và lời hát đi kèm.",
+          "Bản tiếng Việt in năm 2022 đưa văn bản này trở lại với người đọc trong nước."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game lấy chất liệu dân gian Việt",
+            "ly_do": "Kho luật chơi gốc, chép tỉ mỉ, để thiết kế lại thay vì chỉ mượn tên và hình ảnh."
+          },
+          {
+            "doi_tuong": "Người nghiên cứu văn hoá, giáo dục",
+            "ly_do": "Một ghi chép hiếm về cách trẻ em Việt Nam chơi cách đây hơn trăm năm."
+          }
+        ]
       }
     },
     {
@@ -1240,6 +1592,22 @@
         "path": "assets/covers/tro-choi-va-thu-tieu-khien-cua-nguoi-hue.jpg",
         "source_name": "Fahasa",
         "source_url": "https://www.fahasa.com/tro-choi-va-thu-tieu-khien-cua-nguoi-hue.html"
+      },
+      "about": {
+        "tom_tat": [
+          "Trần Đức Anh Sơn, nhà nghiên cứu văn hoá Huế, khảo sát trò chơi và thú tiêu khiển của người cố đô: từ trò chơi trong cung đình, các thú chơi tao nhã của tầng lớp quan lại, nho sĩ, tới hội làng và trò chơi của dân thường.",
+          "Công trình đặt các trò chơi vào bối cảnh lịch sử và xã hội của Huế."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game về lịch sử, văn hoá Việt",
+            "ly_do": "Tư liệu để hiểu người xưa giải trí ra sao, từ đó thiết kế bối cảnh và hoạt động chân thực."
+          },
+          {
+            "doi_tuong": "Người quan tâm văn hoá Huế",
+            "ly_do": "Một góc nhìn ít gặp về đời sống cố đô qua chuyện chơi."
+          }
+        ]
       }
     },
     {
@@ -1307,6 +1675,22 @@
             "who": "Một độc giả",
             "site": "Goodreads",
             "url": "https://www.goodreads.com/book/show/106728.The_Timeless_Way_of_Building"
+          }
+        ]
+      },
+      "about": {
+        "tom_tat": [
+          "Christopher Alexander đi tìm \"phẩm chất không tên\": thứ khiến một ngôi nhà, một góc phố có sự sống. Ông cho rằng phẩm chất ấy không đến từ một kiến trúc sư thiên tài mà từ những ngôn ngữ mẫu hình chung, được người dân dùng và sửa qua nhiều thế hệ.",
+          "Đây là cuốn sách lý thuyết đi kèm A Pattern Language."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người thiết kế game và level designer",
+            "ly_do": "Một cách nghĩ về không gian và trải nghiệm từ bên trong, rất gần với cách người chơi cảm nhận một màn chơi hay."
+          },
+          {
+            "doi_tuong": "Lập trình viên",
+            "ly_do": "Gốc tư tưởng của phong trào design pattern trong phần mềm."
           }
         ]
       }
@@ -1381,6 +1765,22 @@
             "url": "https://www.goodreads.com/book/show/79766.A_Pattern_Language"
           }
         ]
+      },
+      "about": {
+        "tom_tat": [
+          "253 mẫu hình thiết kế, xếp từ quy mô lớn tới nhỏ: vùng, thành phố, khu phố, toà nhà, căn phòng, chi tiết xây dựng. Mỗi mẫu có tên, vấn đề, lời giải và liên kết tới các mẫu khác, ví dụ \"Ánh sáng từ hai phía mỗi phòng\" hay \"Chỗ ngồi bên cửa sổ\".",
+          "Cả cuốn sách là một \"ngôn ngữ\": người dùng ghép các mẫu để tự thiết kế nơi mình sống."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người thiết kế game, đặc biệt level design",
+            "ly_do": "Mẫu mực về cách đóng gói kinh nghiệm thiết kế thành những đơn vị đặt tên được, dùng lại và kết hợp được."
+          },
+          {
+            "doi_tuong": "Người làm tài liệu thiết kế cho đội",
+            "ly_do": "Hình thức trình bày (vấn đề, lời giải, liên kết) đáng học để viết hướng dẫn thiết kế nội bộ."
+          }
+        ]
       }
     },
     {
@@ -1451,6 +1851,22 @@
             "url": "https://www.goodreads.com/book/show/176698.Rules_of_Play"
           }
         ]
+      },
+      "about": {
+        "tom_tat": [
+          "Katie Salen và Eric Zimmerman xây bộ khung lý thuyết cho thiết kế game qua ba \"lược đồ\": Luật chơi (game như hệ thống hình thức), Chơi (game như trải nghiệm) và Văn hoá (game trong bối cảnh xã hội). Sách định nghĩa nhiều khái niệm nay đã thành tiếng nói chung: vòng tròn ma thuật, chơi có ý nghĩa, không gian khả năng.",
+          "Xen giữa là các tiểu luận do những nhà thiết kế khác viết riêng cho sách."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game nghiêm túc với nghề",
+            "ly_do": "Bộ khung lý thuyết toàn diện nhất, đọc để có từ vựng nói chính xác điều mình đang làm."
+          },
+          {
+            "doi_tuong": "Người dạy và học thiết kế game",
+            "ly_do": "Giáo trình nền của nhiều chương trình đại học về game trên thế giới."
+          }
+        ]
       }
     },
     {
@@ -1504,6 +1920,22 @@
           }
         ],
         "checked": "13/12/2026"
+      },
+      "about": {
+        "tom_tat": [
+          "Raph Koster, nhà thiết kế Ultima Online và Star Wars Galaxies, lập luận rằng niềm vui trong game là cảm giác của não khi học được một quy luật mới. Khi đã nắm hết quy luật, game trở nên nhàm.",
+          "Sách mỏng, mỗi trang chữ đi kèm một trang tranh vẽ, bàn tiếp về vì sao game hay bị coi nhẹ, game có thể làm nghệ thuật không, và trách nhiệm của người làm game."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người mới bước vào nghề",
+            "ly_do": "Một ý tưởng đơn giản mà mạnh để kiểm tra thiết kế: người chơi đang học gì, và khi nào họ học xong?"
+          },
+          {
+            "doi_tuong": "Người quan tâm game như một phương tiện",
+            "ly_do": "Lời bênh vực có lý lẽ cho giá trị của game, đọc trong một buổi chiều."
+          }
+        ]
       }
     },
     {
@@ -1592,7 +2024,23 @@
         ]
       },
       "vi_title": "Nghệ thuật thiết kế game",
-      "discord": "1581722626357727302"
+      "discord": "1581722626357727302",
+      "about": {
+        "tom_tat": [
+          "Jesse Schell, giáo sư Đại học Carnegie Mellon và nhà làm game, đi qua toàn bộ việc thiết kế: người thiết kế, trải nghiệm, game, các yếu tố, chủ đề, ý tưởng, vòng lặp, người chơi, cơ chế, cân bằng, giao diện, câu chuyện, thế giới, nhân vật, không gian, đội ngũ, khách hàng và cả trách nhiệm xã hội.",
+          "Điểm đặc biệt là hơn một trăm \"lăng kính\": bộ câu hỏi ngắn để soi game của mình từ một góc. Bản tiếng Việt Nghệ thuật thiết kế game do Hùng Vũ dịch."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người mới học thiết kế game",
+            "ly_do": "Cuốn nhập môn đầy đủ và dễ đọc nhất, nay đã có bản tiếng Việt."
+          },
+          {
+            "doi_tuong": "Người làm game có kinh nghiệm",
+            "ly_do": "Bộ lăng kính là công cụ dùng được trong mọi buổi review thiết kế."
+          }
+        ]
+      }
     },
     {
       "slug": "advanced-game-design",
@@ -1668,7 +2116,23 @@
         ]
       },
       "vi_title": "Thiết kế game nâng cao: Phương pháp tư duy hệ thống",
-      "discord": "1581722760554741891"
+      "discord": "1581722760554741891",
+      "about": {
+        "tom_tat": [
+          "Michael Sellers, người từng tham gia làm Meridian 59, The Sims và nhiều game online, trình bày thiết kế game từ tư duy hệ thống: thành phần, quan hệ, vòng lặp phản hồi, nổi sinh. Sách đi từ lý thuyết hệ thống tới việc thiết kế vòng lặp cốt lõi, cân bằng, làm mẫu, playtest và làm việc trong đội.",
+          "Bản tiếng Việt Thiết kế game nâng cao do Hùng Vũ và MercTrans dịch, Alpha Books phát hành."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế đã qua giai đoạn nhập môn",
+            "ly_do": "Cách nghĩ giúp làm game có chiều sâu thay vì chồng thêm tính năng."
+          },
+          {
+            "doi_tuong": "Người thiết kế hệ thống, kinh tế game",
+            "ly_do": "Công cụ để hiểu và điều khiển những vòng lặp tăng trưởng, cân bằng trong game dài hạn."
+          }
+        ]
+      }
     },
     {
       "slug": "game-feel",
@@ -1740,7 +2204,23 @@
         ]
       },
       "vi_title": "Thiết kế game: Cảm nhận và tương tác",
-      "discord": "1581722798898938076"
+      "discord": "1581722798898938076",
+      "about": {
+        "tom_tat": [
+          "Steve Swink định nghĩa cảm giác điều khiển (game feel) là sự kết hợp của điều khiển thời gian thực, không gian mô phỏng và lớp hoàn thiện (polish). Sách phân tích các game như Asteroids, Super Mario Bros. và Bionic Commando để chỉ ra những con số và lựa chọn làm nên cảm giác \"đã tay\".",
+          "Phần cuối đưa ra cách đo và thiết kế cảm giác điều khiển. Bản tiếng Việt Thiết kế game: Cảm nhận và tương tác do Hùng Vũ và Kiên Xuân Võ dịch."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế và lập trình viên gameplay",
+            "ly_do": "Từ vựng và phương pháp cho phần khó nói nhất của game: cảm giác khi cầm tay cầm."
+          },
+          {
+            "doi_tuong": "Người làm game hành động, platformer",
+            "ly_do": "Phân tích cụ thể giúp tinh chỉnh nhảy, chạy, va chạm có chủ đích."
+          }
+        ]
+      }
     },
     {
       "slug": "homo-ludens",
@@ -1809,6 +2289,22 @@
             "url": "https://www.goodreads.com/book/show/233221.Homo_Ludens"
           }
         ]
+      },
+      "about": {
+        "tom_tat": [
+          "Johan Huizinga, sử gia Hà Lan, lập luận năm 1938 rằng chơi có trước văn hoá và là một trong những gốc rễ của văn hoá. Ông nêu các đặc điểm của chơi (tự do, tách khỏi đời thường, có ranh giới thời gian và không gian, có luật), rồi lần theo yếu tố chơi trong luật pháp, chiến tranh, tri thức, thơ ca, triết học và nghệ thuật.",
+          "Khái niệm \"vòng tròn ma thuật\" mà giới làm game dùng hôm nay bắt nguồn từ đây."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người nghiên cứu game và chơi",
+            "ly_do": "Văn bản sáng lập của ngành, gần như mọi lý thuyết sau đều đối thoại với nó."
+          },
+          {
+            "doi_tuong": "Người làm game",
+            "ly_do": "Nhắc rằng game không phải thứ phù phiếm mà là một phần nền tảng của văn hoá loài người."
+          }
+        ]
       }
     },
     {
@@ -1870,6 +2366,22 @@
           }
         ],
         "checked": "13/12/2026"
+      },
+      "about": {
+        "tom_tat": [
+          "Roger Caillois mở rộng Huizinga bằng bộ phân loại bốn kiểu chơi: agon (thi đấu), alea (may rủi), mimicry (nhập vai, giả làm) và ilinx (chóng mặt, mất thăng bằng), cùng trục từ paidia (chơi tự do) đến ludus (chơi có luật).",
+          "Phần sau bàn cách các kiểu chơi kết hợp và chi phối các nền văn hoá khác nhau."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế game",
+            "ly_do": "Một công cụ đơn giản để hỏi game của mình đang trao cho người chơi kiểu niềm vui nào."
+          },
+          {
+            "doi_tuong": "Người nghiên cứu",
+            "ly_do": "Bộ phân loại kinh điển vẫn được dùng trong các nghiên cứu về động cơ người chơi."
+          }
+        ]
       }
     },
     {
@@ -1939,6 +2451,22 @@
             "url": "https://www.goodreads.com/book/show/102920.Understanding_Comics"
           }
         ]
+      },
+      "about": {
+        "tom_tat": [
+          "Scott McCloud viết bằng chính truyện tranh để giải thích truyện tranh: định nghĩa, mức độ trừu tượng của hình vẽ (vì sao hình đơn giản dễ đồng cảm hơn), khoảng trống giữa các khung và việc người đọc tự \"khép kín\" câu chuyện, cách thể hiện thời gian, chuyển động, cảm xúc qua nét vẽ và màu.",
+          "Cuốn sách được xem là một trong những tác phẩm hay nhất về cách một phương tiện tạo ra nghĩa."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Họa sĩ và nhà thiết kế game",
+            "ly_do": "Bài học về trừu tượng hoá, nhịp độ và sự tham gia của người xem áp dụng thẳng vào đồ hoạ, UI và kể chuyện trong game."
+          },
+          {
+            "doi_tuong": "Người kể chuyện bằng hình ảnh",
+            "ly_do": "Cách giải thích một phương tiện từ bên trong, rất đáng học cho ai muốn viết về game."
+          }
+        ]
       }
     },
     {
@@ -1996,6 +2524,22 @@
           }
         ],
         "checked": "13/12/2026"
+      },
+      "about": {
+        "tom_tat": [
+          "Nhà xã hội học Richard Sennett khảo sát tay nghề: mong muốn làm tốt một việc vì chính việc đó. Sách đi từ xưởng thủ công thời trung cổ, phường hội, xưởng của Stradivari, tới bệnh viện, xưởng xây dựng và cộng đồng lập trình viên Linux.",
+          "Ông bàn quan hệ giữa tay và óc, vai trò của công cụ, của sự lặp lại và của vấn đề khó trong việc hình thành tay nghề."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm nghề sáng tạo",
+            "ly_do": "Suy ngẫm sâu về niềm vui và phẩm giá của việc làm tốt, giữa áp lực tốc độ của ngành game."
+          },
+          {
+            "doi_tuong": "Người dẫn dắt đội",
+            "ly_do": "Hiểu tay nghề hình thành và được truyền lại ra sao để xây môi trường học nghề tốt hơn."
+          }
+        ]
       }
     },
     {
@@ -2055,6 +2599,22 @@
             "who": "Một độc giả",
             "site": "Goodreads",
             "url": "https://www.goodreads.com/book/show/23461342-the-aesthetic-of-play"
+          }
+        ]
+      },
+      "about": {
+        "tom_tat": [
+          "Brian Upton, nhà thiết kế từng làm Rainbow Six, định nghĩa chơi là chuyển động tự do trong một hệ thống ràng buộc, và mở rộng khái niệm ấy ra ngoài game: đọc sách, xem phim, nghe nhạc cũng là chơi.",
+          "Sách dựa vào ký hiệu học, triết học và kinh nghiệm làm nghề để giải thích vì sao sự chờ đợi, diễn giải và ràng buộc tạo ra niềm vui và ý nghĩa."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế muốn hiểu sâu nghề",
+            "ly_do": "Lý thuyết về chơi do chính người làm game viết, nối liền thực hành với triết học."
+          },
+          {
+            "doi_tuong": "Người nghiên cứu",
+            "ly_do": "Một cách tiếp cận mới đặt game cạnh các loại hình nghệ thuật khác."
           }
         ]
       }
@@ -2122,6 +2682,22 @@
             "url": "https://www.goodreads.com/book/show/34759584-situational-game-design"
           }
         ]
+      },
+      "about": {
+        "tom_tat": [
+          "Brian Upton đề xuất nhìn game qua \"tình huống\": điều người chơi đang chờ đợi, cân nhắc và quyết định ở từng khoảnh khắc, thay vì qua hệ thống luật trừu tượng. Sách ngắn, nhiều ví dụ, đưa ra cách phân tích và thiết kế dựa trên trải nghiệm của người chơi theo thời gian.",
+          "Đây là phần thực hành đi kèm The Aesthetic of Play."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế game",
+            "ly_do": "Công cụ thực dụng để xem màn chơi của mình qua mắt người chơi, nhất là với game kể chuyện và game khám phá."
+          },
+          {
+            "doi_tuong": "Người học thiết kế",
+            "ly_do": "Đọc trong một buổi, áp dụng ngay vào việc phân tích game đang chơi."
+          }
+        ]
       }
     },
     {
@@ -2181,6 +2757,22 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Honor%C3%A9_Fragonard,_Young_Girl_Reading,_c._1769,_NGA_46303.jpg",
         "art": "Cô gái đọc sách, Jean Honoré Fragonard (khoảng 1769)",
         "license": "CC0"
+      },
+      "about": {
+        "tom_tat": [
+          "Tracy Fullerton, tác giả Game Design Workshop và Walden a game, cùng Matthew Farber đề xuất chơi game như đọc một cuốn sách hay: chậm, chú tâm, để tác phẩm chạm tới mình. Sách gợi ý cách chơi có suy ngẫm và giới thiệu những game đáng chơi theo cách ấy.",
+          "Hướng tới cả người chơi, giáo viên và người làm game."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người chơi game",
+            "ly_do": "Một cách chơi mới, biến thời gian chơi thành trải nghiệm có chiều sâu."
+          },
+          {
+            "doi_tuong": "Giáo viên muốn dùng game trong lớp",
+            "ly_do": "Gợi ý cách đưa game vào học như đưa văn học vào lớp."
+          }
+        ]
       }
     },
     {
@@ -2246,6 +2838,22 @@
             "url": "https://www.goodreads.com/book/show/48765399-games"
           }
         ]
+      },
+      "about": {
+        "tom_tat": [
+          "Triết gia C. Thi Nguyen lập luận rằng game là loại hình nghệ thuật dùng chính hành động của ta làm chất liệu: nhà thiết kế không chỉ tạo ra thế giới mà tạo ra cả con người tạm thời ta trở thành khi chơi. Game là một \"thư viện các kiểu hành động\" để ta thử và mở rộng mình.",
+          "Ông phân biệt chơi để thắng với chơi vì sự nỗ lực, và cảnh báo khi các thang đo kiểu game lấn vào đời sống (game hoá)."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game",
+            "ly_do": "Lời giải thích sắc sảo vì sao thiết kế cơ chế là một hành vi nghệ thuật."
+          },
+          {
+            "doi_tuong": "Người quan tâm triết học và xã hội",
+            "ly_do": "Phân tích tỉnh táo về mặt tối của việc biến mọi thứ thành điểm số."
+          }
+        ]
       }
     },
     {
@@ -2307,6 +2915,22 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Les_Joueurs_de_cartes,_par_Paul_C%C3%A9zanne.jpg",
         "art": "Những người chơi bài, Paul Cézanne (khoảng 1890)",
         "license": "Public domain"
+      },
+      "about": {
+        "tom_tat": [
+          "Ba nhà thiết kế George Skaff Elias, Richard Garfield (Magic: The Gathering) và Robert Gutschera xây một bộ từ vựng để so sánh mọi loại game: số người chơi, độ dài, thông tin công khai và ẩn, may rủi và kỹ năng, thời gian chờ, cách bắt kịp người dẫn đầu, metagame, và đặc tính của từng thể loại.",
+          "Sách dùng ví dụ từ board game, card game, thể thao và video game."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế board game và game cạnh tranh",
+            "ly_do": "Công cụ phân tích chi tiết để chẩn đoán vì sao game kéo dài, bất công hay nhàm."
+          },
+          {
+            "doi_tuong": "Người học thiết kế",
+            "ly_do": "Một kho khái niệm có hệ thống, bổ sung cho các sách thiên về trải nghiệm."
+          }
+        ]
       }
     },
     {
@@ -2347,6 +2971,22 @@
         "source_url": "https://www.artic.edu/artworks/27992",
         "art": "Một chiều Chủ nhật trên đảo La Grande Jatte, Georges Seurat (1884–1886)",
         "license": "CC0"
+      },
+      "about": {
+        "tom_tat": [
+          "Tập đầu của phương pháp Interactive Empathy and Embodiment (IEE) của Chris Solarski: ngôn ngữ hình khối (tròn, vuông, nhọn và cảm xúc chúng gợi ra) và nguyên lý bố cục, học từ hội hoạ cổ điển.",
+          "Tác giả áp các nguyên lý ấy vào thiết kế nhân vật, màn chơi và chuyển động trong game. 91 trang."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Họa sĩ game và level designer",
+            "ly_do": "Nền thị giác giúp hình khối và bố cục kể chuyện, gợi cảm xúc thay vì chỉ đẹp."
+          },
+          {
+            "doi_tuong": "Nhà thiết kế gameplay",
+            "ly_do": "Hiểu chuyển động và hình dạng tác động tới cảm nhận của người chơi."
+          }
+        ]
       }
     },
     {
@@ -2387,6 +3027,22 @@
         "source_url": "https://www.artic.edu/artworks/18951",
         "art": "Những vũ công áo vàng (Trong cánh gà), Edgar Degas (1874–1876)",
         "license": "CC0"
+      },
+      "about": {
+        "tom_tat": [
+          "Tập hai hướng dẫn từng bước dùng phương pháp IEE: thiết kế game và trải nghiệm tương tác lấy sự thấu cảm qua cơ thể làm nguyên tắc tổ chức, từ ý tưởng, chọn cảm xúc mục tiêu, tới làm mẫu và kiểm tra. Có bài tập thực hành. 241 trang.",
+          "Nên đọc sau tập một về ngôn ngữ hình khối."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế game kể chuyện, game cảm xúc",
+            "ly_do": "Một quy trình cụ thể để biến cảm xúc mong muốn thành hành động người chơi thực hiện."
+          },
+          {
+            "doi_tuong": "Người dạy thiết kế",
+            "ly_do": "Có sẵn bài tập để dùng trong lớp."
+          }
+        ]
       }
     },
     {
@@ -2444,6 +3100,22 @@
           }
         ],
         "checked": "13/12/2026"
+      },
+      "about": {
+        "tom_tat": [
+          "Bernard Suits viết cuốn triết học này dưới dạng đối thoại giữa chú Châu Chấu sắp chết vì mải chơi và các học trò. Châu Chấu đưa ra định nghĩa nổi tiếng: chơi game là nỗ lực tự nguyện vượt qua những chướng ngại không cần thiết, rồi bảo vệ nó trước hàng loạt phản biện.",
+          "Phần cuối hình dung một xã hội không tưởng nơi mọi nhu cầu đã được đáp ứng, và chỉ còn lại việc chơi."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế game",
+            "ly_do": "Định nghĩa game chính xác và hữu dụng nhất, nhắc rằng chướng ngại là thứ người chơi tự nguyện chọn."
+          },
+          {
+            "doi_tuong": "Người quan tâm triết học",
+            "ly_do": "Một cuốn sách triết học vui, dễ đọc, đặt câu hỏi về ý nghĩa cuộc sống qua việc chơi."
+          }
+        ]
       }
     },
     {
@@ -2497,6 +3169,22 @@
           }
         ],
         "checked": "13/12/2026"
+      },
+      "about": {
+        "tom_tat": [
+          "Miguel Sicart viết một tuyên ngôn ngắn: chơi là một cách hiện diện trong thế giới, không chỉ gói gọn trong game. Sách bàn về tính vui chơi (playfulness), đồ chơi, sân chơi, cái đẹp, chơi mang tính chính trị, chơi trong kiến trúc và công nghệ.",
+          "Mỗi chương ngắn, giàu ví dụ, từ nghệ thuật đường phố tới thiết bị điện tử."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế trải nghiệm và sản phẩm",
+            "ly_do": "Gợi ý cách đưa tinh thần chơi vào những thứ không phải game."
+          },
+          {
+            "doi_tuong": "Người làm game nghệ thuật",
+            "ly_do": "Lý lẽ cho việc dùng chơi như một cách phản biện xã hội."
+          }
+        ]
       }
     },
     {
@@ -2535,7 +3223,20 @@
           "label": "Xem trên YouTube",
           "url": "https://www.youtube.com/watch?v=WggIdtrqgKg"
         }
-      ]
+      ],
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế game",
+            "ly_do": "Từ chính người làm Civilization, một khung cụ thể để kiểm tra từng quyết định trong game của mình có thật sự thú vị không."
+          },
+          {
+            "doi_tuong": "Người làm game chiến thuật, mô phỏng",
+            "ly_do": "Nhiều ví dụ trực tiếp từ Civilization về đánh đổi, rủi ro và phản hồi."
+          }
+        ]
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2566,6 +3267,19 @@
       "summary": {
         "youtube": "Fy0aCDmgnxg",
         "text": "Martin Jonasson và Petri Purho giải thích khái niệm \"juiciness\" (độ \"mọng\") trong thiết kế game: thêm hiệu ứng hình, tiếng và phản hồi để game trở nên sống động, đáp lại từng thao tác của người chơi (0:19). Dùng một bản sao Breakout làm ví dụ, họ lần lượt trình diễn các kỹ thuật:\n- **Tweening và easing:** dùng hàm toán học tạo chuyển động, xoay, phóng to thu nhỏ mượt mà, không tuyến tính (3:00).\n- **Co giãn:** cho vật thể bóp lại, kéo dài khi di chuyển và va chạm (5:37).\n- **Âm thanh và nhạc:** cách rẻ nhất mà hiệu quả nhất để phản hồi, biến bản demo thành một game hoàn chỉnh (7:45).\n- **Hạt (particle):** khói, mảnh vỡ, giấy màu để đánh dấu sự kiện (9:33).\n- **Rung màn hình:** kỹ thuật mạnh để nhấn vào các cú va chạm (12:05).\n- **Thêm cá tính:** chỉ cần gắn đôi mắt cho vật thể là game có ngay nét duyên (12:49).\nCuối buổi, họ đặt bản gốc thô sơ cạnh bản đã \"mọng\" để thấy khác biệt rõ rệt (14:05)."
+      },
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game indie",
+            "ly_do": "Chỉ trong 15 phút, thấy rõ những phản hồi nhỏ, rẻ có thể thay đổi cảm giác cả game."
+          },
+          {
+            "doi_tuong": "Sinh viên và người mới",
+            "ly_do": "Bài học trực quan nhất về \"juice\", xem xong là áp dụng được ngay."
+          }
+        ]
       }
     },
     {
@@ -2597,6 +3311,19 @@
       "summary": {
         "youtube": "AJdEqssNZ-U",
         "text": "Tại INDIGO Classes 2013, Jan Willem Nijman (Vlambeer) chia sẻ 30 mẹo nhỏ để game hành động có cảm giác mạnh và đã tay hơn. Không bàn lý thuyết hàn lâm, anh cho thấy những thay đổi nhỏ, làm dần từng bước, có thể cải thiện \"cảm giác game\" đến mức nào.\n- **Nền tảng:** hoạt ảnh cơ bản, hiệu ứng âm thanh (ví dụ làm bằng sfxr) và phản hồi tốt khi người chơi tác động vào thế giới game (8:25).\n- **Chiến đấu:** giảm máu kẻ địch, tăng tốc độ bắn, đạn to hơn, thêm chớp lửa đầu nòng để trận đánh dồn dập và sướng hơn (9:03).\n- **Phản hồi hình ảnh:** hiệu ứng trúng đòn, đẩy lùi kẻ địch và rung màn hình khiến mỗi hành động có sức nặng (11:43).\n- **Camera:** camera nội suy (lerp) và dịch theo diễn biến giúp trải nghiệm linh hoạt hơn (14:42).\n- **Dấu vết lâu dài:** vỏ đạn, gạch vụn, xác kẻ địch còn lại sau trận tạo cảm giác lịch sử cho màn chơi (13:07).\n- **Ý nghĩa:** ngoài mẹo kỹ thuật, game cần mục tiêu rõ ràng và trạng thái thua để người chơi thật sự quan tâm (28:16).\nAnh nhắc rằng người làm game thường là người thử game tệ nhất vì quá gần sản phẩm, nên hãy nhờ người khác chơi thử và lặp lại liên tục (31:02)."
+      },
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế và lập trình viên game hành động",
+            "ly_do": "30 mẹo cụ thể, có thể thử ngay trên project của mình."
+          },
+          {
+            "doi_tuong": "Người đọc cuốn Game Feel",
+            "ly_do": "Bản minh hoạ sống động cho lý thuyết của Steve Swink."
+          }
+        ]
       }
     },
     {
@@ -2636,7 +3363,20 @@
           "label": "Xem trên YouTube",
           "url": "https://www.youtube.com/watch?v=PUv66718DII"
         }
-      ]
+      ],
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Lập trình viên và người làm công cụ",
+            "ly_do": "Một tầm nhìn về công cụ sáng tạo cho thấy kết quả tức thì, nguồn cảm hứng cho nhiều editor và môi trường lập trình hiện đại."
+          },
+          {
+            "doi_tuong": "Bất kỳ ai làm nghề sáng tạo",
+            "ly_do": "Lời mời tìm một nguyên tắc sống cho công việc của mình, không chỉ chạy theo nghề."
+          }
+        ]
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -2668,6 +3408,22 @@
         "source_name": "YouTube",
         "source_url": "https://www.youtube.com/watch?v=98LdFA-_zfA",
         "path": "assets/thumbs/origins-of-pattern-theory.jpg"
+      },
+      "about": {
+        "tom_tat": [
+          "Bài phát biểu của Christopher Alexander tại hội nghị OOPSLA năm 1996, trước giới lập trình viên đã mượn ý tưởng \"mẫu hình\" của ông. Alexander kể lại hành trình từ A Pattern Language tới The Nature of Order, và nói rằng mẫu hình chỉ có giá trị khi giúp tạo ra cấu trúc sống động, có ích cho con người.",
+          "Ông thách thức giới phần mềm nhận trách nhiệm đạo đức với thế giới mình đang góp phần xây dựng."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Lập trình viên và kiến trúc sư phần mềm",
+            "ly_do": "Nghe tác giả gốc nói design pattern thật sự để làm gì."
+          },
+          {
+            "doi_tuong": "Nhà thiết kế game",
+            "ly_do": "Câu hỏi của Alexander về sự sống của nơi chốn áp dụng thẳng vào việc dựng thế giới game."
+          }
+        ]
       }
     },
     {
@@ -2698,6 +3454,22 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/57819"
+      },
+      "about": {
+        "tom_tat": [
+          "Bài báo năm 2004 của Robin Hunicke, Marc LeBlanc và Robert Zubek chia game thành ba lớp: Cơ chế (luật và dữ liệu), Động lực (hành vi nảy sinh khi chơi) và Thẩm mỹ (cảm xúc của người chơi). Người thiết kế đi từ cơ chế, người chơi cảm nhận từ thẩm mỹ.",
+          "Bài đưa ra tám loại niềm vui: cảm giác, giả tưởng, câu chuyện, thử thách, tình bạn, khám phá, thể hiện bản thân và thư giãn."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Mọi người làm game",
+            "ly_do": "Khung tư duy được dạy nhiều nhất trong thiết kế game, giúp cả đội nói cùng một ngôn ngữ."
+          },
+          {
+            "doi_tuong": "Người phân tích, phê bình game",
+            "ly_do": "Cách đơn giản để giải thích vì sao một quyết định cơ chế lại tạo ra cảm xúc nào đó."
+          }
+        ]
       }
     },
     {
@@ -2726,6 +3498,22 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/45931"
+      },
+      "about": {
+        "tom_tat": [
+          "Richard Bartle, đồng tác giả MUD1, rút từ cuộc tranh luận của người chơi ra bốn kiểu người chơi: Achiever (muốn chiến thắng, tích luỹ), Explorer (muốn khám phá thế giới), Socializer (muốn tương tác với người khác) và Killer (muốn tác động lên người khác).",
+          "Bài phân tích cách các nhóm này cân bằng và ảnh hưởng nhau, và cách thay đổi thiết kế làm dịch chuyển cộng đồng."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game online và cộng đồng",
+            "ly_do": "Công cụ nền để nghĩ về hệ sinh thái người chơi, không chỉ từng cá nhân."
+          },
+          {
+            "doi_tuong": "Người học thiết kế",
+            "ly_do": "Nguồn gốc của mô hình kiểu người chơi được trích dẫn nhiều nhất."
+          }
+        ]
       }
     },
     {
@@ -2754,6 +3542,22 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/24645"
+      },
+      "about": {
+        "tom_tat": [
+          "Luận văn thạc sĩ của Jenova Chen, sau này là tác giả Journey, áp lý thuyết dòng chảy (flow) của Csikszentmihalyi vào game. Chen chỉ ra rằng người chơi khác nhau có vùng flow khác nhau, nên độ khó cố định khó vừa với tất cả.",
+          "Ông đề xuất để người chơi tự điều chỉnh độ khó qua lựa chọn ngay trong lối chơi, và minh hoạ bằng game flOw."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế cân bằng độ khó",
+            "ly_do": "Một hướng thay cho độ khó động tự động: trao quyền cho người chơi một cách tự nhiên."
+          },
+          {
+            "doi_tuong": "Người làm game nghệ thuật",
+            "ly_do": "Nhìn lại khởi điểm tư duy của thatgamecompany."
+          }
+        ]
       }
     },
     {
@@ -2783,6 +3587,22 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/11050"
+      },
+      "about": {
+        "tom_tat": [
+          "Khoá luận của Samantha Keller và Fleur Neerings (Viện Công nghệ Blekinge, Thuỵ Điển) phân tích dòng anime, manga \"chữa lành\" iyashikei qua Kiki's Delivery Service, Flying Witch, Laid-Back Camp và Rilakkuma and Kaoru.",
+          "Từ đó hai tác giả đề xuất các trụ cột để thiết kế một game mang tinh thần iyashikei và thử nghiệm bằng một bản mẫu."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game cozy",
+            "ly_do": "Một khung khái niệm cho thể loại đang lên nhưng ít được viết về một cách có hệ thống."
+          },
+          {
+            "doi_tuong": "Sinh viên",
+            "ly_do": "Ví dụ khoá luận vừa nghiên cứu vừa làm game, đáng tham khảo về cấu trúc."
+          }
+        ]
       }
     },
     {
@@ -2811,6 +3631,22 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/109536"
+      },
+      "about": {
+        "tom_tat": [
+          "Doug Church, nhà thiết kế Thief và System Shock, kêu gọi ngành game xây một vốn từ thiết kế chung thay vì chỉ nói \"vui\" hay \"không vui\". Ông đề xuất vài công cụ đầu tiên: chủ đích (người chơi tự lập kế hoạch), hệ quả có thể nhận biết, và câu chuyện.",
+          "Bài phân tích Super Mario 64 để minh hoạ cách các công cụ ấy vận hành."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế game",
+            "ly_do": "Bài viết khai sinh ý tưởng về một ngôn ngữ thiết kế chung, vẫn còn nguyên giá trị."
+          },
+          {
+            "doi_tuong": "Người làm game mô phỏng nhập vai",
+            "ly_do": "Hiểu tư duy đứng sau dòng immersive sim."
+          }
+        ]
       }
     },
     {
@@ -2839,6 +3675,22 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/15190"
+      },
+      "about": {
+        "tom_tat": [
+          "Daniel Cook, nhà thiết kế ở Spry Fox, so sánh thiết kế game hiện tại với giả kim thuật: nhiều kinh nghiệm, ít lý thuyết. Ông đề xuất nhìn game như chuỗi \"nguyên tử kỹ năng\": người chơi thử, nhận phản hồi, học, rồi dùng kỹ năng ấy làm nền cho kỹ năng tiếp theo.",
+          "Bài giới thiệu cách vẽ sơ đồ kỹ năng để phân tích và thiết kế."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế gameplay và hệ thống",
+            "ly_do": "Công cụ sơ đồ hoá cách người chơi học game của bạn, phát hiện chỗ đứt gãy."
+          },
+          {
+            "doi_tuong": "Người làm tutorial và onboarding",
+            "ly_do": "Cách nghĩ giúp dạy người chơi qua cấu trúc thay vì qua chữ."
+          }
+        ]
       }
     },
     {
@@ -2867,6 +3719,22 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/89856"
+      },
+      "about": {
+        "tom_tat": [
+          "Clint Hocking, nhà thiết kế Far Cry 2, phân tích BioShock và chỉ ra mâu thuẫn: câu chuyện phê phán chủ nghĩa vị kỷ, trong khi cơ chế lại thưởng cho việc vị kỷ. Ông gọi hiện tượng này là \"bất hoà ludonarrative\".",
+          "Thuật ngữ từ bài blog ngắn này đã trở thành khái niệm cơ bản trong phê bình game."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế và người viết kịch bản game",
+            "ly_do": "Lời nhắc rằng điều game bắt người chơi làm cũng là câu chuyện game đang kể."
+          },
+          {
+            "doi_tuong": "Người phê bình game",
+            "ly_do": "Nguồn gốc của một khái niệm dùng hằng ngày."
+          }
+        ]
       }
     },
     {
@@ -2894,6 +3762,22 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/250184"
+      },
+      "about": {
+        "tom_tat": [
+          "Paul Graham phân biệt hai cách dùng thời gian: lịch của người quản lý chia theo giờ, và lịch của người làm ra sản phẩm cần nhiều khối nửa ngày liền mạch. Một cuộc họp chen giữa buổi có thể phá hỏng cả buổi làm việc của người làm.",
+          "Bài đề xuất cách sắp lịch họp để hai kiểu người cùng làm việc được."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Lập trình viên, họa sĩ, nhà thiết kế",
+            "ly_do": "Lý lẽ rõ ràng để bảo vệ thời gian tập trung của mình."
+          },
+          {
+            "doi_tuong": "Người quản lý dự án game",
+            "ly_do": "Hiểu chi phí thật của một cuộc họp với đội làm sản phẩm."
+          }
+        ]
       }
     },
     {
@@ -2924,6 +3808,19 @@
       "summary": {
         "youtube": "dBmIkEvEBtA",
         "text": "Video phân tích triết lý thiết kế màn chơi của Super Mario 3D World: Nintendo giới thiệu và khai thác cơ chế mới gọn gàng trong những màn chỉ dài chừng năm phút.\nCấu trúc bốn bước, lấy cảm hứng từ khởi thừa chuyển hợp (kishōtenketsu) của thơ Trung Hoa và truyện tranh Nhật (1:51):\n- **Khởi:** giới thiệu ý tưởng mới trong môi trường an toàn, không rủi ro (0:56).\n- **Thừa:** phát triển cơ chế, lồng vào các đoạn nhảy khó hơn (1:12).\n- **Chuyển:** lật ngược hoặc kết hợp với cơ chế khác để thử thách độ thành thạo (1:20).\n- **Hợp:** khép màn, thường bằng cột cờ hoặc trùm, để người chơi thể hiện điều vừa học (1:39).\nCách làm này hình thành dần: Super Mario Galaxy còn là \"hổ lốn\" nhiều mánh trong một màn (2:51), Galaxy 2 bắt đầu chuyển sang một ý tưởng mỗi màn (3:32), đến 3D Land và 3D World thì hoàn thiện (3:47). Nhờ vậy Nintendo nhồi được rất nhiều ý tưởng mà không cần hướng dẫn dài dòng hay làm người chơi ngợp (4:52)."
+      },
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Level designer",
+            "ly_do": "Cấu trúc bốn bước dùng ngay được để dựng màn chơi xoay quanh một ý tưởng."
+          },
+          {
+            "doi_tuong": "Người mới học level design",
+            "ly_do": "Bài nhập môn ngắn, rõ và nhiều ví dụ hình ảnh."
+          }
+        ]
       }
     },
     {
@@ -2952,6 +3849,22 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/150406"
+      },
+      "about": {
+        "tom_tat": [
+          "Chuỗi bài suy tưởng của Phùng Ký (Yocar), người sau này làm nhà sản xuất Black Myth: Wukong. Ông phê phán ngành game Trung Quốc chạy theo lợi nhuận: game online thiết kế để vắt tiền người chơi, bỏ quên niềm vui và giá trị nghệ thuật.",
+          "Bản tiếng Việt do Diệp Đức Bình dịch."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game ở châu Á",
+            "ly_do": "Một tiếng nói từ bên trong ngành về áp lực thương mại, rất gần với bối cảnh Việt Nam."
+          },
+          {
+            "doi_tuong": "Người quan tâm Black Myth: Wukong",
+            "ly_do": "Hiểu tư tưởng của người đứng sau một game châu Á tạo tiếng vang toàn cầu."
+          }
+        ]
       }
     },
     {
@@ -2991,6 +3904,22 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/90197"
+      },
+      "about": {
+        "tom_tat": [
+          "Bài viết của Hùng Vũ trên Game Developer. Internet khiến mọi bí mật trong game bị đào bới chỉ sau vài ngày, nên thay vì giấu thêm, nhà thiết kế có thể thiết kế để người chơi cùng nhau mổ xẻ chiến thuật.",
+          "Bài đề xuất bớt cầm tay chỉ việc, để lại không gian cho cộng đồng tìm ra cách chơi tối ưu."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế game có cộng đồng",
+            "ly_do": "Cách biến việc người chơi tự tính toán, chia sẻ chiến thuật thành một phần của trải nghiệm."
+          },
+          {
+            "doi_tuong": "Học viên Ludo School",
+            "ly_do": "Một bài viết của chính người sáng lập, minh hoạ cách nghĩ thiết kế xoay quanh người chơi."
+          }
+        ]
       }
     },
     {
@@ -3030,6 +3959,22 @@
         "license": "CC0",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/268119"
+      },
+      "about": {
+        "tom_tat": [
+          "Bài viết của Hùng Vũ điểm lại các cách xử lý độ khó: chế độ độ khó, độ khó động (DDA) và lý thuyết Flow. Từ đó bài đề xuất độ khó \"hữu cơ\": người chơi tự điều chỉnh thử thách qua cách chơi.",
+          "Bài dựa trên phổ Hiệu quả – Ludoaesthetics, tức sự đánh đổi giữa chơi hiệu quả và chơi đẹp."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế cân bằng độ khó",
+            "ly_do": "Một khung giúp người chơi tự tìm thử thách vừa sức mà không cần menu độ khó."
+          },
+          {
+            "doi_tuong": "Người đọc Flow in Games",
+            "ly_do": "Bài viết đối thoại tiếp với ý tưởng của Jenova Chen."
+          }
+        ]
       }
     },
     {
@@ -3060,6 +4005,19 @@
       "summary": {
         "youtube": "CBrj4S24074",
         "text": "Bài nói năm 1993 của Chris Crawford tại Hội nghị Nhà phát triển Game Máy tính (CGDC), nơi ông nhìn lại sự nghiệp và \"giấc mơ\" về game máy tính như một loại hình nghệ thuật.\n- **Những năm đầu:** ông vào nghề từ thập niên 1970, dành sáu năm (1975–1981) học nền tảng kỹ thuật đồ hoạ và âm thanh trên những cỗ máy như Atari 800 (0:10).\n- **Học cách mơ:** được Alan Kay dìu dắt tại Atari, ông bắt đầu định hình tầm nhìn lớn hơn, phân biệt mộng tưởng đơn thuần với kiểu \"mơ\" có kỷ luật, bám vào thực tế, cần cho trải nghiệm tương tác có ý nghĩa (4:47).\n- **Tương tác là nghệ thuật:** điêu khắc hay âm nhạc mạnh mẽ nhưng thụ động; game máy tính mang tính cách mạng vì có tương tác, vừa hiệu quả về nghệ thuật vừa có sức lan toả của truyền thông đại chúng (12:53).\n- **Mâu thuẫn với ngành:** vấn đề cốt lõi là game thiếu chiều sâu con người. Ông kể chuyện game Balance of the Planet thất bại thương mại, vì ngành và người chơi chuộng \"vui\" hơn chiều sâu nghệ thuật (25:26).\n- **Con đường phía trước:** biết mục tiêu của mình đi ngược thị trường, ông tự ví mình với Don Quixote và tuyên bố tiếp tục theo đuổi tầm nhìn nghệ thuật, bất kể thành bại thương mại (39:12)."
+      },
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game với khát vọng nghệ thuật",
+            "ly_do": "Bài phát biểu nổi tiếng nhất trong lịch sử ngành, đặt câu hỏi game có thể là nghệ thuật không và cái giá phải trả."
+          },
+          {
+            "doi_tuong": "Người quan tâm lịch sử game",
+            "ly_do": "Hiểu tư tưởng của một trong những nhà thiết kế tiên phong."
+          }
+        ]
       }
     },
     {
@@ -3090,6 +4048,19 @@
       "summary": {
         "youtube": "u0OY1RDe8Yg",
         "text": "Brian Moriarty bàn về sức hút của những hình mẫu ẩn, mật mã và \"trứng phục sinh\" (Easter egg) xuyên suốt lịch sử, văn chương, âm nhạc và game.\n- **Bản chất của điều được giấu:** sức hấp dẫn phổ quát của truy tìm kho báu và thông điệp bí mật, từ Easter egg trong game máy tính thời đầu (10:38) đến thói quen của hoạ sĩ, nhà soạn nhạc, nhà văn.\n- **Câu đố trong âm nhạc:** J.S. Bach dùng phép gematria (gán số cho chữ cái) và các \"canon câu đố\" để cài chữ ký bí mật vào tác phẩm (13:19).\n- **Thuyết âm mưu văn chương:** cuộc tranh cãi ai thật sự viết kịch Shakespeare, và những nỗ lực tìm mật mã trong bản First Folio (25:56).\n- **Cảm giác kính sợ (awe):** những cuộc truy tìm ý nghĩa ẩn đầy ám ảnh xuất phát từ khao khát được trải qua cảm giác kính sợ, một rung động vượt lên trên thành tích cá nhân (42:26).\n- **Sự trùng hợp ở Thánh vịnh 46:** trong Kinh Thánh bản King James, từ thứ 46 tính từ đầu Thánh vịnh 46 là \"shake\", từ thứ 46 tính từ cuối là \"spear\" (54:09). Ông đặt điều này cạnh cuộc truy tìm kho báu có chủ ý mà Kit Williams giấu trong cuốn sách Masquerade (55:52).\nMoriarty kết luận rằng tác phẩm thật sự đáng kính sợ là tác phẩm hào phóng, không giấu giếm điều gì với khán giả (43:58)."
+      },
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game puzzle, bí ẩn",
+            "ly_do": "Suy ngẫm về sức hút của điều ẩn giấu và cách người làm nghề nên trao bí mật cho khán giả."
+          },
+          {
+            "doi_tuong": "Người quan tâm game và nghệ thuật",
+            "ly_do": "Bài nói đặt game cạnh văn chương và âm nhạc kinh điển."
+          }
+        ]
       }
     },
     {
@@ -3120,6 +4091,19 @@
       "summary": {
         "youtube": "SqFu5O-oPmU",
         "text": "Tại Đại học Rice, Jonathan Blow bàn về sự tiến hoá của thiết kế game, tâm lý người chơi và hệ quả đạo đức của cách làm game hiện đại.\n- **Thiết kế game đã đổi khác:** so sánh Pac-Man (6:08), Impossible Mission (7:08) với game hiện đại, ông chỉ ra \"hộp đồ nghề\" giữ chân người chơi: cốt truyện kịch bản sẵn, hiệu ứng bắt mắt bắt tai, cơ chế loot và nhiệm vụ (8:42).\n- **Thao túng tâm lý:** nhiều game dùng cơ chế giống hộp Skinner để tạo vòng lặp cưỡng bách (14:17), như kiểu ký sinh khai thác tâm lý con người để tối đa thời gian chơi và lợi nhuận (31:32).\n- **Phân tích dữ liệu:** thử nghiệm A/B cho phép tối ưu game cực nhanh và chính xác (48:17), biến thiết kế thành khoa học dựa trên số liệu, có thể đi ngược mục tiêu tạo trải nghiệm nghệ thuật có ý nghĩa (51:14).\n- **Trách nhiệm nghệ thuật:** game nên \"nói về thân phận con người\" (4:34); người nghệ sĩ có trách nhiệm trao cho khán giả điều họ cần, không chỉ chiều theo mong muốn giải trí tức thời (1:17:42).\nÔng kêu gọi làm game tôn trọng người chơi, tránh các mẫu thiết kế thao túng (1:01:28), và tự vấn xem \"vui\" thật ra là gì: lôi cuốn chưa chắc đã là niềm vui (1:16:30)."
+      },
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế game",
+            "ly_do": "Câu hỏi đạo đức về vòng lặp phần thưởng và trách nhiệm với thời gian của người chơi."
+          },
+          {
+            "doi_tuong": "Người chơi game",
+            "ly_do": "Một góc nhìn phê phán giúp tỉnh táo hơn trước những game được thiết kế để gây nghiện."
+          }
+        ]
       }
     },
     {
@@ -3151,6 +4135,19 @@
       "summary": {
         "youtube": "ZSRHeXYDLko",
         "text": "Tại DevGAMM, Jonathan Blow cho rằng ngành phần mềm đang trong giai đoạn \"suy thoái âm thầm\", tích tụ quá nhiều phức tạp không cần thiết. Nếu tiếp diễn, xu hướng này có thể dẫn tới sự thoái hoá lâu dài của năng lực công nghệ, giống những cuộc sụp đổ của các xã hội trong lịch sử (18:12).\n- **Phần mềm ăn theo phần cứng:** phần mềm không thật sự tốt lên, chỉ trông có vẻ tốt hơn nhờ phần cứng ngày càng mạnh (19:45).\n- **Mất năng lực và tri thức:** trừu tượng hoá quá mức và lệ thuộc vào công cụ phức tạp, mong manh khiến lập trình viên không còn hiểu phần cứng bên dưới; tri thức có thể thất truyền như cỗ máy Antikythera hay kỹ thuật làm thuỷ tinh La Mã (7:34).\n- **Hệ thống phức tạp thì mong manh:** lấy ví dụ cuộc sụp đổ cuối thời đồ đồng, ông cảnh báo các hệ thống chuyên môn hoá, liên kết chặt chẽ rất dễ vỡ khi gặp biến cố lớn (15:34).\n- **Lời kêu gọi đơn giản hoá:** người làm phần mềm cần lấy lại \"gu\" và chủ động tinh giản mọi tầng, từ trình biên dịch, hệ điều hành đến mã ứng dụng, vì sự bền vững của nền văn minh và cho chính đời sống nghề nghiệp của mình (53:00)."
+      },
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Lập trình viên game",
+            "ly_do": "Lời cảnh tỉnh về độ phức tạp của phần mềm và tầm quan trọng của việc hiểu tận gốc công cụ."
+          },
+          {
+            "doi_tuong": "Trưởng nhóm kỹ thuật",
+            "ly_do": "Lý lẽ cho việc giữ hệ thống đơn giản và truyền lại tri thức trong đội."
+          }
+        ]
       }
     },
     {
@@ -3182,6 +4179,19 @@
       "summary": {
         "youtube": "JnX1UcQVh80",
         "text": "Tại Saigon Build & Brew (tháng 5/2025), Vũ Trí Hùng trình bày một khung phân tích thiết kế game qua lăng kính trải nghiệm của người chơi.\n- **Phương pháp:** cách tiếp cận lấy trải nghiệm chơi làm trung tâm (play-driven), đặt cạnh cách tiếp cận dựa trên dữ liệu và dựa trên hệ thống (21:12). Hai cách kia vẫn hữu ích, nhưng lấy trải nghiệm làm gốc giúp người thiết kế rà soát từng khoảnh khắc trải nghiệm suốt cả game.\n- **Ba yếu tố cốt lõi:** mỗi trạng thái hay khoảnh khắc trong game được tách thành Muốn (người chơi mong gì lúc đó), Làm (tương tác và thao tác cụ thể) và Hiểu (người chơi nắm được gì về tình huống, mục tiêu, lựa chọn) (2:34:38).\n- **Hiện thân (embodiment):** tám dạng cần thiết kế để người chơi nhập vai: giao diện, camera, âm thanh, không gian và giới hạn, di chuyển, kiến trúc, nhân vật và đạo cụ, HUD (29:34).\n- **Xung đột và nhất quán:** rà soát từng khoảnh khắc giúp phát hiện xung đột giữa lối chơi, câu chuyện và động lực người chơi (2:10:43), với ví dụ kinh điển như Bioshock (2:16:34).\n- **Ứng dụng:** rà soát vòng lặp lối chơi cốt lõi như những keyframe trong hoạt hình, rồi lấp khoảng trống bằng các hệ thống phụ (2:35:23).\nBài nói dùng nhiều ví dụ, từ tác động cảm xúc của Brothers: A Tale of Two Sons (14:44) đến logic của cờ vua."
+      },
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game Việt Nam",
+            "ly_do": "Bài nói bằng tiếng Việt, trình bày một cách tiếp cận thiết kế lấy trải nghiệm người chơi làm gốc."
+          },
+          {
+            "doi_tuong": "Học viên Ludo School",
+            "ly_do": "Nền tư duy của các khoá học tại Ludo School."
+          }
+        ]
       }
     },
     {
@@ -3213,6 +4223,19 @@
       "summary": {
         "youtube": "zA_0_dSD3-Q",
         "text": "Cuộc trò chuyện giữa nhà làm game độc lập Jason Rohrer và người tiên phong Chris Crawford trong dịp GDC 2009, vừa đi khắp San Francisco vừa bàn về lịch sử, sự thay đổi và tương lai của thiết kế game.\n- **Game như phương tiện nghệ thuật:** cả hai bàn về khả năng game trở thành phương tiện biểu đạt nghệ thuật, đối lập với việc ngành chính thống chạy theo đồ hoạ 3D và hình ảnh hoành tráng (1:47).\n- **Kể chuyện tương tác:** Crawford kể về những game chiến thuật đầu tay như Balance of Power (22:08), nhấn mạnh cốt lõi của giải trí nằm ở cơ chế và tương tác chứ không ở phần trình bày, cùng thách thức làm game truyền tải được trải nghiệm và cảm xúc con người (3:26).\n- **Phê phán ngành:** Crawford bực bội vì ngành ngày nay chuộng đoạn phim không tương tác (41:45) và lối chơi rập khuôn, đánh mất tinh thần thử nghiệm của thời trước.\n- **Triết lý thiết kế:** bàn về \"ẩn dụ không gian\" trong game (4:40) và việc nên \"mô tả\" thay vì \"áp đặt\" khi thiết kế (46:45).\n- **Nhìn lại kinh điển:** cả hai nhắc tới M.U.L.E., kiệt tác lồng những bài học kinh tế xã hội phức tạp vào cơ chế chơi (48:47)."
+      },
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game độc lập",
+            "ly_do": "Nghe hai thế hệ làm game nghệ thuật tranh luận về con đường của mình."
+          },
+          {
+            "doi_tuong": "Người quan tâm lịch sử game",
+            "ly_do": "Tư liệu quý về Chris Crawford và Jason Rohrer ở thời điểm GDC 2009."
+          }
+        ]
       }
     },
     {
@@ -3245,6 +4268,19 @@
         "youtube": "85mAmP4k1Co",
         "text": "Phần đầu của khoá The Compass, nối tiếp tinh thần bài giảng năm 2015 của Matthew VanDevander, tổng hợp những gì anh rút ra khi làm game Taiji (0:00).\n- **Triết lý thiết kế:** dựa trên bài nói năm 2011 của Jonathan Blow và Marc Ten Bosch, \"Designing to Reveal the Nature of the Universe\", đề cao sự phong phú, trọn vẹn, bất ngờ và tối thiểu gượng ép (1:37).\n- **Tạo chiều sâu:** chiều sâu đến từ sự bùng nổ tổ hợp giữa các luật. Trước khi thêm cơ chế mới dễ xung đột, hãy ưu tiên biến đổi cơ chế sẵn có bằng luật phụ (hành vi riêng trong ngữ cảnh cụ thể), biến thể (cơ chế hoạt động khác đi ở mọi tình huống) và siêu cơ chế (12:49).\n- **Xử lý bản mẫu:** khi bản mẫu chưa ổn, có ba hướng: đẩy tiếp (làm tốt hơn cách hiện thực ý tưởng), xoay hướng (điều chỉnh chính ý tưởng) hoặc bỏ. Cần tách bạch ý tưởng với cách hiện thực nó (24:10).\n- **Playtest:** mỗi vòng ít nhất ba đến năm người, có ghi hình. Đừng chiều theo cách giải riêng của người thử; người thử giỏi chỉ ra vấn đề hơn là đưa giải pháp (41:44).\n- **Thiết kế tổng thể:** tránh những yếu tố xung đột với toàn cục dù đứng riêng thì hay, từ cơ chế, câu chuyện đến hình ảnh, âm thanh (52:15).\n- **Nhịp độ:** đừng \"chôn mất điểm nhấn\"; đưa người chơi đến phần độc đáo nhất của game thật nhanh thay vì để họ loanh quanh ở \"chỗ nước nông\" (1:03:09).",
         "label": "Tóm tắt phần 1: Thiết kế tổng thể"
+      },
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm puzzle game",
+            "ly_do": "Khoá học đầy đủ, miễn phí từ tác giả Taiji, đi từ triết lý đến kỹ thuật thiết kế câu đố."
+          },
+          {
+            "doi_tuong": "Nhà thiết kế nói chung",
+            "ly_do": "Các nguyên tắc về chiều sâu, làm mẫu và playtest áp dụng cho mọi thể loại."
+          }
+        ]
       }
     },
     {
@@ -3276,6 +4312,19 @@
       "summary": {
         "youtube": "WJfVUnFH6m4",
         "text": "Tập đầu trong loạt bốn tập của kênh Games & Culture, bàn về cách game kể chuyện bằng chính cơ chế, chứ không chỉ qua đoạn phim hay chủ đề (0:00).\n- **Huyền thoại \"lối chơi không có tự sự\":** nhiều người coi câu chuyện tách rời lối chơi (0:43); video lập luận rằng sức mạnh tự sự thật sự của game thường nằm ở các thành phần cơ chế.\n- **Cốt truyện vô hình:** lấy Monopoly làm ví dụ, \"chủ đề\" bề ngoài thường che đi câu chuyện cơ chế thật sự của game (1:27). Như tiểu thuyết, cảm giác của một game chỉ lộ ra qua thời gian và sự tham gia (3:16).\n- **Kim tự tháp Freytag:** công cụ hình dung việc căng thẳng và hứng thú trong game được đẩy lên nhờ xung đột, thử thách và sự trì hoãn mục tiêu (3:32).\n- **Game là cỗ máy tạo khao khát:** bằng chướng ngại và luật lệ, game gieo vào người chơi mong muốn vượt qua, thu thập, tiến lên, và chính điều đó sinh ra các mạch truyện (7:13)."
+      },
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người viết kịch bản và nhà thiết kế",
+            "ly_do": "Cách nghĩ về câu chuyện nảy sinh từ cơ chế, không chỉ từ lời thoại và cắt cảnh."
+          },
+          {
+            "doi_tuong": "Người phê bình game",
+            "ly_do": "Khung phân tích tự sự trong game ngoài cốt truyện."
+          }
+        ]
       }
     },
     {
@@ -3307,6 +4356,19 @@
       "summary": {
         "youtube": "Hs3P5UBD8oc",
         "text": "Tập hai của loạt Story Machines, bàn về cách game kể chuyện qua \"cốt truyện tìm hiểu\" (sense-making plot) (2:09).\n- **Đồng cảm và tìm hiểu:** truyện truyền thống dựa vào sự đồng cảm với nhân vật (1:39), còn game thường cuốn người chơi bằng khao khát hiểu các hệ thống và luật lệ phức tạp (2:01).\n- **Kịch tính của việc diễn giải:** quá trình học và làm chủ thế giới game tự nó tạo thành một mạch truyện (6:57); người chơi thích thú lấp đầy \"không gian khả năng\" khi giải mã luật ngầm.\n- **Lạ hoá:** dựa trên Viktor Shklovsky, video giải thích nghệ thuật, kể cả game, có thể \"lạ hoá\" thế giới; những hệ thống xa lạ buộc ta xem lại cách hiểu sẵn có về thực tại (11:25).\n- **Sức mạnh của lặp lại:** tìm hiểu gắn liền với lặp lại. Như thám tử ghép manh mối (16:12), người chơi lặp lại hành động, màn chơi, lượt chơi để làm chủ game (17:08); lặp lại biến điều tưởng vô nghĩa thành trải nghiệm có ý nghĩa, một khoảng nghỉ khỏi dòng thời gian hối hả (20:15).\nKết luận: trong game ta có tự do lặp lại, và trong lặp lại ta tìm thấy ý nghĩa (21:53)."
+      },
+      "about": {
+        "tom_tat": [],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game khám phá, roguelike",
+            "ly_do": "Hiểu vì sao việc học luật và lặp lại tự nó tạo ra câu chuyện."
+          },
+          {
+            "doi_tuong": "Người phê bình game",
+            "ly_do": "Phần tiếp theo đào sâu cách người chơi tạo nghĩa."
+          }
+        ]
       }
     }
   ],

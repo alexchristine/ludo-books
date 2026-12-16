@@ -200,3 +200,11 @@ Dòng bắt đầu bằng `- ` thành gạch đầu dòng, `**chữ**` thành ch
 - Mức A hiện "Public Domain"; mức B chỉ hiện tên giấy phép (ví dụ "CC BY-NC 4.0"); mức C "Miễn phí tại nguồn"; mức D "Giới thiệu"; mức E "Tác giả cho phép".
 - "Tiếng Việt" cho mọi mục đọc được bằng tiếng Việt; thêm "Bài dịch" nếu là bản dịch (có `vi_translation`). Trường `license` nên ngắn; điều kiện riêng ghi vào `exceptions`.
 - Bài viết tiếng nước ngoài mức C (trang web, không phải video hay PDF) tự có thêm nút "Đọc bản dịch máy" qua Google Dịch.
+
+### Nội dung chính và Vì sao đáng đọc
+Mọi mục đều có trường `about`, hiện trên trang của mục thành hai phần "Nội dung chính" và "Vì sao đáng đọc" (với video là "đáng xem"):
+```json
+"about": {"tom_tat": ["Đoạn tóm tắt 1", "Đoạn tóm tắt 2"],
+          "vi_sao": [{"doi_tuong": "Người làm game", "ly_do": "Vì sao tác phẩm quan trọng với nhóm này"}]}
+```
+Video, bài nói đã có "Tóm tắt nội dung" từ YouTube thì chỉ cần `vi_sao`.
