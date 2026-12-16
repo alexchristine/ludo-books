@@ -20,6 +20,7 @@ for ($i = 1; $i -le $N; $i++) {
 }
 Write-Host "Da tai $N phan nguon vao $(Get-Location). Bat dau dich phan $From den $To..."
 $prompt = Get-Content -Raw -Encoding UTF8 prompt.md
+$ErrorActionPreference = "Continue"   # PowerShell 5 coi dòng stderr của agy là lỗi; không dừng script vì vậy
 for ($i = $From; $i -le $To; $i++) {
   $k = "{0}-{1:D2}" -f $Pre, $i
   if ((Test-Path "$k.vi.raw.md") -and (Get-Item "$k.vi.raw.md").Length -gt 0) { Write-Host "  ${k}: da co, bo qua"; continue }
