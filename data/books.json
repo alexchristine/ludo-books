@@ -242,12 +242,21 @@
       "translatable": true,
       "source_name": "Open Textbook Library",
       "source_url": "https://open.umn.edu/opentextbooks/formats/3120",
-      "files": [],
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/game-based-learning-vi/chien-luoc-hoc-qua-game-va-hoc-thich-ung.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/game-based-learning-vi/chien-luoc-hoc-qua-game-va-hoc-thich-ung.pdf"
+        }
+      ],
       "note": "Giáo trình về học qua game và học thích ứng, viết cho người thiết kế khoá học. Hữu ích cho ai làm gamification trong giáo dục.",
-      "exceptions": "",
+      "exceptions": "Bản dịch chia sẻ theo CC BY-NC 4.0. Không gồm ảnh minh hoạ (mỗi ảnh có giấy phép riêng) và Phụ lục II (không công khai trên trang nguyên tác).",
       "links": [],
       "cover": {
-        "path": "assets/covers/game-based-and-adaptive-learning-strategies.jpg",
+        "path": "assets/covers/game-based-learning-vi.jpg",
         "source_name": "Art Institute of Chicago",
         "source_url": "https://www.artic.edu/artworks/512",
         "art": "Bài học âm nhạc, Gerard ter Borch Con (khoảng 1670)",
@@ -268,7 +277,9 @@
             "ly_do": "Hiểu ngôn ngữ và mối quan tâm của phía giáo dục: mục tiêu học tập, đánh giá, sự khác nhau giữa game hoá và học qua game."
           }
         ]
-      }
+      },
+      "vi_title": "Chiến lược học qua game và học thích ứng",
+      "vi_translation": "Ludo School dịch, 2026"
     },
     {
       "slug": "the-nature-of-code",
