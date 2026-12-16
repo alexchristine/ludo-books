@@ -25,12 +25,15 @@ for ($i = $From; $i -le $To; $i++) {
   if ((Test-Path "$k.vi.raw.md") -and (Get-Item "$k.vi.raw.md").Length -gt 0) { Write-Host "  ${k}: da co, bo qua"; continue }
   Write-Host "-> Dang dich $k ($(Get-Date -Format HH:mm))"
   $msg = "$prompt`n`nFile nguồn: $k.txt (trong thư mục hiện tại)`nFile đích: $k.vi.raw.md (ghi đè nếu có). Tên phần: $k`nHãy đọc file nguồn, dịch toàn bộ và ghi bản dịch vào file đích. Khi xong, chỉ trả lời: XONG $k"
-  # Prompt đi qua stdin: trên Windows, agy là tệp .cmd nên một tham số dài nhiều dòng bị tách thành nhiều tham số
-  $msg | & agy --dangerously-skip-permissions -p
+  # Toàn bộ yêu cầu ghi vào file _task-<phần>.md; agy chỉ nhận một câu lệnh ngắn một dòng, không dấu ngoặc kép,
+  # vì trên Windows agy là tệp .cmd: tham số dài nhiều dòng bị tách, còn stdin thì agy -p không đọc.
+  [System.IO.File]::WriteAllText((Join-Path (Get-Location) "_task-$k.md"), $msg, (New-Object System.Text.UTF8Encoding $false))
+  $short = "Read the file _task-$k.md in the current folder and carry out every instruction in it exactly. Write the translation to $k.vi.raw.md. When done, reply only: DONE $k"
+  & agy --dangerously-skip-permissions -p $short 2>&1 | Tee-Object -FilePath "_log-$k.txt"
   if ((Test-Path "$k.vi.raw.md") -and (Get-Item "$k.vi.raw.md").Length -gt 0) {
     $a = (Select-String -Path "$k.vi.raw.md" -Pattern '^\[\d+\]').Count; $b = (Select-String -Path "$k.txt" -Pattern '^\[\d+\]').Count
     Write-Host "  ${k}: xong ($a doan / nguon $b)"
-  } else { Write-Host "  ${k}: CHUA co ban dich, chay lai de thu lan nua" }
+  } else { Write-Host "  ${k}: CHUA co ban dich. Xem loi trong _log-$k.txt; chay lai de thu lan nua" }
 }
 $done = (Get-ChildItem "$Pre-*.vi.raw.md" -ErrorAction SilentlyContinue | Measure-Object).Count
 Write-Host "Hoan tat: $done/$N phan co ban dich, trong $(Get-Location)"
