@@ -1029,7 +1029,7 @@
       "authors": [
         "Friedrich Schiller"
       ],
-      "year": "thế kỷ 18",
+      "year": "1795–1801",
       "lang": "en",
       "shelf": "lien-nganh",
       "license": "Public domain",
@@ -1041,7 +1041,11 @@
       "files": [
         {
           "type": "epub",
-          "path": "files/aesthetical-essays/aesthetical-essays.epub"
+          "path": "files/aesthetical-essays-vi/tieu-luan-my-hoc-va-triet-hoc.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/aesthetical-essays-vi/tieu-luan-my-hoc-va-triet-hoc.pdf"
         }
       ],
       "note": "Gồm các lá thư về giáo dục thẩm mỹ, nơi Schiller viết rằng con người chỉ trọn vẹn là người khi chơi. Gốc triết học của nhiều lý thuyết về chơi sau này.",
@@ -1061,9 +1065,11 @@
         }
       ],
       "cover": {
-        "path": "assets/covers/aesthetical-essays.jpg",
-        "source_name": "Open Library",
-        "source_url": "https://openlibrary.org/works/OL207613W"
+        "path": "assets/covers/aesthetical-essays-vi.jpg",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/57048",
+        "art": "Ngôi đền cổ, Hubert Robert (1787/88)",
+        "license": "CC0"
       },
       "readers": {
         "summary": [
@@ -1078,7 +1084,9 @@
           }
         ],
         "checked": "13/12/2026"
-      }
+      },
+      "vi_title": "Tiểu luận mỹ học và triết học",
+      "vi_translation": "Ludo School dịch, 2026"
     },
     {
       "slug": "open-design-now",
