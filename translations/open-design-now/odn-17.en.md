@@ -1,0 +1,40 @@
+# Open Design Now odn-17
+
+Nguồn: https://opendesignnow.org/ (Bas van Abel, Lucas Evers, Roel Klaassen, Peter Troxler, chủ biên, 2011, CC BY-NC-SA 3.0)
+
+[1] > THERE’S NO REAL DIFFERENCE BETWEEN THE PROTOTYPE AND A COPY.
+
+[2] “If an accessory producer or lighting manufacturer would want to include it in their collection, then we would have to sit down and work out the details: not just royalties, but the whole concept. There is no big company today – no big producer, no mid-sized producer, not even a small producer – that is doing something that is in any way connected to Open Design. There is mass customization,  yes, but not Open Design as such. I would like to convince the producer that it could be to his advantage to try it out, and it would not cost him more to try it out. Actually, it could be a marketing pitch for the company to position itself as the first business to embrace Open Design. This claim would be very likely to benefit the company that does it.”
+
+[3] The real benefit for a producer that adopted the principles of Open Design would of course be that a second and third Open Design product would not incur any extra costs for tooling. They would only have to care about marketing, packaging, production. However, the companies Ronen has spoken to so far have not considered this concept to be relevant. “They are investing in tooling to make a specific product. If a company produces something made of plastic, or that involves tooling by definition, Open Design becomes irrelevant. Making it open would also not make it relevant for any other user to make modifications. They don’t have the equipment, they don’t have the know-how,  they don’t have the money; it’s too complicated.”
+
+[4] > I’m not pleading, “oh please, please, do my design for a 3% royalty”, with the manufacturer equivocating, “no, well, maybe later”, and then changing it and so on.
+
+[5] Ronen still believes that commercial adoption of open design could be possible. Yet he’s not a fundamentalist about his own ideas; he is not pushing open design to companies. Rather, he is introducing it gradually, helping companies develop a basic understanding that they have ‘this type of designer’ in their network of contexts, a designer who sees things a little differently. This approach seems to be paying off; Ronen secured a rather large project about two years ago. “The company approached me because they liked the Open Design concept, and they liked the product that resulted from this concept. I was never put at a disadvantage, I was never mistreated; quite the opposite.”
+
+[6] So one day, Ronen dreams, another producer might approach him, asking him to become their chief designer. “What I would like to see is not about getting money from other people. I just want to be … let’s call it an ‘art director’ on this kind of projects. I want to be in a position where I can influence how people understand what quality is, how to make the connection between the producer, Open Design and consumers, to search for the next stage, things like that. That would put me in a very comfortable position; I would enjoy that. But it will take time. I’m waiting patiently, no hurry. I’m doing other things at the moment. But my plan is to introduce this concept to companies.”
+
+[7] Ronen’s Hack Chair has all the characteristics of an open design product. It is native to the internet, and was clearly designed to use the internet as a marketing and distribution channel.
+
+[8] Ronen believes that “if you do something this way, it will be watched, viewed, produced, copied, talked about, blogged about in more places than if it was a closed design, if it was a normal design”.
+
+[9] “So, in this situation, the designer is at the centre of an enterprise. If I meet a manufacturer, we’re talking eye-to-eye. I’m not pleading, ‘oh please, please, do my design for a 3% royalty’, with the manufacturer equivocating, ‘no, well, maybe later’, and then changing it and so on. It’s really about having control of your creative output.
+
+[10] “At a fairly low cost, a designer can select suitable producers and sell products at a price he or she thinks it appropriate. It is a flexible venture that adapts easily to the customers’ needs and locations, and it is scalable in terms of quantities. The presence of the designs on the web gives a large number of designers, producers and entrepreneurs access to creative content to experiment with. It can be considered as a business opportunity, on a ‘try before you buy’ basis. It also creates space for new business practices that are unknown in ‘normal’ circumstances”, Ronen writes in his 2009 Open Design primer. ^(4)
+
+[11] > At a fairly low cost, a designer can select suitable producers and sell products at a price he or she thinks it appropriate.
+
+[12] Ronen talks about his experiences with design schools and how they see open design. “Students are kind of suspicious, but once I tell them how I make money out of it, why people don’t copy from me, they get it; they understand that I’m on to something here. And the design professors complain that it’s not working for them anymore; they say that design is not what it used to be. So maybe we are discovering a new opportunity, a new approach here.”
+
+[13] This new approach as proposed in Ronen Kadushin’s concept of Open Design has another interesting aspect as well. “You’re designing for a consumer, but you’re also designing for a user. Somebody has to use it as a design, to change the design. And this distinction causes a lot of confusion in students. They don’t know how to handle it until they are pretty far into the projects.”
+
+[14] However, once they finally understand the concept, some students produce very interesting transformations. In a course on open design at the Institute of Advanced Architecture in Barcelona, students converted the *Square Dance* table into what they imagined could become a shelter for use in South America. For another design, they took the idea behind the construction of the *Italic Shelf* to build a church hall. Ronen is fascinated by what these students are doing: “They are turning Open Design into architecture.”
+
+[15] In the future, maybe ten years from now, Ronen imagines a couple walking down the street, peeking into the shop windows of designer outlets and saying to each other, “God, I simply can’t stand this Open Design junk anymore, it’s everywhere. Can’t they come up with something else?” So there still will be designers, their products will still be sold in design shops, and there will still be couples going shopping to furnish their new home.
+
+[16] But maybe the situation will have changed fundamentally. Maybe the producer will have disappeared altogether, or perhaps just have taken on a completely different role. Ronen is searching how to make his vision of Open Design a reality: “I have to find a way to ensure that my creativity will not stop at the producer’s front door. I will be independent in pursuing that goal.”
+
+[17] 1.  link: [creativecommons.org/licenses/by-nc-sa/3.0/](http://creativecommons.org/licenses/by-nc-sa/3.0/ "http://creativecommons.org/licenses/by-nc-sa/3.0/") ↩
+2.  Kadushin, R. *Open Design. Exploring creativity in IT context*. An Industrial Design education program by Ronen Kadushin, 2009. Available at [www.ronen-kadushin.com/uploads/2382/Open%20Design%20edu3.pdf](http://www.ronen-kadushin.com/uploads/2382/Open%20Design%20edu3.pdf "http://www.ronen-kadushin.com/uploads/2382/Open%20Design%20edu3.pdf"), accessed 11 January 2011. ↩
+3.  Kadushin, R. *Open Design Manifesto*. Presented at Mestakes and Manifestos (M&M!), curated by Daniel Charny, Anti Design Festival, London, 18-21 September 2010. Available at [ronen-kadushin.com/uploads/2440/Open%20Design%20Manifesto-Ronen%20Kadushin%20.pdf](http://ronen-kadushin.com/uploads/2440/Open%20Design%20Manifesto-Ronen%20Kadushin%20.pdf "http://ronen-kadushin.com/uploads/2440/Open%20Design%20Manifesto-Ronen%20Kadushin%20.pdf"), accessed 11 January 2011. ↩
+4.  Kadushin, 2009, op.cit. ↩
