@@ -2955,7 +2955,7 @@
       }
     },
     {
-      "license": "Bản quyền thuộc tác giả; Ludo Lab đăng bản dịch với sự đồng ý của tác giả",
+      "license": "Bản quyền thuộc tác giả",
       "license_url": "",
       "level": "E",
       "translatable": true,
@@ -2969,7 +2969,7 @@
           "path": "files/design-for-theorycrafting-vi/design-for-theorycrafting.pdf"
         }
       ],
-      "exceptions": "",
+      "exceptions": "Ludo Lab đăng bản dịch với sự đồng ý của tác giả.",
       "lang": "en",
       "slug": "design-for-theorycrafting",
       "kind": "bai-viet",
@@ -2994,7 +2994,7 @@
       }
     },
     {
-      "license": "Bản quyền thuộc tác giả; Ludo Lab đăng bản dịch với sự đồng ý của tác giả",
+      "license": "Bản quyền thuộc tác giả",
       "license_url": "",
       "level": "E",
       "translatable": true,
@@ -3008,7 +3008,7 @@
           "path": "files/a-different-approach-to-difficulty-vi/a-different-approach-to-difficulty.pdf"
         }
       ],
-      "exceptions": "",
+      "exceptions": "Ludo Lab đăng bản dịch với sự đồng ý của tác giả.",
       "lang": "en",
       "slug": "a-different-approach-to-difficulty",
       "kind": "bai-viet",
@@ -3240,7 +3240,7 @@
         "source_url": "https://www.youtube.com/playlist?list=PLXiBcyk0gtyePs2xOGUaFjglTvtsjeGW0",
         "path": "assets/thumbs/the-compass-puzzle-game-design.jpg"
       },
-      "note": "Khoá học về thiết kế game giải đố của tác giả Recursed, đi qua ba phần: thiết kế tổng thể, thiết kế câu đố, và cách sắp xếp, trình bày câu đố cho người chơi. Mỗi phần có một buổi hỏi đáp riêng.",
+      "note": "Khoá học về thiết kế game giải đố của tác giả Taiji, đi qua ba phần: thiết kế tổng thể, thiết kế câu đố, và cách sắp xếp, trình bày câu đố cho người chơi. Mỗi phần có một buổi hỏi đáp riêng.",
       "summary": {
         "youtube": "85mAmP4k1Co",
         "text": "Phần đầu của khoá The Compass, nối tiếp tinh thần bài giảng năm 2015 của Matthew VanDevander, tổng hợp những gì anh rút ra khi làm game Taiji (0:00).\n- **Triết lý thiết kế:** dựa trên bài nói năm 2011 của Jonathan Blow và Marc Ten Bosch, \"Designing to Reveal the Nature of the Universe\", đề cao sự phong phú, trọn vẹn, bất ngờ và tối thiểu gượng ép (1:37).\n- **Tạo chiều sâu:** chiều sâu đến từ sự bùng nổ tổ hợp giữa các luật. Trước khi thêm cơ chế mới dễ xung đột, hãy ưu tiên biến đổi cơ chế sẵn có bằng luật phụ (hành vi riêng trong ngữ cảnh cụ thể), biến thể (cơ chế hoạt động khác đi ở mọi tình huống) và siêu cơ chế (12:49).\n- **Xử lý bản mẫu:** khi bản mẫu chưa ổn, có ba hướng: đẩy tiếp (làm tốt hơn cách hiện thực ý tưởng), xoay hướng (điều chỉnh chính ý tưởng) hoặc bỏ. Cần tách bạch ý tưởng với cách hiện thực nó (24:10).\n- **Playtest:** mỗi vòng ít nhất ba đến năm người, có ghi hình. Đừng chiều theo cách giải riêng của người thử; người thử giỏi chỉ ra vấn đề hơn là đưa giải pháp (41:44).\n- **Thiết kế tổng thể:** tránh những yếu tố xung đột với toàn cục dù đứng riêng thì hay, từ cơ chế, câu chuyện đến hình ảnh, âm thanh (52:15).\n- **Nhịp độ:** đừng \"chôn mất điểm nhấn\"; đưa người chơi đến phần độc đáo nhất của game thật nhanh thay vì để họ loanh quanh ở \"chỗ nước nông\" (1:03:09).",

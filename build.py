@@ -26,7 +26,9 @@ for _b in BOOKS:
 kind = lambda b: KINDS[b["kind"]]
 url = lambda b: f'{kind(b)[3]}/{b["slug"]}.html'
 noun = lambda b: "cuốn sách" if b["kind"] == "sach" else "tư liệu"
-LEVEL_NAME = {"A": "Phạm vi công cộng", "B1": "Giấy phép mở, dịch được", "B2": "Giấy phép mở, giữ nguyên bản", "C": "Miễn phí tại nguồn", "D": "Ludo giới thiệu", "E": "Tác giả cho phép đăng"}
+LEVEL_NAME = {"A": "Phạm vi công cộng", "B1": "Giấy phép mở, dịch được", "B2": "Giấy phép mở, giữ nguyên bản", "C": "Miễn phí tại nguồn", "D": "Giới thiệu", "E": "Tác giả cho phép"}
+# Nhãn ngắn trên thẻ: mức B chỉ hiện tên giấy phép (xem row())
+TAG_NAME = {"A": "Public Domain", "C": "Miễn phí tại nguồn", "D": "Giới thiệu", "E": "Tác giả cho phép"}
 e = html.escape
 # Bình luận qua Giscus (GitHub Discussions). Điền category_id sau khi bật Discussions và cài ứng dụng giscus cho repo;
 # để trống thì trang không hiện khung bình luận.
@@ -243,21 +245,37 @@ def media_tile(b, prefix="", big=False):
             f'<b>{e(b["title"])}</b><span class="sm">{e(meta_line(b))}</span></div>')
 
 
+
+def gt_url(b):
+    """Link bản dịch máy tiếng Việt (Google Dịch) cho trang web tiếng nước ngoài đọc miễn phí tại nguồn.
+    Không áp dụng cho video, bài nói có video, file PDF, hay mục đã có bản tiếng Việt."""
+    from urllib.parse import urlsplit
+    u = b.get("source_url", "")
+    if b["level"] != "C" or hosted(b) or b["lang"] == "vi" or b.get("vi_translation"): return ""
+    if b.get("kind") == "video" or re.search(r"youtube|youtu\.be|vimeo|gdcvault|urn\.kb\.se", u) or u.lower().split("?")[0].endswith(".pdf"): return ""
+    p = urlsplit(u)
+    if not p.netloc: return ""
+    host = p.netloc.replace("-", "--").replace(".", "-")
+    q = (p.query + "&" if p.query else "") + "_x_tr_sl=auto&_x_tr_tl=vi&_x_tr_hl=vi"
+    return f"https://{host}.translate.goog{p.path or '/'}?{q}"
+
 def card(b, prefix=""):
     return f'<a class="card k-{b["kind"]}" href="{prefix}{url(b)}" data-slug="{b["slug"]}">{media_tile(b, prefix)}</a>'
 
 
 def row(b):
     meta = authors(b) + (f", {b['year']}" if b["year"] else "")
-    lang = "Tiếng Việt" if b["lang"] == "vi" else "Tiếng Anh"
-    tags = ([] if b["kind"] == "sach" else [f'<span class="tag kd">{e(kind(b)[0])}</span>']) + [f'<span class="tag lv lv-{b["level"]}">{LEVEL_NAME[b["level"]]}</span>']
-    if b["level"] != "D":
-        tags.append(f'<span class="tag">{e(b["license"])}</span>') if b["level"] != "C" else None
-    tags.append(f'<span class="tag">{lang}</span>')
-    if b["translatable"]:
-        tags.append('<span class="tag">Dịch được</span>')
+    vi = b["lang"] == "vi" or bool(b.get("vi_translation"))
+    tags = [] if b["kind"] == "sach" else [f'<span class="tag kd">{e(kind(b)[0])}</span>']
+    if b["level"] in TAG_NAME:
+        tags.append(f'<span class="tag lv lv-{b["level"]}">{TAG_NAME[b["level"]]}</span>')
+    else:   # mức B: chỉ tên giấy phép
+        tags.append(f'<span class="tag lv lv-{b["level"]}">{e(b["license"])}</span>')
+    tags.append(f'<span class="tag">{"Tiếng Việt" if vi else "Tiếng Anh"}</span>')
     if b.get("vi_translation"):
-        tags.append(f'<span class="tag">Có bản tiếng Việt</span>')
+        tags.append('<span class="tag">Bài dịch</span>')
+    elif b["translatable"] and not vi:
+        tags.append('<span class="tag">Dịch được</span>')
     if hosted(b):
         f = b["files"][0]
         acts = f'<a href="doc.html?b={b["slug"]}">Đọc ngay</a><a href="{f["path"]}" download>Tải {f["type"].upper()}</a>'
@@ -265,6 +283,7 @@ def row(b):
         acts = f'<a href="{url(b)}">Đọc giới thiệu</a>'
     else:
         acts = f'<a href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại nguồn</a>'
+        if gt_url(b): acts += f'<a href="{e(gt_url(b))}" rel="noopener" title="Bản dịch máy của Google Dịch">Đọc bản dịch máy</a>'
     return (f'<div class="row" data-slug="{b["slug"]}" data-kind="{b["kind"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if b.get("vi_translation") else b["lang"]}" '
             f'data-q="{e((b["title"] + " " + b.get("orig_title", "") + " " + authors(b) + " " + b["note"]).lower())}">'
             f'<a class="thumb" href="{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, "", "fc sm") if b["kind"] == "sach" else ('<img class="mt im" src="' + e(thumb_src(b)) + '" alt="" loading="lazy">' if thumb_src(b) else '<span class="mt k-' + b["kind"] + '" style="--c:var(--s-' + b["shelf"] + ')"></span>')}</a>'
@@ -300,7 +319,7 @@ def build_index():
 <section class="band"><div class="bh"><h2>Bài đọc ngắn</h2><span>Bài viết và bài báo, đọc trong một buổi</span></div><div class="strip">{reads}</div></section>
 <section class="band catalog"><div class="bh"><h2>Toàn bộ thư viện</h2><span>Tìm, lọc theo loại và giấy phép</span></div></section>
 <div class="filters kinds" role="group" aria-label="Loại tư liệu"><button class="chip" data-k="" aria-pressed="true">Tất cả</button>{"".join(f'<button class="chip" data-k="{k}" aria-pressed="false">{e(v[0])}</button>' for k, v in KINDS.items() if cnt[k])}</div>
-<div class="filters" role="group" aria-label="Lọc"><button class="chip" data-f="hosted" aria-pressed="false">Đọc ngay trên trang</button><button class="chip" data-f="tr" aria-pressed="false">Dịch được sang tiếng Việt</button><button class="chip" data-f="vi" aria-pressed="false">Tiếng Việt</button><button class="chip" data-f="cur" aria-pressed="false">Ludo giới thiệu</button><span class="count" id="count" aria-live="polite"></span></div>
+<div class="filters" role="group" aria-label="Lọc"><button class="chip" data-f="hosted" aria-pressed="false">Đọc ngay trên trang</button><button class="chip" data-f="tr" aria-pressed="false">Dịch được sang tiếng Việt</button><button class="chip" data-f="vi" aria-pressed="false">Tiếng Việt</button><button class="chip" data-f="cur" aria-pressed="false">Giới thiệu</button><span class="count" id="count" aria-live="polite"></span></div>
 {sections}
 <p class="empty" id="empty" hidden>Không có mục nào khớp. Thử bỏ bớt bộ lọc hoặc tìm từ khác.</p>
 <script src="assets/app.js"></script>"""
@@ -411,6 +430,7 @@ def build_book(b):
         cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">{"Tìm ở thư viện gần bạn" if "WorldCat" in b["source_name"] else "Mua tại " + e(b["source_name"])}</a>'
     else:
         cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại {e(b["source_name"])}</a>'
+        if gt_url(b): cta += f'<a class="btn" href="{e(gt_url(b))}" rel="noopener">Đọc bản dịch máy (Google Dịch)</a>'
     if b.get("cover"):
         c = b["cover"]
         cover_html = (f'<figure class="cimg"><img src="../{c["path"]}" alt="Bìa {e(b["title"])}">'
@@ -436,7 +456,7 @@ def build_book(b):
     vi = f'<p class="small">Bản tiếng Việt: {e(b["vi_translation"])}.</p>' if b.get("vi_translation") else ""
     review = ""
     if b.get("review"):
-        review = '<section class="review"><h2>Ludo giới thiệu</h2>' + "".join(f"<p>{e(x)}</p>" for x in b["review"]) + "</section>"
+        review = '<section class="review"><h2>Giới thiệu</h2>' + "".join(f"<p>{e(x)}</p>" for x in b["review"]) + "</section>"
     inc = [c for c in COLLS if any(x["slug"] == b["slug"] for x in c["items"])]
     incl = "".join(f'<p class="incoll">Có trong tuyển tập <a href="../tuyen-tap/{c["id"]}.html">{e(c["title"])}</a> của {e(c["curator"])}: {e(next(x["why"] for x in c["items"] if x["slug"] == b["slug"]))}</p>' for c in inc)
     year = f", {b['year']}" if b["year"] else ""
@@ -480,7 +500,7 @@ def build_static_pages():
 <p><strong>B1, giấy phép Creative Commons không có điều khoản ND:</strong> được chia sẻ và dịch, kèm điều kiện ghi công; NC là không dùng để kiếm tiền; SA là bản phái sinh giữ nguyên giấy phép. Một số sách loại trừ riêng quyền dịch, trang sách sẽ ghi rõ.</p>
 <p><strong>B2, giấy phép Creative Commons có điều khoản ND:</strong> được chia sẻ nguyên bản, không được dịch hay chỉnh sửa nếu chưa xin phép.</p>
 <p><strong>C, miễn phí tại nguồn:</strong> tác giả hoặc nơi tổ chức cho đọc, xem miễn phí nhưng vẫn giữ bản quyền. Phần lớn bài viết, video và bài nói thuộc mức này.</p>
-<p><strong>D, Ludo giới thiệu:</strong> sách hay nhưng còn bản quyền và không có bản đọc miễn phí. Ludo Lab không lưu và không dịch những cuốn này, mà viết bài giới thiệu và chỉ chỗ tìm sách: hiệu sách, nhà xuất bản, hoặc thư viện gần bạn.</p>
+<p><strong>D, Giới thiệu:</strong> sách hay nhưng còn bản quyền và không có bản đọc miễn phí. Ludo Lab không lưu và không dịch những cuốn này, mà viết bài giới thiệu và chỉ chỗ tìm sách: hiệu sách, nhà xuất bản, hoặc thư viện gần bạn.</p>
 <p><strong>E, tác giả cho phép đăng:</strong> tác phẩm vẫn thuộc bản quyền của tác giả, nhưng tác giả đã đồng ý cho Ludo Lab đăng bản gốc hoặc bản dịch để mọi người đọc miễn phí. Bạn được đọc và lưu để đọc cá nhân; muốn chia sẻ thì hãy gửi đường dẫn, muốn dịch hay dùng lại thì cần hỏi tác giả.</p>
 <h2>Quy trình với mỗi mục</h2>
 <p>Chúng tôi đọc trang bản quyền trong chính file sách, ghi lại giấy phép và phiên bản, đường dẫn nguồn, ngày kiểm tra và các ngoại lệ (thường là hình ảnh không thuộc giấy phép mở). Nếu hai nguồn ghi khác nhau, chúng tôi theo giấy phép chặt hơn. File lưu trên Ludo Lab được tải từ nguồn chính thức, không qua trang trung gian.</p>

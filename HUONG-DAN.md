@@ -65,7 +65,7 @@ Mở `data/books.json`, chép mẫu trong file `data/MAU-SACH.json`, dán vào t
 | `note` | 1–2 câu tiếng Việt: vì sao người làm game hay người làm sáng tạo nên đọc |
 | `exceptions` | Ngoại lệ của giấy phép; với mức D ghi nhà xuất bản hoặc ghi chú bản quyền; không có thì `""` |
 | `review` | Bài giới thiệu của Ludo, mỗi đoạn là một chuỗi: `["Đoạn 1", "Đoạn 2"]`. **Bắt buộc với mức D**, các mức khác có thể có hoặc không |
-| `vi_translation` | (Không bắt buộc) Nếu sách đã có bản tiếng Việt, ghi người dịch, ví dụ `"Vũ Trí Hùng dịch cho VGDA"`. Sách sẽ hiện nhãn "Có bản tiếng Việt" |
+| `vi_translation` | (Không bắt buộc) Nếu sách đã có bản tiếng Việt, ghi người dịch, ví dụ `"Vũ Trí Hùng dịch cho VGDA"`. Mục sẽ hiện nhãn "Tiếng Việt" và "Bài dịch" |
 | `links` | (Không bắt buộc) Danh sách `{"label": ..., "url": ...}`: link mua sách, Goodreads, Wikipedia. Hiện ở mục "Tìm hiểu thêm và tìm mua" |
 | `cover` | (Không bắt buộc) `{"path": "assets/covers/<slug>.jpg", "source_name": "Open Library", "source_url": ...}`. Luôn ghi nguồn ảnh bìa |
 | `readers` | (Không bắt buộc) Mục "Độc giả nói gì?": `summary` (các đoạn tự viết, diễn đạt lại nhận xét, không chép nguyên văn), `ratings` (`site`, `value`, `count`, `url`), `checked` (ngày xem) |
@@ -80,7 +80,7 @@ Thứ tự các cuốn trong file không quan trọng; site tự xếp theo kệ
 
 ---
 
-### 2.5. Thêm sách mức D (Ludo giới thiệu)
+### 2.5. Thêm sách mức D (Giới thiệu)
 
 Dùng cho sách hay nhưng còn bản quyền. Không đặt file sách, `files` để `[]`, `translatable` để `false`, `license` ghi `"Còn bản quyền"`, `license_url` để `""`. `source_url` là nơi tìm sách: trang nhà xuất bản, hiệu sách, hoặc link tìm trên WorldCat dạng `https://search.worldcat.org/search?q=Ten+sach+Tac+gia`. Phần quan trọng nhất là `review`: 2–3 đoạn, nói sách bàn về gì, ý chính, và ai nên đọc. Không chép nguyên văn đoạn nào trong sách quá một câu ngắn.
 
@@ -195,3 +195,8 @@ Mọi mục video, bài nói đều có phần "Tóm tắt nội dung". Cách l�
 "summary": {"youtube": "<mã video>", "text": "Đoạn mở đầu (0:28).\n- **Ý chính:** nội dung (7:23).\nĐoạn kết."}
 ```
 Dòng bắt đầu bằng `- ` thành gạch đầu dòng, `**chữ**` thành chữ đậm, mốc thời gian dạng `(m:ss)` hoặc `(h:mm:ss)` tự thành link nhảy tới đúng đoạn trong video. Thêm `"label"` nếu muốn đổi tiêu đề (ví dụ khoá học nhiều video chỉ tóm tắt phần 1).
+
+### Nhãn (tag) trên thẻ
+- Mức A hiện "Public Domain"; mức B chỉ hiện tên giấy phép (ví dụ "CC BY-NC 4.0"); mức C "Miễn phí tại nguồn"; mức D "Giới thiệu"; mức E "Tác giả cho phép".
+- "Tiếng Việt" cho mọi mục đọc được bằng tiếng Việt; thêm "Bài dịch" nếu là bản dịch (có `vi_translation`). Trường `license` nên ngắn; điều kiện riêng ghi vào `exceptions`.
+- Bài viết tiếng nước ngoài mức C (trang web, không phải video hay PDF) tự có thêm nút "Đọc bản dịch máy" qua Google Dịch.
