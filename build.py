@@ -71,8 +71,12 @@ def yt_embed(b):
     return (f'<div class="ytwrap"><iframe id="yt" src="{src}" title="{e(b["title"])}" loading="lazy" '
             'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
             'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
-            """<script>document.addEventListener('click',function(ev){var a=ev.target.closest('a[data-t]'),f=document.getElementById('yt');if(!a||!f)return;ev.preventDefault();
-var c=function(fn,args){f.contentWindow.postMessage(JSON.stringify({event:'command',func:fn,args:args||[]}),'*')};c('seekTo',[+a.dataset.t,true]);c('playVideo');f.scrollIntoView({behavior:'smooth',block:'center'});});</script>""")
+            """<script>(function(){var f=document.getElementById('yt'),p=null;
+window.onYouTubeIframeAPIReady=function(){p=new YT.Player('yt');};
+var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s);
+document.addEventListener('click',function(ev){var a=ev.target.closest('a[data-t]');if(!a||!f)return;ev.preventDefault();var t=+a.dataset.t;
+if(p&&p.seekTo){p.seekTo(t,true);p.playVideo();}else{var u=f.src.replace(/[&?](start|autoplay)=\\d+/g,'');f.src=u+'&start='+t+'&autoplay=1';}
+f.scrollIntoView({behavior:'smooth',block:'center'});});})();</script>""")
 
 
 def vsum(b):
