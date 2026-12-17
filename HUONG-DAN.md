@@ -226,3 +226,11 @@ Mã trang đặt ở trường `"goatcounter": "ludolab"` trong `data/books.json
 - `doc-online/<slug>`: bấm "Đọc ngay"; trang đọc sách được tính là `/doc/<slug>`
 - `ra-nguon/<slug>/<tên miền>`: bấm sang trang nguồn bên ngoài
 - `dich-may/<slug>`: bấm bản dịch máy
+
+### Ảnh đại diện cho bài đọc ngắn (bài viết, bài báo)
+Bài đọc ngắn về game dùng ảnh chính thức của một game tiêu biểu cho bài, nhúng thẳng từ Steam (Ludo Lab không lưu bản sao). Lấy `header_image` từ `https://store.steampowered.com/api/appdetails?appids=<appid>&filters=basic`:
+```json
+"thumb": {"url": "<header_image>", "game": "Tên game", "source_name": "Tên game trên Steam",
+          "source_url": "https://store.steampowered.com/app/<appid>/"}
+```
+Bài không gắn với một game cụ thể (ví dụ Maker's Schedule) giữ tranh phạm vi công cộng.
