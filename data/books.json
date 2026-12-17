@@ -3892,6 +3892,61 @@
     {
       "license": "Bản quyền thuộc tác giả",
       "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "slug": "thiet-ke-cach-game-ke-chuyen",
+      "kind": "bai-viet",
+      "lang": "vi",
+      "title": "Thiết kế cách game kể chuyện",
+      "authors": [
+        "Terence Lee (Hitbox Team)"
+      ],
+      "shelf": "thiet-ke",
+      "vi_translation": "Hùng Vũ dịch, đăng trên vutrihung.com, 2023",
+      "source_name": "Blog Hùng Vũ (bản dịch tiếng Việt)",
+      "source_url": "https://www.vutrihung.com/blog/thiet-ke-cach-game-ke-chuyen-hitbox-team/",
+      "note": "Vì sao game kể chuyện hay nhất bằng tương tác, không phải bằng cắt cảnh: ba kiểu bất hoà giữa câu chuyện và lối chơi, và cách hợp nhất câu chuyện của game với câu chuyện của người chơi.",
+      "links": [
+        {
+          "label": "Bài gốc tiếng Anh: Designing Game Narrative (Hitbox Team)",
+          "url": "http://hitboxteam.com/designing-game-narrative"
+        }
+      ],
+      "thumb": {
+        "path": "assets/thumbs/thiet-ke-cach-game-ke-chuyen.jpg",
+        "art": "Giuse kể giấc mơ, Rembrandt van Rijn (1638)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/48950"
+      },
+      "about": {
+        "tom_tat": [
+          "Terence Lee, thành viên Hitbox Team (nhóm làm Dustforce), lập luận rằng câu chuyện hay trong game nằm ở chính cấu trúc thiết kế, không ở cốt truyện và lời thoại. Nếu văn học là một chiều và điện ảnh thêm chiều giác quan, thì game thêm chiều thứ ba: tương tác.",
+          "Bài chỉ ra ba kiểu bất hoà khi game tách cắt cảnh khỏi lối chơi: bất hoà về trải nghiệm, về ngôi kể (người chơi vừa là diễn viên vừa là khán giả) và khi chuyển qua lại giữa chơi và xem. Qua Resident Evil 2, Half-Life, Portal, Tomb Raider và Journey, tác giả đề xuất ưu tiên câu chuyện riêng của người chơi, hợp nhất nó với câu chuyện tường minh của game, và nhìn tới tự sự nảy sinh.",
+          "Bản tiếng Việt do Hùng Vũ dịch."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế và người viết kịch bản game",
+            "ly_do": "Một bộ khái niệm rõ ràng để nhận ra chỗ câu chuyện và lối chơi kéo nhau đi hai hướng, và cách sửa bằng thiết kế thay vì thêm cắt cảnh."
+          },
+          {
+            "doi_tuong": "Người mới học thiết kế tự sự",
+            "ly_do": "Bài nhập môn bằng tiếng Việt, nhiều ví dụ từ những game quen thuộc, đọc xong là có cách nhìn mới khi chơi."
+          },
+          {
+            "doi_tuong": "Người đọc bài của Clint Hocking về bất hoà ludonarrative",
+            "ly_do": "Đào sâu và hệ thống hoá thêm cùng vấn đề đó."
+          }
+        ]
+      },
+      "year": "2013"
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
       "level": "E",
       "translatable": true,
       "files": [
