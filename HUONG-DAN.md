@@ -234,3 +234,6 @@ Bài đọc ngắn về game dùng một ảnh chụp màn hình chính thức (
           "source_url": "https://store.steampowered.com/app/<appid>/"}
 ```
 Bài không gắn với một game cụ thể (ví dụ Maker's Schedule) giữ tranh phạm vi công cộng.
+
+### Giao diện tối
+Site tự theo cài đặt sáng/tối của máy người đọc. Nút "Tối"/"Sáng" trên đầu trang cho người đọc tự chọn, lưu trong trình duyệt (`localStorage`, khoá `ludo-lab:theme`). Màu của giao diện tối nằm ở cuối `assets/style.css` (khối "Giao diện tối"); khi thêm màu cố định mới trong CSS, nhớ thêm màu tương ứng cho giao diện tối. Trang đọc sách mặc định theo giao diện của site nếu người đọc chưa chọn nền riêng.

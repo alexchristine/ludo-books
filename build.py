@@ -220,11 +220,16 @@ def page(title, body, prefix="", current="", desc="", cls="", path="", image="as
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="claude:search" content="Ludo Lab, thư viện mở của Ludo School: sách, bài viết, bài báo nghiên cứu, video essay và bài nói về thiết kế game, lập trình game, nghiên cứu game và sáng tạo liên ngành. Sách mở đọc EPUB ngay trên trình duyệt và tải về; tư liệu còn bản quyền dẫn về nguồn gốc."><meta name="description" content="{e(desc or DEFAULT_DESC)}">
 {og(title, desc, path, image, otype)}
-<link rel="stylesheet" href="{prefix}assets/style.css"></head>
+<link rel="stylesheet" href="{prefix}assets/style.css"><script>try{{var t=localStorage.getItem('ludo-lab:theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script></head>
 <body class="{cls}"><a class="skip" href="#main">Bỏ qua tới nội dung</a>
-<div class="wrap"><header class="top"><a class="mark" href="{prefix}index.html" aria-label="Ludo Lab, thư viện mở của Ludo School"><img src="{prefix}assets/brand/logo.png" alt="LUDO SCHOOL" width="150" height="30"><span>LAB</span></a><nav class="nav" aria-label="Chính">{links}</nav></header>
+<div class="wrap"><header class="top"><a class="mark" href="{prefix}index.html" aria-label="Ludo Lab, thư viện mở của Ludo School"><img src="{prefix}assets/brand/logo.png" alt="LUDO SCHOOL" width="150" height="30"><span>LAB</span></a><nav class="nav" aria-label="Chính">{links}<button class="themebtn" id="themebtn" type="button" aria-pressed="false">Tối</button></nav></header>
 <main id="main">{body}</main>
 <footer class="foot"><span>Ludo Lab là dự án phi lợi nhuận của <a href="https://ludo.school">Ludo School</a>.</span><span>Giấy phép kiểm tra lần cuối ngày {DATA['checked']}.</span><a href="{prefix}giay-phep.html#go-bo">Báo sai giấy phép hoặc yêu cầu gỡ sách</a></footer></div>
+<script>(function(){{var b=document.getElementById('themebtn'),h=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');
+function dark(){{return h.dataset.theme?h.dataset.theme==='dark':m.matches}}
+function sync(){{var d=dark();b.textContent=d?'Sáng':'Tối';b.setAttribute('aria-pressed',d);b.title=d?'Chuyển sang giao diện sáng':'Chuyển sang giao diện tối'}}
+b.addEventListener('click',function(){{h.dataset.theme=dark()?'light':'dark';try{{localStorage.setItem('ludo-lab:theme',h.dataset.theme)}}catch(e){{}}sync()}});
+if(m.addEventListener)m.addEventListener('change',sync);sync()}})();</script>
 {stats_tag(prefix)}</body></html>"""
 
 
@@ -525,7 +530,7 @@ def build_reader():
     data = {b["slug"]: {"title": b["title"], "files": b["files"], "page": url(b)[:-5]} for b in BOOKS if hosted(b)}
     html_ = f"""<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Đọc sách · Ludo Lab</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/style.css"></head>
+<title>Đọc sách · Ludo Lab</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/style.css"><script>try{{var t=localStorage.getItem('ludo-lab:theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script></head>
 <body class="reader">
 <div class="rbar"><a href="index.html" id="back">Thư viện</a><span class="rt" id="rt">Đang mở sách…</span>
 <select id="toc" aria-label="Mục lục" hidden></select>

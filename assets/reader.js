@@ -38,7 +38,8 @@
 
   var size = parseInt(store('size') || '100', 10);
   var scrolled = store('mode') === 'scroll';
-  var theme = store('theme') || '';
+  var siteDark = (function () { var t = document.documentElement.dataset.theme; return t ? t === 'dark' : !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches); })();
+  var theme = store('theme') || (siteDark ? 'dark' : '');
   var epub = ePub(file.path, { openAs: 'epub' });
   var rendition, lastCfi = null;
 
