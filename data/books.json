@@ -505,6 +505,70 @@
       }
     },
     {
+      "slug": "historiographies-of-game-studies",
+      "title": "Historiographies of Game Studies: What It Has Been, What It Could Be",
+      "authors": [
+        "Alisha Karabinus",
+        "Carly A. Kocurek",
+        "Cody Mejeur",
+        "Emma Vossen (chủ biên)"
+      ],
+      "year": "2025",
+      "lang": "en",
+      "shelf": "nghien-cuu",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "level": "B1",
+      "translatable": true,
+      "source_name": "punctum books",
+      "source_url": "https://punctumbooks.com/titles/historiographies-of-game-studies/",
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/historiographies-of-game-studies-vi/nhung-cach-ke-lich-su-nghien-cuu-game.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/historiographies-of-game-studies-vi/nhung-cach-ke-lich-su-nghien-cuu-game.pdf"
+        }
+      ],
+      "note": "Hơn ba mươi tiểu luận và phỏng vấn nhìn lại ngành nghiên cứu game đã hình thành thế nào, ai được kể và ai bị bỏ quên, và ngành có thể đi về đâu.",
+      "exceptions": "Bản dịch chia sẻ theo CC BY-NC-SA 4.0. Không gồm ảnh minh hoạ; thư mục tài liệu tham khảo giữ nguyên tiếng Anh.",
+      "cover": {
+        "path": "assets/covers/historiographies-of-game-studies-vi.jpg",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/19696",
+        "art": "Những người chơi sugoroku, Torii Kiyohiro (khoảng 1750)",
+        "license": "CC0"
+      },
+      "vi_title": "Những cách kể lịch sử nghiên cứu game",
+      "vi_translation": "Ludo School dịch, 2026",
+      "about": {
+        "tom_tat": [
+          "Tuyển tập do Alisha Karabinus, Carly A. Kocurek, Cody Mejeur và Emma Vossen chủ biên (punctum books, 2025) đặt câu hỏi: lịch sử của ngành nghiên cứu game đã được kể thế nào, và câu chuyện ấy bỏ sót những ai? Câu chuyện quen thuộc thường bắt đầu từ tạp chí Game Studies năm 2001 và cuộc tranh luận ludology – tự sự học; các tác giả cho thấy ngành có nhiều điểm khởi đầu khác, từ nghiên cứu sự chơi trong nhân học, giáo dục, văn học, tới truyền thống của những nhóm bị gạt ra lề.",
+          "Sách chia bốn phần. Thiết chế và hạ tầng: các danh sách thư, hội nghị, chương trình đào tạo đã định hình ngành ra sao, kèm phỏng vấn Janet Murray và Espen Aarseth. Những câu chuyện khởi nguồn khác: góc nhìn queer, người da màu, người bản địa Sámi, những học giả bị lãng quên như Bohuslav Blažek. Phương pháp và chia rẽ: tự dân tộc chí, game analog và kỹ thuật số, bảo tồn game, luận án chơi được. Những quỹ đạo trong ngành: phỏng vấn Henry Jenkins và Kishonna Gray, ngành nghiên cứu game ở Nhật Bản, Ấn Độ, các nước nói tiếng Tây Ban Nha, và sức ép phải công bố bằng tiếng Anh."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người nghiên cứu và giảng dạy về game",
+            "ly_do": "Tấm bản đồ lịch sử của ngành, chỉ ra những tranh luận, thiết chế và tiếng nói đã định hình cách chúng ta nghiên cứu game hôm nay."
+          },
+          {
+            "doi_tuong": "Sinh viên và người mới vào ngành nghiên cứu",
+            "ly_do": "Hiểu vì sao những khái niệm như ludology, vòng tròn ma thuật hay game hoá ra đời và đã bị tranh cãi thế nào, trước khi tự dùng chúng."
+          },
+          {
+            "doi_tuong": "Người làm game quan tâm lý thuyết",
+            "ly_do": "Nhiều chương nói thẳng về quan hệ giữa giới học thuật và ngành công nghiệp, về văn hoá game thủ và về những ai được coi là người làm game."
+          },
+          {
+            "doi_tuong": "Người làm nghiên cứu ở Việt Nam",
+            "ly_do": "Những chương về các nền nghiên cứu ngoài tiếng Anh cho thấy một ngành nghiên cứu game Việt Nam có thể và nên được viết theo cách riêng của mình."
+          }
+        ]
+      }
+    },
+    {
       "slug": "ludotopia",
       "title": "Ludotopia: Spaces, Places and Territories in Computer Games",
       "authors": [
