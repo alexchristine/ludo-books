@@ -348,16 +348,16 @@ def build_index():
     mix = ", ".join(parts[:-1]) + (" và " + parts[-1] if len(parts) > 1 else parts[0])
     body = f"""
 <section class="hero"><h1>Thư viện mở cho người chơi, làm và nghĩ về game.</h1>
-<p>{mix} về game, thiết kế, nghề thủ công và tư duy liên ngành. {n_host} cuốn đọc ngay và tải về tại đây; phần lớn còn lại miễn phí tại nơi tác giả đăng; {n_cur} cuốn còn bản quyền được Ludo School giới thiệu, kèm chỗ mua hoặc mượn.</p>
+<p>{mix} về game, thiết kế, nghề thủ công và tư duy liên ngành.</p>
 <form class="search" role="search" onsubmit="return false"><label for="q" class="skip">Tìm tư liệu</label><input id="q" type="search" placeholder="Tìm theo tên, tác giả, chủ đề" autocomplete="off"></form>
 </section>
 {f'<section class="band"><div class="bh"><h2>Tuyển tập</h2><a href="tuyen-tap.html">Xem tất cả</a></div>{colls}</section>' if colls else ""}
-<section class="band"><div class="bh"><h2>Kệ sách</h2><span>{cnt["sach"]} cuốn, xếp theo chủ đề</span></div>
+<section class="band"><div class="bh"><h2>Kệ sách</h2></div>
 <div class="shelf" aria-label="Kệ sách"><div class="spines">{spines}</div><div class="plank"></div></div>
 <ul class="legend">{legend}</ul></section>
-<section class="band"><div class="bh"><h2>Nghe và xem</h2><span>Bài nói và video essay, mở tại nguồn</span></div><div class="strip">{listens}</div></section>
-<section class="band"><div class="bh"><h2>Bài đọc ngắn</h2><span>Bài viết và bài báo, đọc trong một buổi</span></div><div class="strip">{reads}</div></section>
-<section class="band catalog"><div class="bh"><h2>Toàn bộ thư viện</h2><span>Tìm, lọc theo loại và giấy phép</span></div></section>
+<section class="band"><div class="bh"><h2>Nghe và xem</h2></div><div class="strip">{listens}</div></section>
+<section class="band"><div class="bh"><h2>Bài đọc ngắn</h2></div><div class="strip">{reads}</div></section>
+<section class="band catalog"><div class="bh"><h2>Toàn bộ thư viện</h2></div></section>
 <div class="filters kinds" role="group" aria-label="Loại tư liệu"><button class="chip" data-k="" aria-pressed="true">Tất cả</button>{"".join(f'<button class="chip" data-k="{k}" aria-pressed="false">{e(v[0])}</button>' for k, v in KINDS.items() if cnt[k])}</div>
 <div class="filters" role="group" aria-label="Lọc"><button class="chip" data-f="hosted" aria-pressed="false">Đọc ngay trên trang</button><button class="chip" data-f="tr" aria-pressed="false">Dịch được sang tiếng Việt</button><button class="chip" data-f="vi" aria-pressed="false">Tiếng Việt</button><button class="chip" data-f="cur" aria-pressed="false">Giới thiệu</button><span class="count" id="count" aria-live="polite"></span></div>
 {sections}
@@ -571,15 +571,23 @@ def build_static_pages():
 <p>Nếu bạn là tác giả hoặc bên giữ quyền và thấy thông tin chưa đúng, hãy gửi email tới <a href="mailto:contact@ludo.school?subject=Ludo%20Lab%3A%20gi%E1%BA%A5y%20ph%C3%A9p">contact@ludo.school</a> kèm tên tác phẩm. Chúng tôi tạm gỡ mục đó trong lúc kiểm tra lại.</p>
 <p class="small">Trang này là hướng dẫn vận hành của thư viện, không phải tư vấn pháp lý.</p></div>"""
     (OUT / "giay-phep.html").write_text(page("Giấy phép · Ludo Lab", lic, current="giay-phep.html", path="giay-phep.html", desc="Cách Ludo Lab kiểm tra giấy phép: năm mức từ phạm vi công cộng đến sách còn bản quyền được giới thiệu."), encoding="utf-8")
+    trs = [b for b in BOOKS if (b.get("vi_translation") or "").startswith("Ludo School")]
+    n_tr = len(trs)
+    tr_links = ", ".join(f'<a href="{url(b)}">{e(b.get("vi_title") or b["title"])}</a>' for b in trs)
     about = f"""<div class="prose"><h1>Giới thiệu Ludo Lab</h1>
 <p>Ludo Lab là thư viện mở của cộng đồng <a href="https://ludo.school">Ludo School</a>, dành cho người chơi game, làm game, làm việc và nghiên cứu trong ngành game, và rộng hơn là những người làm sáng tạo, quý tay nghề và thích nối các ngành với nhau.</p>
 <p>Ở đây có sách, bài viết, bài báo nghiên cứu, video essay và bài nói đáng học, bằng tiếng Việt và tiếng Anh. Mỗi mục đều được kiểm tra bản quyền: tác phẩm có giấy phép mở thì đọc và tải ngay tại đây, tác phẩm còn bản quyền thì dẫn về nơi tác giả đăng hoặc chỗ mua.</p>
-<h2>Vì sao có cả Wells, Okakura và Morris</h2>
-<p>Game không bắt đầu từ máy tính. Một bộ luật wargame năm 1913, một cuốn sách về trà đạo, một bài diễn thuyết về niềm vui lao động thủ công đều dạy những điều người làm game cần: luật chơi, trải nghiệm, và sự tận tâm với nghề.</p>
+<h2>Vì sao thư viện không chỉ có sách về game</h2>
+<p>Thiết kế game là một nghề trẻ, nhưng những câu hỏi của nó thì rất cũ. Chơi là gì và vì sao con người cần chơi; luật lệ tạo ra ý nghĩa thế nào; làm sao để một trải nghiệm được dựng nên cẩn thận chạm tới người khác. Nhiều câu trả lời hay nhất được viết từ trước khi có máy tính, bởi những người chưa từng gọi mình là nhà thiết kế game.</p>
+<p>Vì vậy, bên cạnh sách giáo khoa thiết kế game, Ludo Lab có thêm bốn nhóm tư liệu. Một là những trò chơi được viết ra từ trước kỷ nguyên số, như các bộ luật chơi lính chì của H. G. Wells hay trò chơi logic của Lewis Carroll: thiết kế game ở dạng thuần khiết nhất, chỉ có luật và người chơi. Hai là lý thuyết về sự chơi và cái đẹp, như tiểu luận của Schiller về bản năng chơi hay Homo Ludens của Huizinga. Ba là sách về tay nghề và cách dựng nên không gian sống, như Morris, Okakura hay Christopher Alexander, dạy sự tận tâm với nghề và cách nghĩ về trải nghiệm của con người. Bốn là tư liệu về trò chơi dân gian Việt Nam, để người làm game Việt hiểu những gì ông bà mình đã chơi.</p>
+<p>Tiêu chí chọn chung là: đọc xong, người làm game nhìn công việc của mình khác đi.</p>
 <h2>Đọc thế nào</h2>
 <p>Sách EPUB đọc ngay trên trình duyệt: lật trang hoặc cuộn dọc, đổi cỡ chữ, chọn nền sáng, nền giấy hoặc nền tối. Sách PDF mở bằng trình xem của trình duyệt. Cuốn nào lưu trên Ludo Lab cũng tải về được. Bài viết, video và bài nói mở tại trang gốc.</p>
 <h2>Bản dịch của Ludo School</h2>
-<p>Với tác phẩm có giấy phép cho phép dịch, Ludo School dịch sang tiếng Việt. Bản đầu tiên là <a href="sach/game-design-concepts.html">Các khái niệm thiết kế game</a>, bản dịch trọn bộ khoá Game Design Concepts của Ian Schreiber.</p>{ABOUT_DISCUSS if GISCUS["category_id"] else ""}</div>"""
+<p>Ludo School chỉ dịch những tác phẩm được phép dịch: tác phẩm đã thuộc phạm vi công cộng, tác phẩm có giấy phép mở cho phép phỏng theo, hoặc khi tác giả đồng ý bằng văn bản. Tác phẩm còn bản quyền thì Ludo Lab không dịch, chỉ giới thiệu và dẫn về nơi mua hoặc mượn; với bài viết tiếng nước ngoài, Ludo Lab có thể soạn phần đọc kèm bằng tiếng Việt, tóm lược ý chính bằng lời của mình.</p>
+<p>Mỗi bản dịch được đối chiếu với bản gốc từng đoạn để không sót ý, giữ nguyên tên riêng và tài liệu tham khảo, rồi được duyệt trước khi đăng. Bản dịch chia sẻ theo đúng giấy phép của bản gốc và ghi công cả tác giả lẫn Ludo School.</p>
+<p>Hiện có {n_tr} bản dịch: {tr_links}.</p>
+<p>Thấy lỗi dịch, hay muốn đề xuất một tác phẩm nên dịch? Hãy nói với chúng tôi ở kênh #ludo-lab trên <a href="https://community.ludo.school">Discord Ludo School</a> (tag Góp ý bản dịch hoặc Đề xuất tư liệu), hoặc gửi email tới <a href="mailto:contact@ludo.school">contact@ludo.school</a>.</p>{ABOUT_DISCUSS if GISCUS["category_id"] else ""}</div>"""
     (OUT / "gioi-thieu.html").write_text(page("Giới thiệu · Ludo Lab", about, current="gioi-thieu.html", path="gioi-thieu.html"), encoding="utf-8")
     nf = '<div class="prose"><h1>Không tìm thấy trang này</h1><p>Đường dẫn có thể đã đổi. <a href="index.html">Quay lại thư viện</a>.</p></div>'
     (OUT / "404.html").write_text(page("Không tìm thấy · Ludo Lab", nf), encoding="utf-8")
