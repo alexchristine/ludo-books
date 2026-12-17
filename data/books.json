@@ -1421,9 +1421,18 @@
       "translatable": true,
       "source_name": "opendesignnow.org",
       "source_url": "https://opendesignnow.org/",
-      "files": [],
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/open-design-now-vi/thiet-ke-mo-ngay-bay-gio.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/open-design-now-vi/thiet-ke-mo-ngay-bay-gio.pdf"
+        }
+      ],
       "note": "Tiểu luận và tình huống về thiết kế mở: chia sẻ bản vẽ, đồng sáng tạo, xưởng chế tạo cộng đồng, giấy phép mở.",
-      "exceptions": "",
+      "exceptions": "Bản dịch chia sẻ theo CC BY-NC-SA 3.0. Chỉ gồm phần chữ; ảnh trong sách gốc thuộc nhiều chủ sở hữu nên không đưa vào.",
       "links": [
         {
           "label": "Bas van Abel trên Wikipedia",
@@ -1445,11 +1454,11 @@
         "checked": "13/12/2026"
       },
       "cover": {
-        "path": "assets/covers/open-design-now.jpg",
-        "source_name": "Wikimedia Commons",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Morris_Strawberry_Thief_1883.jpg",
+        "path": "assets/covers/open-design-now-vi.jpg",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/149052",
         "art": "Kẻ trộm dâu (mẫu vải), William Morris (1883)",
-        "license": "Public domain"
+        "license": "CC0"
       },
       "about": {
         "tom_tat": [
@@ -1466,7 +1475,9 @@
             "ly_do": "Lý lẽ và công cụ cho việc làm ra tri thức để mọi người dùng chung."
           }
         ]
-      }
+      },
+      "vi_title": "Thiết kế mở ngay bây giờ",
+      "vi_translation": "Ludo School dịch, 2026"
     },
     {
       "slug": "viet-nam-phong-tuc",
