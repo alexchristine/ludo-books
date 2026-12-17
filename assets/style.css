@@ -410,5 +410,6 @@ html:not([data-theme="light"]) .sheet{background-image:repeating-linear-gradient
 html:not([data-theme="light"]) .fc,html:not([data-theme="light"]) .cimg img,html:not([data-theme="light"]) .mt.im,html:not([data-theme="light"]) .tile .ti img{box-shadow:0 6px 16px rgba(0,0,0,.5)}
 html:not([data-theme="light"]) img.logo-dark-fix{filter:none}
 }
-.themebtn{font:700 13px/1 var(--display);text-transform:uppercase;letter-spacing:.06em;background:none;border:1px solid var(--rule);color:var(--ink);border-radius:999px;padding:6px 10px;cursor:pointer;margin-left:6px}
-.themebtn:hover{border-color:var(--ink)}
+.themebtn{font:700 13px/1 var(--display);text-transform:uppercase;letter-spacing:.06em;color:var(--ink);background:none;border:0;padding:0;margin:0;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.themebtn:hover{color:var(--accent)}
+.themebtn svg{width:15px;height:15px;display:block}

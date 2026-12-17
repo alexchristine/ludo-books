@@ -204,11 +204,17 @@ def og(title, desc, path, image, otype):
             f'<meta name="twitter:description" content="{d}"><meta name="twitter:image" content="{img}">')
 
 
+def ver(path):
+    """Mã phiên bản theo nội dung file, gắn vào link CSS/JS để trình duyệt không dùng bản cũ trong bộ nhớ đệm."""
+    import hashlib
+    return hashlib.md5((ROOT / path).read_bytes()).hexdigest()[:8]
+
+
 def stats_tag(prefix=""):
     """Mã GoatCounter đặt ở trường "goatcounter" trong data/books.json; để trống thì không gắn thống kê."""
     code = DATA.get("goatcounter", "")
     if not code: return ""
-    return (f'<script src="{prefix}assets/stats.js"></script>'
+    return (f'<script src="{prefix}assets/stats.js?v={ver("assets/stats.js")}"></script>'
             f'<script data-goatcounter="https://{code}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
 
 
@@ -220,14 +226,15 @@ def page(title, body, prefix="", current="", desc="", cls="", path="", image="as
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="claude:search" content="Ludo Lab, thư viện mở của Ludo School: sách, bài viết, bài báo nghiên cứu, video essay và bài nói về thiết kế game, lập trình game, nghiên cứu game và sáng tạo liên ngành. Sách mở đọc EPUB ngay trên trình duyệt và tải về; tư liệu còn bản quyền dẫn về nguồn gốc."><meta name="description" content="{e(desc or DEFAULT_DESC)}">
 {og(title, desc, path, image, otype)}
-<link rel="stylesheet" href="{prefix}assets/style.css"><script>try{{var t=localStorage.getItem('ludo-lab:theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script></head>
+<link rel="stylesheet" href="{prefix}assets/style.css?v={ver("assets/style.css")}"><script>try{{var t=localStorage.getItem('ludo-lab:theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script></head>
 <body class="{cls}"><a class="skip" href="#main">Bỏ qua tới nội dung</a>
 <div class="wrap"><header class="top"><a class="mark" href="{prefix}index.html" aria-label="Ludo Lab, thư viện mở của Ludo School"><img src="{prefix}assets/brand/logo.png" alt="LUDO SCHOOL" width="150" height="30"><span>LAB</span></a><nav class="nav" aria-label="Chính">{links}<button class="themebtn" id="themebtn" type="button" aria-pressed="false">Tối</button></nav></header>
 <main id="main">{body}</main>
 <footer class="foot"><span>Ludo Lab là dự án phi lợi nhuận của <a href="https://ludo.school">Ludo School</a>.</span><span>Giấy phép kiểm tra lần cuối ngày {DATA['checked']}.</span><a href="{prefix}giay-phep.html#go-bo">Báo sai giấy phép hoặc yêu cầu gỡ sách</a></footer></div>
 <script>(function(){{var b=document.getElementById('themebtn'),h=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');
 function dark(){{return h.dataset.theme?h.dataset.theme==='dark':m.matches}}
-function sync(){{var d=dark();b.textContent=d?'Sáng':'Tối';b.setAttribute('aria-pressed',d);b.title=d?'Chuyển sang giao diện sáng':'Chuyển sang giao diện tối'}}
+var moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+function sync(){{var d=dark();b.innerHTML=(d?sun:moon)+'<span>'+(d?'Sáng':'Tối')+'</span>';b.setAttribute('aria-pressed',d);b.title=d?'Chuyển sang giao diện sáng':'Chuyển sang giao diện tối'}}
 b.addEventListener('click',function(){{h.dataset.theme=dark()?'light':'dark';try{{localStorage.setItem('ludo-lab:theme',h.dataset.theme)}}catch(e){{}}sync()}});
 if(m.addEventListener)m.addEventListener('change',sync);sync()}})();</script>
 {stats_tag(prefix)}</body></html>"""
@@ -530,7 +537,7 @@ def build_reader():
     data = {b["slug"]: {"title": b["title"], "files": b["files"], "page": url(b)[:-5]} for b in BOOKS if hosted(b)}
     html_ = f"""<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Đọc sách · Ludo Lab</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/style.css"><script>try{{var t=localStorage.getItem('ludo-lab:theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script></head>
+<title>Đọc sách · Ludo Lab</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/style.css?v={ver("assets/style.css")}"><script>try{{var t=localStorage.getItem('ludo-lab:theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script></head>
 <body class="reader">
 <div class="rbar"><a href="index.html" id="back">Thư viện</a><span class="rt" id="rt">Đang mở sách…</span>
 <select id="toc" aria-label="Mục lục" hidden></select>
@@ -541,7 +548,7 @@ def build_reader():
 <div id="viewer" tabindex="0"></div>
 <div class="rnav" id="rnav" hidden><button id="prev">Trang trước</button><span id="pos"></span><button id="next">Trang sau</button></div>
 <script>window.LUDO_BOOKS={json.dumps(data, ensure_ascii=False)};</script>
-<script src="assets/vendor/jszip.min.js"></script><script src="assets/vendor/epub.min.js"></script><script src="assets/reader.js"></script>
+<script src="assets/vendor/jszip.min.js"></script><script src="assets/vendor/epub.min.js"></script><script src="assets/reader.js?v={ver("assets/reader.js")}"></script>
 {stats_tag()}</body></html>"""
     (OUT / "doc.html").write_text(html_, encoding="utf-8")
 
