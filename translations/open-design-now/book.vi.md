@@ -16,7 +16,7 @@ Sách gồm ba phần. Phần Bài viết bàn về lịch sử, luật sở h�
 
 Người làm game sẽ gặp lại ở đây nhiều câu hỏi quen thuộc với cộng đồng mod, game mã nguồn mở và nội dung do người chơi tạo: ai sở hữu một thiết kế khi nhiều người cùng làm, làm sao kiếm sống khi chia sẻ, và nhà thiết kế làm gì khi người dùng cũng là người sáng tạo.
 
-Bản dịch chỉ gồm phần chữ. Ảnh trong sách gốc thuộc nhiều chủ sở hữu khác nhau nên không được đưa vào; phần Chỉ mục hình ảnh chỉ giữ lời dẫn của từng mục. Tên người, dự án và tài liệu tham khảo được giữ nguyên. Một số thông tin (giá, số liệu, dự án) là của thời điểm năm 2011.
+Các sơ đồ trong phần Bài viết được giữ lại từ bản gốc, chữ trong sơ đồ vẫn bằng tiếng Anh, kèm chú thích tiếng Việt. Ảnh trong phần Chỉ mục hình ảnh thuộc nhiều chủ sở hữu khác nhau nên chưa được đưa vào; phần này chỉ giữ lời dẫn của từng mục. Tên người, dự án và tài liệu tham khảo được giữ nguyên. Một số thông tin (giá, số liệu, dự án) là của thời điểm năm 2011.
 
 Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc, và được chia sẻ theo cùng giấy phép CC BY-NC-SA 3.0: bạn được sao chép, chia sẻ và phỏng theo cho mục đích phi thương mại, miễn là ghi công tác giả và Ludo School, và chia sẻ bản phỏng theo với cùng giấy phép.
 
@@ -324,6 +324,8 @@ Michel Avital
 
 “Tính mở” là một chủ đề lặp đi lặp lại với tần suất ngày càng cao trong các thuật ngữ thời thượng gần đây vốn phủ kín diễn ngôn ở tuyến đầu công nghệ, từ *mã nguồn mở* qua *đổi mới sáng tạo mở* đến *thiết kế mở*. Điểm qua các bài viết liên quan trên báo chí đại chúng và tạp chí chuyên ngành cho thấy định ngữ *mở* thường hàm ý tốt hơn, rẻ hơn và nhanh hơn. Rõ ràng, những phẩm chất nội tại của tính mở hay trạng thái mở đã hiện hình như các nhân tố nền tảng mở đường cho sáng tạo, đổi mới và thịnh vượng. Bám sát trọng tâm của tuyển tập này, bài viết đặt thiết kế mở vào bối cảnh chung, đặc biệt tập trung vào những đặc điểm của hạ tầng có tác dụng thúc đẩy mạnh mẽ nhất khả năng tạo sinh của nó trong mối quan hệ với đổi mới sáng tạo.
 
+![So sánh ba mô hình mở: đổi mới mở, mã nguồn mở và thiết kế mở](img/generative1.png)
+
 ### Bối cảnh của thiết kế mở
 
 Tính mở gắn liền với khả năng tiếp cận. Tính mở là một đặc tính mang tính tương đối, chỉ mức độ mà một đối tượng có thể được tiếp cận để xem, chỉnh sửa và sử dụng. Khả năng *xem* liên quan đến việc chia sẻ nội dung và mức độ sẵn có của thông tin chi tiết về đối tượng đó. Khả năng *chỉnh sửa* liên quan đến việc chia sẻ công sức lao động và trao quyền thực hiện các thay đổi, cải tiến cũng như mở rộng đối tượng. Khả năng *sử dụng* liên quan đến việc chia sẻ quyền sở hữu và cho phép tái sử dụng không hạn chế hoặc bán hạn chế toàn bộ hay một phần của đối tượng. Đây chính là ba thao tác cơ bản được hàm ý trong khả năng tiếp cận. Theo đó, dưới góc nhìn lý thuyết hệ thống, tính mở liên quan đến tính minh bạch và tính thẩm thấu của bất kỳ ranh giới tự nhiên hay nhân tạo nào. Tuy nhiên, tính mở không đơn thuần là một thuộc tính kỹ thuật phản ánh sự lưu thông hay tắc nghẽn dòng chảy; nó là một phẩm chất ăn sâu, thấm đẫm trong cấu trúc của một xã hội dân sự phồn thịnh. Dưới góc độ xã hội, tính mở là đặc trưng cốt lõi của một hạ tầng biết truyền tải và củng cố sự chia sẻ, tính tương hỗ, tinh thần cộng tác, lòng bao dung, sự công bằng, công lý và tự do. Việc áp dụng tính mở – như được thể hiện qua các đặc tính tiếp cận khác nhau – vào ngày càng nhiều thực hành trung tâm và phổ biến đang thúc đẩy hoạt động của con người đã biến thành một siêu xu hướng có thể gọi là *Sự trỗi dậy của Open-X*. Siêu xu hướng là những trào lưu lan rộng, có tác động lớn và có khả năng ảnh hưởng đến mọi cấp độ – cá nhân, tổ chức, thị trường, quốc gia và xã hội dân sự – trong một thời gian dài. Hiểu được các siêu xu hướng cùng những hiệu ứng dây chuyền của chúng có thể cung cấp thông tin quý giá để xây dựng các kịch bản tương lai, từ đó giúp định hình hành động ở hiện tại nhằm đón đầu tương lai ấy. Cho đến nay, như sẽ trình bày dưới đây, Open-X đã hiện hình dưới nhiều cấu hình khác nhau và có thể phân loại theo ba hình mẫu: đổi mới sáng tạo mở, mã nguồn mở và thiết kế mở. Ba hình mẫu này được đặt cạnh nhau trong bảng ở trang trước như một cái nhìn tổng quan bước đầu nhằm chỉ ra đề xuất giá trị và trọng tâm khác nhau của từng hình mẫu (với tư cách là hành động tập thể phân tán), định hướng tính mở cốt lõi và các chủ thể chính tham gia.
@@ -362,6 +364,8 @@ Diễn ngôn về thiết kế mở bao trùm vô số khía cạnh cần cân n
 
 Cho đến nay, diễn ngôn vẫn chủ yếu tập trung vào tầng đối tượng và tầng quy trình, có chạm đôi chút đến tầng thực hành. Tuy nhiên, thật đáng ngạc nhiên là dù giữ vai trò nền tảng, tầng hạ tầng lại gần như bị bỏ qua.
 
+![Các lớp của thiết kế mở](img/generative2.png)
+
 ### Thiết kế hạ tầng tạo sinh
 
 Hạ tầng chi phối các hoạt động, mô hình kinh doanh và sự phát triển của thiết kế mở được xây dựng trên hệ thống luật pháp, cấu trúc thị trường và kiến trúc kỹ thuật liên quan – những yếu tố cùng nhau tạo điều kiện và giới hạn phần lớn các hệ thống hoạt động của con người nhằm cân bằng các xung đột cố hữu và hướng tới lợi ích chung. Theo nghĩa chung, các hạ tầng được thiết kế để thúc đẩy sự công bằng, thịnh vượng và hiệu quả vận hành. Bản chất chung của hạ tầng đã được bàn luận nhiều ở các tài liệu khác nên không cần nhắc lại ở đây. Thay vào đó, hãy cùng đi sâu vào khả năng tạo sinh của hạ tầng như một phương diện bổ sung cần được đặc biệt xem xét trong bối cảnh xây dựng các yêu cầu hạ tầng cho thiết kế mở. Xét đến bản chất tạo sinh của thiết kế nói chung và thiết kế mở nói riêng, việc xây dựng một hạ tầng phù hợp cần hướng tới việc tích hợp những đặc điểm cấu trúc thuận lợi nhất cho các quy trình và sản phẩm sáng tạo. Dựa trên khái niệm *thiết kế tạo sinh*, tôi đề xuất một bộ tiêu chí có thể khái quát hoá cho việc thiết kế những hạ tầng như vậy. Cụ thể hơn, tôi đề xuất rằng hạ tầng của thiết kế mở cần có tính gợi mở, lôi cuốn, thích ứng và mở.
@@ -381,6 +385,8 @@ Hạ tầng tạo sinh linh hoạt và tạo điều kiện cho một tập hợ
 
 *Hạ tầng tạo sinh có tính mở*  
 Hạ tầng tạo sinh nhấn mạnh các ranh giới có tính thẩm thấu và tính minh bạch nhằm thúc đẩy đồng sản xuất, giao thoa sáng tạo và mọi hình thức trao đổi. Hạ tầng có thể góp phần kiến tạo các hệ thống hoặc nền tảng mở có khả năng kết nối, bảo đảm tính minh bạch, cho phép chia sẻ thông tin và khuyến khích đối thoại mà không bị cản trở bởi các ranh giới do thể chế hay văn hoá áp đặt. Các đặc tính hệ thống thúc đẩy thiết kế mở chẳng hạn sẽ cho phép tiếp cận thông tin tự do và không hạn chế, giao tiếp giữa tất cả các bên liên quan, và dễ dàng tích hợp các phần mở rộng của bên thứ ba do những người kết nối xuyên ranh giới độc lập phát triển. Tóm lại, xét từ góc độ yêu cầu tạo sinh, hạ tầng của thiết kế mở cần có tính gợi mở, lôi cuốn, thích ứng và mở. Tuy nhiên, trong khi hai định hướng sau đã hàm ẩn rõ ràng trong diễn ngôn về thiết kế mở, thì hai định hướng đầu lại chưa hề được đề cập. Do đó, việc đưa các đặc tính gợi mở và lôi cuốn vào hạ tầng thiết kế mở – chứ chưa nói đến vào diễn ngôn về các yêu cầu đối với nó – là điều hết sức đáng khuyến nghị. Dù kết luận này có thể không hiển nhiên đối với các nhà lập pháp, nhà hoạch định chính sách, nhà quản lý và kỹ sư, nó hẳn sẽ hết sức trực giác đối với các nhà thiết kế. Sự lan rộng được dự báo của thiết kế mở mang theo những hệ quả sâu rộng, nhiều khả năng sẽ vượt xa khỏi bản thân các thực hành thiết kế và tạo ra những tác động kinh tế – xã hội đáng kể trên quy mô toàn cầu.
+
+![Những đặc điểm riêng của thiết kế mở](img/generative3.png)
 
 ### Một thế giới mới tươi đẹp khác
 
@@ -563,6 +569,8 @@ Những nhà thiết kế hoạt động thuần tuý trong phạm vi quyền t�
 
 **Nguyên tắc chung trong sở hữu trí tuệ là mọi tác phẩm đều được coi là thuộc phạm vi công cộng, còn sự bảo hộ sở hữu trí tuệ chỉ là ngoại lệ. Tuy nhiên, ngoại lệ này lại vô cùng đa dạng. Quyền tác giả bảo hộ hình thức thể hiện sáng tạo, nguyên bản của một ý tưởng, trong khi bằng sáng chế bảo hộ bản thân ý tưởng đó cùng các thông số kỹ thuật của nó. Quyền kiểu dáng công nghiệp bao trùm các khía cạnh như hình dáng, kết cấu bề mặt, màu sắc, chất liệu, đường nét và hoa văn trang trí. Các hình thức bảo hộ khác bao gồm nhãn hiệu, quyền đối với cơ sở dữ liệu và quyền của người biểu diễn.**
 
+![Cấu trúc của sở hữu trí tuệ](img/STRUCTURE-OF-intellectual-property.png)
+
 **Chú thích**
 
 1. Jefferson, T. Letter to Isaac McPherson, 13 August 1813. The Writings of Thomas Jefferson. Edited by Andrew A. Lipscomb and Albert Ellery Bergh. Washington: Thomas Jefferson Memorial Association, 1905. Vol. 13, p. 333-334. Xem tại , truy cập ngày 11 tháng 1 năm 2011.
@@ -620,6 +628,8 @@ MakerBot là mã nguồn mở. Bạn có thể tải về sơ đồ nguyên lý 
 Vì đây là một nền tảng mở, bạn có thể thay đổi các đầu công cụ một cách dễ dàng. Bên cạnh đầu đùn nhựa MakerBot plastruder dùng để đùn nhựa tạo hình 3D theo lập trình, chúng tôi còn ra mắt MakerBot Unicorn Pen Plotter, đầu vẽ bút mà các nghệ sĩ có thể dùng làm công cụ vẽ. Chúng tôi cũng tạo ra MakerBot Frostruder để bất cứ ai cũng có thể dùng chiếc MakerBot của mình trang trí bánh cupcake hoặc in bằng bất kỳ chất liệu nào nhét vừa vào ống tiêm. Điều này mở ra cả một chân trời khả năng mới cho các nghệ sĩ, đầu bếp và những người thí nghiệm sinh học tự làm (DIY). Người vận hành MakerBot thậm chí còn dùng động cơ bước để tạo ra những bản nhạc tuyệt hay. Bubblyfish, một nghệ sĩ nhạc 8-bit, đã sáng tác nhạc dành riêng cho MakerBot; nhiều người khác thì chuyển đổi các tệp MIDI để phát bản nhạc yêu thích của họ trên chiếc MakerBot.
 
 Những người vận hành MakerBot tạo nên một cộng đồng tuyệt vời, luôn sát cánh cùng nhau. Khi Cathal Garvey (tác giả của DremelFuge ^4^ ) gặp rắc rối với lũ chuột, anh muốn bắt sống con chuột chứ không muốn giết nó, nên đã treo thưởng để tìm một chiếc bẫy chuột tốt hơn. Anh tuyên bố sẽ trả 25 USD cho bất kỳ ai làm được một chiếc bẫy chuột in được trên MakerBot mà thực sự bắt được con chuột nhà anh. Ngay hôm sau lời kêu gọi cộng đồng vận hành MakerBot thiết kế một chiếc bẫy chuột tốt hơn, tám mẫu thiết kế bẫy chuột mới toanh đã xuất hiện trên Thingiverse!
+
+![Lịch trình đi qua nhiều nước của một chiếc MakerBot](img/makerbot_travel_schedule.png)
 
 ### 2010: Thing-O-Matic
 
@@ -719,6 +729,8 @@ Cam kết của các Fab Lab đối với tài nguyên chung thể hiện rõ ng
 ## ‘Thư viện’ của kỷ nguyên sản xuất ngang hàng
 
 **Thế giới chế tạo số có thể được mô tả theo hai chiều kích: phân loại các sáng kiến theo bản chất thiên về tái sản xuất hay thiên về khởi tạo hơn, và theo cách tiếp cận thiên về hạ tầng hay thiên về dự án hơn.**
+
+![Những “thư viện” của thời đại sản xuất ngang hàng, xếp theo hai trục](img/Libraries-of-the-Peer-Production-Era.png)
 
 **Sách, thư viện và những lựa chọn của năng suất tự định hướng**
 
@@ -1022,6 +1034,8 @@ Ngược lại, thiết kế mã nguồn mở có khả năng bảo tồn văn h
 
 “Điều này không có nghĩa là ai cũng có thể tạo ra thiết kế tốt hay sẽ có thêm rác rưởi được sản xuất ra,” Laarman nói. “Không phải cứ ai có máy ảnh kỹ thuật số cũng đều là nhiếp ảnh gia. Tôi không cổ suý chủ nghĩa nghiệp dư, nhưng theo cách tôi hình dung hệ thống này vận hành, cái hay rồi sẽ được sàng lọc khỏi cái dở.”
 
+![Cấu thành giá bán: phần của nhà thiết kế, nhà máy, thương hiệu và nhà bán lẻ](img/composition_of_sales_price.png)
+
 ### Cần sản xuất ít đi, không phải nhiều hơn.
 
 Số liệu thống kê cho thấy cho đến tận Cách mạng Công nghiệp, lượng sản phẩm được tạo ra mỗi năm vẫn khá tương đương nhau. Cùng với công nghiệp hoá là sự gia tăng của cải và thịnh vượng, kéo theo sản lượng tăng vọt. Hệ quả là thêm nhiều rác thải, môi trường bị tàn phá nặng nề hơn và một làn sóng nghệ nhân thất nghiệp. Một người phương Tây bình thường ngày nay có thể tiếp cận nhiều đồ đạc hơn cả những gì Nữ hoàng Victoria từng sở hữu trong suốt triều đại của bà. “Bi kịch là phần lớn những thứ đang được sản xuất hiện nay thiếu sáng tạo, kém chất lượng và chẳng thực sự cần thiết,” Laarman nói. “Việc sản xuất dư thừa những món đồ tầm thường phục vụ tầng lớp trung lưu đã đẩy kinh tế vào tình cảnh khó khăn, và chẳng thể làm gì để xoay chuyển tình thế đó trong khuôn khổ hệ thống hiện tại.”
@@ -1236,6 +1250,10 @@ Một phần do những diễn biến này, mối quan hệ giữa các bên đa
 
 Danh sách trên cho thấy một số diễn biến này đang hình thành ra sao. Quan niệm truyền thống, với sự phân tách vai trò rạch ròi, dường như quá gò bó để giải quyết những phức tạp hiện tại, nhưng ảnh hưởng của nó vẫn chưa hề biến mất khỏi ngôn ngữ thiết kế, tư duy hay thực hành. Theo kinh nghiệm của chúng tôi, sự phân tách giữa các vai trò này bám rễ sâu hơn trong các ngành công nghiệp lớn, nơi các vai trò thường bị chia nhỏ cho nhiều cá nhân hoặc phòng ban chuyên môn hoá. Ở các doanh nghiệp vừa và nhỏ, sự phân tách vốn luôn ít rạch ròi hơn: một cá nhân thường đảm nhiệm nhiều vai trò trong quy trình thiết kế, với lợi thế là nhiều góc nhìn khác nhau được tích hợp trôi chảy hơn so với ở các tập đoàn lớn.
 
+![Cách nhìn cũ: vai trò nhà thiết kế, khách hàng và người dùng tách bạch](img/the_old_view.png)
+
+![Cách nhìn mới: các vai trò đan xen trong đồng sáng tạo](img/the_new_view.png)
+
 ### Đồng sáng tạo cùng người dùng trong thực tiễn công nghiệp
 
 Sự tham gia của người dùng đang dịch chuyển dần về giai đoạn đầu của quá trình thiết kế. Những người điều hành quy trình thiết kế đang nhận thấy người dùng có thể là nguồn đầu vào quý giá, chứ không chỉ là kênh tiếp nhận đầu ra.
@@ -1433,6 +1451,8 @@ Vì thiết kế mở phụ thuộc rất nhiều vào nhiều con người và 
 
 Do đó, tôi ủng hộ việc sinh viên thiết kế học cách vận dụng một quy trình lặp đi lặp lại ở cường độ cao: tạo ra hàng chục giải pháp và kiểm nghiệm chúng *in situ*, ngay trong bối cảnh thực tế của chúng. Quy trình Thiết kế Phản tư Chuyển hoá ^6^ mang lại một quy trình linh hoạt và cởi mở như thế, coi hành động thiết kế không chỉ là tư duy mà còn là một nguồn kiến tạo tri thức. Quy trình này hỗ trợ việc xây dựng tầm nhìn về chuyển hoá xã hội và cộng đồng, khám phá các giải pháp *in situ* cùng người khác, đồng thời tạo ra những khoảng lặng để phản tư.
 
+![Mô hình giáo dục](img/the_educational_model.png)
+
 ### Cấu trúc và công cụ cho thiết kế mở
 
 Thiết kế mở cần một nơi chốn để cùng hợp tác. Nói cách khác, một môi trường thiết kế lai vừa tận dụng được không gian số luôn sẵn sàng trên toàn thế giới, vừa khai thác được cường độ cộng tác trong không gian làm việc vật lý – nơi mọi người cùng chế tạo, trao đổi ý tưởng và tri thức, cũng như kiểm nghiệm thiết kế trong bối cảnh thực tế cùng người dùng tiềm năng. Một ví dụ tuyệt đẹp cho kiểu cộng đồng lai này là trang blog của Beppe Grillo, ^7^ cho phép mọi người chia sẻ trên nền tảng số và gặp gỡ trực tiếp khắp nơi trên thế giới. Điều này có ý nghĩa gì đối với giáo dục thiết kế? Các khoa, bộ môn và nhà trường phải tư duy cả về phương diện vật lý lẫn không gian ảo cho những không gian làm việc nhằm tăng cường sự hợp tác. Tại Khoa Thiết kế Công nghiệp thuộc Đại học Công nghệ Eindhoven, chúng tôi tổ chức các không gian làm việc theo chủ đề để tạo ra những khu vực nơi sinh viên có thể cùng làm việc, chia sẻ chuyên môn và học hỏi lẫn nhau. Bên cạnh một cấu trúc hỗ trợ, thiết kế mở cũng sẽ hưởng lợi từ các công cụ hỗ trợ thiết kế và chia sẻ dành cho nhiều đối tượng đóng góp đa dạng. Giáo dục thiết kế có thể hỗ trợ sinh viên khám phá những công cụ này thông qua các phương pháp như thiết kế có sự tham gia, đồng thiết kế hay thiết bị tạo mẫu nhanh tại các Fab Lab. Các trường đại học và nhà trường cũng có thể phát triển các công cụ và phương pháp thiết kế mở, chẳng hạn như Skin 2.0, ^8^ máy in Fab@home hay các công cụ thiết kế do cựu sinh viên ngành Thiết kế Công nghiệp tại Studio Ludens phát triển.
@@ -1567,6 +1587,8 @@ Nền hành chính công hoạt động vì lợi ích chung. Theo đó, thiết
 
 Thiết kế mở cho chính quyền cần nuôi dưỡng sự thấu cảm sâu sắc đối với nhu cầu của “người dùng”. Những giải pháp tốt nhất không bao giờ xem các khái niệm như “xã hội”, “công dân” hay “công chúng” là một tập hợp đồng nhất. Khu phố này không giống khu phố kia, phía này của thành phố không giống hệt phía bên kia, và thành phố này không đối mặt với chính xác những thách thức như thành phố khác. Điều tương tự cũng đúng giữa các thế hệ, và không một nhóm nào trong xã hội có thể bị coi là bản sao y hệt của nhóm khác. Bản thân những người tham gia thiết kế mở, hoặc quy trình mà họ tham gia, phải có khả năng nhận diện và tôn trọng những nét đặc thù này, đồng thời để chúng hiện hữu rõ nét trong các giải pháp được tạo ra thông qua thiết kế mở. Để thiết kế mở cho chính quyền phát huy hiệu quả, nó phải nhạy cảm với nhịp điệu vận hành của chính quyền. Các quy trình chính sách và phát triển có động lực riêng và có thể mất nhiều năm để đồng bộ hoá. Để đạt hiệu quả tối đa, mọi đóng góp cần phát huy vai trò vào đúng thời điểm trong chu trình chính sách hoặc quá trình phát triển. Việc tích hợp một quá trình thiết kế mở phức tạp, với những động lực riêng, mà không làm xáo trộn nhịp độ và chất lượng cần thiết của việc ra quyết định sẽ là một thách thức lớn.
 
+![Thiết kế cho nhà nước](img/design_for_government.png)
+
 ### Sự tham gia
 
 Thiết kế mở mặc nhiên giả định rằng nhiều người sẽ tham gia một khi công cụ và vật liệu trở nên sẵn có. Tuy nhiên, sự tham gia phức tạp hơn thế. Sự tham gia trong tiến trình chính trị hiện nay tự thân đã là một thách thức, mà sự tham gia vào các hoạt động trực tuyến cũng không đồng đều. Trên các cộng đồng đông người dùng quy mô lớn và các trang chia sẻ nội dung trực tuyến, đóng góp của người dùng mang đặc trưng của sự bất bình đẳng trong tham gia. Chỉ có 0,16% tổng số người dùng YouTube thực sự đóng góp nội dung video; khoảng 0,12% người dùng Flickr tự đăng tải ảnh của mình. Hiện tượng này được gọi là quy luật 1%: chỉ 1% người dùng đóng góp nội dung, 9% để lại bình luận, còn 90% chỉ lặng lẽ quan sát.
@@ -1657,6 +1679,8 @@ Bằng cách gom góp tri thức và nguồn lực, các cá nhân thực sự c
 
 Như ví dụ trên cho thấy, đám đông không khiến người chuyên nghiệp trở nên thừa thãi. Cách tiếp cận tương tự hoàn toàn có thể được điều chỉnh cho những nhóm đối tượng có nhu cầu đặc biệt khác. Vai trò của nhà thiết kế sẽ ngày càng dịch chuyển sang vai trò người đào tạo, người chuyển dịch và người tích hợp. Để khai thác các nguồn lực sẵn có cũng như tri thức chuyên sâu mà nhóm cộng đồng nắm giữ, nhà thiết kế cần thích ứng với nhu cầu và mong muốn của họ. Việc tập hợp nhiều nhà thiết kế cùng giải quyết một thách thức cộng đồng lớn hơn có thể là cách để giành được niềm tin của một khách hàng mới. Trong một thế giới nơi đám đông nắm giữ nguồn lực, nhu cầu đối với thiết kế định hướng theo giá trị ngày càng tăng. Đây rõ ràng là một thị trường tăng trưởng đầy tiềm năng cho các công ty thiết kế hoạt động theo mô hình hợp tác xã hoặc doanh nghiệp xã hội.
 
+![Công ty thiết kế vận hành như hợp tác xã hoặc doanh nghiệp xã hội](img/design_agencies_functioning.png)
+
 ### Thời gian là tiền bạc
 
 Thiết kế mở đòi hỏi phải đánh giá lại khái niệm thời gian. Con người sẵn lòng đóng góp nhiều thời gian hơn cho các sáng kiến chung khi họ cảm nhận được lợi ích chung. Hạnh phúc đích thực đến từ cảm giác được cần đến, có giá trị, được đón nhận, tự tin và đủ năng lực. Ở trạng thái tốt đẹp nhất, thiết kế mở cho phép những người có kỹ năng, kinh nghiệm, tri thức và nhiệt huyết đóng góp thời gian và năng lượng của mình để cùng nhau xây dựng điều gì đó – và khát khao ấy luôn hiện hữu. Cuộc biến động kinh tế gần đây cùng một tầng lớp dân cư ngày càng có học vấn cao cũng đang tiếp thêm động lực tiềm tàng cho phong trào thiết kế mở.
@@ -1664,6 +1688,8 @@ Thiết kế mở đòi hỏi phải đánh giá lại khái niệm thời gian.
 Sự siêu đa dạng càng khiến việc phân định rạch ròi giữa chuyên gia và người nghiệp dư trở nên khó khăn hơn. Chiến lược hướng tới sự bao trùm và niềm tin thường vận hành bên ngoài thế giới tiền tệ toàn cầu. Điều đó có nghĩa là đánh giá đóng góp của mọi người dựa trên giả định rằng mỗi cá nhân đều có thể mang lại giá trị ngang nhau. Đây là nơi các sáng kiến như ngân hàng thời gian^10^, chỉ số Design Quotient do công ty thiết kế IDEO đề xuất, và các loại tiền tệ siêu địa phương^11^ phát huy tác dụng. Khi mọi người tích lũy được điểm tín dụng nhờ tham gia vào một quá trình thiết kế, chúng ta đưa ra một lời nhắc nhở hữu ích và quan trọng rằng công dân vừa có quyền, vừa có trách nhiệm tham gia định hình thế giới của mình. Sự tham gia có cấu trúc có thể thúc đẩy vòng tuần hoàn tích cực này; chẳng hạn, đóng góp của mỗi người có thể được ghi nhận dưới dạng tín dụng theo giờ, sau đó dùng để đổi lấy sự trợ giúp từ người khác. Những hệ thống nuôi dưỡng sự phụ thuộc lẫn nhau lành mạnh như ngân hàng thời gian nhắc nhở chúng ta rằng ai cũng có điều quý giá để chia sẻ: kỹ năng xã hội, năng lực kỹ thuật xuất sắc, chuẩn bị đồ ăn cho một buổi làm việc, hay dịch thuật. Những công cụ như School of Everything^12^ – mạng xã hội địa phương kết nối mọi người để học hỏi lẫn nhau – giúp tạo nên một hình dung rõ ràng hơn về những gì một cộng đồng thực sự có thể làm được.
 
 Thiết kế mở hướng tới hạnh phúc bền vững tại địa phương dường như đòi hỏi một khoản đầu tư thời gian rất lớn. May mắn thay, thời gian là thứ chúng ta có rất dồi dào. Độ tuổi của những “con người vô dụng” trông rất khác nhau ở những nơi khác nhau trên thế giới. Ở Trung Phi và Trung Đông, số lượng người trẻ áp đảo hoàn toàn số người cao tuổi; trái lại, Nhật Bản có gần năm người nghỉ hưu trên mỗi một người trẻ. Dù nhiều người thuộc cả hai nhóm này sẽ tiếp tục ở lại hoặc gia nhập thị trường lao động, số lượng người không có việc gì ý nghĩa để làm vẫn đang gia tăng. Quỹ thời gian ấy được đổ vào các hoạt động riêng tư hay được huy động cho lợi ích chung là yếu tố sống còn đối với phúc lợi của cộng đồng chúng ta, cũng như đối với tiềm năng nguồn lực toàn cầu. Điều này đòi hỏi sự tư duy lại một cách nghiêm túc, đặc biệt trong những nền văn hoá nơi giá trị cá nhân gắn chặt với việc làm có thu nhập.
+
+![Bản đồ các vùng “thời gian rảnh” năm 2050](img/free_time_map.png)
 
 ### Thiết kế vì cuộc sống tốt đẹp hơn
 

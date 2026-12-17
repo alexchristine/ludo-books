@@ -106,6 +106,16 @@ Thêm hai trường không bắt buộc: `venue` (nơi đăng hoặc nơi nói, 
 
 Phần lớn bài viết, video và bài nói còn bản quyền nhưng được xem miễn phí tại nguồn: dùng mức `C`, `license` là `"Bản quyền thuộc tác giả"`, `license_url` để trống, `files` để `[]`, `source_url` là link gốc (YouTube, GDC Vault, trang của tác giả). Không tải video về và không đăng lại toàn văn. Ví dụ mẫu: xem các mục trong `scripts/add_resources_2026-12.py`.
 
+## Ảnh minh hoạ trong sách dịch
+
+Mọi cuốn dịch đều giữ ảnh, sơ đồ và bảng của bản gốc khi giấy phép cho phép. Không tự lược ảnh: ảnh nào chưa rõ giấy phép thì hỏi Hùng trước.
+
+- Ảnh, sơ đồ do tác giả làm cho sách: theo giấy phép của sách, đưa vào.
+- Ảnh có giấy phép riêng (CC BY, CC BY-SA, phạm vi công cộng): đưa vào, ghi công ở chú thích hoặc ở phần "Về bản dịch này".
+- Ảnh ghi "courtesy of…", ảnh chụp tác phẩm hay sản phẩm của người khác, ảnh không rõ nguồn: hỏi Hùng. Trong lúc chờ, giữ chú thích ở chỗ có ảnh.
+- Sách phạm vi công cộng: tìm bản in có ảnh (Internet Archive, HathiTrust) nếu bản Gutenberg không có ảnh.
+- Ảnh để trong `translations/<sách>/img/`; script build của từng cuốn ghi rõ vị trí đặt ảnh và danh sách ảnh đang chờ duyệt (HOLD).
+
 ## 3. Sửa hoặc gỡ một cuốn
 
 - **Sửa thông tin:** sửa mục đó trong `data/books.json`, commit, push.

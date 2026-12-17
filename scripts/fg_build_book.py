@@ -5,11 +5,25 @@ from PIL import Image, ImageDraw, ImageFont
 R = pathlib.Path(__file__).resolve().parents[1]
 T = R / "translations/floor-games"; OUT = R / "files/floor-games-vi"; OUT.mkdir(parents=True, exist_ok=True)
 TITLE = "Trò chơi trên sàn nhà"
-CAP = {}
+CAP = {
+    "fg-09.jpg": "Vài gợi ý cho những người làm đồ chơi",
+    "fg-01.jpg": "Toàn cảnh Quần đảo Kỳ diệu, tàu của thuyền trưởng F. R. W. đang thả neo",
+    "fg-03.jpg": "Ngôi đền nhìn gần, cổng được canh giữ bởi những con quái vật bằng đất nặn",
+    "fg-04.jpg": "Cuộc đột kích vào những người định cư trên đảo Pear Tree",
+    "fg-02.jpg": "Đảo Ngôi đền, và cuộc đổ bộ của thuyền trưởng G. P. W. vào vùng đất của người da đỏ",
+    "fg-06.jpg": "Nhà ga ở Blue End",
+    "fg-05.jpg": "Toàn cảnh thành phố Chamois, với quán trọ Cherry Tree và khu phố mua sắm",
+    "fg-07.jpg": "Ngọn đồi bậc thang nơi có toà thị chính; phía sau là vườn thú",
+    "fg-08.jpg": "Trường bắn. Trên sân thượng, đội cận vệ thành phố duyệt binh chào hai ông thị trưởng",
+}
+# Vị trí hình trong bản in 1912 (Small, Maynard & Co.), đặt sau đoạn văn nói về cảnh đó: (phần, số đoạn) -> ảnh
+PLACE = {(1, 13): "fg-09.jpg", (1, 17): "fg-01.jpg", (1, 18): "fg-03.jpg", (1, 20): "fg-04.jpg", (1, 22): "fg-02.jpg",
+         (2, 32): "fg-06.jpg", (2, 35): "fg-05.jpg", (2, 36): "fg-07.jpg", (2, 39): "fg-08.jpg"}
 parts = []
 for n in range(1, 3):
     body = "\n".join((T / f"fg-{n:02d}.vi.md").read_text(encoding="utf-8").split("\n")[1:])
     body = re.sub(r"^\[[123]\] .*$", "", body, flags=re.M) if n == 1 else body   # bỏ trang tên của bản gốc
+    body = re.sub(r"^\[(\d+)\] (.*)$", lambda m: m.group(0) + (f"\n\n![{CAP[PLACE[(n, int(m.group(1)))]]}](img/{PLACE[(n, int(m.group(1)))]})" if (n, int(m.group(1))) in PLACE else ""), body, flags=re.M)
     body = re.sub(r"^\[\d+\] ", "", body, flags=re.M)
     body = re.sub(r"!\[[^\]]*\]\(img/([^)]+)\)", lambda m: f"![{CAP[m.group(1)]}](img/{m.group(1)})", body)
     parts.append(body)
@@ -42,7 +56,7 @@ publisher: "Ludo School · Ludo Lab"
 
 Sách viết năm 1911 nên có vài cách gọi về chủng tộc và thuộc địa mang định kiến của thời ấy. Bản dịch giữ nguyên để trung thành với văn bản gốc; Ludo School không tán thành những quan niệm này.
 
-Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc. Các số đo (inch, foot) giữ nguyên như nguyên tác. Nguyên tác thuộc phạm vi công cộng; bản dịch được chia sẻ tự do.
+Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc. Các số đo (inch, foot) giữ nguyên như nguyên tác. Ảnh chụp và hình vẽ lấy từ bản in năm 1912 của Small, Maynard & Co. (Thư viện Quốc hội Mỹ số hoá, lưu trên Internet Archive), cũng thuộc phạm vi công cộng. Nguyên tác thuộc phạm vi công cộng; bản dịch được chia sẻ tự do.
 
 Nguyên tác: Project Gutenberg #3690, https://www.gutenberg.org/ebooks/3690
 """

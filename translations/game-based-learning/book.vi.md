@@ -14,7 +14,7 @@ publisher: "Ludo School · Ludo Lab"
 
 Người làm game sẽ thấy ở đây góc nhìn của người dạy: game được chọn và thiết kế để phục vụ một mục tiêu học tập cụ thể. Người làm giáo dục sẽ có một bộ khung và ví dụ để bắt đầu đưa game vào lớp học.
 
-Bản dịch giữ nguyên tên game, phần mềm, tổ chức và danh sách tài liệu tham khảo bằng tiếng Anh. Ảnh minh hoạ trong bản gốc có giấy phép riêng của từng ảnh nên không được đưa vào; ở chỗ có ảnh, bản dịch ghi lại chú thích của ảnh. Phụ lục II không công khai trên trang của nguyên tác nên không có trong bản dịch.
+Bản dịch giữ nguyên tên game, phần mềm, tổ chức và danh sách tài liệu tham khảo bằng tiếng Anh. Ảnh minh hoạ lấy từ bản gốc. Phần lớn là ảnh và sơ đồ của chính các tác giả, cùng giấy phép CC BY-NC 4.0 với sách. Ba ảnh có giấy phép riêng, ghi công như sau: Hình 5, “Life-Sized Candyland”, Manchester City Library, CC BY-SA 2.0; Hình 9, “Cubs badge selection”, Rafmarham, CC BY-SA 4.0; Hình 12, “Augmented reality at Museu de Mataró”, Kippelboy, CC BY-SA 3.0. Một vài ảnh chưa xác định được giấy phép nên tạm thời chỉ giữ chú thích. Phụ lục II không công khai trên trang của nguyên tác nên không có trong bản dịch.
 
 Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc, và được chia sẻ theo cùng giấy phép CC BY-NC 4.0: bạn được sao chép, chia sẻ và phỏng theo cho mục đích phi thương mại, miễn là ghi công tác giả và Ludo School.
 
@@ -220,7 +220,7 @@ Theo khuôn mẫu thường thấy, chúng ta hay nghĩ game thủ là những t
 
 Dù một người chơi có tự nhận mình là “game thủ” hay không, phần lớn những người chơi game đều có thể được xếp vào một nhóm trong bảng phân loại đặc điểm game thủ. Bảng phân loại của Bartle là hệ thống nổi tiếng nhất, sử dụng ma trận trắc nghiệm tính cách để xếp game thủ vào một trong bốn nhóm, như minh hoạ ở Hình 2.
 
-*[Hình: Bốn nhóm người chơi game theo bài kiểm tra của Bartle: Kẻ phá bĩnh/Kẻ tiêu diệt (Griefers/Killers), Người chinh phục (Achievers), Người giao lưu (Socializers), Người khám phá (Explorers)]*
+![](img/Screen-Shot-2021-04-28-at-1.03.11-PM.png){fig-alt="Bốn nhóm người chơi game theo bài kiểm tra của Bartle: Kẻ phá bĩnh/Kẻ tiêu diệt (Griefers/Killers), Người chinh phục (Achievers), Người giao lưu (Socializers), Người khám phá (Explorers)"}
 
 Hình 2.
 
@@ -296,7 +296,7 @@ Theo định nghĩa truyền thống, học thích ứng luôn gắn liền vớ
 
 Trọng tâm của học thích ứng là lộ trình học tập. Lộ trình học tập được xây dựng bằng logic phân nhánh, hay còn gọi là phân nhánh có điều kiện. Thường được nhắc đến nhiều nhất trong các khảo sát trực tuyến, logic phân nhánh vạch ra các nhánh phản hồi khả dĩ mà người dùng có thể chọn khi tương tác với một trải nghiệm trực tuyến. Về bản chất, logic phân nhánh là bản đồ của mọi con đường mà người học có thể đi để tiếp cận một trải nghiệm học tập. Ví dụ trong Hình 3 dưới đây minh hoạ một lộ trình học thích ứng khả dĩ cho bài học về các bà vợ của vua Henry VIII nước Anh. Mỗi câu trả lời đúng hoặc nhiệm vụ hoàn thành sẽ đưa người học tiến xa hơn qua nội dung bài học. Với mỗi câu trả lời sai, hệ thống sẽ cung cấp phản hồi và cơ hội ôn tập. Thay vì chỉ đưa ra câu hỏi, nội dung kiến thức có thể được cung cấp tại từng điểm chốt quan trọng (biểu thị bằng hình vuông). Các phương án trả lời khả dĩ nằm trong hình thoi. Phản hồi quá trình được biểu thị bằng hình bầu dục, còn thông tin ôn tập nằm trong hình trụ.
 
-*[Hình: Ví dụ về logic phân nhánh trong Học thích ứng]*
+![](img/Picture1.png){fig-alt="Ví dụ về logic phân nhánh trong Học thích ứng"}
 
 *Hình 3:* Ví dụ về logic phân nhánh xoay quanh vua Henry VIII cho một chiến lược học thích ứng.
 
@@ -354,7 +354,7 @@ Trong khâu đánh giá, dạy học phân hoá đồng nghĩa với việc cung
 
 Dạy học phân hoá là cốt lõi của học thích ứng, và đến lượt mình, học thích ứng thường là một phần không thể tách rời của Học qua Game. Ở trung tâm của cả ba phương pháp đều là quan điểm cá nhân hoá và cá thể hoá việc giảng dạy nhằm mang lại cho người học trải nghiệm học tập tốt nhất. Mối quan hệ giữa Dạy học phân hoá, Học thích ứng và Học qua Game được minh hoạ trong Hình 4 dưới đây.
 
-*[Hình: Biểu đồ Venn thể hiện phần giao nhau giữa Dạy học phân hoá, GBL và Học thích ứng]*
+![](img/Picture2.png){fig-alt="Biểu đồ Venn thể hiện phần giao nhau giữa Dạy học phân hoá, GBL và Học thích ứng"}
 
 *Hình 4:* Biểu đồ Venn thể hiện điểm giao thoa và khác biệt giữa dạy học phân hoá, học thích ứng và học qua game.
 
@@ -534,7 +534,7 @@ Có lẽ lợi ích lớn nhất của game phi kỹ thuật số là khả năn
 
 Chỉ cần tìm kiếm nhanh trên Google, bạn sẽ thấy hàng loạt mẫu board game trống có thể dùng để tự tạo game của riêng mình. Bạn cũng có thể biến phòng đào tạo hay lớp học thành một game bằng giấy và các vật dụng thường ngày, như căn phòng thư viện theo chủ đề Candyland minh hoạ trong Hình 5.
 
-*[Hình: Phòng thư viện với các ô cờ Candyland được trải trên sàn]*
+![](img/Picture3.jpg){fig-alt="Phòng thư viện với các ô cờ Candyland được trải trên sàn"}
 
 *Hình 5*. Manchester City Library. “Life-Sized Candyland”. 15/03/2010. Ảnh trực tuyến. Flickr. [https://flic.kr/p/7L1hLw](https://flic.kr/p/7L1hLw). (CC BY-SA 2.0)
 
@@ -642,13 +642,13 @@ Mô phỏng là những tình huống được tạo ra nhằm tái hiện các 
 
 Mô phỏng có độ chân thực cao là loại sát với thực tế nhất và được sử dụng rộng rãi để đào tạo điều dưỡng viên và bác sĩ. Chúng cũng đang được dùng để huấn luyện các sĩ quan thực thi pháp luật. Như minh hoạ trong Hình 6 và Hình 7, mô phỏng có độ chân thực cao thường cần đến diễn viên hoặc những người tham gia ẩn mặt đóng vai trò lồng tiếng hay điều khiển ma-nơ-canh.
 
-*[Hình: Mô phỏng thực thi pháp luật]*
+![](img/Picture4.jpg){fig-alt="Mô phỏng thực thi pháp luật"}
 
 *Hình 6:* Mô phỏng thực thi pháp luật có độ chân thực cao với ba học viên sĩ quan và một giảng viên “đóng vai” vị khách gây rối trong quán bar.
 
 Do tính chất chân thực của các kịch bản, mô phỏng có độ chân thực cao thường đòi hỏi đầu tư về thiết bị, công nghệ và nhân sự. Lợi ích của việc đầu tư vào phòng thực hành hay phòng mô phỏng bao gồm việc tăng khả năng chuyển giao kỹ năng sang các tình huống đời thực và tạo cơ hội xem lại, chiêm nghiệm thông qua báo cáo sau hành động. Thông thường, các buổi mô phỏng được ghi hình lại để người tham gia có dịp xem lại phần thể hiện của mình cùng giảng viên nhằm nhận phản hồi và được giải đáp rõ hơn.
 
-*[Hình: Ma-nơ-canh mô phỏng điều dưỡng]*
+![](img/Picture5.jpg){fig-alt="Ma-nơ-canh mô phỏng điều dưỡng"}
 
 *Hình 7:* Mô phỏng điều dưỡng có độ chân thực cao với ma-nơ-canh điện tử. Ma-nơ-canh có gắn loa để giảng viên hoặc diễn viên lồng tiếng từ buồng điều khiển.
 
@@ -840,13 +840,13 @@ Mục tiêu học tập
 
 Huy hiệu là một biểu tượng hoặc dấu hiệu ghi nhận thành tựu về kỹ năng, phẩm chất hay sở thích, đồng thời là một phương thức số hoá để công nhận công sức hoặc thành tích của học sinh, sinh viên. Ví dụ, học sinh, sinh viên có thể nhận được huy hiệu nếu đạt được những mức độ thành công nhất định trong bài tập hoặc khi thực hiện thêm công việc ngoài yêu cầu, chẳng hạn như học một kiến thức ngữ pháp mới hay biên tập bài viết cho bạn học khác. Người học trong lớp có thể nhìn thấy huy hiệu của các bạn khác, từ đó được khích lệ cạnh tranh và nắm rõ có những loại huy hiệu nào có thể đạt được. Đối với giáo viên, huy hiệu giúp các mục tiêu trong lớp học trở nên rõ ràng, trực quan hơn với học sinh, sinh viên. Huy hiệu có thể tạo ra tác động đáng kể trong việc thúc đẩy động lực tham gia và hợp tác của người học, đồng thời cũng có thể được dùng như một công cụ đánh giá. Hình 8 minh hoạ các mẫu huy hiệu đã được tạo ra và trao cho sinh viên trong một khoá học về học qua game trong giáo dục.
 
-*[Hình: Ví dụ về huy hiệu cho một khoá học Học qua game]*
+![](img/Picture6.png){fig-alt="Ví dụ về huy hiệu cho một khoá học Học qua game"}
 
 *Hình 8.* Ví dụ về các huy hiệu được trao cho sinh viên trong một khoá học GBL trong Giáo dục.
 
 Trao huy hiệu không phải là khái niệm mới đối với việc tạo động lực và ghi nhận thành tích. Huy hiệu Hướng đạo sinh đã được cấp phát suốt hơn một thế kỷ nay và nhiều tổ chức cũng trao huy hiệu vật lý để khen thưởng thành tích xuất sắc của nhân viên (Hình 9–10).
 
-*[Hình: Huy hiệu Hướng đạo sinh]*
+![](img/Picture7.jpg){fig-alt="Huy hiệu Hướng đạo sinh"}
 
 *Hình 9.* Huy hiệu Hướng đạo sinh. Từ “Cubs badge selection” của Rafmarham, 2020, https://commons.wikimedia.org/wiki/File:Cubs_badge_selection.jpg#file. [CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/Category:CC-BY-SA-4.0)
 
@@ -1012,7 +1012,7 @@ Mục tiêu học tập
 
 Thực tế tăng cường (AR) có mức độ nhập vai thấp hơn so với thực tế ảo. Bằng cách sử dụng thiết bị di động, AR dùng các ứng dụng để phủ một môi trường ảo lên trên thực tế. *Pokemon Go!* là ví dụ tiêu biểu nhất về AR trong những năm gần đây. AR có xu hướng trở thành một phương pháp tích hợp công nghệ trong giáo dục và đào tạo có chi phí hợp lý và dễ quản lý hơn so với thực tế ảo vì không cần các thiết bị ngoại vi nào khác ngoài một thiết bị di động. Các ứng dụng như *Anatomy 4D* và *Star Chart* sử dụng các mục tiêu cụ thể (lần lượt là các mẫu giấy in sẵn và các chòm sao) để xác định lớp phủ nào sẽ hiển thị cho người dùng. Sau đó, người dùng có thể tương tác với lớp phủ được chồng lên đó và thao tác với môi trường ảo, như thấy trong Hình 12 khi một khách tham quan bảo tàng sử dụng ứng dụng AR để xem thông tin chi tiết về một bức tranh.
 
-*[Hình: Thực tế tăng cường tại Museu de Mataró]*.
+![](img/Picture10.jpg){fig-alt="Thực tế tăng cường tại Museu de Mataró"}.
 
 *Hình 12:* Thực tế tăng cường tại Museu de Mataró. Kippelboy. (Photographer). (2012, April 12). *Augmented reality at Museu de Mataró linking to Catalan Wikipedia articles.*[digital image]. https://commons.wikimedia.org/wiki/File:Augmented_reality_at_Museu_de_Matar%C3%B3_linking_to_Catalan_Wikipedia_(25).JPG
 
@@ -1200,17 +1200,17 @@ Biết rằng việc tự viết câu hỏi trắc nghiệm là một cách họ
 
 Sau 8 tuần phát triển, nhóm đã tổ chức chơi thử game cùng bạn học và học phần kết thúc. Hoạt động đánh giá bao gồm bài chiêm nghiệm hàng tuần về quá trình học tập, các bài kiểm tra ngắn về nguyên tắc học qua game, cùng với việc phối hợp phát triển game, bàn cờ và hướng dẫn bằng văn bản thông qua quy trình phát triển lặp đi lặp lại.
 
-*[Hình: Sinh viên chơi thử phiên bản đầu tiên của game Nguyên lý cơ bản của ngành Kỹ thuật.]*
+![](img/Picture1-1.jpg){fig-alt="Sinh viên chơi thử phiên bản đầu tiên của game Nguyên lý cơ bản của ngành Kỹ thuật."}
 
 *Hình 13.* Sinh viên chơi thử phiên bản đầu tiên của game Nguyên lý cơ bản của ngành Kỹ thuật.
 
 Hai sinh viên mới từng tham gia chơi thử đã tỏ ra hứng thú và đăng ký học phần Học qua game kéo dài 8 tuần tiếp theo. Hai em này đã nâng game lên một tầm cao hoàn toàn mới. Các em cải tiến bàn cờ, tiếp tục chơi thử và chỉnh sửa luật chơi cùng hướng dẫn, thiết kế một chiếc hộp trông rất chuyên nghiệp cho bộ game và soạn thêm nhiều thẻ câu hỏi. Một lần nữa, mục tiêu giúp sinh viên ôn tập hệ thống kiến thức tích luỹ về các nguyên lý cơ bản của tôi lại đạt được!
 
-*[Hình: Nhóm sinh viên thứ hai đã cải tiến game, trong đó có việc thiết kế chiếc hộp đẹp mắt này để đựng thẻ bài và quân cờ.]*
+![](img/Picture2-1.jpg){fig-alt="Nhóm sinh viên thứ hai đã cải tiến game, trong đó có việc thiết kế chiếc hộp đẹp mắt này để đựng thẻ bài và quân cờ."}
 
 *Hình 14.* Nhóm sinh viên thứ hai đã cải tiến game, trong đó có việc thiết kế chiếc hộp đẹp mắt này để đựng thẻ bài và quân cờ.
 
-*[Hình: Hai người học này cũng tạo ra một phiên bản cải biên của Game of Life với các câu hỏi về Six Sigma]*
+![](img/Picture3-1.jpg){fig-alt="Hai người học này cũng tạo ra một phiên bản cải biên của Game of Life với các câu hỏi về Six Sigma"}
 
 *Hình 15*. Hai người học này cũng tạo ra một phiên bản cải biên của Game of Life với các câu hỏi về Six Sigma (một học phần khác mà các em đang theo học).
 
@@ -1258,19 +1258,19 @@ Mẹo hay để hướng dẫn sinh viên tự tạo game học tập:
 
 Chúng tôi cũng phát triển các game cho những sự kiện quy mô toàn chương trình. Hai giảng viên chúng tôi đã xây dựng một sự kiện phòng thoát hiểm (escape room) nhằm hỗ trợ sinh viên ôn tập các Nguyên lý cơ bản từ khối kiến thức kỹ thuật. Vì kỳ thi vấn đáp về Nguyên lý cơ bản của ngành Kỹ thuật yêu cầu sinh viên giải thích và vẽ minh hoạ kiến thức kỹ thuật trên bảng trắng trước hội đồng giảng viên, nên game này đã mô phỏng kỳ thi đó theo một cách vui vẻ và ít áp lực.
 
-*[Hình: Sinh viên vận dụng kỹ năng vận động tinh để gấp một viên xúc xắc origami dùng trong game.]*
+![](img/Picture5-1.jpg){fig-alt="Sinh viên vận dụng kỹ năng vận động tinh để gấp một viên xúc xắc origami dùng trong game."}
 
 *Hình 17.* Sinh viên vận dụng kỹ năng vận động tinh để gấp một viên xúc xắc origami dùng trong game.
 
-*[Hình: Giải các bài toán Nguyên lý cơ bản tại các bảng trắng di động đặt quanh phòng]*
+![](img/Picture6-1.jpg){fig-alt="Giải các bài toán Nguyên lý cơ bản tại các bảng trắng di động đặt quanh phòng"}
 
 *Hình 18.* Sinh viên điểm danh với giảng viên để gửi lại điện thoại và nhận túi thẻ thưởng (token), sau đó bắt đầu giải các bài toán Nguyên lý cơ bản tại các bảng trắng di động bố trí quanh phòng.
 
-*[Hình: Sinh viên giơ tay gọi giảng viên đến kiểm tra bài làm]*
+![](img/Picture7-1.jpg){fig-alt="Sinh viên giơ tay gọi giảng viên đến kiểm tra bài làm"}
 
 *Hình 19.* Động tác giơ tay báo hiệu khi sinh viên đã sẵn sàng để giảng viên đánh giá bài làm của mình.
 
-*[Hình: Các thẻ thưởng (token) mang màu sắc riêng được trao cho bài làm đạt chất lượng ở từng nhóm trong bốn mảng nội dung]*
+![](img/Picture8-1.jpg){fig-alt="Các thẻ thưởng (token) mang màu sắc riêng được trao cho bài làm đạt chất lượng ở từng nhóm trong bốn mảng nội dung"}
 
 *Hình 20.* Các thẻ thưởng (token) mang màu sắc riêng được trao cho bài làm đạt chất lượng ở từng nhóm trong bốn mảng nội dung (kỹ thuật cơ khí, kỹ thuật điện, khởi nghiệp và các nguyên lý mô hình hoá/phần mềm). Game giới hạn trong 1,5 giờ và phần thưởng được trao cho những sinh viên tích luỹ được nhiều thẻ thưởng nhất trong suốt game ôn tập.
 
@@ -1286,7 +1286,7 @@ Phản hồi của sinh viên trong bài chiêm nghiệm viết sau game rất t
 
 - "Mới mẻ, khác biệt, tạo một chút áp lực cho chúng em. Em đã nhận diện và kiểm chứng rõ hơn điểm mạnh cũng như điểm yếu của mình. Các thầy cô làm rất tuyệt."
 
-*[Hình: Những sinh viên "chiến thắng" đầy phấn khởi trong game]*
+![](img/Picture9-1.jpg){fig-alt="Những sinh viên chiến thắng đầy phấn khởi trong game"}
 
 *Hình 21.* Những sinh viên "chiến thắng" đầy phấn khởi trong game
 
@@ -1364,11 +1364,11 @@ Kết thúc game, các nhóm chiến thắng được thưởng điểm cộng. 
 
 Buổi chơi game trong lớp của tôi vào tháng 4 vừa qua là một trải nghiệm tuyệt vời cho cả sinh viên lẫn tôi. Game diễn ra tổng cộng sáu vòng và vận hành rất trơn tru, vượt ngoài mong đợi của tôi. Tiết học kéo dài 75 phút; tôi dành 10–15 phút đầu để giải thích luật chơi và chia nhóm sinh viên. Sau đó, mỗi vòng chơi diễn ra trong 8–10 phút. Cuối cùng, tôi dành 5 phút cuối giờ để đưa ra nhận xét tổng kết. Sinh viên tham gia rất nhiệt tình xuyên suốt game, và sau giờ học có hai sinh viên chia sẻ với tôi rằng các em rất thích hoạt động này và học được rất nhiều điều. Dưới đây là hai bức ảnh tôi chụp trong giờ học, ghi lại quá trình sinh viên tính toán, đàm phán thương vụ và đối chiếu kết quả của mình với phiên bản của tôi (được hiển thị trên màn hình).
 
-*[Hình: Bảng tính nhà đầu tư phiên bản của giảng viên]*
+![](img/Picture1-2.jpg){fig-alt="Bảng tính nhà đầu tư phiên bản của giảng viên"}
 
 *Hình 22.* Bảng tính nhà đầu tư phiên bản của giảng viên
 
-*[Hình: Sinh viên chơi game mô phỏng Nhà đầu tư – Doanh nhân]*
+![](img/Picture2-2.jpg){fig-alt="Sinh viên chơi game mô phỏng Nhà đầu tư – Doanh nhân"}
 
 *Hình 23.* Sinh viên chơi game mô phỏng Nhà đầu tư – Doanh nhân
 
@@ -1388,29 +1388,29 @@ Sinh viên trong lớp tôi vốn thường xuyên làm việc nhóm, nên việ
 
 Đối với hợp chất nhị nguyên, tôi trình bày một "bài giảng" ngắn về các khái niệm chung của danh pháp. Sau đó, sinh viên làm việc theo nhóm, luân phiên trải qua ba biến thể game thẻ bài. Ba biến thể này tương ứng với ba loại hợp chất nhị nguyên khác nhau mà chúng tôi học trong học phần. Mỗi nhóm bốn sinh viên được phát một bộ thẻ liệt kê nhiều loại ion khác nhau. Sinh viên làm theo một bộ hướng dẫn giúp các em viết tên của nhiều công thức hoá học khác nhau. Cách này rất hiệu quả đối với hợp chất ion, còn với hợp chất phân tử, game được điều chỉnh lại cho phù hợp với các quy tắc gọi tên đã quy định cho loại hợp chất này.
 
-*[Hình: Hướng dẫn chơi game thẻ bài danh pháp]*
+![](img/Picture1-3.jpg){fig-alt="Hướng dẫn chơi game thẻ bài danh pháp"}
 
 *Hình 24*. Hướng dẫn chơi game thẻ bài danh pháp
 
-*[Hình: Bộ thẻ hợp chất nhị nguyên số 1]*
+![](img/Picture2-3.jpg){fig-alt="Bộ thẻ hợp chất nhị nguyên số 1"}
 
 *Hình 25.* Bộ thẻ hợp chất nhị nguyên số 1
 
-*[Hình: Bộ thẻ hợp chất nhị nguyên số 2]*
+![](img/Picture3-2.jpg){fig-alt="Bộ thẻ hợp chất nhị nguyên số 2"}
 
 *Hình 26.* Bộ thẻ hợp chất nhị nguyên số 2
 
 Đối với hợp chất hữu cơ, sinh viên được phát các thẻ ghi nhiều nguyên tử carbon, nguyên tử hydrogen và các loại liên kết khác nhau. Các em cũng được phát các thẻ ghi tên hợp chất hữu cơ. Mục tiêu của game này là dùng các thẻ để lắp ghép cấu trúc của hợp chất hữu cơ tương ứng.
 
-***[Hình: Bộ thẻ và hướng dẫn chơi hợp chất hữu cơ. Các thẻ gồm nhiều nguyên tử carbon, nguyên tử hydrogen và các loại liên kết khác nhau.]***
+![](img/Picture4-1.jpg){fig-alt="Bộ thẻ và hướng dẫn chơi hợp chất hữu cơ. Các thẻ gồm nhiều nguyên tử carbon, nguyên tử hydrogen và các loại liên kết khác nhau."}
 
 *Hình 27.* Bộ thẻ và hướng dẫn chơi hợp chất hữu cơ.
 
-*[Hình: Thẻ hợp chất hữu cơ và thẻ nguyên tử]*
+![](img/Picture5-2.jpg){fig-alt="Thẻ hợp chất hữu cơ và thẻ nguyên tử"}
 
 *Hình 28.* Thẻ hợp chất hữu cơ và thẻ nguyên tử
 
-***[Hình: Cận cảnh thẻ hợp chất hữu cơ và thẻ nguyên tử]***
+![](img/Picture6-2.jpg){fig-alt="Cận cảnh thẻ hợp chất hữu cơ và thẻ nguyên tử"}
 
 *Hình 29.* Cận cảnh thẻ hợp chất hữu cơ và thẻ nguyên tử
 

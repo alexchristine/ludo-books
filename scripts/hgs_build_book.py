@@ -7,9 +7,11 @@ from PIL import Image, ImageDraw, ImageFont
 R = pathlib.Path(__file__).resolve().parents[1]
 T = R / "translations/historiographies-of-game-studies"; OUT = R / "files/historiographies-of-game-studies-vi"; OUT.mkdir(parents=True, exist_ok=True)
 TITLE = "Những cách kể lịch sử nghiên cứu game"
+import sys; sys.path.insert(0, str(R / "scripts")); from hgs_figs import add_figs
 parts = []
 for n in range(1, 72):
     body = "\n".join((T / f"hgs-{n:02d}.vi.md").read_text(encoding="utf-8").split("\n")[1:])
+    body = add_figs(body)   # hình và bảng từ bản gốc, xem scripts/hgs_figs.py
     body = re.sub(r"^\[\d+\] ", "", body, flags=re.M)
     parts.append(body)
 book = "\n\n".join(parts)
@@ -52,7 +54,7 @@ Sách chia bốn phần: thiết chế và hạ tầng của ngành; những câ
 
 Với người làm game, sách cho thấy những khái niệm quen thuộc (ludology, tự sự, vòng tròn ma thuật, game hoá) đến từ đâu và đã bị tranh cãi thế nào. Với người nghiên cứu và giảng dạy ở Việt Nam, sách là tấm bản đồ của một ngành học còn rất trẻ, kèm lời nhắc rằng lịch sử của nó vẫn đang được viết, kể cả bằng những ngôn ngữ ngoài tiếng Anh.
 
-Bản dịch giữ nguyên tên người, tên game, tên sách và tạp chí. Thư mục tài liệu tham khảo ở cuối mỗi chương được giữ nguyên tiếng Anh để bạn đọc tra cứu. Ảnh minh hoạ của bản gốc không được đưa vào; chú thích hình được giữ trong lời văn.
+Bản dịch giữ nguyên tên người, tên game, tên sách và tạp chí. Thư mục tài liệu tham khảo ở cuối mỗi chương được giữ nguyên tiếng Anh để bạn đọc tra cứu. Hình, biểu đồ và bảng được lấy từ bản gốc, chữ trong biểu đồ và bảng vẫn bằng tiếng Anh. Một vài ảnh của bên thứ ba chưa được đưa vào; ở những chỗ đó, chú thích hình được giữ trong lời văn.
 
 Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc, và được chia sẻ theo cùng giấy phép CC BY-NC-SA 4.0: bạn được sao chép, chia sẻ và phỏng theo cho mục đích phi thương mại, miễn là ghi công tác giả và Ludo School, và chia sẻ bản phỏng theo với cùng giấy phép.
 

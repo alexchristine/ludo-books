@@ -6,14 +6,40 @@ from PIL import Image, ImageDraw, ImageFont
 R = pathlib.Path(__file__).resolve().parents[1]
 T = R / "translations/open-design-now"; OUT = R / "files/open-design-now-vi"; OUT.mkdir(parents=True, exist_ok=True)
 TITLE = "Thiết kế mở ngay bây giờ"
+# Sơ đồ trong các bài viết, vẽ riêng cho sách (img/, tải từ opendesignnow.org). Đặt sau đoạn văn đứng trước hình trên trang gốc.
+# (phần, số đoạn) -> [(tệp, chú thích)]. Ảnh của phần Chỉ mục hình ảnh chưa đưa vào: đa số của bên thứ ba, chưa rõ giấy phép.
+FIG = {
+    (6, 4): [("generative1.png", "So sánh ba mô hình mở: đổi mới mở, mã nguồn mở và thiết kế mở")],
+    (6, 23): [("generative2.png", "Các lớp của thiết kế mở")],
+    (6, 31): [("generative3.png", "Những đặc điểm riêng của thiết kế mở")],
+    (10, 9): [("STRUCTURE-OF-intellectual-property.png", "Cấu trúc của sở hữu trí tuệ")],
+    (11, 27): [("makerbot_travel_schedule.png", "Lịch trình đi qua nhiều nước của một chiếc MakerBot")],
+    (13, 5): [("Libraries-of-the-Peer-Production-Era.png", "Những “thư viện” của thời đại sản xuất ngang hàng, xếp theo hai trục")],
+    (18, 23): [("composition_of_sales_price.png", "Cấu thành giá bán: phần của nhà thiết kế, nhà máy, thương hiệu và nhà bán lẻ")],
+    (21, 20): [("the_old_view.png", "Cách nhìn cũ: vai trò nhà thiết kế, khách hàng và người dùng tách bạch"),
+               ("the_new_view.png", "Cách nhìn mới: các vai trò đan xen trong đồng sáng tạo")],
+    (23, 20): [("the_educational_model.png", "Mô hình giáo dục")],
+    (25, 26): [("design_for_government.png", "Thiết kế cho nhà nước")],
+    (27, 23): [("design_agencies_functioning.png", "Công ty thiết kế vận hành như hợp tác xã hoặc doanh nghiệp xã hội")],
+    (27, 27): [("free_time_map.png", "Bản đồ các vùng “thời gian rảnh” năm 2050")],
+}
+def add_figs(n, body):
+    out = []
+    for blk in re.split(r"\n\s*\n", body):
+        out.append(blk)
+        m = re.match(r"\[(\d+)\] ", blk.strip())
+        if m and (n, int(m.group(1))) in FIG:
+            out += [f"![{cap}](img/{fn})" for fn, cap in FIG[(n, int(m.group(1)))]]
+    return "\n\n".join(out)
 parts = []
 for n in range(1, 36):
     body = "\n".join((T / f"odn-{n:02d}.vi.md").read_text(encoding="utf-8").split("\n")[1:])
+    body = add_figs(n, body)
     body = re.sub(r"^\[\d+\] ", "", body, flags=re.M)
     parts.append(body)
 book = "\n\n".join(parts)
 # Chuẩn hoá cấu trúc lấy từ trang web gốc.
-book = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", book)
+book = re.sub(r"!\[[^\]]*\]\((?!img/)[^)]*\)", "", book)
 book = book.replace(" ↩", "").replace("↩", "")
 book = re.sub(r"\^\((\d+)\)", r"^\1^", book)                      # chỉ số chú thích
 def authors(m):                                                     # dòng tác giả chỉ gồm link tới trang tag
@@ -65,7 +91,7 @@ Sách gồm ba phần. Phần Bài viết bàn về lịch sử, luật sở h�
 
 Người làm game sẽ gặp lại ở đây nhiều câu hỏi quen thuộc với cộng đồng mod, game mã nguồn mở và nội dung do người chơi tạo: ai sở hữu một thiết kế khi nhiều người cùng làm, làm sao kiếm sống khi chia sẻ, và nhà thiết kế làm gì khi người dùng cũng là người sáng tạo.
 
-Bản dịch chỉ gồm phần chữ. Ảnh trong sách gốc thuộc nhiều chủ sở hữu khác nhau nên không được đưa vào; phần Chỉ mục hình ảnh chỉ giữ lời dẫn của từng mục. Tên người, dự án và tài liệu tham khảo được giữ nguyên. Một số thông tin (giá, số liệu, dự án) là của thời điểm năm 2011.
+Các sơ đồ trong phần Bài viết được giữ lại từ bản gốc, chữ trong sơ đồ vẫn bằng tiếng Anh, kèm chú thích tiếng Việt. Ảnh trong phần Chỉ mục hình ảnh thuộc nhiều chủ sở hữu khác nhau nên chưa được đưa vào; phần này chỉ giữ lời dẫn của từng mục. Tên người, dự án và tài liệu tham khảo được giữ nguyên. Một số thông tin (giá, số liệu, dự án) là của thời điểm năm 2011.
 
 Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc, và được chia sẻ theo cùng giấy phép CC BY-NC-SA 3.0: bạn được sao chép, chia sẻ và phỏng theo cho mục đích phi thương mại, miễn là ghi công tác giả và Ludo School, và chia sẻ bản phỏng theo với cùng giấy phép.
 

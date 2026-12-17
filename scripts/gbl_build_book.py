@@ -1,6 +1,6 @@
 """Ghép 8 phần đã dịch của Game-Based and Adaptive Learning Strategies (Carrie Lewis Miller và cộng sự, CC BY-NC 4.0)
 thành sách tiếng Việt "Chiến lược học qua game và học thích ứng" (EPUB và PDF), và dựng bìa.
-Ảnh trong sách gốc có giấy phép riêng từng ảnh nên không đưa vào; chỗ có ảnh ghi chú thích của ảnh.
+Ảnh lấy từ bản gốc trên Pressbooks (translations/game-based-learning/img/). Ảnh trong HOLD chưa rõ giấy phép, đang chờ duyệt: tạm ghi chú thích thay cho ảnh.
 Dùng: python3 scripts/gbl_build_book.py  (cần pandoc; PDF dựng bằng Chromium qua Playwright)."""
 import re, pathlib, subprocess
 from PIL import Image, ImageDraw, ImageFont
@@ -14,7 +14,16 @@ for n in range(1, 9):
     parts.append(body)
 book = "\n\n".join(parts)
 # Ảnh: thay bằng chú thích in nghiêng. Đề mục "# Chương …" là cấp 1, còn lại giữ nguyên.
-book = re.sub(r"!\[([^\]]*)\]\([^)]*\)", lambda m: f"*[Hình: {m.group(1)}]*" if m.group(1).strip() else "", book)
+HOLD = {"Picture8", "Picture9", "Active-Learning-Techniques", "Screen-Shot-2021-05-11-at-3.49.07-PM"}
+IMG = {f.stem: f.name for f in (T / "img").iterdir() if f.stem != "cover-source"}
+def pic(m):
+    alt, url = m.group(1).strip(), m.group(2)
+    stem = re.sub(r"-\d+x\d+$", "", url.rsplit("/", 1)[-1].rsplit(".", 1)[0])
+    if stem in IMG and stem not in HOLD:   # chú thích "Hình N" đã có ở đoạn kế tiếp, nên ảnh không cần chú thích riêng
+        return f'![](img/{IMG[stem]}){{fig-alt="{alt.replace(chr(34), "")}"}}'
+    return f"*[Hình: {alt}]*" if alt else ""
+book = re.sub(r"!\[([^\]]*)\]\(([^)]*)\)", pic, book)
+book = re.sub(r"\*\*(!\[\]\([^)]*\)\{[^}]*\})\*\*", r"\1", book)
 book = re.sub(r"^## (Giới thiệu|Kết quả học tập gợi ý)$", r"# \1", book, count=2, flags=re.M)
 book = re.sub(r"^## (Phụ lục I:)", r"# \1", book, flags=re.M)
 book = re.sub(r"^# Chương (\d+) [-–] ", r"# Chương \1. ", book, flags=re.M)
@@ -35,7 +44,7 @@ publisher: "Ludo School · Ludo Lab"
 
 Người làm game sẽ thấy ở đây góc nhìn của người dạy: game được chọn và thiết kế để phục vụ một mục tiêu học tập cụ thể. Người làm giáo dục sẽ có một bộ khung và ví dụ để bắt đầu đưa game vào lớp học.
 
-Bản dịch giữ nguyên tên game, phần mềm, tổ chức và danh sách tài liệu tham khảo bằng tiếng Anh. Ảnh minh hoạ trong bản gốc có giấy phép riêng của từng ảnh nên không được đưa vào; ở chỗ có ảnh, bản dịch ghi lại chú thích của ảnh. Phụ lục II không công khai trên trang của nguyên tác nên không có trong bản dịch.
+Bản dịch giữ nguyên tên game, phần mềm, tổ chức và danh sách tài liệu tham khảo bằng tiếng Anh. Ảnh minh hoạ lấy từ bản gốc. Phần lớn là ảnh và sơ đồ của chính các tác giả, cùng giấy phép CC BY-NC 4.0 với sách. Ba ảnh có giấy phép riêng, ghi công như sau: Hình 5, “Life-Sized Candyland”, Manchester City Library, CC BY-SA 2.0; Hình 9, “Cubs badge selection”, Rafmarham, CC BY-SA 4.0; Hình 12, “Augmented reality at Museu de Mataró”, Kippelboy, CC BY-SA 3.0. Một vài ảnh chưa xác định được giấy phép nên tạm thời chỉ giữ chú thích. Phụ lục II không công khai trên trang của nguyên tác nên không có trong bản dịch.
 
 Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc, và được chia sẻ theo cùng giấy phép CC BY-NC 4.0: bạn được sao chép, chia sẻ và phỏng theo cho mục đích phi thương mại, miễn là ghi công tác giả và Ludo School.
 
