@@ -3862,6 +3862,141 @@
       "translatable": false,
       "files": [],
       "exceptions": "",
+      "slug": "beyond-the-hud",
+      "kind": "bai-bao",
+      "lang": "en",
+      "title": "Beyond the HUD: User Interfaces for Increased Player Immersion in FPS Games",
+      "authors": [
+        "Erik Fagerholt",
+        "Magnus Lorentzon"
+      ],
+      "year": "2009",
+      "shelf": "thiet-ke",
+      "source_name": "Chalmers University of Technology",
+      "source_url": "https://publications.lib.chalmers.se/records/fulltext/111921.pdf",
+      "note": "Luận văn thạc sĩ làm cùng EA DICE, nguồn gốc của bộ khái niệm diegetic, non-diegetic, spatial và meta mà người làm giao diện game dùng tới hôm nay.",
+      "thumb": {
+        "path": "assets/thumbs/beyond-the-hud.jpg",
+        "art": "Những người săn thỏ, Pieter Bruegel cha (1566)",
+        "license": "CC0",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/25374"
+      },
+      "about": {
+        "tom_tat": [
+          "Luận văn thạc sĩ của Erik Fagerholt và Magnus Lorentzon (Đại học Công nghệ Chalmers, Thuỵ Điển, 2009), thực hiện cùng EA DICE, tìm hiểu giao diện người dùng (UI) ảnh hưởng tới cảm giác đắm chìm trong game bắn súng góc nhìn thứ nhất như thế nào. Hai tác giả khảo sát các game FPS đương thời, đọc lý thuyết từ ludology, khoa học nhận thức và nghiên cứu truyền thông, rồi kiểm chứng giả thuyết bằng phỏng vấn và thử nghiệm người chơi.",
+          "Đóng góp được trích dẫn nhiều nhất là bản đồ không gian thiết kế UI theo hai câu hỏi: yếu tố đó có nằm trong không gian 3D của game không, và có thuộc thế giới hư cấu không. Từ đó có các nhóm non-diegetic, diegetic, meta (meta-representation, meta-perception), geometric (spatial) và signifier. Luận văn kết thúc bằng bốn nguyên tắc cho người thiết kế UI: hiểu không gian thiết kế của mình, hiểu game của mình (mức cạnh tranh, thế giới hư cấu), thiết lập quyền chủ động của người chơi, và củng cố mối liên kết tri giác giữa người chơi với nhân vật."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người thiết kế UI và UX cho game",
+            "ly_do": "Bộ từ vựng chuẩn để bàn về HUD và giao diện trong thế giới game, kèm nguyên tắc chọn loại nào cho mục tiêu nào."
+          },
+          {
+            "doi_tuong": "Nhà thiết kế game hành động, FPS",
+            "ly_do": "Nhiều ví dụ phân tích từ Dead Space, Far Cry 2, Mirror's Edge, Left 4 Dead, Killzone 2 về cách giao diện giữ hoặc phá sự đắm chìm."
+          },
+          {
+            "doi_tuong": "Sinh viên nghiên cứu game",
+            "ly_do": "Một luận văn mẫu mực về cách nối lý thuyết (Caillois, lý thuyết khung, sự đắm chìm) với khảo sát game và thử nghiệm người dùng."
+          }
+        ]
+      },
+      "doc_kem": {
+        "muc": [
+          {
+            "goc": "Abstract, 1 Introduction",
+            "ten": "Mục tiêu",
+            "y": "Giới phê bình và người làm game hay nói UI quyết định người chơi có đắm chìm được hay không, nhưng \"đắm chìm\" lại được hiểu rất khác nhau. Luận văn đặt câu hỏi UI của game FPS ảnh hưởng và bị ảnh hưởng bởi sự đắm chìm ra sao, với mục tiêu cuối là bộ nguyên tắc thiết kế UI cho DICE."
+          },
+          {
+            "goc": "2–3 Background, Theory",
+            "ten": "Bối cảnh và lý thuyết",
+            "y": "Điểm lại lịch sử thể loại FPS, ý kiến của người trong ngành, và ba nhánh lý thuyết: ludology (Caillois, Juul), khoa học nhận thức (sự chú ý, tri giác) và nghiên cứu truyền thông (khái niệm diegesis từ điện ảnh và văn học: cái gì thuộc về thế giới của câu chuyện)."
+          },
+          {
+            "goc": "6 Results of Preliminary Game Study",
+            "ten": "Khảo sát game",
+            "y": "Một khảo sát khách quan (vị trí và loại yếu tố UI trên màn hình của nhiều game FPS, kèm bản đồ nhiệt) và một khảo sát chủ quan đi sâu vào các game đáng chú ý như Dead Space (thanh máu gắn trên lưng nhân vật), Far Cry 2 (bản đồ cầm tay), Mirror's Edge, Left 4 Dead, Killzone 2, GTA IV."
+          },
+          {
+            "goc": "7 Mapping Out the Design Space",
+            "ten": "Bản đồ không gian thiết kế",
+            "y": "Hai trục: yếu tố UI có nằm trong không gian 3D của game không, và có thuộc thế giới hư cấu không. Non-diegetic: lớp phủ trên màn hình, ngoài thế giới game. Diegetic: vật thể có thật trong thế giới, nhân vật cũng thấy được. Meta-representation: thuộc thế giới hư cấu nhưng hiển thị dạng lớp phủ (điện thoại trong GTA IV). Meta-perception: mô phỏng cảm nhận bên trong như viền đỏ khi bị thương, tiếng tim đập. Geometric: nằm trong không gian 3D nhưng không thuộc thế giới hư cấu (đường viền nhân vật trong Left 4 Dead). Signifier: dấu hiệu gián tiếp trong thế giới để người chơi tự suy ra, như vũ khí bốc khói khi sắp hỏng."
+          },
+          {
+            "goc": "8 Towards Guidelines",
+            "ten": "Hai vòng giả thuyết",
+            "y": "Vòng đầu kết hợp phân loại trò chơi của Caillois với lý thuyết khung của Gary Alan Fine (người chơi chuyển qua lại giữa khung xã hội, khung người chơi và khung nhân vật). Vòng hai đề xuất sáu yếu tố ảnh hưởng tới sự đắm chìm qua UI. Cả hai được thử với người chơi và điều chỉnh dần."
+          },
+          {
+            "goc": "9 Immersion in FPS Games",
+            "ten": "Định nghĩa lại sự đắm chìm",
+            "y": "Dựa trên phê phán \"ngộ nhận về sự đắm chìm\" (immersive fallacy) của Salen và Zimmerman, hai tác giả không coi đắm chìm là ảo giác bước vào thế giới ảo. Họ chia làm hai: đắm chìm qua suy luận (người chơi nghĩ như một nhân vật trong thế giới, nên thế giới phải nhất quán, tránh tường vô hình hay hồi sinh không giải thích được) và đắm chìm qua tri giác (UI bù lại những giác quan mất đi khi điều khiển nhân vật qua màn hình). Với đắm chìm tri giác, tính diegetic ít quan trọng hơn."
+          },
+          {
+            "goc": "10 UI Guidelines for FPS Games",
+            "ten": "Bốn nguyên tắc",
+            "y": "Hiểu không gian thiết kế và tận dụng nó, kể cả kênh âm thanh và rung. Hiểu game của mình: game càng thiên về cạnh tranh thì càng cần thông tin rõ ràng, chính xác; game thiên về thế giới hư cấu thì UI diegetic phát huy hơn. Thiết lập quyền chủ động: để người chơi tìm thông tin trong thế giới như một nhân vật thay vì đọc luật. Củng cố liên kết tri giác giữa người chơi và nhân vật."
+          },
+          {
+            "goc": "11–12 Discussion, Conclusion",
+            "ten": "Bàn luận và kết luận",
+            "y": "Hai tác giả tự đánh giá giới hạn của phương pháp (mẫu thử nhỏ, chủ yếu game FPS) và cho rằng các nguyên tắc có thể mở rộng sang thể loại khác dùng góc nhìn nhân vật."
+          }
+        ],
+        "thuat_ngu": [
+          {
+            "en": "HUD (heads-up display)",
+            "vi": "Lớp thông tin hiển thị trên màn hình"
+          },
+          {
+            "en": "Diegetic / non-diegetic",
+            "vi": "Thuộc / không thuộc thế giới hư cấu của game"
+          },
+          {
+            "en": "Meta-representation",
+            "vi": "Biểu diễn meta (đồ vật trong game hiển thị dạng lớp phủ)"
+          },
+          {
+            "en": "Meta-perception",
+            "vi": "Tri giác meta (mô phỏng cảm nhận bên trong)"
+          },
+          {
+            "en": "Geometric (spatial) element",
+            "vi": "Yếu tố hình học, nằm trong không gian 3D"
+          },
+          {
+            "en": "Signifier",
+            "vi": "Dấu hiệu gián tiếp"
+          },
+          {
+            "en": "Immersion / immersive fallacy",
+            "vi": "Sự đắm chìm / ngộ nhận về sự đắm chìm"
+          },
+          {
+            "en": "Player-avatar perceptual link",
+            "vi": "Liên kết tri giác giữa người chơi và nhân vật"
+          },
+          {
+            "en": "Frame theory",
+            "vi": "Lý thuyết khung"
+          }
+        ],
+        "cau_hoi": [
+          "Chọn một game bạn đang chơi: xếp từng yếu tố UI của nó vào các nhóm trong bản đồ không gian thiết kế. Nhóm nào đang thiếu?",
+          "Khi nào một UI diegetic làm game khó chơi hơn thay vì đắm chìm hơn?",
+          "Nguyên tắc nào trong bốn nguyên tắc áp dụng được cho game góc nhìn thứ ba hoặc game di động?"
+        ]
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
       "lang": "en",
       "slug": "formal-abstract-design-tools",
       "kind": "bai-viet",
