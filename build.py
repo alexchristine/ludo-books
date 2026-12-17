@@ -571,9 +571,6 @@ def build_static_pages():
 <p>Nếu bạn là tác giả hoặc bên giữ quyền và thấy thông tin chưa đúng, hãy gửi email tới <a href="mailto:contact@ludo.school?subject=Ludo%20Lab%3A%20gi%E1%BA%A5y%20ph%C3%A9p">contact@ludo.school</a> kèm tên tác phẩm. Chúng tôi tạm gỡ mục đó trong lúc kiểm tra lại.</p>
 <p class="small">Trang này là hướng dẫn vận hành của thư viện, không phải tư vấn pháp lý.</p></div>"""
     (OUT / "giay-phep.html").write_text(page("Giấy phép · Ludo Lab", lic, current="giay-phep.html", path="giay-phep.html", desc="Cách Ludo Lab kiểm tra giấy phép: năm mức từ phạm vi công cộng đến sách còn bản quyền được giới thiệu."), encoding="utf-8")
-    trs = [b for b in BOOKS if (b.get("vi_translation") or "").startswith("Ludo School")]
-    n_tr = len(trs)
-    tr_links = ", ".join(f'<a href="{url(b)}">{e(b.get("vi_title") or b["title"])}</a>' for b in trs)
     about = f"""<div class="prose"><h1>Giới thiệu Ludo Lab</h1>
 <p>Ludo Lab là thư viện mở của cộng đồng <a href="https://ludo.school">Ludo School</a>, dành cho người chơi game, làm game, làm việc và nghiên cứu trong ngành game, và rộng hơn là những người làm sáng tạo, quý tay nghề và thích nối các ngành với nhau.</p>
 <p>Ở đây có sách, bài viết, bài báo nghiên cứu, video essay và bài nói đáng học, bằng tiếng Việt và tiếng Anh. Mỗi mục đều được kiểm tra bản quyền: tác phẩm có giấy phép mở thì đọc và tải ngay tại đây, tác phẩm còn bản quyền thì dẫn về nơi tác giả đăng hoặc chỗ mua.</p>
@@ -586,7 +583,6 @@ def build_static_pages():
 <h2>Bản dịch của Ludo School</h2>
 <p>Ludo School chỉ dịch những tác phẩm được phép dịch: tác phẩm đã thuộc phạm vi công cộng, tác phẩm có giấy phép mở cho phép phỏng theo, hoặc khi tác giả đồng ý bằng văn bản. Tác phẩm còn bản quyền thì Ludo Lab không dịch, chỉ giới thiệu và dẫn về nơi mua hoặc mượn; với bài viết tiếng nước ngoài, Ludo Lab có thể soạn phần đọc kèm bằng tiếng Việt, tóm lược ý chính bằng lời của mình.</p>
 <p>Mỗi bản dịch được đối chiếu với bản gốc từng đoạn để không sót ý, giữ nguyên tên riêng và tài liệu tham khảo, rồi được duyệt trước khi đăng. Bản dịch chia sẻ theo đúng giấy phép của bản gốc và ghi công cả tác giả lẫn Ludo School.</p>
-<p>Hiện có {n_tr} bản dịch: {tr_links}.</p>
 <p>Thấy lỗi dịch, hay muốn đề xuất một tác phẩm nên dịch? Hãy nói với chúng tôi ở kênh #ludo-lab trên <a href="https://community.ludo.school">Discord Ludo School</a> (tag Góp ý bản dịch hoặc Đề xuất tư liệu), hoặc gửi email tới <a href="mailto:contact@ludo.school">contact@ludo.school</a>.</p>{ABOUT_DISCUSS if GISCUS["category_id"] else ""}</div>"""
     (OUT / "gioi-thieu.html").write_text(page("Giới thiệu · Ludo Lab", about, current="gioi-thieu.html", path="gioi-thieu.html"), encoding="utf-8")
     nf = '<div class="prose"><h1>Không tìm thấy trang này</h1><p>Đường dẫn có thể đã đổi. <a href="index.html">Quay lại thư viện</a>.</p></div>'
