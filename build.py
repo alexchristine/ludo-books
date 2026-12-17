@@ -297,7 +297,7 @@ def gt_url(b):
     if b.get("kind") == "video" or re.search(r"youtube|youtu\.be|vimeo|gdcvault|urn\.kb\.se", u) or u.lower().split("?")[0].endswith(".pdf"): return ""
     p = urlsplit(u)
     if not p.netloc or p.query: return ""
-    return f"https://translate.kagi.com/{p.netloc}{quote(p.path or '/')}?to=vi"
+    return f"https://translate.kagi.com/vi/{p.netloc}{quote(p.path or '/')}"
 
 def card(b, prefix=""):
     return f'<a class="card k-{b["kind"]}" href="{prefix}{url(b)}" data-slug="{b["slug"]}">{media_tile(b, prefix)}</a>'
