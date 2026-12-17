@@ -199,7 +199,7 @@ Dòng bắt đầu bằng `- ` thành gạch đầu dòng, `**chữ**` thành ch
 ### Nhãn (tag) trên thẻ
 - Mức A hiện "Public Domain"; mức B chỉ hiện tên giấy phép (ví dụ "CC BY-NC 4.0"); mức C "Miễn phí tại nguồn"; mức D "Giới thiệu"; mức E "Tác giả cho phép".
 - "Tiếng Việt" cho mọi mục đọc được bằng tiếng Việt; thêm "Bài dịch" nếu là bản dịch (có `vi_translation`). Trường `license` nên ngắn; điều kiện riêng ghi vào `exceptions`.
-- Bài viết tiếng nước ngoài mức C (trang web, không phải video hay PDF) tự có thêm nút "Đọc bản dịch máy" qua Google Dịch.
+- Bài viết tiếng nước ngoài mức C (trang web, không phải video hay PDF) tự có thêm nút "Đọc bản dịch máy" qua Kagi Translate (dịch bằng mô hình ngôn ngữ; trang gốc vẫn tải từ máy chủ của tác giả).
 
 ### Nội dung chính và Vì sao đáng đọc
 Mọi mục đều có trường `about`, hiện trên trang của mục thành hai phần "Nội dung chính" và "Vì sao đáng đọc" (với video là "đáng xem"):
@@ -211,3 +211,18 @@ Video, bài nói đã có "Tóm tắt nội dung" từ YouTube thì chỉ cần 
 
 ### Trình phát YouTube trên trang video
 Mục `video` và `bai-noi` có link YouTube (video hoặc playlist) tự hiện trình phát nhúng (youtube-nocookie) ở đầu trang, rộng bằng cả khung nội dung, thay cho ảnh bìa. Video vẫn nằm trên YouTube, Ludo Lab không lưu bản sao. Mốc thời gian trong "Tóm tắt nội dung" bấm vào sẽ tua trình phát tới đúng đoạn.
+
+### Đọc kèm bằng tiếng Việt
+Bài tiếng nước ngoài có thể có trường `doc_kem`: tóm lược từng phần của bài gốc bằng lời của Ludo Lab, bảng thuật ngữ và câu hỏi suy ngẫm. Đây không phải bản dịch: mỗi phần chỉ vài câu, viết lại bằng lời mình, không bám sát từng đoạn.
+```json
+"doc_kem": {"muc": [{"goc": "Tên mục trong bài gốc", "ten": "Tên tiếng Việt", "y": "Ý chính của mục"}],
+            "thuat_ngu": [{"en": "Mechanics", "vi": "Cơ chế"}],
+            "cau_hoi": ["Câu hỏi 1"]}
+```
+
+### Thống kê (GoatCounter)
+Mã trang đặt ở trường `"goatcounter": "ludolab"` trong `data/books.json`; để trống thì không gắn thống kê. Dashboard: https://ludolab.goatcounter.com (đăng nhập bằng tài khoản GoatCounter). `assets/stats.js` đếm thêm các sự kiện:
+- `tai/<tên file>`: tải EPUB/PDF
+- `doc-online/<slug>`: bấm "Đọc ngay"; trang đọc sách được tính là `/doc/<slug>`
+- `ra-nguon/<slug>/<tên miền>`: bấm sang trang nguồn bên ngoài
+- `dich-may/<slug>`: bấm bản dịch máy

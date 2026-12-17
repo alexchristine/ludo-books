@@ -204,6 +204,14 @@ def og(title, desc, path, image, otype):
             f'<meta name="twitter:description" content="{d}"><meta name="twitter:image" content="{img}">')
 
 
+def stats_tag(prefix=""):
+    """Mã GoatCounter đặt ở trường "goatcounter" trong data/books.json; để trống thì không gắn thống kê."""
+    code = DATA.get("goatcounter", "")
+    if not code: return ""
+    return (f'<script src="{prefix}assets/stats.js"></script>'
+            f'<script data-goatcounter="https://{code}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
+
+
 def page(title, body, prefix="", current="", desc="", cls="", path="", image="assets/og/site.jpg", otype="website"):
     nav = [("index.html", "Thư viện"), ("giay-phep.html", "Giấy phép"), ("gioi-thieu.html", "Giới thiệu")]
     links = "".join(
@@ -217,7 +225,7 @@ def page(title, body, prefix="", current="", desc="", cls="", path="", image="as
 <div class="wrap"><header class="top"><a class="mark" href="{prefix}index.html" aria-label="Ludo Lab, thư viện mở của Ludo School"><img src="{prefix}assets/brand/logo.png" alt="LUDO SCHOOL" width="150" height="30"><span>LAB</span></a><nav class="nav" aria-label="Chính">{links}</nav></header>
 <main id="main">{body}</main>
 <footer class="foot"><span>Ludo Lab là dự án phi lợi nhuận của <a href="https://ludo.school">Ludo School</a>.</span><span>Giấy phép kiểm tra lần cuối ngày {DATA['checked']}.</span><a href="{prefix}giay-phep.html#go-bo">Báo sai giấy phép hoặc yêu cầu gỡ sách</a></footer></div>
-</body></html>"""
+{stats_tag(prefix)}</body></html>"""
 
 
 def mini_cover(b, prefix="", cls="fc"):
@@ -269,17 +277,15 @@ def media_tile(b, prefix="", big=False):
 
 
 def gt_url(b):
-    """Link bản dịch máy tiếng Việt (Google Dịch) cho trang web tiếng nước ngoài đọc miễn phí tại nguồn.
-    Không áp dụng cho video, bài nói có video, file PDF, hay mục đã có bản tiếng Việt."""
-    from urllib.parse import urlsplit
+    """Link bản dịch máy tiếng Việt (Kagi Translate, dịch bằng mô hình ngôn ngữ) cho trang web tiếng nước ngoài đọc miễn phí tại nguồn.
+    Trang gốc vẫn tải từ máy chủ của tác giả; Ludo Lab không lưu bản sao. Không áp dụng cho video, file PDF, hay mục đã có bản tiếng Việt."""
+    from urllib.parse import urlsplit, quote
     u = b.get("source_url", "")
     if b["level"] != "C" or hosted(b) or b["lang"] == "vi" or b.get("vi_translation"): return ""
     if b.get("kind") == "video" or re.search(r"youtube|youtu\.be|vimeo|gdcvault|urn\.kb\.se", u) or u.lower().split("?")[0].endswith(".pdf"): return ""
     p = urlsplit(u)
-    if not p.netloc: return ""
-    host = p.netloc.replace("-", "--").replace(".", "-")
-    q = (p.query + "&" if p.query else "") + "_x_tr_sl=auto&_x_tr_tl=vi&_x_tr_hl=vi"
-    return f"https://{host}.translate.goog{p.path or '/'}?{q}"
+    if not p.netloc or p.query: return ""
+    return f"https://translate.kagi.com/{p.netloc}{quote(p.path or '/')}?to=vi"
 
 def card(b, prefix=""):
     return f'<a class="card k-{b["kind"]}" href="{prefix}{url(b)}" data-slug="{b["slug"]}">{media_tile(b, prefix)}</a>'
@@ -305,7 +311,7 @@ def row(b):
         acts = f'<a href="{url(b)}">Đọc giới thiệu</a>'
     else:
         acts = f'<a href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại nguồn</a>'
-        if gt_url(b): acts += f'<a href="{e(gt_url(b))}" rel="noopener" title="Bản dịch máy của Google Dịch">Đọc bản dịch máy</a>'
+        if gt_url(b): acts += f'<a href="{e(gt_url(b))}" rel="noopener" title="Bản dịch máy của Kagi Translate">Đọc bản dịch máy</a>'
     return (f'<div class="row" data-slug="{b["slug"]}" data-kind="{b["kind"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if b.get("vi_translation") else b["lang"]}" '
             f'data-q="{e((b["title"] + " " + b.get("orig_title", "") + " " + authors(b) + " " + b["note"]).lower())}">'
             f'<a class="thumb" href="{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, "", "fc sm") if b["kind"] == "sach" else ('<img class="mt im" src="' + e(thumb_src(b)) + '" alt="" loading="lazy">' if thumb_src(b) else '<span class="mt k-' + b["kind"] + '" style="--c:var(--s-' + b["shelf"] + ')"></span>')}</a>'
@@ -452,7 +458,8 @@ def build_book(b):
         cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">{"Tìm ở thư viện gần bạn" if "WorldCat" in b["source_name"] else "Mua tại " + e(b["source_name"])}</a>'
     else:
         cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại {e(b["source_name"])}</a>'
-        if gt_url(b): cta += f'<a class="btn" href="{e(gt_url(b))}" rel="noopener">Đọc bản dịch máy (Google Dịch)</a>'
+        if b.get("doc_kem"): cta += '<a class="btn" href="#doc-kem">Đọc kèm bằng tiếng Việt</a>'
+        if gt_url(b): cta += f'<a class="btn" href="{e(gt_url(b))}" rel="noopener">Đọc bản dịch máy (Kagi Translate)</a>'
     if b.get("cover"):
         c = b["cover"]
         cover_html = (f'<figure class="cimg"><img src="../{c["path"]}" alt="Bìa {e(b["title"])}">'
@@ -488,6 +495,18 @@ def build_book(b):
         if ab.get("vi_sao"):
             about += (f'<section class="about"><h2>Vì sao đáng {verb}</h2><ul class="whyfor">' +
                       "".join(f'<li><b>{e(x["doi_tuong"])}:</b> {e(x["ly_do"])}</li>' for x in ab["vi_sao"]) + "</ul></section>")
+    if b.get("doc_kem"):
+        dk = b["doc_kem"]
+        about += ('<section class="about dockem" id="doc-kem"><h2>Đọc kèm bằng tiếng Việt</h2>'
+                  '<p class="small">Đây không phải bản dịch. Ludo Lab tóm lược từng phần của bài gốc bằng lời của mình để bạn đọc song song với bản tiếng Anh; '
+                  'mọi câu chữ và lập luận đầy đủ thuộc về tác giả, ở bài gốc.</p><ol class="dkmuc">' +
+                  "".join(f'<li><h3>{e(m["ten"])}<span class="goc">{e(m["goc"])}</span></h3><p>{e(m["y"])}</p></li>' for m in dk["muc"]) + "</ol>")
+        if dk.get("thuat_ngu"):
+            about += ('<h3>Thuật ngữ</h3><table class="dktn"><thead><tr><th>Tiếng Anh</th><th>Tiếng Việt</th></tr></thead><tbody>' +
+                      "".join(f'<tr><td lang="en">{e(t["en"])}</td><td>{e(t["vi"])}</td></tr>' for t in dk["thuat_ngu"]) + "</tbody></table>")
+        if dk.get("cau_hoi"):
+            about += '<h3>Câu hỏi để suy ngẫm</h3><ul class="whyfor">' + "".join(f"<li>{e(q)}</li>" for q in dk["cau_hoi"]) + "</ul>"
+        about += "</section>"
     inc = [c for c in COLLS if any(x["slug"] == b["slug"] for x in c["items"])]
     incl = "".join(f'<p class="incoll">Có trong tuyển tập <a href="../tuyen-tap/{c["id"]}.html">{e(c["title"])}</a> của {e(c["curator"])}: {e(next(x["why"] for x in c["items"] if x["slug"] == b["slug"]))}</p>' for c in inc)
     year = f", {b['year']}" if b["year"] else ""
@@ -517,7 +536,7 @@ def build_reader():
 <div class="rnav" id="rnav" hidden><button id="prev">Trang trước</button><span id="pos"></span><button id="next">Trang sau</button></div>
 <script>window.LUDO_BOOKS={json.dumps(data, ensure_ascii=False)};</script>
 <script src="assets/vendor/jszip.min.js"></script><script src="assets/vendor/epub.min.js"></script><script src="assets/reader.js"></script>
-</body></html>"""
+{stats_tag()}</body></html>"""
     (OUT / "doc.html").write_text(html_, encoding="utf-8")
 
 

@@ -3492,6 +3492,89 @@
             "ly_do": "Cách đơn giản để giải thích vì sao một quyết định cơ chế lại tạo ra cảm xúc nào đó."
           }
         ]
+      },
+      "doc_kem": {
+        "muc": [
+          {
+            "goc": "Abstract, Introduction",
+            "ten": "Mở đầu",
+            "y": "Bài giới thiệu MDA, khung lý thuyết mà ba tác giả đã dạy nhiều năm tại workshop Game Design and Tuning ở GDC (2001–2004). Mục tiêu là nối ba nhóm thường nói chuyện lệch nhau: người làm game, người phê bình game và người nghiên cứu kỹ thuật (đặc biệt là AI). Lý do cần một phương pháp: trong game, các hệ thống con tương tác với nhau và sinh ra hành vi khó đoán, nên mọi thay đổi phải được cân nhắc qua lại giữa thiết kế và kết quả."
+          },
+          {
+            "goc": "Towards a Comprehensive Framework",
+            "ten": "Hướng tới một khung toàn diện",
+            "y": "Dù chuyên môn là gì, ai làm game cũng có lúc phải nghĩ tới tầng khác của mình: một quyết định nhỏ về dữ liệu hay thuật toán sẽ dội lên trải nghiệm chơi, và mọi trải nghiệm mong muốn cuối cùng đều phải hiện thực bằng code. Sự mạch lạc của một game đến từ khả năng đi lại trôi chảy giữa các tầng trừu tượng."
+          },
+          {
+            "goc": "MDA",
+            "ten": "Ba lớp của MDA",
+            "y": "Điểm khác biệt của game so với sách hay phim: cái người chơi nhận được không cố định lúc phát hành mà nảy sinh khi chơi. MDA chia game thành ba lớp: Cơ chế (Mechanics: luật, dữ liệu, thuật toán), Động lực (Dynamics: hành vi của hệ thống khi vận hành cùng thao tác của người chơi theo thời gian) và Thẩm mỹ (Aesthetics: cảm xúc người chơi có được). Nhà thiết kế đi từ cơ chế lên; người chơi cảm nhận từ thẩm mỹ xuống. Ý quan trọng: nội dung của game là hành vi của nó, không phải hình ảnh, âm thanh phát ra."
+          },
+          {
+            "goc": "Aesthetics",
+            "ten": "Thẩm mỹ và tám loại niềm vui",
+            "y": "Thay vì nói chung chung \"vui\", bài đề xuất tám loại: Cảm giác (Sensation), Giả tưởng (Fantasy), Câu chuyện (Narrative), Thử thách (Challenge), Tình bạn (Fellowship), Khám phá (Discovery), Thể hiện (Expression), Thư giãn (Submission). Mỗi game theo đuổi một tổ hợp khác nhau: đố chữ (Charades) nghiêng về tình bạn và thể hiện; Quake nghiêng về thử thách và cảm giác; The Sims về khám phá, giả tưởng, thể hiện. Danh sách này không phải công thức tạo ra niềm vui mà là vốn từ để mô tả và so sánh."
+          },
+          {
+            "goc": "Dynamics",
+            "ten": "Động lực và vòng phản hồi",
+            "y": "Động lực là cầu nối tạo ra cảm xúc: áp lực thời gian và đối thủ tạo thử thách; chia sẻ thông tin trong đội tạo tình bạn; hệ thống xây dựng, mua sắm, tạo nhân vật tạo đất cho sự thể hiện. Bài dùng ví dụ Cờ tỷ phú (Monopoly): người dẫn đầu càng giàu càng dễ làm người khác nghèo đi, một vòng phản hồi khiến khoảng cách nới rộng và phần lớn người chơi mất hứng. Hiểu vòng phản hồi giúp tìm cách sửa."
+          },
+          {
+            "goc": "Mechanics, Tuning",
+            "ten": "Cơ chế và tinh chỉnh",
+            "y": "Cơ chế là các hành động và quy tắc người chơi được trao. Từ cơ chế của bài lá (xáo, bắt bài, đặt cược) nảy sinh động lực lừa (bluff). Để sửa Cờ tỷ phú, có thể thêm trợ cấp cho người tụt lại, đánh thuế người giàu, hoặc thêm áp lực thời gian để ván ngắn lại. Sau đó là chơi thử và tinh chỉnh từng con số, dùng vốn từ thẩm mỹ để biết mình đang sửa đúng hướng hay không."
+          },
+          {
+            "goc": "MDA at Work",
+            "ten": "MDA khi làm AI cho game",
+            "y": "Ví dụ về một game trốn tìm với em bé, làm ba lần cho ba đối tượng khác nhau: trẻ 3–7 tuổi (khám phá, em bé biểu lộ cảm xúc), bé gái 7–12 tuổi (thêm câu chuyện, nhiều nhân vật, áp lực thời gian) và nam 14–35 tuổi (game lén lút kiểu Thief, đối thủ phối hợp). Chỉ cần đổi mục tiêu thẩm mỹ là toàn bộ yêu cầu về AI thay đổi. Kết luận: không có \"cơ chế AI\" tách rời; trí tuệ của nhân vật đến từ sự tương tác giữa AI và lối chơi."
+          },
+          {
+            "goc": "Conclusions",
+            "ten": "Kết luận",
+            "y": "MDA hỗ trợ cách thiết kế lặp: nêu rõ mục tiêu cảm xúc, suy ra động lực cần có, rồi giới hạn phạm vi cơ chế cho phù hợp, và dự đoán được một thay đổi sẽ lan sang các lớp khác thế nào."
+          }
+        ],
+        "thuat_ngu": [
+          {
+            "en": "Mechanics",
+            "vi": "Cơ chế"
+          },
+          {
+            "en": "Dynamics",
+            "vi": "Động lực"
+          },
+          {
+            "en": "Aesthetics",
+            "vi": "Thẩm mỹ (cảm xúc của người chơi)"
+          },
+          {
+            "en": "Sensation / Fantasy / Narrative / Challenge",
+            "vi": "Cảm giác / Giả tưởng / Câu chuyện / Thử thách"
+          },
+          {
+            "en": "Fellowship / Discovery / Expression / Submission",
+            "vi": "Tình bạn / Khám phá / Thể hiện / Thư giãn"
+          },
+          {
+            "en": "Feedback loop",
+            "vi": "Vòng phản hồi"
+          },
+          {
+            "en": "Tuning",
+            "vi": "Tinh chỉnh"
+          },
+          {
+            "en": "Experience-driven design",
+            "vi": "Thiết kế lấy trải nghiệm làm gốc"
+          }
+        ],
+        "cau_hoi": [
+          "Chọn một game bạn yêu thích: ba loại niềm vui chính của nó là gì, và động lực nào tạo ra chúng?",
+          "Vòng phản hồi trong Cờ tỷ phú làm hỏng trải nghiệm ở đâu? Hãy đề xuất một thay đổi cơ chế và đoán nó ảnh hưởng tới thẩm mỹ thế nào.",
+          "Tám loại niềm vui có thiếu loại nào bạn từng gặp khi chơi không?"
+        ]
       }
     },
     {
@@ -3536,6 +3619,81 @@
             "ly_do": "Nguồn gốc của mô hình kiểu người chơi được trích dẫn nhiều nhất."
           }
         ]
+      },
+      "doc_kem": {
+        "muc": [
+          {
+            "goc": "Abstract, Preface",
+            "ten": "Mở đầu: MUD có phải là game?",
+            "y": "Bartle (đồng tác giả MUD1, 1978) mô tả bốn cách người ta chơi MUD (thế giới ảo nhiều người chơi dạng chữ, tiền thân của game online), và cách giữ cân bằng giữa các nhóm. Ông đặt câu hỏi: MUD là trò chơi, thú tiêu khiển, môn thể thao hay hình thức giải trí? Câu trả lời để dành tới cuối bài."
+          },
+          {
+            "goc": "A Simple Taxonomy",
+            "ten": "Bốn kiểu người chơi",
+            "y": "Phân loại này rút ra từ một cuộc tranh luận kéo dài nửa năm (1989–1990) giữa những người chơi lão luyện nhất của một MUD thương mại ở Anh quanh câu hỏi \"người ta muốn gì ở một MUD?\". Bốn nhóm: Achiever (Người chinh phục, rô): đặt mục tiêu trong game, tích điểm, lên cấp. Explorer (Người khám phá, bích): muốn hiểu thế giới, từ bản đồ tới cơ chế vật lý và cả lỗi. Socialiser (Người giao lưu, cơ): game chỉ là bối cảnh để trò chuyện, kết nối. Killer (Kẻ áp đặt, chuồn): dùng công cụ trong game để tác động lên người khác, thường là gây khó chịu. Phần lớn người chơi có cả bốn xu hướng nhưng nghiêng về một kiểu chính."
+          },
+          {
+            "goc": "Interest Graph",
+            "ten": "Biểu đồ sở thích",
+            "y": "Bốn kiểu nằm trên hai trục: người chơi hướng tới người khác hay hướng tới thế giới, và hành động lên (acting on) hay tương tác với (interacting with). Achiever hành động lên thế giới; Explorer tương tác với thế giới; Socialiser tương tác với người chơi; Killer hành động lên người chơi."
+          },
+          {
+            "goc": "Changing the Player Type Balance",
+            "ten": "Nghiêng biểu đồ",
+            "y": "Một MUD ổn định là khi tỉ lệ các nhóm giữ được tương đối không đổi theo thời gian. Có thể \"nghiêng\" game về một phía bằng thiết kế: nhiều công cụ trò chuyện mà ít nội dung thì thành phòng chat; thế giới quá rộng, ít cơ hội gặp nhau thì mất động lực cạnh tranh và chia sẻ. Đẩy quá xa về bất kỳ phía nào thì MUD mất bản chất."
+          },
+          {
+            "goc": "The Social versus Gamelike Debate",
+            "ten": "Tranh cãi MUD \"xã hội\" hay \"giống game\"",
+            "y": "Bartle phản bác việc tách MUD xã hội (không có chiến đấu) ra khỏi họ MUD: chúng vẫn là cùng một dòng, và MUD xã hội vẫn có người chinh phục (thi nhau xây dựng) cũng như những kẻ gây hại bằng cách khác ngoài chiến đấu, nên vẫn cần quy trình quản lý hành vi."
+          },
+          {
+            "goc": "Player Interactions",
+            "ten": "Các nhóm ảnh hưởng nhau thế nào",
+            "y": "Bài đi qua mười sáu cặp quan hệ. Ví dụ: Killer cần Achiever làm \"con mồi\" có giá trị và làm giảm số Achiever; Explorer ít bị ảnh hưởng bởi người khác và tăng khi có nhiều Explorer; Socialiser thu hút Socialiser nhưng dễ bị Killer đuổi đi. Từ đó rút ra các \"công thức\" tăng giảm từng nhóm."
+          },
+          {
+            "goc": "Dynamics",
+            "ten": "Các trạng thái cân bằng",
+            "y": "Quần thể người chơi có xu hướng trôi về vài trạng thái ổn định: do Killer và Achiever chi phối; do Socialiser chi phối; hoặc một trạng thái cân bằng cả bốn nhóm, khó đạt hơn và cần người quản lý chủ động điều chỉnh."
+          },
+          {
+            "goc": "Overbalancing a MUD, Summary",
+            "ten": "Nghiêng quá đà và lời đáp",
+            "y": "Nghiêng hẳn về Achiever thì thành game một người chơi; về Explorer thì thành một cuốn sách trực tuyến; về Socialiser thì thành phòng chat; về Killer thì thành game bắn súng arcade. Chính sự kết hợp làm nên MUD. Lời đáp cho câu hỏi ban đầu: MUD là trò chơi với Achiever, thú tiêu khiển với Explorer, môn thể thao với Killer, và giải trí với Socialiser."
+          }
+        ],
+        "thuat_ngu": [
+          {
+            "en": "MUD (Multi-User Dungeon)",
+            "vi": "Thế giới ảo nhiều người chơi dạng chữ"
+          },
+          {
+            "en": "Achiever / Explorer / Socialiser / Killer",
+            "vi": "Người chinh phục / Người khám phá / Người giao lưu / Kẻ áp đặt"
+          },
+          {
+            "en": "Interest graph",
+            "vi": "Biểu đồ sở thích"
+          },
+          {
+            "en": "Acting on / interacting with",
+            "vi": "Hành động lên / tương tác với"
+          },
+          {
+            "en": "Equilibrium",
+            "vi": "Trạng thái cân bằng"
+          },
+          {
+            "en": "Wiz (wizard/witch)",
+            "vi": "Người chơi đạt cấp cao nhất, có quyền quản trị"
+          }
+        ],
+        "cau_hoi": [
+          "Bạn thuộc kiểu người chơi nào trong một game online bạn chơi lâu nhất? Kiểu đó có đổi theo thời gian không?",
+          "Một thay đổi thiết kế (ví dụ cho phép PvP ở mọi nơi) sẽ dịch chuyển cộng đồng game của bạn về phía nào?",
+          "Mô hình bốn kiểu có còn đủ cho game ngày nay, khi có thêm người xem stream, người sáng tạo nội dung?"
+        ]
       }
     },
     {
@@ -3579,6 +3737,76 @@
             "doi_tuong": "Người làm game nghệ thuật",
             "ly_do": "Nhìn lại khởi điểm tư duy của thatgamecompany."
           }
+        ]
+      },
+      "doc_kem": {
+        "muc": [
+          {
+            "goc": "Abstract, Introduction",
+            "ten": "Tóm tắt và mở đầu",
+            "y": "Luận văn thạc sĩ (USC, 2006) của Jenova Chen đề xuất một phương pháp thiết kế để điều chỉnh độ khó theo từng người chơi, dựa trên lý thuyết dòng chảy (flow) của Mihaly Csikszentmihalyi. Động lực: game ngày càng đắt và dài, nhưng thường chỉ vừa với một nhóm người chơi; với người khác, nó quá chán hoặc quá khó. Muốn game được cả người chơi lão luyện lẫn người chưa từng chơi đón nhận, game phải thích ứng được."
+          },
+          {
+            "goc": "Foundation",
+            "ten": "Nền tảng: flow là niềm vui",
+            "y": "Flow là trạng thái tập trung trọn vẹn, quên thời gian, xảy ra khi thử thách cân bằng với năng lực: thử thách quá cao gây lo âu, quá thấp gây chán, ở giữa là một \"vùng flow\" có độ dung sai. Từ tám thành tố của Csikszentmihalyi, Chen rút ra ba điều kiện cho game: game tự thân đáng chơi, thử thách vừa với năng lực, và người chơi cảm thấy mình kiểm soát được. Điều chỉnh độ khó động (DDA) chỉ giải quyết một phần."
+          },
+          {
+            "goc": "Design Flow in Games",
+            "ten": "Mở rộng vùng flow",
+            "y": "Mỗi người có vùng flow riêng như dấu vân tay; một game được tinh chỉnh cho người chơi trung bình sẽ đánh rơi cả người mới lẫn người giỏi. Vì vậy game cần phủ một dải trải nghiệm rộng, từ việc rất đơn giản tới bài toán phức tạp, và các lựa chọn này phải dễ nhận ra ngay từ đầu. Tinh chỉnh qua chơi thử chỉ tạo ra flow \"tĩnh\", vừa với những người đã chơi thử."
+          },
+          {
+            "goc": "Passive vs. Active Flow Adjustment",
+            "ten": "Điều chỉnh bị động và chủ động",
+            "y": "DDA bị động: hệ thống theo dõi số liệu (số lần chết, độ chính xác) rồi tự đổi độ khó. Chen chỉ ra bốn điểm yếu: game không đọc được suy nghĩ; thành tích khách quan không phản ánh flow chủ quan (người chơi có thể đang vui khi chỉ nhảy lung tung trong Mario); phân tích dựa trên giả định; và cách điều chỉnh vẫn theo sở thích của nhà thiết kế. DDA chủ động: trao cho người chơi các lựa chọn để tự lái trải nghiệm, giống người lái thuyền xuôi dòng: tự do điều khiển chiếc thuyền mà vẫn được dòng nước đưa đi."
+          },
+          {
+            "goc": "Embed Choice into Gameplay",
+            "ten": "Lồng lựa chọn vào lối chơi",
+            "y": "Lựa chọn phải xuất hiện thường xuyên mới điều chỉnh được, nhưng hỏi liên tục thì làm gãy flow. Giải pháp: lồng lựa chọn vào chính lối chơi để người chơi chọn mà không nhận ra mình đang chọn."
+          },
+          {
+            "goc": "Implement Flow in Games",
+            "ten": "Hai thử nghiệm: Traffic Light và flOw",
+            "y": "Traffic Light hỏi người chơi giữa các vòng có muốn nhanh hơn hay chậm hơn: thời gian chơi tăng từ 1–2 phút lên 5–12 phút, nhưng những câu hỏi lặp lại làm gãy flow. flOw lồng lựa chọn vào việc bơi và ăn: ăn loại mồi này để xuống tầng khó hơn, loại kia để lên tầng dễ hơn; chết chỉ bị đẩy lên tầng trên. Bản Flash thu hút hơn 350.000 lượt tải trong hai tuần đầu và được giới thiệu tại Experimental Gameplay Workshop, GDC 2006."
+          },
+          {
+            "goc": "Conclusion",
+            "ten": "Kết luận",
+            "y": "Ba việc: mở rộng độ phủ của vùng flow bằng nhiều kiểu chơi và độ khó; xây DDA chủ động để mỗi người đi theo nhịp của mình; lồng lựa chọn vào cơ chế cốt lõi. Ý tưởng này áp dụng được ngoài game, ví dụ một bài thi cho thí sinh tự chọn câu hỏi theo độ khó. Chen kết bằng nhận xét rằng linh hồn của game còn có thể vượt xa thử thách và xung đột."
+          }
+        ],
+        "thuat_ngu": [
+          {
+            "en": "Flow",
+            "vi": "Dòng chảy (trạng thái tập trung trọn vẹn)"
+          },
+          {
+            "en": "Flow Zone",
+            "vi": "Vùng flow"
+          },
+          {
+            "en": "Dynamic Difficulty Adjustment (DDA)",
+            "vi": "Điều chỉnh độ khó động"
+          },
+          {
+            "en": "Passive / active DDA",
+            "vi": "DDA bị động (hệ thống tự chỉnh) / chủ động (người chơi tự chọn)"
+          },
+          {
+            "en": "Psychic entropy",
+            "vi": "Hỗn loạn tâm lý (lo âu, chán)"
+          },
+          {
+            "en": "Tuning",
+            "vi": "Tinh chỉnh"
+          }
+        ],
+        "cau_hoi": [
+          "Game bạn đang làm phục vụ vùng flow của ai? Người mới và người giỏi có lối đi riêng không?",
+          "Hãy nghĩ một cách lồng lựa chọn độ khó vào lối chơi của một game bạn biết, sao cho người chơi không cảm thấy đang chọn mức độ khó.",
+          "Khi nào DDA bị động vẫn là lựa chọn đúng?"
         ]
       }
     },
@@ -3669,6 +3897,85 @@
             "ly_do": "Hiểu tư duy đứng sau dòng immersive sim."
           }
         ]
+      },
+      "doc_kem": {
+        "muc": [
+          {
+            "goc": "What is a modern computer game made of?",
+            "ten": "Thiết kế tiến hoá chậm nhất",
+            "y": "Công nghệ đồ hoạ, âm thanh, công cụ đều tiến rất nhanh vì người làm game học hỏi lẫn nhau. Riêng thiết kế, phần quyết định người chơi thực sự trải nghiệm gì, lại kém tích luỹ nhất: bài học từ thể loại này hiếm khi được mang sang thể loại khác."
+          },
+          {
+            "goc": "How Do We Talk About Games? / A Language Without Borders",
+            "ten": "Thiếu một ngôn ngữ chung",
+            "y": "Bác sĩ, kỹ sư, vận động viên đều có thuật ngữ chính xác; nhà thiết kế game thường dừng ở \"vui\" hay \"không vui\". Church đề xuất xây dựng \"công cụ thiết kế trừu tượng hình thức\" (FADT): hình thức nghĩa là định nghĩa được rõ ràng để giải thích cho người khác; trừu tượng nghĩa là nói về ý tưởng nền chứ không về một chi tiết của một game cụ thể. \"Đồ hay\" không đạt vì mơ hồ; \"thanh kiếm +2\" không đạt vì quá cụ thể; \"đường cong tăng sức mạnh của người chơi\" thì đạt."
+          },
+          {
+            "goc": "What Could Possibly Go Wrong?",
+            "ten": "Công cụ không phải viên gạch",
+            "y": "Công cụ không phải nguyên liệu để ghép thành game hay; nhà thiết kế vẫn phải tự quyết định game của mình nói về điều gì. Không game nào cần mọi công cụ, và có những công cụ xung đột nhau."
+          },
+          {
+            "goc": "Mario 64",
+            "ten": "Phân tích Super Mario 64",
+            "y": "Mario 64 cho cảm giác thế giới mở nhưng luôn có hướng đi rõ. Mỗi thế giới có nhiều mục tiêu; ngôi sao đầu tiên dẫn người chơi đi một vòng, để họ nhìn thấy trước những thứ sẽ cần ở lần quay lại. Điều khiển ít nhưng biểu đạt phong phú và luôn hoạt động; vật lý nhất quán, nên người chơi đoán được điều gì sẽ xảy ra. Nhờ vậy họ liên tục tự lập những kế hoạch nhỏ, thử, và khi thất bại thì hiểu vì sao."
+          },
+          {
+            "goc": "Intention, Perceivable Consequence",
+            "ten": "Hai công cụ đầu tiên",
+            "y": "Chủ đích (intention): người chơi tự lập một kế hoạch có thể thực hiện, dựa trên tình huống và hiểu biết về các lựa chọn trong game, ở nhiều tầng từ vượt cây cầu trước mặt đến gom đủ đồng xu đỏ. Hệ quả nhận biết được (perceivable consequence): thế giới phản ứng rõ ràng với hành động của người chơi. Hai công cụ này mạnh nhất khi đi cùng nhau."
+          },
+          {
+            "goc": "Same Tools, Different Games",
+            "ten": "Cùng công cụ, khác game",
+            "y": "Trong game nhập vai, hệ quả nhiều khi có thật nhưng người chơi không nhận ra nguyên nhân (bị phục kích sau khi ngủ trọ), hoặc là hệ quả của một quyết định mà người chơi không biết mình đang đưa ra. Hệ quả hiệu quả nhất khi gắn với hành động có chủ đích, như được chọn phục tùng hay chống lại phù thuỷ ác."
+          },
+          {
+            "goc": "Story",
+            "ten": "Công cụ thứ ba: câu chuyện",
+            "y": "Câu chuyện là sợi chỉ tự sự nối các sự kiện và đẩy người chơi tới kết thúc, có thể do nhà thiết kế viết sẵn (game phiêu lưu) hoặc do chính người chơi tạo ra (một trận NBA Live kết thúc bằng cú ném ba điểm ở giây cuối)."
+          },
+          {
+            "goc": "Using Multiple Tools",
+            "ten": "Khi các công cụ phối hợp và xung đột",
+            "y": "Game phiêu lưu đổi chủ đích lấy câu chuyện: nhà thiết kế càng muốn dựng sẵn khoảnh khắc thì càng phải lấy bớt quyền kiểm soát của người chơi. Các game nhập vai của SquareSoft chia lãnh thổ: cốt truyện tuyến tính, còn chiến đấu thì người chơi toàn quyền. Game đối kháng như Tekken có chủ đích và hệ quả trọn vẹn nên câu chuyện, dù đơn giản, hoàn toàn thuộc về người chơi; game thể thao có thêm lớp xác suất nên hệ quả kém trực tiếp hơn."
+          },
+          {
+            "goc": "Ahhh, So What?",
+            "ten": "Vậy thì sao?",
+            "y": "Game không phải sách hay phim, nơi tác giả điều khiển cảm xúc người xem. Church tin công cụ quan trọng nhất của game là những công cụ trao quyền cho người chơi tự quyết định. Bài chỉ là bước mở đầu: cần cả ngành cùng thảo luận, bổ sung (kinh tế tài nguyên, học, thưởng phạt…) và tinh chỉnh bộ từ vựng này, đồng thời tránh biến các từ ấy thành khẩu hiệu rỗng."
+          }
+        ],
+        "thuat_ngu": [
+          {
+            "en": "Formal Abstract Design Tools (FADT)",
+            "vi": "Công cụ thiết kế trừu tượng hình thức"
+          },
+          {
+            "en": "Intention",
+            "vi": "Chủ đích"
+          },
+          {
+            "en": "Perceivable consequence",
+            "vi": "Hệ quả nhận biết được"
+          },
+          {
+            "en": "Story (designer-driven / player-driven)",
+            "vi": "Câu chuyện (do nhà thiết kế / do người chơi dẫn dắt)"
+          },
+          {
+            "en": "Player power-up curve",
+            "vi": "Đường cong tăng sức mạnh của người chơi"
+          },
+          {
+            "en": "Statistical layer",
+            "vi": "Lớp xác suất ẩn sau hành động"
+          }
+        ],
+        "cau_hoi": [
+          "Chọn một game bạn đang làm hoặc chơi: chủ đích và hệ quả có đi cùng nhau không? Chỗ nào người chơi thất bại mà không hiểu vì sao?",
+          "Nếu phải thêm một công cụ thứ tư vào danh sách của Church, bạn sẽ chọn gì và định nghĩa nó thế nào?"
+        ]
       }
     },
     {
@@ -3712,6 +4019,84 @@
             "doi_tuong": "Người làm tutorial và onboarding",
             "ly_do": "Cách nghĩ giúp dạy người chơi qua cấu trúc thay vì qua chữ."
           }
+        ]
+      },
+      "doc_kem": {
+        "muc": [
+          {
+            "goc": "1. Moving Beyond Alchemy",
+            "ten": "Từ giả kim tới hoá học",
+            "y": "Cook ví thiết kế game hiện nay với thuật giả kim: nhiều kinh nghiệm, thuật ngữ lộn xộn, thí nghiệm thiếu đo đạc. Ông tin đằng sau mọi game thành công như Tetris hay Mario là một cấu trúc rõ ràng dựa trên tâm lý con người, và nếu mô hình hoá được nó thì thiết kế game có thể tiến tới một môn khoa học có kiểm chứng."
+          },
+          {
+            "goc": "2. The Foundations Of A Model",
+            "ten": "Mô hình người chơi",
+            "y": "Game không phải hệ thống toán học khép kín; luôn có một con người ở giữa. Mô hình của Cook: người chơi, có ý thức hoặc vô thức, bị thôi thúc học những kỹ năng mà họ thấy có giá trị, và cảm thấy vui khi học được. Niềm vui (\"fun\") là cảm giác khi làm chủ được một kỹ năng mới, có cơ sở trong thần kinh học về khoảnh khắc \"à ra thế\". Điều quan trọng là giá trị người chơi cảm nhận được, không phải giá trị khách quan."
+          },
+          {
+            "goc": "3. Skill Atoms",
+            "ten": "Nguyên tử kỹ năng",
+            "y": "Đơn vị cơ bản là một vòng phản hồi bốn bước: người chơi hành động, mô phỏng trong game thay đổi, game phản hồi cho người chơi thấy, người chơi cập nhật mô hình trong đầu. Ví dụ học nhảy trong Mario: bấm nút, Mario bay theo đường cong, người chơi hiểu nút đó là nhảy. Học xong, người chơi thử kỹ năng ở khắp nơi; đó chính là hoạt động \"chơi\"."
+          },
+          {
+            "goc": "Chaining Of Game Mechanics",
+            "ten": "Chuỗi kỹ năng",
+            "y": "Kỹ năng của nguyên tử này trở thành hành động đầu vào của nguyên tử kế tiếp; nối lại thành một sơ đồ có hướng mô tả cả game (bài kèm sơ đồ chuỗi kỹ năng của Tetris). Người chơi chỉ nhìn trước được vài bước trong chuỗi, nên chỉ cần phần thưởng ngắn hạn tiếp tục xuất hiện là họ tiếp tục chơi, kể cả khi đích cuối chẳng có gì."
+          },
+          {
+            "goc": "4. Status Of Atoms",
+            "ten": "Trạng thái của từng kỹ năng và hiện tượng chán",
+            "y": "Mỗi nguyên tử có thể ở trạng thái: đã thành thạo, đang học dở, chưa thử, đang được dùng (cày), hay đã chán (burnout). Niềm vui khi làm chủ chỉ đến một lần; sau đó kỹ năng trở thành công cụ để mở kỹ năng mới. Chán xảy ra khi người chơi học được kỹ năng nhưng không tìm ra công dụng. Chán ở đầu chuỗi cắt mất phần lớn trải nghiệm phía sau; chán ở cuối chuỗi làm kỹ năng nền teo đi. Chán đo được, nên đây là cửa ngõ để kiểm chứng thiết kế khi chơi thử."
+          },
+          {
+            "goc": "5. Advanced Elements",
+            "ten": "Kỹ năng có sẵn và \"cá trích đỏ\"",
+            "y": "Người chơi mang theo những kỹ năng sẵn có; đoán sai thì người mới bị kẹt ngay từ đầu (ví dụ tay cầm quá phức tạp với người không chơi game), còn người lão luyện thì chán vì bị dạy lại điều đã biết. \"Cá trích đỏ\" là những yếu tố như cốt truyện, bối cảnh, hình ảnh gợi liên tưởng: chúng tạo cảm giác hiểu ra một phần dù không dẫn tới kỹ năng nào, nhưng người chơi nhanh chán chúng."
+          },
+          {
+            "goc": "6. Conclusion",
+            "ten": "Dùng chuỗi kỹ năng thế nào",
+            "y": "Vẽ chuỗi kỹ năng giúp xác định kỹ năng người chơi cần có từ đầu và cần học để hoàn thành game, chỗ nào cần phản hồi, chỗ nào tạo niềm vui và chỗ nào người chơi đang chán. Cook mong các mô hình như vậy đưa thiết kế game từ may rủi tới có chủ đích, đồng thời lưu ý đây là sức mạnh tâm lý lớn cần dùng có trách nhiệm. Phụ lục so sánh với MDA."
+          }
+        ],
+        "thuat_ngu": [
+          {
+            "en": "Skill atom",
+            "vi": "Nguyên tử kỹ năng"
+          },
+          {
+            "en": "Skill chain",
+            "vi": "Chuỗi kỹ năng"
+          },
+          {
+            "en": "Action / Simulation / Feedback / Modeling",
+            "vi": "Hành động / Mô phỏng / Phản hồi / Mô hình hoá (trong đầu người chơi)"
+          },
+          {
+            "en": "Perceived value",
+            "vi": "Giá trị cảm nhận"
+          },
+          {
+            "en": "Burnout",
+            "vi": "Chán, bỏ cuộc"
+          },
+          {
+            "en": "Pre-existing skills",
+            "vi": "Kỹ năng sẵn có"
+          },
+          {
+            "en": "Red herring",
+            "vi": "Cá trích đỏ (yếu tố gây chú ý nhưng không dẫn tới kỹ năng)"
+          },
+          {
+            "en": "Prediction horizon",
+            "vi": "Tầm nhìn trước của người chơi"
+          }
+        ],
+        "cau_hoi": [
+          "Vẽ chuỗi kỹ năng cho năm phút đầu của một game bạn thích. Kỹ năng sẵn có nào game giả định người chơi đã có?",
+          "Trong game của bạn, người chơi thử nghiệm bỏ cuộc ở đâu? Đó là chán ở đầu chuỗi hay cuối chuỗi?",
+          "Cook xem cốt truyện là \"cá trích đỏ\". Bạn đồng ý tới đâu?"
         ]
       }
     },
@@ -3757,6 +4142,66 @@
             "ly_do": "Nguồn gốc của một khái niệm dùng hằng ngày."
           }
         ]
+      },
+      "doc_kem": {
+        "muc": [
+          {
+            "goc": "Mở đầu",
+            "ten": "Phê bình, không phải đánh giá",
+            "y": "Hocking phân biệt phê bình game (cho người làm nghề, để hiểu game có nghĩa gì) với bài đánh giá (cho người mua). Ông nói rõ mình rất thích BioShock và nếu là bài đánh giá thì sẽ khen hết lời, nhưng đây là bài phê bình nên sẽ khắt khe."
+          },
+          {
+            "goc": "Hai bản hợp đồng",
+            "ten": "Hai bản \"hợp đồng\" với người chơi",
+            "y": "BioShock bàn về quan hệ giữa tự do và quyền lực, và phê phán chủ nghĩa Khách quan (Objectivism) của Ayn Rand: tư lợi không giới hạn sẽ hủy hoại con người. Game đưa ra hai hợp đồng. Hợp đồng lối chơi: hãy tìm kiếm sức mạnh thì bạn sẽ tiến lên, tức là hành xử theo tư lợi. Cơ chế các Little Sister (thu hoạch để lấy thêm Adam) khiến người chơi thực sự cảm nhận triết lý đó qua cơ chế. Ở điểm này game làm rất tốt."
+          },
+          {
+            "goc": "Bất hoà",
+            "ten": "Chỗ game vỡ ra",
+            "y": "Hợp đồng câu chuyện lại là: hãy giúp Atlas thì bạn sẽ tiến lên. Có ba vấn đề: giúp người khác đi ngược với giá trị tư lợi mà cơ chế khuyến khích; Atlas chống lại Ryan trong khi người chơi, qua cơ chế, lại đứng về phía triết lý của Ryan; và người chơi không có quyền chọn. Trong cơ chế, người chơi được tự do chọn thu hoạch hay cứu các Little Sister; trong câu chuyện thì không được chọn có giúp Atlas hay không. Đó chính là bất hoà giữa lối chơi và câu chuyện (ludonarrative dissonance)."
+          },
+          {
+            "goc": "Cú lật",
+            "ten": "Từ khó chịu thành bị xúc phạm",
+            "y": "Nhiều game áp đặt câu chuyện và người chơi chấp nhận điều đó như một giới hạn của phương tiện. Nhưng khi cú lật trong cốt truyện tiết lộ rằng lý do người chơi nghe lời Atlas là do bị điều khiển, game như chế giễu người chơi vì đã chấp nhận chính giới hạn ấy, sau hai mươi giờ chơi."
+          },
+          {
+            "goc": "Kết",
+            "ten": "BioShock và Citizen Kane",
+            "y": "Tác giả thừa nhận lập luận của mình phức tạp và ngôn ngữ để nói về game còn non. BioShock không phải \"Citizen Kane của game\", nhưng là game cho thấy ngành đã đến rất gần mốc đó. Ông tin thế hệ game tiếp theo sẽ học từ cú trượt này để hợp nhất được chủ đề của lối chơi và của câu chuyện."
+          }
+        ],
+        "thuat_ngu": [
+          {
+            "en": "Ludonarrative dissonance",
+            "vi": "Bất hoà giữa lối chơi và câu chuyện"
+          },
+          {
+            "en": "Ludic",
+            "vi": "Thuộc về lối chơi, cơ chế"
+          },
+          {
+            "en": "Game criticism / game review",
+            "vi": "Phê bình game / đánh giá game"
+          },
+          {
+            "en": "Objectivism (Ayn Rand)",
+            "vi": "Chủ nghĩa Khách quan"
+          },
+          {
+            "en": "Rational self-interest",
+            "vi": "Tư lợi duy lý"
+          },
+          {
+            "en": "Suspension of disbelief",
+            "vi": "Tạm gác hoài nghi"
+          }
+        ],
+        "cau_hoi": [
+          "Hãy kể một game bạn từng chơi mà điều game bắt bạn làm mâu thuẫn với điều câu chuyện nói. Bạn cảm thấy thế nào?",
+          "Nếu được sửa BioShock, bạn sẽ thay đổi cơ chế hay câu chuyện để hai hợp đồng khớp nhau?",
+          "Bất hoà có bao giờ là có chủ ý và tạo ra ý nghĩa không?"
+        ]
       }
     },
     {
@@ -3799,6 +4244,52 @@
             "doi_tuong": "Người quản lý dự án game",
             "ly_do": "Hiểu chi phí thật của một cuộc họp với đội làm sản phẩm."
           }
+        ]
+      },
+      "doc_kem": {
+        "muc": [
+          {
+            "goc": "Hai kiểu lịch",
+            "ten": "Hai kiểu lịch",
+            "y": "Paul Graham chia cách dùng thời gian làm hai kiểu. Lịch của người quản lý chia ngày thành từng giờ; gặp ai chỉ cần tìm một ô trống. Lịch của người làm ra sản phẩm (lập trình viên, người viết) cần những khối ít nhất nửa ngày, vì một giờ chỉ đủ để bắt đầu."
+          },
+          {
+            "goc": "Cái giá của một cuộc họp",
+            "ten": "Cái giá của một cuộc họp",
+            "y": "Với người làm, một cuộc họp chen giữa buổi cắt buổi đó thành hai mẩu quá ngắn để làm việc khó, và còn phải nhớ tới nó. Tác giả ví cuộc họp như một ngoại lệ (exception) trong chương trình: nó không chỉ đổi việc mà đổi cả chế độ làm việc. Hiệu ứng còn lan ra cả ngày: biết buổi chiều bị cắt, người ta ngại bắt đầu việc tham vọng vào buổi sáng, mà dự án tham vọng thì rất dễ chết vì một chút sa sút tinh thần."
+          },
+          {
+            "goc": "Cách Y Combinator xoay xở",
+            "ten": "Cách Y Combinator xoay xở",
+            "y": "Mỗi kiểu lịch đều ổn khi đứng riêng; rắc rối nảy sinh khi hai kiểu gặp nhau, và người có quyền thường áp lịch của mình lên người khác. Y Combinator dồn giờ gặp các nhóm khởi nghiệp vào cuối ngày làm việc để không cắt ngang ngày. Hồi làm khởi nghiệp, Graham lập trình từ tối tới khuya, còn ban ngày lo việc giấy tờ: hai ngày làm việc trong một ngày."
+          },
+          {
+            "goc": "Những cuộc gặp \"cà phê cho biết\"",
+            "ten": "Những cuộc gặp \"cà phê cho biết\"",
+            "y": "Với lịch người quản lý, những cuộc gặp làm quen gần như miễn phí; với lịch người làm, chúng rất đắt. Tác giả viết bài này chính để giải thích điều đó, mong người dùng lịch quản lý hiểu được cái giá, còn người làm thì sẵn lòng chấp nhận một số cuộc họp cần thiết."
+          }
+        ],
+        "thuat_ngu": [
+          {
+            "en": "Maker's schedule",
+            "vi": "Lịch của người làm"
+          },
+          {
+            "en": "Manager's schedule",
+            "vi": "Lịch của người quản lý"
+          },
+          {
+            "en": "Office hours",
+            "vi": "Giờ tiếp (gặp) cố định"
+          },
+          {
+            "en": "Speculative meeting",
+            "vi": "Cuộc gặp làm quen, chưa rõ mục đích"
+          }
+        ],
+        "cau_hoi": [
+          "Tuần làm việc của đội bạn đang theo kiểu lịch nào? Ai đang trả giá cho sự lệch nhau?",
+          "Nếu bạn là trưởng nhóm một đội làm game, bạn sẽ sắp lịch họp ra sao để bảo vệ thời gian tập trung của đội?"
         ]
       }
     },
@@ -4454,5 +4945,6 @@
     "sach/making-games-with-python-and-pygame.html": "index.html",
     "sach/invent-your-own-computer-games-with-python.html": "index.html",
     "tu-lieu/conceptualizing-coziness.html": "index.html"
-  }
+  },
+  "goatcounter": "ludolab"
 }
