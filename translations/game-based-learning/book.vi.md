@@ -14,7 +14,7 @@ publisher: "Ludo School · Ludo Lab"
 
 Người làm game sẽ thấy ở đây góc nhìn của người dạy: game được chọn và thiết kế để phục vụ một mục tiêu học tập cụ thể. Người làm giáo dục sẽ có một bộ khung và ví dụ để bắt đầu đưa game vào lớp học.
 
-Bản dịch giữ nguyên tên game, phần mềm, tổ chức và danh sách tài liệu tham khảo bằng tiếng Anh. Ảnh minh hoạ lấy từ bản gốc. Phần lớn là ảnh và sơ đồ của chính các tác giả, cùng giấy phép CC BY-NC 4.0 với sách. Ba ảnh có giấy phép riêng, ghi công như sau: Hình 5, “Life-Sized Candyland”, Manchester City Library, CC BY-SA 2.0; Hình 9, “Cubs badge selection”, Rafmarham, CC BY-SA 4.0; Hình 12, “Augmented reality at Museu de Mataró”, Kippelboy, CC BY-SA 3.0. Một vài ảnh chưa xác định được giấy phép nên tạm thời chỉ giữ chú thích. Phụ lục II không công khai trên trang của nguyên tác nên không có trong bản dịch.
+Bản dịch giữ nguyên tên game, phần mềm, tổ chức và danh sách tài liệu tham khảo bằng tiếng Anh. Ảnh minh hoạ lấy từ bản gốc. Phần lớn là ảnh và sơ đồ của chính các tác giả, cùng giấy phép CC BY-NC 4.0 với sách. Ba ảnh có giấy phép riêng, ghi công như sau: Hình 5, “Life-Sized Candyland”, Manchester City Library, CC BY-SA 2.0; Hình 9, “Cubs badge selection”, Rafmarham, CC BY-SA 4.0; Hình 12, “Augmented reality at Museu de Mataró”, Kippelboy, CC BY-SA 3.0. Phụ lục II không công khai trên trang của nguyên tác nên không có trong bản dịch.
 
 Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc, và được chia sẻ theo cùng giấy phép CC BY-NC 4.0: bạn được sao chép, chia sẻ và phỏng theo cho mục đích phi thương mại, miễn là ghi công tác giả và Ludo School.
 
@@ -850,7 +850,7 @@ Trao huy hiệu không phải là khái niệm mới đối với việc tạo �
 
 *Hình 9.* Huy hiệu Hướng đạo sinh. Từ “Cubs badge selection” của Rafmarham, 2020, https://commons.wikimedia.org/wiki/File:Cubs_badge_selection.jpg#file. [CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/Category:CC-BY-SA-4.0)
 
-*[Hình: Huy hiệu khen thưởng của Home Depot]*
+![](img/Picture8.jpg){fig-alt="Huy hiệu khen thưởng của Home Depot"}
 
 *Hình 10*. Huy hiệu khen thưởng do Home Depot cấp cho nhân viên.
 
@@ -984,7 +984,7 @@ Mục tiêu học tập
 
 Thực tế ảo (VR) tương tự như thế giới ảo ở chỗ người dùng bước vào một môi trường nhập vai giống với đời thực thông qua việc sử dụng công nghệ. Tuy nhiên, không giống như thế giới ảo, môi trường thực tế ảo đòi hỏi thiết bị chuyên dụng, chẳng hạn như kính Oculus Rift, để khai thác tín hiệu cảm giác. Kính, mũ đội đầu, găng tay, ghế phản hồi xúc giác hoặc cảm biến được gắn lên người dùng để giúp họ hoàn toàn đắm chìm vào môi trường ảo như minh hoạ trong Hình 11. Trong giáo dục, thực tế ảo vẫn chưa trở nên phổ biến vì nhiều lý do, bao gồm chi phí thiết bị. Google đã ra mắt *Google Expeditions* kết hợp với Google Cardboard, một thiết bị biến bất kỳ điện thoại Android nào thành kính VR. *Google Expeditions* cho phép người dùng thực hiện các chuyến tham quan thực tế ảo và trải nghiệm thế giới ngay từ lớp học của mình. Đáng tiếc là *Google Expeditions* sẽ ngừng hoạt động kể từ tháng 7 năm 2021, nhưng các chuyến tham quan đã tạo sẽ được lưu giữ trên [trang Google Arts and Culture](https://artsandculture.google.com/).
 
-*[Hình: Sinh viên khảo cổ học đeo kính VR]*
+![](img/Picture9.jpg){fig-alt="Sinh viên khảo cổ học đeo kính VR"}
 
 Hình 11: Sinh viên khảo cổ học đeo kính VR. Wessex Archeology. (Photographer). (2020, February 5). *Archeology in Virtual Reality!* [digital image].
 
@@ -1230,9 +1230,7 @@ Ngoài ra, hai sinh viên này còn tự thiết kế và tổ chức một sự
 
 Tôi mở học phần Học qua game khoảng mỗi năm một lần; sĩ số đăng ký lúc nào cũng nhỏ nhưng lại thường tạo ra tác động lớn tới những người học khác trong chương trình.
 
-*[Hình: Thang đo các kỹ thuật học tập chủ động.]*
-
-*[Hình: Thang đo các kỹ thuật học tập chủ động.]*
+![](img/Screen-Shot-2021-05-11-at-3.49.07-PM.png){fig-alt="Thang đo các kỹ thuật học tập chủ động."}
 
 *Hình 16:* Thang đo các kỹ thuật học tập chủ động. Phỏng theo Chris O’Neal và Tershia Pinder-Grover, Center for Research on Learning and Teaching, University of Michigan
 

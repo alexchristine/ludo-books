@@ -5,7 +5,7 @@ hàm này cắt chú thích ra khỏi đoạn và đặt hình + chú thích nga
 HOLD: hình chưa rõ giấy phép (ảnh "courtesy of", ảnh chụp tác phẩm của người khác), đang chờ duyệt; giữ chú thích như cũ."""
 import re, json, pathlib
 D = pathlib.Path(__file__).resolve().parents[1] / "translations/historiographies-of-game-studies"
-HOLD = {"fig-13.1", "fig-13.2", "fig-22.1", "fig-22.2", "fig-22.3", "fig-24.2", "fig-24.3", "fig-27.1"}
+HOLD = set()   # Hùng đã duyệt đưa tất cả ảnh vào (17/12/2026)
 IMG = {f.stem: f.name for f in (D / "img").iterdir() if f.suffix in (".png", ".jpg")}
 CAP_EN = json.loads((D / "img/captions-en.json").read_text(encoding="utf-8"))
 NSENT = {"fig-27.1": 3}   # số câu của chú thích khi không đếm tự động được

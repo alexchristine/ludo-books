@@ -1,13 +1,13 @@
 """Ghép 35 phần đã dịch của Open Design Now (Bas van Abel, Lucas Evers, Roel Klaassen, Peter Troxler chủ biên, 2011, CC BY-NC-SA 3.0)
 thành sách tiếng Việt "Thiết kế mở ngay bây giờ" (EPUB và PDF), và dựng bìa. Chỉ có phần chữ; ảnh trong sách gốc không đưa vào.
 Dùng: python3 scripts/odn_build_book.py"""
-import re, pathlib, subprocess
+import re, json, pathlib, subprocess
 from PIL import Image, ImageDraw, ImageFont
 R = pathlib.Path(__file__).resolve().parents[1]
 T = R / "translations/open-design-now"; OUT = R / "files/open-design-now-vi"; OUT.mkdir(parents=True, exist_ok=True)
 TITLE = "Thiết kế mở ngay bây giờ"
 # Sơ đồ trong các bài viết, vẽ riêng cho sách (img/, tải từ opendesignnow.org). Đặt sau đoạn văn đứng trước hình trên trang gốc.
-# (phần, số đoạn) -> [(tệp, chú thích)]. Ảnh của phần Chỉ mục hình ảnh chưa đưa vào: đa số của bên thứ ba, chưa rõ giấy phép.
+# (phần, số đoạn) -> [(tệp, chú thích)].
 FIG = {
     (6, 4): [("generative1.png", "So sánh ba mô hình mở: đổi mới mở, mã nguồn mở và thiết kế mở")],
     (6, 23): [("generative2.png", "Các lớp của thiết kế mở")],
@@ -23,13 +23,31 @@ FIG = {
     (27, 23): [("design_agencies_functioning.png", "Công ty thiết kế vận hành như hợp tác xã hoặc doanh nghiệp xã hội")],
     (27, 27): [("free_time_map.png", "Bản đồ các vùng “thời gian rảnh” năm 2050")],
 }
+# Ảnh của phần Chỉ mục hình ảnh (Hùng duyệt đưa vào, 17/12/2026): img/index/, danh sách và chú thích trong img/index/index.json
+# (tên ảnh dịch sang tiếng Việt, dòng nguồn giữ tên người và trang web như bản gốc). Đặt cuối mỗi mục, trước mục kế tiếp.
+VIX = json.loads((T / "img/index/index.json").read_text(encoding="utf-8"))
+def vix_block(sec):
+    out = []
+    for o in VIX:
+        if o["section"].lower() != sec.lower(): continue
+        cap = " · ".join(x for x in [o["title"], o["credit"]] if x)
+        out.append(f"![]({'img/' + o['file']}){{.vix}}" + (f"\n\n::: {{.figcap}}\n{cap}\n:::" if cap else ""))
+    return out
 def add_figs(n, body):
     out = []
+    heads = {}
+    if n in (34, 35):   # tên mục tiếng Anh theo số đoạn, để khớp với ảnh
+        heads = {int(a): h for a, h in re.findall(r"^\[(\d+)\] ## (.+)$", (T / f"odn-{n:02d}.en.md").read_text(encoding="utf-8"), re.M)}
+    cur = None
     for blk in re.split(r"\n\s*\n", body):
-        out.append(blk)
         m = re.match(r"\[(\d+)\] ", blk.strip())
+        if m and int(m.group(1)) in heads:
+            if cur: out += vix_block(cur)
+            cur = heads[int(m.group(1))]
+        out.append(blk)
         if m and (n, int(m.group(1))) in FIG:
             out += [f"![{cap}](img/{fn})" for fn, cap in FIG[(n, int(m.group(1)))]]
+    if cur: out += vix_block(cur)
     return "\n\n".join(out)
 parts = []
 for n in range(1, 36):
@@ -91,7 +109,7 @@ Sách gồm ba phần. Phần Bài viết bàn về lịch sử, luật sở h�
 
 Người làm game sẽ gặp lại ở đây nhiều câu hỏi quen thuộc với cộng đồng mod, game mã nguồn mở và nội dung do người chơi tạo: ai sở hữu một thiết kế khi nhiều người cùng làm, làm sao kiếm sống khi chia sẻ, và nhà thiết kế làm gì khi người dùng cũng là người sáng tạo.
 
-Các sơ đồ trong phần Bài viết được giữ lại từ bản gốc, chữ trong sơ đồ vẫn bằng tiếng Anh, kèm chú thích tiếng Việt. Ảnh trong phần Chỉ mục hình ảnh thuộc nhiều chủ sở hữu khác nhau nên chưa được đưa vào; phần này chỉ giữ lời dẫn của từng mục. Tên người, dự án và tài liệu tham khảo được giữ nguyên. Một số thông tin (giá, số liệu, dự án) là của thời điểm năm 2011.
+Các sơ đồ trong phần Bài viết được giữ lại từ bản gốc, chữ trong sơ đồ vẫn bằng tiếng Anh, kèm chú thích tiếng Việt. Phần Chỉ mục hình ảnh giữ đủ ảnh của bản gốc; tên ảnh được dịch sang tiếng Việt, còn dòng ghi nguồn giữ tên tác giả và trang web như bản gốc. Ảnh trong phần này thuộc nhiều chủ sở hữu khác nhau. Tên người, dự án và tài liệu tham khảo được giữ nguyên. Một số thông tin (giá, số liệu, dự án) là của thời điểm năm 2011.
 
 Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc, và được chia sẻ theo cùng giấy phép CC BY-NC-SA 3.0: bạn được sao chép, chia sẻ và phỏng theo cho mục đích phi thương mại, miễn là ghi công tác giả và Ludo School, và chia sẻ bản phỏng theo với cùng giấy phép.
 

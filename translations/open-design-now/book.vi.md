@@ -16,7 +16,7 @@ Sách gồm ba phần. Phần Bài viết bàn về lịch sử, luật sở h�
 
 Người làm game sẽ gặp lại ở đây nhiều câu hỏi quen thuộc với cộng đồng mod, game mã nguồn mở và nội dung do người chơi tạo: ai sở hữu một thiết kế khi nhiều người cùng làm, làm sao kiếm sống khi chia sẻ, và nhà thiết kế làm gì khi người dùng cũng là người sáng tạo.
 
-Các sơ đồ trong phần Bài viết được giữ lại từ bản gốc, chữ trong sơ đồ vẫn bằng tiếng Anh, kèm chú thích tiếng Việt. Ảnh trong phần Chỉ mục hình ảnh thuộc nhiều chủ sở hữu khác nhau nên chưa được đưa vào; phần này chỉ giữ lời dẫn của từng mục. Tên người, dự án và tài liệu tham khảo được giữ nguyên. Một số thông tin (giá, số liệu, dự án) là của thời điểm năm 2011.
+Các sơ đồ trong phần Bài viết được giữ lại từ bản gốc, chữ trong sơ đồ vẫn bằng tiếng Anh, kèm chú thích tiếng Việt. Phần Chỉ mục hình ảnh giữ đủ ảnh của bản gốc; tên ảnh được dịch sang tiếng Việt, còn dòng ghi nguồn giữ tên tác giả và trang web như bản gốc. Ảnh trong phần này thuộc nhiều chủ sở hữu khác nhau. Tên người, dự án và tài liệu tham khảo được giữ nguyên. Một số thông tin (giá, số liệu, dự án) là của thời điểm năm 2011.
 
 Bản dịch tiếng Việt do Ludo School thực hiện, có đối chiếu với bản gốc, và được chia sẻ theo cùng giấy phép CC BY-NC-SA 3.0: bạn được sao chép, chia sẻ và phỏng theo cho mục đích phi thương mại, miễn là ghi công tác giả và Ludo School, và chia sẻ bản phỏng theo với cùng giấy phép.
 
@@ -2434,23 +2434,299 @@ Trong thiết kế mở, tiếp nhận và cải tiến là một cách trân tr
 
 Các thế lực tư nhân đang đặt tài nguyên chung (commons) dưới sức ép. Phạm vi công cộng số đòi hỏi một cách tiếp cận khác trong việc bảo vệ tài nguyên chung, đồng thời truyền cảm hứng cho một kiểu chủ nghĩa hành động mới. Nếu những người khởi nghĩa ngày xưa có trong tay một mạng lưới số, Cách mạng Pháp biết đâu đã trở thành một cuộc cách mạng Cộng sản. Quyền tác giả (bản quyền) là công cụ để bảo vệ sự đổi mới, hay đã bị biến tướng thành một đỉnh cao mới của cuộc đấu tranh giai cấp giữa các tập đoàn và người tiêu dùng? Hãy chứng minh ‘bi kịch của tài nguyên chung’ là sai lầm và thức tỉnh khỏi thiên đường tiêu dùng. Ai cũng là một nhà hoạt động trước những thách thức sinh thái ngày nay.
 
+![](img/index/vi-000.jpg){.vix}
+
+::: {.figcap}
+Liên hoan Copyleft 2008: ‘Hãy làm đúng, hãy copyleft’ · Không rõ tác giả, nguồn: www.bibliotecarezzo.it
+:::
+
+![](img/index/vi-001.jpg){.vix}
+
+::: {.figcap}
+Lá cờ “Copyleft Commies” · Minh hoạ: Xeni Jardin. Nguồn: boingboing.net/2005/01/05/bill_gates_free_cult.html
+:::
+
+![](img/index/vi-002.jpg){.vix}
+
+::: {.figcap}
+Copyleft ở Hy Lạp · Không rõ tác giả, nguồn: www.copyleft.gr
+:::
+
+![](img/index/vi-003.jpg){.vix}
+
+::: {.figcap}
+Creative Commies · Minh hoạ: Jaime nguồn: www.boingboing.net/2005/01/06/creative_commies.html
+:::
+
+![](img/index/vi-004.jpg){.vix}
+
+::: {.figcap}
+Copyleft trên Indymedia · Không rõ tác giả, nguồn: www.indymedia.ie
+:::
+
+![](img/index/vi-005.jpg){.vix}
+
+::: {.figcap}
+Hội nghị MyCreativity, Amsterdam 2006 · Không rõ tác giả
+:::
+
+![](img/index/vi-006.jpg){.vix}
+
+::: {.figcap}
+Fundación Copyleft, Madrid · Nguồn: www.mediateletipos.net
+:::
+
+![](img/index/vi-007.jpg){.vix}
+
+::: {.figcap}
+Bắt cóc sở hữu trí tuệ · Nguồn: www.p2p-blog.com/index.php?blogid=1&archive=2007-06
+:::
+
+![](img/index/vi-008.jpg){.vix}
+
+::: {.figcap}
+Anarcopy · Minh hoạ: Roderick Long (‘Either intellectual property means slavery, or it means nothing at all.’)
+:::
+
+![](img/index/vi-009.jpg){.vix}
+
+::: {.figcap}
+No Copyright · Không rõ tác giả, nguồn: commons.wikimedia.org/wiki/file:nocopyright.png
+:::
+
+![](img/index/vi-010.jpg){.vix}
+
+::: {.figcap}
+Biểu tượng cướp biển copyleft · Không rõ tác giả
+:::
+
 ## Thẩm mỹ: 2D
 
 Những lớp 2D tạo nên các bộ phận rất tốt cho vật thể 3D. Dựa trên các nguyên lý của thiết kế mô-đun và kiến trúc, một chiếc máy cắt laser cho phép sản xuất đủ loại mô hình phức tạp lẫn các vật thể cỡ lớn. Các xưởng cộng đồng đưa công nghệ này đến với mọi người. Điều đó không chỉ mang lại vô vàn niềm vui đầy sáng tạo, mà còn vô cùng nghiêm túc trong việc hỗ trợ chế tạo tay chân giả tự làm (DIY) ở những nơi trên thế giới mà dịch vụ y tế chuyên nghiệp không đáp ứng được. Học một tay nghề như thế rất có thể sẽ trở thành điều thiết yếu đối với tất cả chúng ta trong tương lai gần của nền kinh tế sửa chữa.
+
+![](img/index/vi-011.jpg){.vix}
+
+::: {.figcap}
+Quả táo “Bite Me” của Proef Amsterdam · Ảnh: Michael Pelletier
+:::
+
+![](img/index/vi-012.jpg){.vix}
+
+::: {.figcap}
+Box Creator của David Sjunnesson · Ảnh: David Sjunnesson
+:::
+
+![](img/index/vi-013.jpg){.vix}
+
+::: {.figcap}
+Khoá thắt lưng hình mèo của Zelda Beauchampet · Ảnh: Joost van Brug
+:::
+
+![](img/index/vi-014.jpg){.vix}
+
+::: {.figcap}
+Đèn gối của Mani Zamani · Ảnh: Mani Zamani
+:::
+
+![](img/index/vi-015.jpg){.vix}
+
+::: {.figcap}
+Cá khắc cháy lên thịt gà, Proef Amsterdam · Ảnh: Marije Vogelzang, www.proefamsterdam.nl
+:::
+
+![](img/index/vi-016.jpg){.vix}
+
+::: {.figcap}
+Thử nghiệm của Fab Lab Barcelona · Ảnh: Fab Lab Barcelona, fablabbcn.org
+:::
+
+![](img/index/vi-017.jpg){.vix}
+
+::: {.figcap}
+Vòng cổ mô-đun, cuộc thi thiết kế trang sức Ponoko · Mujoyas, www.etsy.com/shop/mujoyas
+:::
+
+![](img/index/vi-018.jpg){.vix}
+
+::: {.figcap}
+Phong cảnh của Fab Lab Barcelona · Ảnh: Fab Lab Barcelona, fablabbcn.org
+:::
+
+![](img/index/vi-019.jpg){.vix}
+
+::: {.figcap}
+Đồ bơi một mảnh của Elisabeth Droog · Ảnh: Elisabeth Droog
+:::
+
+![](img/index/vi-020.jpg){.vix}
+
+::: {.figcap}
+Bộ trang phục cắt laser của Kirsten Enkelmann · Ảnh: Kirsten Enkelmann
+:::
+
+![](img/index/vi-021.jpg){.vix}
+
+::: {.figcap}
+Thử nghiệm raster của Koen Mostert · Ảnh: Xander Gregorowitsch
+:::
 
 ## Thẩm mỹ: 3D
 
 Thiết kế tạo sinh thường hiện hình trong những vật thể mang dáng dấp fractal được chế tạo bằng máy phay CNC và máy in 3D. Không chỉ dành cho những tín đồ say mê công nghệ, chúng còn hữu ích khi bạn cần thay thế một linh kiện cho chiếc máy hút bụi cũ kỹ không còn đặt mua được nữa. Máy in 3D mang lại khả năng in các bộ phận và cụm lắp ráp từ nhiều vật liệu có tính chất cơ học và vật lý khác nhau chỉ trong một lần dựng duy nhất. Bản thân công nghệ tự sinh ra thứ thẩm mỹ của riêng nó. Ở một khía cạnh nào đó, điều này gợi nhớ đến những ngày đầu của Flash, hay nói cách khác, cả nghề thêu thùa.
 
+![](img/index/vi-022.jpg){.vix}
+
+::: {.figcap}
+Cấu trúc tạo sinh in 3D · Ảnh: Elodode Beregszaszi ➝ www.flickr.com/Photos/popupology
+:::
+
+![](img/index/vi-023.jpg){.vix}
+
+::: {.figcap}
+Cấu trúc tạo sinh in 3D · Ảnh: Mattl ➝ www.flickr.com/Photos/lewis
+:::
+
+![](img/index/vi-024.jpg){.vix}
+
+::: {.figcap}
+Cấu trúc tạo sinh in 3D · Ảnh: Sarah le Clercl➝ www.flickr.com/Photos/sarah_jane
+:::
+
+![](img/index/vi-025.jpg){.vix}
+
+::: {.figcap}
+Cấu trúc tạo sinh in 3D · Ảnh: Windell Oskay➝ www.flickr.com/Photos/oskay
+:::
+
+![](img/index/vi-026.jpg){.vix}
+
+::: {.figcap}
+Cấu trúc tạo sinh in 3D · Ảnh: Hung Che Lin➝ www.flickr.com/Photos/erichlin
+:::
+
+![](img/index/vi-027.jpg){.vix}
+
+::: {.figcap}
+Cấu trúc tạo sinh in 3D · Ảnh: Robin Capper➝ www.flickr.com/Photos/robinzblog , 3d-print by Gonzalo Martinez
+:::
+
+![](img/index/vi-028.jpg){.vix}
+
+::: {.figcap}
+Cấu trúc tạo sinh in 3D · Ảnh: Colby Jordan➝ www.flickr.com/Photos/kolebee
+:::
+
+![](img/index/vi-029.jpg){.vix}
+
+::: {.figcap}
+Cấu trúc tạo sinh in 3D · Ảnh: Martin Kleppe ➝ www.flickr.com/Photos/aemkei
+:::
+
+![](img/index/vi-030.jpg){.vix}
+
+::: {.figcap}
+Nhẫn thiết kế bằng thuật toán tạo sinh dùng mã di truyền · Design: Michal Piasecki, Krystian Kwiecinïski — Ảnh: lupispuma, alexander karelly
+:::
+
+![](img/index/vi-031.jpg){.vix}
+
+::: {.figcap}
+Cấu trúc tạo sinh in 3D · Ảnh: core.formula @ flickr
+:::
+
+![](img/index/vi-032.jpg){.vix}
+
+::: {.figcap}
+Mô hình khoa học in 3D · Ảnh: Michael Forster Rothbart, University of Wisconsin-Madison
+:::
+
 ## Amateurissimo
 
 Sự phân biệt giữa người chuyên nghiệp và người nghiệp dư chẳng phải rất kỳ lạ sao? Để chế tạo một chiếc xe đua drag đòi hỏi tay nghề cao hơn mức trung bình rất nhiều. Sự tham gia của người nghiệp dư bảo đảm sự tồn tại của tri thức phi chính quy và là một lực lượng quan trọng trong thiết kế mở. Thái độ phóng khoáng và giàu tính vui chơi dễ dàng san phẳng những rào cản kỹ thuật phức tạp, tìm thấy biểu đạt tột đỉnh ở tinh thần amateurissimo, tạo nên những biểu hiện cầu kỳ kiểu baroque nhất của văn hoá tự làm (DIY). Khi công việc và đời sống riêng tư ngày càng đan xen vào nhau, amateurissimo sẽ tạo nên một sức mạnh thị trường giàu tính đổi mới bậc nhất, với YouTube là động cơ thúc đẩy nó.
+
+![](img/index/vi-033.jpg){.vix}
+
+::: {.figcap}
+Bản nhại bị cấm của người dân Bắc Kinh về đêm hội CCTV, Trung Quốc · Nguồn: globalvoicesonline.org/2009/02/05/china-shanzhai-spring-festival-blocked/
+:::
+
+![](img/index/vi-034.jpg){.vix}
+
+::: {.figcap}
+Bản nhại bị cấm của người dân Bắc Kinh về đêm hội CCTV, Trung Quốc · Nguồn: globalvoicesonline.org/2009/02/05/china-shanzhai-spring-festival-blocked/
+:::
+
+![](img/index/vi-035.jpg){.vix}
+
+::: {.figcap}
+Bạn, trong vai Tony Stark, trong vai Iron Man · Jamo G ➝ www.instructables.com/id/you-as-tony-stark-as-iron-man-a-costume/
+:::
+
+![](img/index/vi-036.jpg){.vix}
+
+::: {.figcap}
+Tai yêu tinh · Laminterious ➝ www.instructables.com/id/body-mod-elf-ears
+:::
+
+![](img/index/vi-037.jpg){.vix}
+
+::: {.figcap}
+Tự chọn bà cụ đan len cho mình · Meredith Swaine, ‘the knitting nanny’
+:::
+
+![](img/index/vi-038.jpg){.vix}
+
+::: {.figcap}
+Độ vỏ máy: PC hoá thành nhân vật hoạt hình · Luis Ricardo ➝ www.flickr.com/Photos/lricardo75
+:::
+
+![](img/index/vi-039.jpg){.vix}
+
+::: {.figcap}
+Độ vỏ máy: PC hoá thành xe đồ chơi · Luis Ricardo ➝ www.flickr.com/Photos/lricardo75
+:::
+
+![](img/index/vi-040.jpg){.vix}
+
+::: {.figcap}
+Robofanatics: robot quầy bar di động · Jamiep ➝ www.instructables.com/id/build-a-mobile-bar-bar2d2
+:::
+
+![](img/index/vi-041.jpg){.vix}
+
+::: {.figcap}
+Robofanatics: IndividualityBot · Artqney ➝ www.instructables.com/id/individuality-bot
+:::
+
+![](img/index/vi-042.jpg){.vix}
+
+::: {.figcap}
+Độ bánh xe · Không rõ tác giả
+:::
+
+![](img/index/vi-043.jpg){.vix}
+
+::: {.figcap}
+Độ lò nướng · Espen klem→ www.flickr.com/people/eklem/
+:::
 
 ## Kiến trúc
 
 Bộ giao diện đồ hoạ điện thoại cho nhà phát triển –\> Ponoko
 
 Thiết kế bởi: [Teehan+Lax](http://www.teehanlax.com)
+
+![](img/index/vi-044.jpg){.vix}
+
+::: {.figcap}
+Bộ giao diện điện thoại cho lập trình viên · Thiết kế: Teehan+Lax
+:::
+
+![](img/index/vi-045.jpg){.vix}
+
+::: {.figcap}
+Bộ giao diện Android cho lập trình viên · Thiết kế:Pavel Macek
+:::
 
 ## Bản vẽ thiết kế
 
@@ -2474,13 +2750,171 @@ Shades of Wood, chi tiết
 
 Shades of Wood, đèn do Jorn van Eck và Overtreders-W thiết kế
 
+![](img/index/vi-046.jpg){.vix}
+
+::: {.figcap}
+SHADES OF WOOD, BLUEPRINT DETAIL
+:::
+
+![](img/index/vi-047.jpg){.vix}
+
+::: {.figcap}
+SHADES OF WOOD, BLUEPRINT DETAIL
+:::
+
+![](img/index/vi-048.jpg){.vix}
+
+::: {.figcap}
+SHADES OF WOOD, BLUEPRINT DETAIL
+:::
+
+![](img/index/vi-049.jpg){.vix}
+
+::: {.figcap}
+SHADES OF WOOD, INSTRUCTION
+:::
+
+![](img/index/vi-050.jpg){.vix}
+
+::: {.figcap}
+SHADES OF WOOD, DETAIL
+:::
+
+![](img/index/vi-051.jpg){.vix}
+
+::: {.figcap}
+SHADES OF WOOD, DETAIL
+:::
+
+![](img/index/vi-052.jpg){.vix}
+
+::: {.figcap}
+SHADES OF WOOD, DETAIL
+:::
+
+![](img/index/vi-053.jpg){.vix}
+
+::: {.figcap}
+SHADES OF WOOD, LAMP BY JORN VAN ECK AND OVERTREDERS-W
+:::
+
+![](img/index/vi-054.jpg){.vix}
+
 ## Đồng sáng tạo
 
 Nghệ thuật cộng đồng thời cổ đại chẳng phải xoay quanh đồng sáng tạo đó sao? Những người nông dân chẳng phải đã đồng sáng tạo khi cùng nhau canh tác trên tài nguyên chung (commons) sao? Có phải sản xuất hàng loạt đã tước đi tâm thế đồng sáng tạo? Có phải cuộc cách mạng số đã khôi phục niềm khao khát đó? Liệu việc khôi phục đồng sáng tạo có tiềm năng thay đổi thế giới theo hướng tốt đẹp hơn không? Thợ mỏ có đồng sáng tạo không, hay giới ngân hàng thì sao? Đồng sáng tạo là một phương thức để con người giành lại khả năng tự thiết kế cuộc sống và môi trường xung quanh mình. Cuốn sách này là một minh chứng cho các cách tiếp cận mang tính hợp tác: hãy để đồng sáng tạo lan rộng vào càng nhiều lĩnh vực của đời sống càng tốt.
 
+![](img/index/vi-055.jpg){.vix}
+
+::: {.figcap}
+Dựng một cấu trúc phức tạp · Ảnh: ANDREW SCOTT WWW.FLICKR.COM/PHOTOS/AFSART/
+:::
+
+![](img/index/vi-056.jpg){.vix}
+
+::: {.figcap}
+Đừng thử làm một mình! · ‘SWELL’, DESIGN AND Ảnh: ANDREW SCOTT
+:::
+
+![](img/index/vi-057.jpg){.vix}
+
+::: {.figcap}
+Chỉ cần người, bút dạ và… một tấm bảng lật! · Ảnh: WAAG SOCIETY
+:::
+
+![](img/index/vi-058.jpg){.vix}
+
+::: {.figcap}
+Trẻ con lúc nào cũng đồng sáng tạo · Ảnh: JIMMY FLINK - WWW.FLICKR.COM/PHOTOS/JIMMYROQ
+:::
+
+![](img/index/vi-059.jpg){.vix}
+
+::: {.figcap}
+BarCamp: hội thảo do người tham dự tạo ra, còn gọi là ‘unconference’ · ARTWORK BARCAMP SHANGHAI 2010 @ XINDANWEI, không rõ tác giả
+:::
+
+![](img/index/vi-060.jpg){.vix}
+
+::: {.figcap}
+Xindanwei (‘đơn vị làm việc mới’), chốn nương thân cho người làm tự do · Ảnh: CHEN XU / XINDANWEI
+:::
+
+![](img/index/vi-061.jpg){.vix}
+
+::: {.figcap}
+Cuốn sách này được đồng sáng tạo ngay từ đầu · (UN)LIMITED DESIGN BOOK WORKSHOP AT DMY BERLIN. Ảnh: MATT COTTAM
+:::
+
+![](img/index/vi-062.jpg){.vix}
+
+::: {.figcap}
+JSF: đồng sáng tạo không phải lúc nào cũng êm đẹp · U.S. AIR FORCE, PHOTO BY SENIOR AIRMAN JULIANNE SHOWALTER
+:::
+
+![](img/index/vi-063.jpg){.vix}
+
+::: {.figcap}
+Cho những ai nghĩ đồng sáng tạo chẳng đi đến đâu · READ ALL ABOUT TUX, THE PENGUIN: EN.WIKIPEDIA.ORG/WIKI/TUX
+:::
+
+![](img/index/vi-064.jpg){.vix}
+
+::: {.figcap}
+Đồng sáng tạo giống như chơi nhạc · Ảnh: GERARDO LAZZARI
+:::
+
+![](img/index/vi-065.jpg){.vix}
+
+::: {.figcap}
+Những nông dân canh tác trên đất chung có đồng sáng tạo không? · THOMAS SIDNEY COOPER: ‘IN THE CANTERBURY MEADOWS’
+:::
+
 ## Cộng đồng
 
 Cộng đồng có lẽ là mặt đối lập của người tiêu dùng; người tiêu dùng nhận mọi thứ được sản xuất hàng loạt cho mình như những thực thể đơn lẻ, trong khi cộng đồng chủ động hành động và đưa ra những lựa chọn có ý thức hơn. Các tập thể có xu hướng tự giải phóng dễ dàng hơn các cá nhân, và internet là một chất xúc tác đầy uy lực. Kể từ khi mạng lưới ấy trỗi dậy, số lượng và sự đa dạng của các cộng đồng đã bùng nổ, dù theo chiều hướng tốt hay xấu. Sự thương mại hoá các cộng đồng trực tuyến lại phản chiếu bằng sự hồi sinh của các cộng đồng ngoại tuyến. Cùng nhau nấu ăn có thể tạo nên một dạng năng lực hành động tập thể quan trọng.
+
+![](img/index/vi-066.jpg){.vix}
+
+::: {.figcap}
+Instructables.com · SCREENSHOT INSTRUCTABLES.COM
+:::
+
+![](img/index/vi-067.jpg){.vix}
+
+::: {.figcap}
+Instructable: đèn IKEA cỡ lớn của Daniel Saakes · Ảnh: THIJS JANSSEN
+:::
+
+![](img/index/vi-068.jpg){.vix}
+
+::: {.figcap}
+Instructable: ghế làm từ thùng phuy 55 gallon tái chế của monkeybrad · Ảnh: THIJS JANSSEN
+:::
+
+![](img/index/vi-069.jpg){.vix}
+
+::: {.figcap}
+Súp cộng đồng · Ảnh: ARNE HENDRIKS
+:::
+
+![](img/index/vi-070.jpg){.vix}
+
+::: {.figcap}
+Cuộc thi bánh phô mai do đám đông cùng làm · Ảnh: BAS VAN ABEL
+:::
+
+![](img/index/vi-071.jpg){.vix}
+
+::: {.figcap}
+Nhà hàng Instructables tại FAB 6 · Ảnh: JEAN BAPTISTE LABRUNE
+:::
+
+![](img/index/vi-072.jpg){.vix}
+
+::: {.figcap}
+Nhà hàng Instructables: khâu dựng · Ảnh: ARNE KUILMAN
+:::
 
 ## Creative Commons
 
@@ -2488,9 +2922,51 @@ Creative Commons giải quyết những vấn đề cũng như khai thác các k
 
 Bạn có thể tìm hiểu thêm thông tin về Creative Commons tại [creativecommons.org](http://creativecommons.org "http://creativecommons.org").
 
+![](img/index/vi-073.jpg){.vix}
+
+::: {.figcap}
+Lawrence Lessig · Ảnh: JOI ITO, JOI.ITO.COM
+:::
+
 ## Huy động đám đông (crowdsourcing)
 
 Huy động đám đông (crowdsourcing) là một phương thức để những cộng đồng hình thành ngẫu hứng cùng làm việc với nhau: một kiểu hợp tác dạng thân rễ. Các cá nhân tự nguyện đảm nhận vai trò như một điểm ảnh trong bức hình; một phần của chuỗi DNA mã hoá cho một chức năng được thiết lập từ xa nhằm tạo nên hoặc duy trì tổng thể. Trong nền kinh tế quà tặng kết nối mạng, bất kỳ ai cũng có thể là một tế bào ngủ ngầm đầy tiềm năng. Những nỗ lực hợp tác như thế nằm trong một nền văn hoá đang lớn mạnh của các cá nhân cùng đóng góp vào một thế giới có tài nguyên chung (commons) xã hội vững mạnh hơn — về bản chất gắn liền với loại năng lực hành động xã hội mà thiết kế mở mang lại.
+
+![](img/index/vi-074.jpg){.vix}
+
+::: {.figcap}
+Một ví dụ sớm về crowdsourcing: Từ điển Oxford · Ảnh: LIZ WEST — WWW.FLICKR.COM/PHOTOS/53133240@N00
+:::
+
+![](img/index/vi-075.jpg){.vix}
+
+::: {.figcap}
+One Frame of Fame, Roel Wouters, 2010 · ONE FRAME OF FAME: MUSIC VIDEO PROJECT FOR SONG MORE IS LESS BY C-MON & KYPSKI — HTTP://ONEFRAMEOFFAME.COM
+:::
+
+![](img/index/vi-076.jpg){.vix}
+
+::: {.figcap}
+Ten Thousand Cents, do 10.000 nghệ sĩ ẩn danh vẽ, 2008 · AARON KOBLIN AND TAKASHI KAWASHIMA — HTTP://WWW.TENTHOUSANDCENTS.COM
+:::
+
+![](img/index/vi-077.jpg){.vix}
+
+::: {.figcap}
+Mechanical Turk, một chợ việc làm · AMAZON MECHANICAL TURK — WWW.MTURK.COM
+:::
+
+![](img/index/vi-078.jpg){.vix}
+
+::: {.figcap}
+The Million Dollar Homepage, Alex Tew, 2005 · ALEX TEW — WWW.MILLIONDOLLARHOMEPAGE.COM
+:::
+
+![](img/index/vi-079.jpg){.vix}
+
+::: {.figcap}
+Làm vườn du kích · KIRAINET.COM — A GEEK IN JAPAN
+:::
 
 ## Nhà thiết kế
 
@@ -2498,77 +2974,1121 @@ Rough and Ready, Tord Boontje (1998) — “Về bản chất, đó là tiền t
 
 Ảnh: Annabel Elston ➝ [TORDBOONTJE.COM](HTTP://TORDBOONTJE.COM "HTTP://TORDBOONTJE.COM")
 
+![](img/index/vi-080.jpg){.vix}
+
+::: {.figcap}
+Rough and Ready, Tord Boontje (1998): “Về cơ bản nó là tiền thân của thiết kế mở” · Ảnh: ANNABEL ELSTON ➝ TORDBOONTJE.COM
+:::
+
+![](img/index/vi-081.jpg){.vix}
+
+::: {.figcap}
+Arm Chair (2008) và Bone Chair (2006) của Joris Laarman: “Phiên bản mã nguồn mở của tác phẩm cho mọi người. Đó là mục tiêu của tôi” · Ảnh: JORIS LAARMAN LAB ➝ WWW.JORISLAARMAN.COM
+:::
+
+![](img/index/vi-082.jpg){.vix}
+
+::: {.figcap}
+Hack Chair, Ronen Kadushin (2009): “Chiếc ghế chứa xung đột. Có chút giận dữ trong nó” · Ảnh: CHANAN STRAUSS ➝ WWW.RONEN-KADUSHIN.COM
+:::
+
 ## Tự làm (DIY)
 
 Chúng ta đang sống trong một quãng ngắn ngủi của lịch sử nhân loại khi tự làm (DIY) là một lựa chọn — nếu đặt cạnh hàng nghìn năm quá khứ mặc định phải tự làm và hàng nghìn năm tương lai cũng mặc định tự làm, chưa kể đại đa số cư dân trên hành tinh ngay lúc này, những người mà với họ thuật ngữ ấy hoàn toàn thừa thãi. Cũng như công nghệ chế tạo hàng loạt hiện đại đã sản sinh ra thuật ngữ DIY, công nghệ chế tạo ngang hàng hiện đại có thể sẽ lại khiến nó biến mất. Tối nay tự đan lấy chiếc xe hơi của mình, hay độ lại đồ nội thất bằng lò vi sóng thì sao nhỉ?
+
+![](img/index/vi-083.jpg){.vix}
+
+::: {.figcap}
+Máy khoan cầm tay đầu tiên của Black & Decker, 1916 · Nguồn: BLACK & DECKER
+:::
+
+![](img/index/vi-084.jpg){.vix}
+
+::: {.figcap}
+Máy khoan cho thị trường tiêu dùng, 2010 · Ảnh: MIKE NEILSON
+:::
+
+![](img/index/vi-085.jpg){.vix}
+
+::: {.figcap}
+Phong trào Arts & Crafts · Nguồn: THE DAILY BUNGALOW @ FLICKR
+:::
+
+![](img/index/vi-086.jpg){.vix}
+
+::: {.figcap}
+Bản nhại IKEA · Không rõ tác giả
+:::
+
+![](img/index/vi-087.jpg){.vix}
+
+::: {.figcap}
+Siêu thị vật liệu xây dựng · Ảnh: THOMAS VAN DE WEERT
+:::
+
+![](img/index/vi-088.jpg){.vix}
+
+::: {.figcap}
+DIY thành văn hoá DIY: Tuyên ngôn quyền của người làm (Maker’s Bill of Rights) · Minh hoạ: JAMES PROVOST ➝ WWW.JAMESPROVOST.COM
+:::
 
 ## Thiết kế tải về được
 
 Ngày trước, The Pirate Bay từng là một dịch vụ chia sẻ tệp ngang hàng (P2P) khét tiếng, được dùng để trao đổi trái phép các tệp CAD sản phẩm của những thương hiệu toàn cầu như Mercedes, Apple và Gucci, rồi nạp thẳng vào chiếc lò vi sóng 3D trong mỗi hộ gia đình để tự thay thế phụ tùng xe hơi, máy tính cá nhân hay quần áo. Nó chỉ trở nên hợp pháp trở lại khi chính phủ thế giới đánh thuế tiêu thụ rất cao lên chất liệu lỏng dùng để sao chép các bản in 3D đó. Nếu đây thực sự là tương lai của chúng ta, nếu các tệp kỹ thuật số dễ dàng được phân phối và biến thành sản phẩm vật lý đến thế, thì kỷ nguyên hậu công nghiệp sẽ đi về đâu?
 
+![](img/index/vi-089.jpg){.vix}
+
+::: {.figcap}
+Khăn choàng đan siêu nhỏ CoolPlus của Marina Toeters · Ảnh: MAARTEN VAN DER MEER ➝ WWW.MAARTENVANDERMEER.NL
+:::
+
+![](img/index/vi-090.jpg){.vix}
+
+::: {.figcap}
+Mẫu cắt laser cho khăn choàng · Ảnh: MAARTEN VAN DER MEER ➝ WWW.TOETERS.NET
+:::
+
+![](img/index/vi-091.jpg){.vix}
+
+::: {.figcap}
+Kính râm cắt laser làm bằng Magic Box, Studio Ludens · Ảnh: WOUTER WALMINK & STUDIO:LUDENS ➝ WWW.STUDIOLUDENS.COM
+:::
+
+![](img/index/vi-092.jpg){.vix}
+
+::: {.figcap}
+Bát hoa quả 128 của Silvie van de Loo · PRODUCT: WWW.SEMDESIGN.NL – Ảnh: NORBERT WAALBOER ➝ WWW.DEBESTEFOTOGRAAF.NL
+:::
+
+![](img/index/vi-093.jpg){.vix}
+
+::: {.figcap}
+Hộp gỗ làm bằng Magic Box · Ảnh: WOUTER WALMINK & STUDIO:LUDENS ➝ WWW.WALMINK.COM
+:::
+
 ## Sự kiện
 
 Càng dành nhiều thời gian trực tuyến, chúng ta càng muốn chia sẻ trực tiếp mặt đối mặt nhiều hơn. Giao tiếp trở nên dày đặc hơn nhờ công nghệ, và chúng ta lại đẩy cường độ giao tiếp lên cao hơn vì chính chúng ta cũng đang bị đẩy vào guồng quay ấy. Cách thức trình bày cũng thay đổi, bởi ngày càng nhiều hoạt động văn hoá mang tính thực hành trực tiếp và hướng tới quy trình. Do đó, chúng ta cần thêm nhiều hội hè và lễ hội để tôn vinh thiết kế hợp tác và thiết kế mở. Trước kia ta thường đi xem triển lãm hay nghe hoà nhạc, nhưng vì nay chính chúng ta là triển lãm, chính chúng ta là người biểu diễn, nên đủ kiểu tụ họp khác nhau mọc lên nhanh hơn, với hình thức và thành phần tham gia không ngừng biến đổi.
+
+![](img/index/vi-094.jpg){.vix}
+
+::: {.figcap}
+Đại hội của hội hacker lớn nhất châu Âu · CHAOS COMPUTER CLUB ➝ CCC.DE
+:::
+
+![](img/index/vi-095.jpg){.vix}
+
+::: {.figcap}
+Liên hoan nổi tiếng cởi mở với đổi mới trong văn hoá · ARTWORK FOR PICNIC ‘10 ➝ thiết kế:MARTINE EYZENGA, MARCEL KAMPMAN, WWW.KAMPMAN.NL , PICNICNETWORKS.ORG
+:::
+
+![](img/index/vi-096.jpg){.vix}
+
+::: {.figcap}
+HAR ’09: khởi động cuộc thi (Un)limited Design · LOGO HACKIN AT RANDOM ➝ thiết kế:HELEEN KLOPPER➝ HAR2009.ORG
+:::
+
+![](img/index/vi-097.jpg){.vix}
+
+::: {.figcap}
+Guzman, biểu trưng của Roböxotica, sự kiện cho robot pha cocktail · ORIGINAL DRAWING LOGO BY RICHARD WIENTZEK ➝ WWW.ROBOEXOTICA.ORG
+:::
+
+![](img/index/vi-098.jpg){.vix}
+
+::: {.figcap}
+Buổi gặp mặt thường niên của cộng đồng Fab Lab · PHOTO AND DESIGN: FIONA VAN DER GEIJN, ‘FAB 6 BAG’ ➝ FAB6.NL
+:::
+
+![](img/index/vi-099.jpg){.vix}
+
+::: {.figcap}
+(Un)limited Dutch Design tại DMY Makerlab, Berlin · ARTWORK (UN)LIMITED DUTCH thiết kế:ERIK NAP
+:::
+
+![](img/index/vi-100.jpg){.vix}
+
+::: {.figcap}
+Thiết kế poster tạo sinh cho Make Art, Pháp · MAKE ART ➝ MAKEART.GOTO10.ORG/2010/?PAGE=POSTERS
+:::
+
+![](img/index/vi-101.jpg){.vix}
+
+::: {.figcap}
+Ở khắp nơi và mọi lúc: Maker Faire · MAKE ➝ WWW.MAKERFAIRE.COM
+:::
+
+![](img/index/vi-102.jpg){.vix}
+
+::: {.figcap}
+Chợ thành phố Thiết kế mở: sáng tạo và óc phát minh tha hồ bay nhảy · Ảnh: CHRISTOPHER DOERING, JAY COUSINS, AND DANIELA MARZAVAN, OF OPEN DESIGN CITY, BERLIN
+:::
+
+![](img/index/vi-103.jpg){.vix}
+
+::: {.figcap}
+Khám phá thiết kế mở cho một triển lãm ở Bỉ · ARTWORK: INTRASTRUCTURES.NET
+:::
+
+![](img/index/vi-104.jpg){.vix}
+
+::: {.figcap}
+Trưng bày thiết kế trong thời hậu công nghiệp · EXHIBITION CURATED BY PAUL ATKINSON, FOR HUB: NATIONAL CENTRE FOR CRAFT & DESIGN
+:::
 
 ## Toàn cầu hoá
 
 Phần lớn hàng tiêu dùng của thế giới được sản xuất tại Trung Quốc. Phần lớn các khoản nợ của chúng ta được tạo ra ở Mỹ. Phần lớn thịt và đậu nành chúng ta ăn đến từ Mỹ Latinh. Liệu chủ nghĩa tư bản tân tự do rốt cuộc có thể duy trì nổi một thế giới thực sự toàn cầu hoá với duy nhất một nền kinh tế tích hợp không? Một nền kinh tế thị trường tự do còn tự do đến mức nào khi chỉ còn lại duy nhất một thị trường? Liệu có khả năng từ khoảnh khắc đó, cả hành tinh bỗng dưng sẽ đón nhận thiết kế và đổi mới sáng tạo theo hướng hợp tác và mở hay không?
 
+![](img/index/vi-105.jpg){.vix}
+
+::: {.figcap}
+Thương hiệu toàn cầu · Ảnh: RICHARD ALLAWAY
+:::
+
+![](img/index/vi-106.jpg){.vix}
+
+::: {.figcap}
+Di cư hàng loạt · Ảnh: PHILIPPE LEROYER ➝ WWW.FLICKR.COM/PHOTOS/PHILIPPELEROYER
+:::
+
+![](img/index/vi-107.jpg){.vix}
+
+::: {.figcap}
+Thuê ngoài · Ảnh: MARISSA ORTON
+:::
+
+![](img/index/vi-108.jpg){.vix}
+
+::: {.figcap}
+Phi toàn cầu-địa phương hoá · MC DONALD’S INDIA
+:::
+
+![](img/index/vi-109.jpg){.vix}
+
+::: {.figcap}
+Thảm Afghanistan · Ảnh: GREG SCRATCHLEY ➝ WWW.FLICKR.COM/PHOTOS/SCRATCH/119524328
+:::
+
+![](img/index/vi-110.jpg){.vix}
+
+::: {.figcap}
+Viên bi xanh (Blue Marble), 1972 · ASTRONAUT PHOTOGRAPH AS17-148-22727, A.K.A. THE BLUE MARBLE PICTURE, TAKEN ON DECEMBER 7, 1972. Nguồn: NASA JOHNSON SPACE CENTER
+:::
+
+![](img/index/vi-111.jpg){.vix}
+
+::: {.figcap}
+Những thị trường mới nổi · BUSINESSWEEK COVER DECEMBER 2004 — BLOOMBERG
+:::
+
 ## Phát minh từ cơ sở
 
 Đổi mới sáng tạo hiện diện ở khắp nơi, lan toả nhờ sức mạnh của Kỷ nguyên Thông tin — không chỉ phân phối thông tin ra khắp toàn cầu và vượt qua các ranh giới văn hoá, mà còn hồi sinh những quan niệm về tri thức phi chính quy và sự chia sẻ. Cùng với nhận thức ngày càng tăng về tình trạng cạn kiệt tài nguyên và nhu cầu tìm kiếm nguồn năng lượng tái tạo, phát minh từ cơ sở sẽ được giới khoa học và thương mại nhìn nhận nghiêm túc hơn. Một tên gọi khác cho phát minh từ cơ sở đơn giản có thể là đổi mới sáng tạo vừa túi tiền (phục vụ cả nhu cầu thiết yếu lẫn vui chơi).
+
+![](img/index/vi-112.jpg){.vix}
+
+::: {.figcap}
+Xe đạp tre của Bamboosero · ERIK (HASH) HERSMAN ➝ WWW.FLICKR.COM/PEOPLE/WHITEAFRICAN
+:::
+
+![](img/index/vi-113.jpg){.vix}
+
+::: {.figcap}
+Đèn chạy pin tự làm · ERIK (HASH) HERSMAN ➝ WWW.FLICKR.COM/PEOPLE/WHITEAFRICAN
+:::
+
+![](img/index/vi-114.jpg){.vix}
+
+::: {.figcap}
+Bình đun nước làm từ phế liệu · ERIK (HASH) HERSMAN ➝ WWW.FLICKR.COM/PEOPLE/WHITEAFRICAN
+:::
+
+![](img/index/vi-115.jpg){.vix}
+
+::: {.figcap}
+Máy quay chuột hamster tự động · Nguồn: HERALD POST
+:::
+
+![](img/index/vi-116.jpg){.vix}
+
+::: {.figcap}
+Ý tưởng hay nhất Hà Lan (chương trình truyền hình, SBS6) · HET BESTE IDEE VAN NEDERLAND, SBS6 / SBS BROADCASTING
+:::
+
+![](img/index/vi-117.jpg){.vix}
+
+::: {.figcap}
+Mui xếp cho xe lăn hot rod của Dark Ruby Moon · ERIC OVELGONE (DARKRUBYMOON) ➝ WWW.CAFEPRESS.COM/DARKRUBYMOON
+:::
+
+![](img/index/vi-118.jpg){.vix}
+
+::: {.figcap}
+Thìa hỗ trợ làm riêng của Frenzy · GREGG HORTON ➝ WWW.INSTRUCTABLES.COM/ID/CUSTOM-ASSISTIVE-SPOON
+:::
+
+![](img/index/vi-119.jpg){.vix}
+
+::: {.figcap}
+Fab Lab trên khắp thế giới · Nguồn: WWW.FABACADEMY.ORG
+:::
+
+![](img/index/vi-120.jpg){.vix}
+
+::: {.figcap}
+Thử mạng không dây Fab Fi ở Afghanistan · Ảnh: KEITH BERKOBEN
+:::
+
+![](img/index/vi-121.jpg){.vix}
+
+::: {.figcap}
+Fab Lab Boston · Ảnh: FAB LAB BOSTON
+:::
+
+![](img/index/vi-122.jpg){.vix}
+
+::: {.figcap}
+Fab Lab di động · Nguồn: WEB.MIT.EDU/SPOTLIGHT/MOBILE-FABLAB
+:::
 
 ## Hack
 
 Hack là khái niệm đã quá quen thuộc, bắt nguồn từ những ngày đầu của ngành máy tính. Hack là khám phá và thấu hiểu các hệ thống cũng như sản phẩm, rồi chỉnh sửa và cá nhân hoá chúng. Xét như một chiến lược, hack là một hiện tượng toàn cầu. Có vô vàn thứ có thể bị hack, từ chính trị ([TheYesMen.org](http://TheYesMen.org "http://TheYesMen.org")) cho đến chiếc Nintendo GameBoy đời mới nhất; một nghệ sĩ hài độc thoại cũng có thể “hack” các câu chuyện cười của đồng nghiệp khác. Bạn thậm chí có thể nói rằng hack đã có tuổi đời lâu ngang lịch sử loài người. Nhưng nói đi cũng phải nói lại: chính giả thuyết này cũng sẵn sàng để bị hack đấy!
 
+![](img/index/vi-123.jpg){.vix}
+
+::: {.figcap}
+Công cụ thời tiền sử từ những hòn đá được “hack” · Ảnh: EL ÁGORA ➝ COMMONS.WIKIMEDIA.ORG
+:::
+
+![](img/index/vi-124.jpg){.vix}
+
+::: {.figcap}
+Công nghệ sinh học: rau củ được “hack” · Ảnh: FOENYX ➝ COMMONS.WIKIMEDIA.ORG
+:::
+
+![](img/index/vi-125.jpg){.vix}
+
+::: {.figcap}
+Tôi đã hack Yahoo và chỉ được cái áo phông xoàng xĩnh này · Ảnh: PREMSHREE PILLAI ➝ WWW.FLICKR.COM/PHOTOS/PREMSHREE
+:::
+
+![](img/index/vi-126.jpg){.vix}
+
+::: {.figcap}
+Biển báo đường bị hack · BRUCE DOWNS
+:::
+
+![](img/index/vi-127.jpg){.vix}
+
+::: {.figcap}
+Halloween ở Viện Công nghệ Massachusetts · PAUL ➝ nguồn: WWW.MITADMISSIONS.ORG/TOPICS/LIFE/HACKS_TRADITIONS/HACK_OR_TREAT.SHTML
+:::
+
+![](img/index/vi-128.jpg){.vix}
+
+::: {.figcap}
+Biểu trưng hacker, dựa trên Game of Life · AUTHOR/OWNER UNKNOWN – nguồn: CATB.ORG
+:::
+
+![](img/index/vi-129.jpg){.vix}
+
+::: {.figcap}
+Tráo hộp phát âm của G.I. Joe và Barbie, The Yes Men · THE YES MEN ➝ THEYESMEN.ORG
+:::
+
+![](img/index/vi-130.jpg){.vix}
+
+::: {.figcap}
+Một chiếc Game Boy mới bên trong chiếc Game Boy cũ · Ảnh: CRTDRONE ➝ WWW.FLICKR.COM/PHOTOS/56035206@N00/SETS/72157624009019424/
+:::
+
+![](img/index/vi-131.jpg){.vix}
+
+::: {.figcap}
+Một chiếc Mac đời đầu chạy OS X · Ảnh: WILLIE LÓPEZ ➝ WWW.FLICKR.COM/PHOTOS/PIXELMANIATIK/2133750549/
+:::
+
+![](img/index/vi-132.jpg){.vix}
+
+::: {.figcap}
+Hacking for Dummies · WWW.ETHICALHACKERGUIDE.COM
+:::
+
+![](img/index/vi-133.jpg){.vix}
+
+::: {.figcap}
+Anonymous · Ảnh: VINCENT DIAMANTE ➝ HTTP://EN.WIKIPEDIA.ORG/WIKI/ANONYMOUS_(GROUP)
+:::
+
 ## Hack thiết kế
 
 Hưởng ứng câu nói của Joseph Beuys, IKEA từng chạy chiến dịch tuyên bố “ai cũng là nhà thiết kế”, tôn vinh những khách hàng được “trang bị tận răng” bằng một chiếc lục giác vặn ốc. Ngày nay, bên cạnh phần mềm, người ta còn hack cả chính trị, quân sự, ẩm thực, DNA, BarbieTM và cả thiết kế nữa. Hack thiết kế không chỉ tạo ra vô số sản phẩm mới được sao chép ngay lập tức, mà còn là một động lực thú vị cho đổi mới sáng tạo — điều thể hiện rõ qua các bản hack trưng bày tại triển lãm *Platform21 = Hacking IKEA*, đồng thời gợi nhớ đến phong trào “hack điện thoại” (phone phreaking) từng truyền cảm hứng cho Steve Wozniak và Steve Jobs sáng lập nên Apple.
+
+![](img/index/vi-134.jpg){.vix}
+
+::: {.figcap}
+Simulacra, bản hack của Bas van Beek · Ảnh: PLATFORM 21 / PREMSELA ➝ WWW.BASVANBEEK.COM
+:::
+
+![](img/index/vi-135.jpg){.vix}
+
+::: {.figcap}
+Platonic Suns, bản hack của Daniel Saakes · Ảnh: PLATFORM 21 / PREMSELA ➝ LOG.SAAKES.NET
+:::
+
+![](img/index/vi-136.jpg){.vix}
+
+::: {.figcap}
+Ölke Bölke, bản hack của Remy & Veenhuizen · Ảnh: PLATFORM 21 / PREMSELA ➝ WWW.REMYVEENHUIZEN.NL
+:::
+
+![](img/index/vi-137.jpg){.vix}
+
+::: {.figcap}
+Lampanbetweentwolandas, bản hack của Studio Plus · Ảnh: PLATFORM 21 / PREMSELA ➝ WWW.WOUTERVANNIEUWENDIJK.NL
+:::
+
+![](img/index/vi-138.jpg){.vix}
+
+::: {.figcap}
+Astrid, bản hack của Lisette Haasnoot · Ảnh: LISETTE HAASNOOT ➝ WWW.LISETTEHAASNOOT.NL
+:::
+
+![](img/index/vi-139.jpg){.vix}
+
+::: {.figcap}
+Astrid, bản hack của Lisette Haasnoot · Ảnh: LISETTE HAASNOOT ➝ WWW.LISETTEHAASNOOT.NL
+:::
+
+![](img/index/vi-140.jpg){.vix}
+
+::: {.figcap}
+Flatpack Re-arranged, bản hack của Kieren Jones · Ảnh: KIEREN JONES ➝ WWW.KIERENJONES.COM
+:::
+
+![](img/index/vi-141.jpg){.vix}
+
+::: {.figcap}
+Flatpack Re-arranged, bản hack của Kieren Jones · Ảnh: KIEREN JONES ➝ WWW.KIERENJONES.COM
+:::
+
+![](img/index/vi-142.jpg){.vix}
+
+::: {.figcap}
+Quan tài IKEA, bản hack của Joe Scanlan · Ảnh: PLATFORM 21 / PREMSELA ➝ WWW.THINGSTHATFALL.COM/JOESCANLAN.PHP
+:::
+
+![](img/index/vi-143.jpg){.vix}
+
+::: {.figcap}
+Hex (vòng cổ chìa lục giác IKEA), bản hack của Cynthia Hathaway · Ảnh: PLATFORM 21 / PREMSELA ➝ WWW.HATHAWAYDESIGNS.ORG
+:::
+
+![](img/index/vi-144.jpg){.vix}
+
+::: {.figcap}
+Túi đi biển, bản hack của Sarah Kueng và Lovis Caputo · Ảnh: SARAH KUENG & LOVIS CAPUTO ➝ WWW.KUENG-CAPUTO.CH
+:::
 
 ## Hello world
 
 Chương trình Hello World theo truyền thống vẫn được dùng để thử nghiệm các ngôn ngữ lập trình mới, bắt đầu từ ngôn ngữ C. Những chiếc còi hiển thị ở đây chính là “Hello World” của phong trào in 3D tự làm (DIY), do Eberhard Rensch thiết kế đầu tiên. Những chiếc còi ấy đã kế thừa vai trò của Hello World. Chúng là một biểu trưng tinh tế cho sự giao tiếp được hiện hình thành vật thể. Nếu lời chào “hello” và chiếc còi tượng trưng cho giao tiếp, thì buổi sơ khai của máy in sinh học tự làm (DIY) sẽ tạo ra biểu tượng gì? Mô dây thanh quản chăng?
 
+![](img/index/vi-145.jpg){.vix}
+
+::: {.figcap}
+Bản vẽ 3D chiếc còi của Eberhard Rensch, Đức · EBERHARD RENSCH ➝ WWW.THINGIVERSE.COM/Ảnh:5199
+:::
+
+![](img/index/vi-146.jpg){.vix}
+
+::: {.figcap}
+Còi in 3D của Anu, Hà Lan · WHISTLE ANU ➝ WWW.THINGIVERSE.COM/DERIVATIVE:2655
+:::
+
+![](img/index/vi-147.jpg){.vix}
+
+::: {.figcap}
+Còi in 3D của Sebastian, Đức · SEBASTIAN ➝ WWW.THINGIVERSE.COM/DERIVATIVE:3243
+:::
+
+![](img/index/vi-148.jpg){.vix}
+
+::: {.figcap}
+Còi in 3D của Dave Menninger, Mỹ · DAVE MENNINGER ➝ WWW.THINGIVERSE.COM/DERIVATIVE:1779
+:::
+
+![](img/index/vi-149.jpg){.vix}
+
+::: {.figcap}
+Còi in 3D của Chris Palmer, Anh · CHRIS PALMER ➝ WWW.THINGIVERSE.COM/DERIVATIVE:1302
+:::
+
+![](img/index/vi-150.jpg){.vix}
+
+::: {.figcap}
+Còi in 3D của Erik de Bruijn, Hà Lan · ERIK DE BRUIJN ➝ WWW.THINGIVERSE.COM/DERIVATIVE:700
+:::
+
+![](img/index/vi-151.jpg){.vix}
+
+::: {.figcap}
+Còi in 3D của Bradley Rigdon, Mỹ · BRADLEY RIGDON ➝ WWW.THINGIVERSE.COM/DERIVATIVE:701
+:::
+
+![](img/index/vi-152.jpg){.vix}
+
+::: {.figcap}
+Còi in 3D của Beak90, Mỹ · BEAK90 ➝ WWW.THINGIVERSE.COM/DERIVATIVE:2959
+:::
+
+![](img/index/vi-153.jpg){.vix}
+
+::: {.figcap}
+Còi in 3D của Siert Wijnia, Hà Lan · SIERT WIJNIA ­➝ WWW.THINGIVERSE.COM/Ảnh:15962
+:::
+
+![](img/index/vi-154.jpg){.vix}
+
+::: {.figcap}
+Còi in 3D của Juan Gonzalez, Tây Ban Nha · JUAN GONZALEZ ➝ WWW.THINGIVERSE.COM/DERIVATIVE:4600
+:::
+
+![](img/index/vi-155.jpg){.vix}
+
+::: {.figcap}
+Hacker Đức in 3D chìa khoá còng tay của cảnh sát Hà Lan · Thiết kế:RAY AKA MR. HANDCUFF, nguồn: TWEAKERS.NET
+:::
+
 ## Tri thức
 
 Việc sản xuất tri thức không còn là lãnh địa độc quyền của khoa học nữa. Khả năng luân chuyển những khối lượng thông tin khổng lồ chỉ bằng một nút bấm đã được dân chủ hoá, ít nhất là ở những khu vực có kết nối mạng mạnh mẽ trên thế giới. Thông tin chúng ta tiếp cận ngày càng mang đậm dấu ấn “Wikipedia hoá” và “Google hoá”, còn tri thức “phi chính quy” thì ngày càng được sản xuất và chia sẻ nhiều hơn. Rất nhiều sáng kiến đã ra đời xoay quanh quan niệm sản xuất tri thức ngang hàng và thay thế, được tiếp sức bởi các cộng đồng mạng cùng nhau chia sẻ cả tri thức lẫn thực hành thực tế.
+
+![](img/index/vi-156.jpg){.vix}
+
+::: {.figcap}
+2001: A Space Odyssey: truyền lại tri thức · CLASSIC INTRODUCTION SCENE FROM STANLEY KUBRICK’S 2001: A SPACE ODYSSEY
+:::
+
+![](img/index/vi-157.jpg){.vix}
+
+::: {.figcap}
+Chia sẻ tri thức: tranh hang Lascaux · Nguồn: COMMONS.WIKIMEDIA.ORG
+:::
+
+![](img/index/vi-158.jpg){.vix}
+
+::: {.figcap}
+Truyền tri thức từ thế hệ này sang thế hệ khác · PHOTO BY JULIAN COCHRANE, 1904; nguồn: ROB OECHSLE COLLECTION
+:::
+
+![](img/index/vi-159.jpg){.vix}
+
+::: {.figcap}
+Sách tri thức · Nguồn: COMMONS.WIKIMEDIA.ORG
+:::
+
+![](img/index/vi-160.jpg){.vix}
+
+::: {.figcap}
+Tấm biển Pioneer: gửi tri thức đến sự sống ngoài Trái Đất · DESIGN: NASA ➝ EN.WIKIPEDIA.ORG/WIKI/PIONEER_PLAQUE
+:::
+
+![](img/index/vi-161.jpg){.vix}
+
+::: {.figcap}
+Cây tri thức · THE FALL OF MAN, JACOB JORDAENS ➝ nguồn: COMMONS.WIKIMEDIA.ORG
+:::
+
+![](img/index/vi-162.jpg){.vix}
+
+::: {.figcap}
+Sức mạnh của Google · ACES4HIRE
+:::
+
+![](img/index/vi-163.jpg){.vix}
+
+::: {.figcap}
+Flåmma: một nhu cầu cơ bản · DESIGN AND IMAGES: HELMUT SMITS – HELMUTSMITS.NL/DESIGN
+:::
+
+![](img/index/vi-164.jpg){.vix}
+
+::: {.figcap}
+Tri thức cũ trong thời nay · DESIGN AND IMAGES: HELMUT SMITS – HELMUTSMITS.NL/DESIGN
+:::
+
+![](img/index/vi-165.jpg){.vix}
+
+::: {.figcap}
+Nhóm lửa bằng sản phẩm IKEA · DESIGN AND IMAGES: HELMUT SMITS – HELMUTSMITS.NL/DESIGN
+:::
+
+![](img/index/vi-166.jpg){.vix}
+
+::: {.figcap}
+Bản hack IKEA của Helmut Smits · DESIGN AND IMAGES: HELMUT SMITS – HELMUTSMITS.NL/DESIGN
+:::
 
 ## Tuyên ngôn
 
 Tính mở hiện vẫn chủ yếu là một lựa chọn, chứ chưa phải trạng thái mặc định. Nếu nó đã là mặc định, ta sẽ chẳng cần đến những bản chỉ dẫn — dù mang màu sắc ý thức hệ hay không. Các nỗ lực ý thức hệ luôn cần đến quy tắc, bộ quy chuẩn ứng xử, sổ tay hướng dẫn, hiến chương, bản công bố, tuyên ngôn — thường rất chuẩn xác và hữu ích, đôi khi lại quá giáo điều (những “bản vẽ thiết kế tập sự”), đôi lúc trung lập, và thỉnh thoảng lại buồn cười đến bất ngờ. Giống như cuộc cách mạng chia sẻ thiết kế số có thể được hiện thực hoá trên khắp thế giới chỉ bằng một nút bấm, sẽ thật tuyệt vời biết bao nếu một bản tuyên ngôn cách mạng cũng tự động có hiệu lực theo mặc định?
 
+![](img/index/vi-167.jpg){.vix}
+
+::: {.figcap}
+1963: Hãy lựa chọn đúng khi làm nhà thiết kế! · FIRST THINGS FIRST, MANIFESTO BY DESIGNER KEN GARLAND
+:::
+
+![](img/index/vi-168.jpg){.vix}
+
+::: {.figcap}
+1986: Hack có lương tâm · Không rõ tác giả, MORE AT: WWW.PHRACK.ORG/ISSUES.HTML?ISSUE=7&ID=3&MODE=TXT
+:::
+
+![](img/index/vi-169.jpg){.vix}
+
+::: {.figcap}
+1998: Hãy cứ bất toàn! · BRUCE MAU ➝ WWW.BRUCEMAUDESIGN.COM
+:::
+
+![](img/index/vi-170.jpg){.vix}
+
+::: {.figcap}
+2005: Hãy làm ra đồ vật! · MAKEZINE ➝ CDN.MAKEZINE.COM/MAKE/MAKERS_RIGHTS.PDF
+:::
+
+![](img/index/vi-171.jpg){.vix}
+
+::: {.figcap}
+2006: Hãy cho không phông chữ! · SCREENSHOT: www.designwritingresearch.org/free_fonts.html
+:::
+
+![](img/index/vi-172.jpg){.vix}
+
+::: {.figcap}
+2009: Hãy rip văn hoá của chính mình! · DVD RIP! A REMIX MANIFESTO ➝ RIPREMIX.COM/
+:::
+
+![](img/index/vi-173.jpg){.vix}
+
+::: {.figcap}
+RIP!: Quá khứ luôn tìm cách kiểm soát tương lai · STILL FROM RIP! A REMIX MANIFESTO ➝ RIPREMIX.COM/
+:::
+
+![](img/index/vi-174.jpg){.vix}
+
+::: {.figcap}
+2010: Làm ngay đi! · Nguồn: SETHGODIN.TYPEPAD.COM/FILES/THELINCHPINMANIFESTO.PDF
+:::
+
+![](img/index/vi-175.jpg){.vix}
+
+::: {.figcap}
+2009: Thôi tái chế, bắt đầu sửa chữa! · PLATFORM 21 — WWW.PLATFORM21.NL/DOWNLOAD/4375
+:::
+
+![](img/index/vi-176.jpg){.vix}
+
+::: {.figcap}
+Làm vườn du kích, một bản “tuyên ngôn hướng dẫn” · DAVID TRACEY, WWW.DAVIDTRACEY.CA
+:::
+
+![](img/index/vi-177.jpg){.vix}
+
+::: {.figcap}
+2010: Tự sửa lấy! · Nguồn: WWW.IFIXIT.COM/MANIFESTO
+:::
+
 ## Cá nhân hoá hàng loạt
 
 Thiết kế mở, hack, chia sẻ và đồng sáng tạo đang trở nên thực sự thời thượng, và do đó cũng trở nên có giá trị với các tập đoàn cùng những công ty quảng cáo. Một ví dụ điển hình là xu hướng cá nhân hoá hàng loạt trong ngành đồ thể thao. Người tiên phong NIKE đã tung ra chiến dịch dịch vụ NIKEiD từ tận năm 1999. Đó vừa là một tấm toan trắng để gần như bất kỳ ai cũng có thể thoả sức vẽ lên, vừa là một cuộc khảo sát thị trường bằng huy động đám đông (crowdsourcing) cho các công ty quảng cáo làm việc cho hãng đồ thể thao này. Một công nhân châu Á 17 tuổi bình thường làm việc trong xưởng may bóc lột sẽ nghĩ gì về cuốn sách này?
+
+![](img/index/vi-178.jpg){.vix}
+
+::: {.figcap}
+Biểu trưng NIKEiD
+:::
+
+![](img/index/vi-179.jpg){.vix}
+
+::: {.figcap}
+Chọn mẫu…
+:::
+
+![](img/index/vi-180.jpg){.vix}
+
+::: {.figcap}
+Chọn trong rất nhiều màu…
+:::
+
+![](img/index/vi-181.jpg){.vix}
+
+::: {.figcap}
+Thêm những chi tiết hấp dẫn…
+:::
+
+![](img/index/vi-182.jpg){.vix}
+
+::: {.figcap}
+Và đặt hàng!
+:::
+
+![](img/index/vi-183.jpg){.vix}
+
+::: {.figcap}
+Nihilizt
+:::
+
+![](img/index/vi-184.jpg){.vix}
+
+::: {.figcap}
+Pink Cloud
+:::
+
+![](img/index/vi-185.jpg){.vix}
+
+::: {.figcap}
+Global Salvation
+:::
+
+![](img/index/vi-186.jpg){.vix}
+
+::: {.figcap}
+Unite
+:::
+
+![](img/index/vi-187.jpg){.vix}
+
+::: {.figcap}
+Next Nature
+:::
+
+![](img/index/vi-188.jpg){.vix}
+
+::: {.figcap}
+Samothrace
+:::
 
 ## Xã hội mạng
 
 Trong xã hội mạng, thông tin sẽ di chuyển với tốc độ ánh sáng. Trong xã hội mạng, sẽ không còn ai ngoại tuyến nữa. Trong xã hội mạng, ranh giới giữa công cộng và riêng tư sẽ mờ nhoà đến mức chẳng còn rõ đổi mới sáng tạo đến từ ngành công nghiệp hay từ các hộ gia đình. Toàn bộ phổ kết nối từ một-một đến nhiều-nhiều sẽ được cả con người lẫn máy móc tận dụng triệt để; các thông điệp vẫn sẽ tiếp tục được phát sóng, nhưng các vật thể cũng vậy.
 
+![](img/index/vi-189.jpg){.vix}
+
+::: {.figcap}
+Cỗ máy phi tập trung tột bậc: Internet, theo bản đồ ngày 3 tháng 8 năm 2009 · Ảnh: MATT BRITT ➝ COMMONS.WIKIMEDIA.ORG
+:::
+
+![](img/index/vi-190.jpg){.vix}
+
+::: {.figcap}
+Trực tuyến ở mọi nơi bạn đến, 24 giờ mỗi ngày · Ảnh: BEATE PALAND ➝ WWW.FLICKR.COM/PHOTOS/ALICE_C/4554189742
+:::
+
+![](img/index/vi-191.jpg){.vix}
+
+::: {.figcap}
+Thẳng thắn, thân thiện và gặp mặt trực tiếp · SCREENSHOT
+:::
+
+![](img/index/vi-192.jpg){.vix}
+
+::: {.figcap}
+Nhà là nơi tôi cắm sạc laptop · Ảnh: KEVIN MCSHANE ➝ WWW.FLICKR.COM/PHOTOS/LOBRAUMEISTER/4126174862
+:::
+
+![](img/index/vi-193.jpg){.vix}
+
+::: {.figcap}
+Phi tập trung = tái bộ lạc hoá (lễ hội Burning Man, Mỹ) · Ảnh: CHRISTOPHER MICHEL ➝ WWW.FLICKR.COM/PHOTOS/CMICHEL67/4966958892
+:::
+
+![](img/index/vi-194.jpg){.vix}
+
+::: {.figcap}
+Đưa tin di động từ người tới cả thế giới · STILL FROM AMATEUR VIDEO ➝ GOOGLE SEARCH ENTRY= ‘NEDA + IRAN’
+:::
+
+![](img/index/vi-195.jpg){.vix}
+
+::: {.figcap}
+Twitter được trực quan hoá bởi FlowingData · Ảnh: YOAN BLANC ➝ WWW.FLICKR.COM/PHOTOS/GREUT/502095764
+:::
+
 ## Mở mọi thứ
 
 Mã nguồn mở mô tả các thực hành thúc đẩy quyền tiếp cận nguồn gốc tạo nên sản phẩm cuối cùng. Có người coi mã nguồn mở là một triết lý; người khác lại xem đó là một phương pháp luận thực dụng. Thực tế là tinh thần mở đang lan rộng. Mã nguồn mở khởi nguồn từ lập trình phần mềm, nhưng nhiều lĩnh vực khác cũng được nhìn nhận là có tiềm năng mở. Một số người khẳng định chúng có thể giải quyết các vấn đề xã hội, kinh tế và đạo đức cấp bách; những dự án khác lại hướng tới sự vui chơi và khiêu khích tư duy. Với quá nhiều địa hạt sáng tạo vừa có thể vừa nên mở như thế, có lẽ xác định xem thứ gì không nên mở lại hiệu quả hơn.
+
+![](img/index/vi-196.jpg){.vix}
+
+::: {.figcap}
+Biểu trưng Open Source Initiative, dựng từ những hình cơ bản · ‘THIS IMAGE OF SIMPLE GEOMETRY IS INELIGIBLE FOR COPYRIGHT AND THEREFORE IN THE PUBLIC DOMAIN’
+:::
+
+![](img/index/vi-197.jpg){.vix}
+
+::: {.figcap}
+Phần cứng mở: bo mạch vi điều khiển Arduino Uno · Ảnh: THE ARDUINO TEAM, nguồn: ARDUINO.CC/EN/MAIN/HARDWARE
+:::
+
+![](img/index/vi-198.jpg){.vix}
+
+::: {.figcap}
+Một bản vẽ Fritzing cần tự giải thích được · SKETCH: FRITZING TEAM, nguồn: WWW.FRITZING.ORG
+:::
+
+![](img/index/vi-199.jpg){.vix}
+
+::: {.figcap}
+OpenPCR: sinh học phân tử cho người chơi và người tò mò · Ảnh: ROBERT GOODIER, nguồn: WWW.FLICKR.COM/PHOTOS/44221799@N08/
+:::
+
+![](img/index/vi-200.jpg){.vix}
+
+::: {.figcap}
+Nhạc cụ mã nguồn mở: bàn mixer DJ · AURORA ➝ WWW.AURORAMIXER.COM
+:::
+
+![](img/index/vi-201.jpg){.vix}
+
+::: {.figcap}
+Lựa chọn của một thế hệ mở: OpenCola · Ảnh: UNUKORNO, nguồn: EN.WIKIPEDIA.ORG/WIKI/OPENCOLA_ (DRINK)
+:::
+
+![](img/index/vi-202.jpg){.vix}
+
+::: {.figcap}
+I’m feeling open · Không rõ tác giả, nguồn: TINKERLONDON.COM/NOW/WP-CONTENT/UPLOADS/2010/09/OPEN-BAG.JPG
+:::
+
+![](img/index/vi-203.jpg){.vix}
+
+::: {.figcap}
+Phần mềm hoạt hình mã nguồn mở: Blender · Ảnh: RPGSIMMASTER, nguồn: SECURE.WIKIMEDIA.ORG/WIKIPEDIA/EN/WIKI/USER:RPGSIMMASTER
+:::
+
+![](img/index/vi-204.jpg){.vix}
+
+::: {.figcap}
+Game mã nguồn mở: Lincity, “cháu” mã nguồn mở của SimCity · Nguồn: COMMONS.WIKIMEDIA.ORG
+:::
+
+![](img/index/vi-205.jpg){.vix}
+
+::: {.figcap}
+Khoa học mã nguồn mở: OpenWetWare · DESIGN: JENNIFER COOK-CHRYSOS, INFO: OPENWETWARE.ORG
+:::
+
+![](img/index/vi-206.jpg){.vix}
+
+::: {.figcap}
+Đồ uống mở: bia mã nguồn mở Vores Øl · VORES ØL ➝ nguồn:HTTP://EN.WIKIPEDIA.ORG/WIKI/FREE_BEER
+:::
 
 ## In ấn
 
 In ấn đại diện cho một phương thức mang tính cách mạng trong việc nhân bản ký hiệu, nhưng nó còn tạo ra tác động lớn hơn nữa khi bước sang nhân bản vật thể. In 2D và in 3D không còn là chuyện lạ lẫm; giờ đây ngay cả mùi hương và mô hữu cơ vi mô cũng có thể in được. Phần cứng cần thiết đang tiến vào thị trường tiêu dùng, đồng thời cũng được tự chế tạo trong các xưởng sản xuất mở ngay sân sau nhà. Những sáng kiến tự làm (DIY) này hẳn sẽ sớm đụng độ với các cơ quan đại diện quyền tác giả (bản quyền) và bằng sáng chế: vừa là thách thức, vừa là cơ hội cho một xã hội vừa sản xuất vừa tiêu dùng (prosumption) theo hướng mở và bền vững.
 
+![](img/index/vi-207.jpg){.vix}
+
+::: {.figcap}
+Máy in kiểu Gutenberg đời đầu · GUTENBERG PRESS (15TH CENTURY) — COMMONS.WIKIMEDIA.ORG
+:::
+
+![](img/index/vi-208.jpg){.vix}
+
+::: {.figcap}
+Máy in kim Commodore MPS801 · COMMODORE MATRIX PRINTER (1984) — COMMONS.WIKIMEDIA.ORG
+:::
+
+![](img/index/vi-209.jpg){.vix}
+
+::: {.figcap}
+Polaroid: ảnh lấy liền trong lòng bàn tay · MIKE AKA SQUEAKY MARMOT ➝ WWW.FLICKR.COM/PHOTOS/SQUEAKYMARMOT/
+:::
+
+![](img/index/vi-210.jpg){.vix}
+
+::: {.figcap}
+In sinh học: in mô hữu cơ và cấu trúc xương · MARIA KONOVALENKO, PICTURE TAKEN AT WAKE FOREST INSTITUTE FOR REGENERATIVE MEDICINE
+:::
+
+![](img/index/vi-211.jpg){.vix}
+
+::: {.figcap}
+Tạo mẫu nhanh: in đồ vật ngay trên bàn làm việc · DIMENSION UPRINT BY STRATASYS
+:::
+
+![](img/index/vi-212.jpg){.vix}
+
+::: {.figcap}
+Quần áo phun xịt của Fabrican: in quần áo · Ảnh: CAROLINE PREW/IMPERIAL COLLEGE LONDON — TECHNOLOGY: FABRICAN, WWW.FABRICANLTD.COM
+:::
+
+![](img/index/vi-213.jpg){.vix}
+
+::: {.figcap}
+Máy in thực phẩm mẫu của Philips Design: tải công thức, thêm giá trị dinh dưỡng và in bánh mì hằng ngày · FOOD PRINTER CONCEPT FROM THE PHILIPS DESIGN FOOD PROBE, nguồn: PHILIPS
+:::
+
 ## Tái chế
 
 Rác thải là một trong những sản phẩm hiện đại đầu tiên. Liệu nó có tồn tại cách đây vài thiên niên kỷ không? Nguyên liệu thô thực ra không cạn kiệt; chúng chỉ thay đổi cấu thành mà thôi. Người ta chỉ cần khai thác chúng ở nơi khác, thường là ở những chỗ dễ tiếp cận hơn như bãi rác địa phương, hoặc “đón lõng” chúng ngay trước khi ra đến bãi rác. Thách thức nằm ở chỗ tạo ra hào quang của cái mới khi làm việc với vật liệu đã qua sử dụng, qua đó đáp ứng nhu cầu sản xuất thay thế. Sớm hơn bạn tưởng, ngày nào trong tuần cũng sẽ là một ngày Freitag.
+
+![](img/index/vi-214.jpg){.vix}
+
+::: {.figcap}
+Quý Tự (Guiyu) là một trong những trung tâm rác điện tử lớn nhất thế giới · Ảnh: BERT VAN DIJK. MORE IMAGES OF GUIYU ➝ WWW.FLICKR.COM/PHOTOS/ZILPHO/2994217039/
+:::
+
+![](img/index/vi-215.jpg){.vix}
+
+::: {.figcap}
+Nhiều thiết bị của các thương hiệu quốc tế bị đưa trái phép tới Quý Tự · Ảnh: BERT VAN DIJK. MORE IMAGES OF GUIYU ➝ WWW.FLICKR.COM/PHOTOS/ZILPHO/2994217039/
+:::
+
+![](img/index/vi-216.jpg){.vix}
+
+::: {.figcap}
+Rác điện tử · Ảnh: BERT VAN DIJK. MORE IMAGES OF GUIYU ➝ WWW.FLICKR.COM/PHOTOS/ZILPHO/2994217039/
+:::
+
+![](img/index/vi-217.jpg){.vix}
+
+::: {.figcap}
+Người đàn ông này tháo rời rác nhựa để tìm cách bán lại · Ảnh: BERT VAN DIJK. MORE IMAGES OF GUIYU ➝ WWW.FLICKR.COM/PHOTOS/ZILPHO/2994217039/
+:::
+
+![](img/index/vi-218.jpg){.vix}
+
+::: {.figcap}
+Tái chế kiểu dân kỹ thuật: đồng hồ bảng mạch khắc laser, của Joe · Nguồn: WWW.GEEKGEARSTORE.COM
+:::
+
+![](img/index/vi-219.jpg){.vix}
+
+::: {.figcap}
+Xuất khẩu bia mà không để lại rác: chai WOBO của Heineken, 1963 · Nguồn: HEINEKEN INTERNATIONAL
+:::
+
+![](img/index/vi-220.jpg){.vix}
+
+::: {.figcap}
+Vì sao WOBO không thành công? · Nguồn: HEINEKEN INTERNATIONAL
+:::
+
+![](img/index/vi-221.jpg){.vix}
+
+::: {.figcap}
+Miele Space Station, 2012 Architecten · 2012ARCHITECTEN, ROTTERDAM ➝ WWW.2012ARCHITECTEN.NL
+:::
+
+![](img/index/vi-222.jpg){.vix}
+
+::: {.figcap}
+Miele Space Station (chi tiết) · 2012ARCHITECTEN, ROTTERDAM ➝ WWW.2012ARCHITECTEN.NL
+:::
+
+![](img/index/vi-223.jpg){.vix}
+
+::: {.figcap}
+Túi Freitag làm từ bạt xe tải tái chế · Ảnh: ROBAN KRAMER ➝ WWW.FLICKR.COM/PHOTOS/ROBANHK
+:::
+
+![](img/index/vi-224.jpg){.vix}
+
+::: {.figcap}
+Maarten Baas: một cách tái chế tàn nhẫn chiếc ghế Zig Zag của Rietveld · WHERE THERE’S SMOKE…ZIG ZAG CHAIR (RIETVELD) WWW.MAARTENBAAS.COM , PHOTOGRAPHY: DANE JENSEN
+:::
 
 ## Phối lại (remix)
 
 Phối lại (remix) là điều bắt nguồn từ sâu thẳm bên trong chúng ta. Một đứa trẻ học hỏi bằng cách phối lại hành vi của cha mẹ mình. Không có thứ gì mới mẻ đến mức hoàn toàn chẳng liên quan tới bất kỳ điều gì na ná trước đó. Nếu so sánh phương Tây với Trung Quốc, tính nguyên bản thậm chí có thể bị xem là một trở ngại kỳ lạ đối với đổi mới sáng tạo. Tư duy phối lại là một nguồn sáng tạo khổng lồ – người Trung Quốc gọi đó là Shanzhai. Liệu thiết kế mở có thể tồn tại nếu thiếu nó? Liệu văn hoá có thể tồn tại nếu thiếu nó? Giữa nhạc jazz và thú độ vỏ máy tính (casemodding) có gì khác nhau đâu?
 
+![](img/index/vi-225.jpg){.vix}
+
+::: {.figcap}
+Hình thức đi theo niềm vui: điện thoại sơn trại hình đội quân đất nung
+:::
+
+![](img/index/vi-226.jpg){.vix}
+
+::: {.figcap}
+Hình thức đi theo niềm vui: điện thoại sơn trại hình gấu Pooh
+:::
+
+![](img/index/vi-227.jpg){.vix}
+
+::: {.figcap}
+Hình thức đi theo niềm vui: điện thoại sơn trại hình bao thuốc lá
+:::
+
+![](img/index/vi-228.jpg){.vix}
+
+::: {.figcap}
+Điện thoại hình hộp thuốc kiểu Chanel
+:::
+
+![](img/index/vi-229.jpg){.vix}
+
+::: {.figcap}
+Điện thoại hình hộp thuốc kiểu Chanel
+:::
+
+![](img/index/vi-230.jpg){.vix}
+
+::: {.figcap}
+Siêu cỡ: điện thoại sơn trại gắn ống kính tele
+:::
+
+![](img/index/vi-231.jpg){.vix}
+
+::: {.figcap}
+Điện thoại sơn trại kiểu iPod
+:::
+
+![](img/index/vi-232.jpg){.vix}
+
+::: {.figcap}
+Thêm tính năng: điện thoại sơn trại chạy Windows 98
+:::
+
+![](img/index/vi-233.jpg){.vix}
+
+::: {.figcap}
+Thêm tính năng: xem CCTV trên điện thoại sơn trại
+:::
+
+![](img/index/vi-234.jpg){.vix}
+
+::: {.figcap}
+Hàng nhái trở thành phản văn hoá
+:::
+
+![](img/index/vi-235.jpg){.vix}
+
+::: {.figcap}
+Thấy sao được vậy: văn phòng của hãng rượu Trung Quốc Ngũ Lương Dịch
+:::
+
 ## Sửa chữa
 
 Mạng lưới sửa chữa toàn cầu vẫn đang không ngừng thay đổi. Trước kia nó mang tính rất địa phương: hỏng đài thì bạn cứ mang ra tiệm ngay góc phố. Giờ thì bạn chỉ việc vứt đi; may mắn lắm thì nó được tháo rời rồi lắp ráp lại thành thứ gì đó khác ở châu Á hay châu Phi. Trước kia hỏng xe hơi bạn mang tới thợ máy; giờ người ta chất nó lên tàu chở hàng rời chuyển thẳng sang Lagos. Nhưng sửa chữa không chỉ mang lại niềm vui, nó còn thay đổi cách nhìn của bạn về tính vật chất. Chẳng bao lâu nữa [www.askthemechanic.com](http://www.askthemechanic.com "http://www.askthemechanic.com") sẽ bị [www.instructables.com](http://www.instructables.com "http://www.instructables.com") mua lại mất thôi.
 
+![](img/index/vi-236.jpg){.vix}
+
+::: {.figcap}
+Sửa chữa = chăm sóc · CLAIRE & TIM, WINCHESTER ➝ WWW.LEARNINGTOLOVEYOUMORE.COM/REPORTS/67/CLAIRE_TIM.PHP
+:::
+
+![](img/index/vi-237.jpg){.vix}
+
+::: {.figcap}
+Thứ gì cũng đáng để sửa · KIRSTEN GOEMAERE, GENT ➝ WWW.LEARNING TOLOVEYOUMORE.COM/REPORTS/67/GOEMAERE_KIRSTEN.PHP
+:::
+
+![](img/index/vi-238.jpg){.vix}
+
+::: {.figcap}
+Platform 21 = sửa chữa ở New York · Ảnh: LINDSAY BLATT – WWW.LINDSAYBLATT.COM
+:::
+
+![](img/index/vi-239.jpg){.vix}
+
+::: {.figcap}
+Platform 21 = sửa chữa ở New York · Ảnh: LINDSAY BLATT – WWW.LINDSAYBLATT.COM
+:::
+
+![](img/index/vi-240.jpg){.vix}
+
+::: {.figcap}
+Platform 21 = sửa chữa · DISPATCHWORK AMSTERDAM, JAN VORMANN AND PLATFORM21. PHOTOGRAPHY JOHANNES ABELING
+:::
+
+![](img/index/vi-241.jpg){.vix}
+
+::: {.figcap}
+Platform 21 = sửa chữa · PLATFORM 21 — WWW.PLATFORM21.NL
+:::
+
+![](img/index/vi-242.jpg){.vix}
+
+::: {.figcap}
+Ông bà bạn ngày nào cũng sửa đồ · DEUTSCHE FOTOTHEK
+:::
+
+![](img/index/vi-243.jpg){.vix}
+
+::: {.figcap}
+Dịch vụ sửa chữa lưu động ở Ấn Độ · Ảnh: JAN CHIPCHASE ➝ JANCHIPCHASE.COM
+:::
+
+![](img/index/vi-244.jpg){.vix}
+
+::: {.figcap}
+Antiques Roadshow: rác hay báu vật? · TUSSEN KUNST & KITSCH — AVRO
+:::
+
+![](img/index/vi-245.jpg){.vix}
+
+::: {.figcap}
+Bao giờ ta sẽ mang thiết bị điện tử đến thợ thủ công? · REPAIR & SHINE, NY SHOE REPAIRMEN BY LINDSAY BLATT ➝ WWW.LINDSAYBLATT.COM
+:::
+
+![](img/index/vi-246.jpg){.vix}
+
+::: {.figcap}
+There, I Fixed It: những kiểu sửa chữa “nhà quê” · Không rõ tác giả, nguồn: WWW.THEREIFIXEDIT.COM
+:::
+
 ## Nhân bản
 
 Nhân bản đồng nghĩa với khả năng tiếp cận rộng rãi cho số đông; nhân bản chính phương thức sản xuất lại càng như vậy. Trái ngược với hệ thống máy móc ngày càng chuyên biệt hoá của nền sản xuất công nghiệp quy mô lớn, ngày nay các xưởng ngang hàng và xưởng mở tự trang bị cho mình những chiếc máy in 3D “tự nhân bản” như RepRap và MakerBot. Liệu những cỗ máy này có tiềm năng thách thức nền sản xuất công nghiệp không? Liệu các cộng đồng ngang hàng có cùng nhau đón nhận thách thức ấy và làm thay đổi cục diện sản xuất toàn cầu như Gutenberg cùng động cơ hơi nước từng làm không? Quá trình số hoá liệu có thực sự tác động được tới thế giới vật chất hay không?
+
+![](img/index/vi-247.jpg){.vix}
+
+::: {.figcap}
+Các bộ phận RepRap, được in ra bởi… một máy in 3D RepRap · Ảnh: TONY BUSER ➝ WWW.FLICKR.COM/PHOTOS/TBUSER
+:::
+
+![](img/index/vi-248.jpg){.vix}
+
+::: {.figcap}
+RepRap · Ảnh: ZACH HOEKEN ➝ WWW.FLICKR.COM/PHOTOS/HOEKEN
+:::
+
+![](img/index/vi-249.jpg){.vix}
+
+::: {.figcap}
+RepRap · Ảnh: CHRIS HELENIUS ➝ WWW.FLICKR.COM/PEOPLE/ORANSE-/
+:::
+
+![](img/index/vi-250.jpg){.vix}
+
+::: {.figcap}
+L’Artisan Électronique: in gốm kỹ thuật số của Unfold · DESIGN: UNFOLD ➝ WWW.UNFOLD.BE , Ảnh: KRISTOF VRANCKEN FOR Z33 ➝ WWW.FLICKR.COM/PHOTOS/Z33BE
+:::
+
+![](img/index/vi-251.jpg){.vix}
+
+::: {.figcap}
+Endless Chair, Dirk van der Kooij, 2010 · Ảnh: DIRK VANDER KOOIJ ➝ DIRKVANDERKOOIJ.NL
+:::
+
+![](img/index/vi-252.jpg){.vix}
+
+::: {.figcap}
+“Cha mẹ” của một RepRap con. Đứa con lập tức làm ra bộ phận “cháu” đầu tiên…!
+:::
+
+![](img/index/vi-253.jpg){.vix}
+
+::: {.figcap}
+MakerBot, máy in 3D mã nguồn mở giá phải chăng · MAKERBOT ➝ WWW.MAKERBOT.COM
+:::
 
 ## Cách mạng
 
@@ -2576,9 +4096,75 @@ Nhân bản đồng nghĩa với khả năng tiếp cận rộng rãi cho số �
 
 Ảnh: Jeff Caylor ➝ [WWW.FLICKR.COM/PHOTOS/JEFFCAYLOR](HTTP://WWW.FLICKR.COM/PHOTOS/JEFFCAYLOR "HTTP://WWW.FLICKR.COM/PHOTOS/JEFFCAYLOR")
 
+![](img/index/vi-254.jpg){.vix}
+
+::: {.figcap}
+10.000 năm trước Công nguyên, cách mạng nông nghiệp · Ảnh: JEFF CAYLOR ➝ WWW.FLICKR.COM/PHOTOS/JEFFCAYLOR
+:::
+
+![](img/index/vi-255.jpg){.vix}
+
+::: {.figcap}
+1815–1914, cách mạng công nghiệp · COTTONPOLIS, ENGRAVING BY EDWARD GOODALL (1795-1870)
+:::
+
+![](img/index/vi-256.jpg){.vix}
+
+::: {.figcap}
+1980, cách mạng dịch vụ · Ảnh: ANGELA ANDERSON-COBB ➝ WWW.FLICKR.COM/PHOTOS/ANGELARIEL65
+:::
+
+![](img/index/vi-257.jpg){.vix}
+
+::: {.figcap}
+1990, cách mạng số · Ảnh: HUGO VAN MEIJEREN
+:::
+
 ## Sự khan hiếm tài nguyên
 
 Nỗi lo cạn kiệt tài nguyên đang hoặc sẽ trở thành động lực thúc đẩy một nền kinh tế sửa chữa — xét đến chừng mực nào đó mà nền kinh tế ấy chưa hiện diện sẵn trong đời sống của phần lớn nhân loại. Việc sử dụng nguyên liệu thô thực chất chỉ là xáo trộn vị trí của chúng trên khắp địa cầu. Vài thế kỷ nữa, khai thác quặng coltan sẽ có nghĩa là đào bới những chiếc điện thoại di động cổ đại trong đống đổ nát của các đô thị cũ. Mọi sự cởi mở đều khởi sinh từ nền tảng vật lý, và một trung tâm máy chủ trung bình của Google tiêu thụ lượng điện năng ngang ngửa một thành phố 500.000 dân. Có ai biết gì về “khai khoáng mở” không nhỉ?
+
+![](img/index/vi-258.jpg){.vix}
+
+::: {.figcap}
+Phá rừng hàng loạt ở Amazon · Ảnh: LEONARDO F FREITAS ➝ WWW.FLICKR.COM/PHOTOS/LEOFFREITAS/1469376131
+:::
+
+![](img/index/vi-259.jpg){.vix}
+
+::: {.figcap}
+Khai mỏ lộ thiên kiểu cũ · Ảnh: STEPHEN COLDRINGTON ➝ COMMONS.WIKIMEDIA.ORG
+:::
+
+![](img/index/vi-260.jpg){.vix}
+
+::: {.figcap}
+Khoáng sản xung đột · Ảnh: ROB LAVINSKY ➝ IROCKS.COM
+:::
+
+![](img/index/vi-261.jpg){.vix}
+
+::: {.figcap}
+Coltan, khoáng sản xung đột có trong mọi chiếc điện thoại di động · Ảnh: KAREN HAYES ➝ PACT, INC
+:::
+
+![](img/index/vi-262.jpg){.vix}
+
+::: {.figcap}
+Vết dầu loang sau thảm hoạ ở Vịnh Mexico, 24 tháng 5 năm 2010 · Ảnh: NASA GODDARD SPACE FLIGHT CENTER WWW.FLICKR.COM/PHOTOS/GSFC
+:::
+
+![](img/index/vi-263.jpg){.vix}
+
+::: {.figcap}
+Giếng dầu bốc cháy, Kuwait 1992 · Ảnh: US MILITARY ➝ WWW.DEFENSEIMAGERY.MIL
+:::
+
+![](img/index/vi-264.jpg){.vix}
+
+::: {.figcap}
+Bìa tạp chí National Geographic, tháng 6 năm 2004 · COVER Ảnh: SARAH LEEN ➝ NATIONAL GEOGRAPHIC, NGM.NATIONALGEOGRAPHIC.COM
+:::
 
 ## Chia sẻ
 
@@ -2606,19 +4192,281 @@ Biểu tượng chia sẻ của Amazon
 
 Biểu tượng chia sẻ Clickova dành cho điện thoại di động
 
+![](img/index/vi-265.jpg){.vix}
+
+![](img/index/vi-266.jpg){.vix}
+
+![](img/index/vi-267.jpg){.vix}
+
+![](img/index/vi-268.jpg){.vix}
+
+![](img/index/vi-269.jpg){.vix}
+
+![](img/index/vi-270.jpg){.vix}
+
+![](img/index/vi-271.jpg){.vix}
+
+![](img/index/vi-272.jpg){.vix}
+
+![](img/index/vi-273.jpg){.vix}
+
+![](img/index/vi-274.jpg){.vix}
+
+![](img/index/vi-275.jpg){.vix}
+
 ## Thiết kế xã hội
 
 Thiết kế xã hội trải rộng từ sản phẩm đến dịch vụ, sáng tạo nhằm thay đổi xã hội và xây dựng một thế giới tốt đẹp hơn. [SocialDesignSite.com](http://SocialDesignSite.com "http://SocialDesignSite.com") mang khẩu hiệu “Chúng ta không thể không thay đổi thế giới”. Thế chẳng phải đã nói lên tất cả rồi sao? Thiết kế là một trách nhiệm tập thể và mang tính hợp tác, sở hữu một mỹ học hướng tới giải pháp vượt lên trên cái đẹp đơn thuần. Nếu thiết kế xã hội coi mọi tình huống đều có thể được thiết kế lại, thì tính mở chính là lợi thế tiến hoá cho sứ mệnh của nó, còn việc sao chép là nghĩa vụ của tất cả những ai tham gia. Đó là một đề xuất hoàn toàn khác so với các hoạt động trách nhiệm xã hội doanh nghiệp (CSR) thông thường.
 
+![](img/index/vi-276.jpg){.vix}
+
+::: {.figcap}
+Dự án nhà ở mã nguồn mở Emerging Ghana, của Blaanc và João Caeiro · Ảnh: BLAANC AND JOÃO CAEIRO
+:::
+
+![](img/index/vi-277.jpg){.vix}
+
+::: {.figcap}
+FairPhone: điện thoại không dùng khoáng sản xung đột, chiếc điện thoại công bằng hơn cho thế giới thứ ba · IDEA: WORKING-5-TO-9, Ảnh: CHRIS KARTHAUS AND FLORIS WIEGERINCK
+:::
+
+![](img/index/vi-278.jpg){.vix}
+
+::: {.figcap}
+Chân giả 50 đô la: chân giả giá rẻ cho các nước đang phát triển · Ảnh: ALEX SCHAUB, FAB LAB AMSTERDAM ➝ FABLAB.WAAG.ORG
+:::
+
+![](img/index/vi-279.jpg){.vix}
+
+::: {.figcap}
+Tre thay cho nhôm · Ảnh: ALEX SCHAUB, FAB LAB AMSTERDAM ➝ FABLAB.WAAG.ORG
+:::
+
+![](img/index/vi-280.jpg){.vix}
+
+::: {.figcap}
+Thử các loại vật liệu khác nhau · Ảnh: ALEX SCHAUB, FAB LAB AMSTERDAM ➝ FABLAB.WAAG.ORG
+:::
+
+![](img/index/vi-281.jpg){.vix}
+
+::: {.figcap}
+Chân giả 50 đô la: một nỗ lực hợp tác · Ảnh: ALEX SCHAUB, FAB LAB AMSTERDAM ➝ FABLAB.WAAG.ORG
+:::
+
 ## Tiêu chuẩn
 
 Các tiêu chuẩn giúp giao tiếp vượt qua rào cản ngôn ngữ trở nên khả thi. Chúng giúp Lego trở thành một doanh nghiệp sinh lời. Chúng tuyệt vời cho trẻ nhỏ, nhưng cũng hữu ích cho cả nhà thiết kế lẫn hacker. Những cuộc chiến tiêu chuẩn hoá tiêu tốn rất nhiều nguồn lực nhân danh cạnh tranh thị trường mở, để rồi mỗi mùa lại ném cho người tiêu dùng một mớ đầu cắm phần cứng mới toanh. Đâu là điểm cân bằng hợp lý giữa mức tiêu chuẩn hoá tối thiểu và biên độ tối đa cho sự đa dạng cùng tính sáng tạo? Điều gì cấu thành nên kiến trúc của đồng sáng tạo số và chế tạo mở phân tán, nhằm chia sẻ và duy trì bền vững thiết kế mở?
+
+![](img/index/vi-282.jpg){.vix}
+
+::: {.figcap}
+Napoléon tạm hoãn hệ mét năm 1795 · JACQUES-LOUIS DAVID ‘NAPOLEON CROSSES THE ST. BERNARD’
+:::
+
+![](img/index/vi-283.jpg){.vix}
+
+::: {.figcap}
+Tiêu chuẩn khổ giấy
+:::
+
+![](img/index/vi-284.jpg){.vix}
+
+::: {.figcap}
+Chiến dịch bầu cử Nghị viện châu Âu · CAMPAIGN FOR EUROPEAN PARLIAMENT
+:::
+
+![](img/index/vi-285.jpg){.vix}
+
+::: {.figcap}
+Chuẩn hoá tương tác: thư viện cử chỉ cho màn hình cảm ứng · Nguồn: OPEN SOURCE GESTURE LIBRARY, CHAD PERSON
+:::
+
+![](img/index/vi-286.jpg){.vix}
+
+::: {.figcap}
+QWERTY: một chuẩn cũ sống sót qua thời truyền thông mới · Nguồn: COMMONS.WIKIMEDIA.ORG
+:::
+
+![](img/index/vi-287.jpg){.vix}
+
+::: {.figcap}
+LEGO từ năm 1949 · ALAN CHIA ➝ WWW.FLICKR.COM/PHOTOS/SEVEN13AVENUE
+:::
+
+![](img/index/vi-288.jpg){.vix}
+
+::: {.figcap}
+Quốc tế ngữ (Esperanto), một ngôn ngữ dễ học và trung lập về chính trị · L.L. ZAMENHOF ➝ EN.WIKIPEDIA.ORG/WIKI/ESPERANTO
+:::
+
+![](img/index/vi-289.jpg){.vix}
+
+::: {.figcap}
+Chi tiết trong cẩm nang thiết kế mở của Intrastructures · MANUAL FOR PARTICIPATING IN THE OPEN DESIGN PROCESS BY INTRASTRUCTURES
+:::
+
+![](img/index/vi-290.jpg){.vix}
+
+::: {.figcap}
+Lưới OpenStructures của Thomas Lommée · DESIGN AND Ảnh: PHILIP LUSCHEN
+:::
+
+![](img/index/vi-291.jpg){.vix}
+
+::: {.figcap}
+Một khớp nối 20 sang 5 mm được thêm vào OpenStructures · DESIGN: INTRASTRUCTURES
+:::
+
+![](img/index/vi-292.jpg){.vix}
+
+::: {.figcap}
+Căn bếp OpenStructures · DESIGN: CHRISTIANE HOEGNER, LUCAS MAASSEN, THOMAS LOMMÉE, JO VAN BOSTRAETEN, BIOGAS-E VZW & MICHOU NANON DEBRUIJN, Ảnh: KRISTOF VRANCKEN FOR Z33.
+:::
 
 ## Văn hoá khuôn mẫu
 
 Văn hoá khuôn mẫu: Hình thức theo định dạng,  
 ảnh chụp màn hình trang web đã qua chỉnh sửa của Hendrikjan Grievink
 
+![](img/index/vi-293.jpg){.vix}
+
+::: {.figcap}
+Khuôn mẫu nền tảng nhắn tin xã hội
+:::
+
+![](img/index/vi-294.jpg){.vix}
+
+::: {.figcap}
+Khuôn mẫu website nền tảng giải trí
+:::
+
+![](img/index/vi-295.jpg){.vix}
+
+::: {.figcap}
+Khuôn mẫu bách khoa toàn thư trực tuyến cộng tác
+:::
+
+![](img/index/vi-296.jpg){.vix}
+
+::: {.figcap}
+Khuôn mẫu website mạng xã hội
+:::
+
+![](img/index/vi-297.jpg){.vix}
+
+::: {.figcap}
+Khuôn mẫu bách khoa toàn thư trực tuyến cộng tác
+:::
+
+![](img/index/vi-298.jpg){.vix}
+
+::: {.figcap}
+Khuôn mẫu công cụ tìm kiếm
+:::
+
+![](img/index/vi-299.jpg){.vix}
+
+::: {.figcap}
+Khuôn mẫu website cửa hàng nội thất Thuỵ Điển
+:::
+
+![](img/index/vi-300.jpg){.vix}
+
+::: {.figcap}
+Khuôn mẫu hiệu sách trực tuyến
+:::
+
+![](img/index/vi-301.jpg){.vix}
+
+::: {.figcap}
+Khuôn mẫu website đấu giá
+:::
+
+![](img/index/vi-302.jpg){.vix}
+
+::: {.figcap}
+Khuôn mẫu website dịch vụ an ninh
+:::
+
+![](img/index/vi-303.jpg){.vix}
+
+::: {.figcap}
+Khuôn mẫu website dịch vụ an ninh
+:::
+
+![](img/index/vi-304.jpg){.vix}
+
+::: {.figcap}
+Khuôn mẫu website lưu dấu trang xã hội
+:::
+
 ## WYS ≠ WYG
 
 Các quy trình sản xuất tự động đã trở nên tinh vi đến mức những người đam mê gần như không thể thiết kế ngược lại các bộ phận vi mô của máy móc nữa. Điều đó đặt ra giới hạn cho mức độ mở của một thiết kế mở, chẳng hạn với các dự án phần cứng mở: những bộ phận nào người ta vẫn buộc phải mua vì chúng quá nhỏ bé để tự sản xuất, và những bộ phận nào bạn thực sự có thể sản xuất một cách mở? Liệu các cỗ máy chế tạo số thế hệ mới có giành chiến thắng trong cuộc đua công nghiệp không? Còn chuyện “nuôi trồng” phần cứng khi công nghệ sinh học và điện tử học hợp nhất để trở thành nhà cung cấp phần cứng hàng đầu thì sao?
+
+![](img/index/vi-305.jpg){.vix}
+
+::: {.figcap}
+Động cơ xe Citroën Méhari: WYS = WYG · Ảnh: YOSHIN YAMADA ➝ WWW.FLICKR.COM/PHOTOS/OCEANYAMAHA/185130670/
+:::
+
+![](img/index/vi-306.jpg){.vix}
+
+::: {.figcap}
+Máy ảnh Hasselblad: WYS = WYG · Ảnh: JOE HARPER ➝ WWW.FLICKR.COM/PHOTOS/JOEHARPER/3872936498/
+:::
+
+![](img/index/vi-307.jpg){.vix}
+
+::: {.figcap}
+Điện thoại cũ: WYS = WYG · Ảnh: MATTI MATTILA ➝ WWW.FLICKR.COM/PHOTOS/MATTIMATTILA/4863056891/
+:::
+
+![](img/index/vi-308.jpg){.vix}
+
+::: {.figcap}
+Phim nhựa: WYS = WYG · Ảnh: EDITOR B ➝ B.ROX.COM/
+:::
+
+![](img/index/vi-309.jpg){.vix}
+
+::: {.figcap}
+Đồng hồ: WYS = WYG · Ảnh: AUSTIN CONNELL ➝ WWW.FLICKR.COM/PHOTOS/AUSTINCONNELL/
+:::
+
+![](img/index/vi-310.jpg){.vix}
+
+::: {.figcap}
+Động cơ Audi R5: WYS ≠ WYG · Ảnh: AARON PATTERSON ➝ WWW.FLICKR.COM/PHOTOS/AARONINDENVER/2562904844/
+:::
+
+![](img/index/vi-311.jpg){.vix}
+
+::: {.figcap}
+Máy ảnh số: WYS ≠ WYG · Ảnh: FABIAN SCHLENZ ➝ WWW.FLICKR.COM/PHOTOS/FABIANONLINE
+:::
+
+![](img/index/vi-312.jpg){.vix}
+
+::: {.figcap}
+iPhone: WYS ≠ WYG · Ảnh: MARK HOEKSTRA ➝ WWW.FLICKR.COM/PHOTOS/GEEKTECHNIQUE/1676622189/
+:::
+
+![](img/index/vi-313.jpg){.vix}
+
+::: {.figcap}
+DVD: WYS ≠ WYG
+:::
+
+![](img/index/vi-314.jpg){.vix}
+
+::: {.figcap}
+Không mở được thì không thật sự sở hữu · Không rõ tác giả, PART OF THE MAKER’S BILL OF RIGHTS CAMPAIGN BY MAKE ➝ WWW.MAKEZINE.COM
+:::
+
+![](img/index/vi-315.jpg){.vix}
+
+::: {.figcap}
+Không phải ai cũng là kỹ sư · Nguồn: THE BLOGOSPHERE, SAID TO BE APRIL’S FOOL DAY CAMPAIGN FOR IKEA
+:::
