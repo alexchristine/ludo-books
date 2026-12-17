@@ -467,7 +467,7 @@ def build_book(b):
     else:
         t = b.get("thumb") or {}
         cap = (f'Ảnh: tranh <i>{e(t["art"])}</i>, {e(t.get("license", ""))}, qua <a href="{e(t["source_url"])}" rel="noopener">{e(t["source_name"])}</a>' if t.get("art")
-               else f'Ảnh: {e(t["game"])}, ảnh chính thức của nhà phát hành, nhúng từ <a href="{e(t["source_url"])}" rel="noopener">Steam</a>' if t.get("game")
+               else f'Ảnh: {e(t["game"])}, ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ <a href="{e(t["source_url"])}" rel="noopener">Steam</a>' if t.get("game")
                else f'Ảnh: <a href="{e(t["source_url"])}" rel="noopener">{e(t["source_name"])}</a>' if t else "")
         cover_html = (f'<figure class="tfig">{media_tile(b, "../", True)}<figcaption>{cap}</figcaption></figure>' if t else media_tile(b, "../", True)) if b["kind"] != "sach" else (f'<div class="cover{light}" style="--c:var(--s-{b["shelf"]})" aria-hidden="true"><div class="ct">{e(b["title"])}</div>'
                       f'<div><div class="ca">{e(authors(b))}</div><div class="cl">Ludo Lab</div></div></div>')
