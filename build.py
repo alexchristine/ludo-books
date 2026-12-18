@@ -80,7 +80,7 @@ def yt_embed(b):
             """<script>(function(){var f=document.getElementById('yt'),p=null;
 var done=0;function cc(){if(done||!p||!p.getOption||p.getPlayerState()!==1)return;done=1;try{var l=f.dataset.cc;if(p.loadModule)p.loadModule('captions');
 setTimeout(function(){try{var c=p.getOption('captions','track')||{};if(c.languageCode!==l||c.translationLanguage)p.setOption('captions','track',{languageCode:l});}catch(e){}},1200);}catch(e){}}
-window.onYouTubeIframeAPIReady=function(){p=new YT.Player('yt',{events:{onStateChange:function(ev){if(ev.data===1)setTimeout(cc,300);}}});};
+window.onYouTubeIframeAPIReady=function(){p=new YT.Player('yt',{events:{onStateChange:function(ev){if(ev.data===-1)done=0;if(ev.data===1)setTimeout(cc,300);}}});};
 var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s);
 document.addEventListener('click',function(ev){var a=ev.target.closest('a[data-t]');if(!a||!f)return;ev.preventDefault();var t=+a.dataset.t;
 if(p&&p.seekTo){p.seekTo(t,true);p.playVideo();}else{var u=f.src.replace(/[&?](start|autoplay)=\\d+/g,'');f.src=u+'&start='+t+'&autoplay=1';}
