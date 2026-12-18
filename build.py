@@ -315,7 +315,7 @@ def card(b, prefix=""):
 
 def row(b):
     meta = authors(b) + (f", {b['year']}" if b["year"] else "")
-    vi = b["lang"] == "vi" or bool(b.get("vi_translation"))
+    vi = b["lang"] == "vi" or bool(b.get("vi_translation")) or bool(b.get("cc_vi"))   # cc_vi: video tiếng nước ngoài có phụ đề tiếng Việt
     tags = [] if b["kind"] == "sach" else [f'<span class="tag kd">{e(kind(b)[0])}</span>']
     if b["level"] in TAG_NAME:
         tags.append(f'<span class="tag lv lv-{b["level"]}">{TAG_NAME[b["level"]]}</span>')
@@ -324,6 +324,8 @@ def row(b):
     tags.append(f'<span class="tag">{"Tiếng Việt" if vi else "Tiếng Anh"}</span>')
     if b.get("vi_translation"):
         tags.append('<span class="tag">Bài dịch</span>')
+    elif b.get("cc_vi") and b["lang"] != "vi":
+        tags.append('<span class="tag">Phụ đề Việt</span>')
     elif b["translatable"] and not vi:
         tags.append('<span class="tag">Dịch được</span>')
     if hosted(b):
@@ -334,7 +336,7 @@ def row(b):
     else:
         acts = f'<a href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại nguồn</a>'
         if gt_url(b): acts += f'<a href="{e(gt_url(b))}" rel="noopener" title="Bản dịch máy của Kagi Translate">Đọc bản dịch máy</a>'
-    return (f'<div class="row" data-slug="{b["slug"]}" data-kind="{b["kind"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if b.get("vi_translation") else b["lang"]}" '
+    return (f'<div class="row" data-slug="{b["slug"]}" data-kind="{b["kind"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if b.get("vi_translation") or b.get("cc_vi") else b["lang"]}" '
             f'data-q="{e((b["title"] + " " + b.get("orig_title", "") + " " + authors(b) + " " + b["note"]).lower())}">'
             f'<a class="thumb" href="{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, "", "fc sm") if b["kind"] == "sach" else ('<img class="mt im" src="' + e(thumb_src(b)) + '" alt="" loading="lazy">' if thumb_src(b) else '<span class="mt k-' + b["kind"] + '" style="--c:var(--s-' + b["shelf"] + ')"></span>')}</a>'
             f'<div><h3><a href="{url(b)}">{e(b["title"])}</a></h3><div class="meta">{e(meta)}</div></div>'

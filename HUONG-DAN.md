@@ -116,6 +116,10 @@ Mọi cuốn dịch đều giữ ảnh, sơ đồ và bảng của bản gốc k
 - Sách phạm vi công cộng: tìm bản in có ảnh (Internet Archive, HathiTrust) nếu bản Gutenberg không có ảnh.
 - Ảnh để trong `translations/<sách>/img/`; script build của từng cuốn ghi rõ vị trí đặt ảnh và danh sách ảnh đang chờ duyệt (HOLD).
 
+## Video có phụ đề tiếng Việt
+
+Khi một video tiếng nước ngoài đã có phụ đề tiếng Việt đăng trên YouTube (do Ludo School dịch hoặc có sẵn), thêm `"cc_vi": true` vào mục đó trong data/books.json. Thư viện sẽ tự gắn tag "Tiếng Việt" và "Phụ đề Việt", đưa mục vào bộ lọc Tiếng Việt, và trình phát bật sẵn phụ đề tiếng Việt kèm ghi chú dưới video.
+
 ## 3. Sửa hoặc gỡ một cuốn
 
 - **Sửa thông tin:** sửa mục đó trong `data/books.json`, commit, push.
