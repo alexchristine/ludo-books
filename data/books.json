@@ -569,6 +569,65 @@
       }
     },
     {
+      "slug": "paratextualizing-games",
+      "title": "Paratextualizing Games: Investigations on the Paraphernalia and Peripheries of Play",
+      "authors": [
+        "Benjamin Beil",
+        "Gundolf S. Freyermuth",
+        "Hanns Christian Schmidt (chủ biên)"
+      ],
+      "year": "2021",
+      "lang": "en",
+      "shelf": "nghien-cuu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "level": "B1",
+      "translatable": true,
+      "source_name": "transcript Verlag",
+      "source_url": "https://www.transcript-verlag.de/978-3-8376-5183-6/paratextualizing-games/",
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/paratextualizing-games-vi/can-van-ban-hoa-game.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/paratextualizing-games-vi/can-van-ban-hoa-game.pdf"
+        }
+      ],
+      "note": "Mười bốn nghiên cứu về những gì nằm quanh game: hộp, bản đồ, Let's Play, livestream, video essay, cosplay, và cách chúng định hình việc ta chơi và hiểu game.",
+      "exceptions": "Bản dịch chia sẻ theo CC BY-SA 4.0. Có đủ hình của bản gốc, kèm nguồn; ảnh của bên thứ ba không thuộc giấy phép này. Thư mục tài liệu tham khảo giữ nguyên tiếng Anh.",
+      "cover": {
+        "path": "assets/covers/paratextualizing-games-vi.jpg",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/133136",
+        "art": "Nghiên cứu cho Những người chơi bài, Paul Cézanne (khoảng 1890–92)",
+        "license": "CC0"
+      },
+      "vi_title": "Cận văn bản hoá game",
+      "vi_translation": "Ludo School dịch, 2026",
+      "about": {
+        "tom_tat": [
+          "Tuyển tập do Benjamin Beil, Gundolf S. Freyermuth và Hanns Christian Schmidt chủ biên (transcript, 2021) dùng khái niệm cận văn bản (paratext) của Gérard Genette để nhìn vào vùng bên lề của game: hộp và bao bì, bản đồ, sách hướng dẫn, video Let's Play, livestream, video essay, cosplay, wiki. Bài mở đầu của Freyermuth lần lại lịch sử khái niệm này và đề xuất \"paraplay\", sự chơi diễn ra quanh và ngoài trò chơi.",
+          "Sách chia ba phần. Lịch sử: Discovery Tour của Assassin's Creed, bản đồ game và di sản thực dân, hộp game Age of Empires, cách Nintendo dựng thương hiệu Mario qua sự chơi. Trình diễn: quyền chủ động của người chơi khi chơi cùng khán giả, cosplay và giới trên Twitch, Let's Play với người chơi khuyết tật và với các studio độc lập, video essay như một hình thức phê bình game. Vùng ngoại vi: sự biến mất của hộp game vật lý, tính chơi của cận văn bản, isekai, và những hiện vật thuộc thế giới truyện của The Division."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người làm game và marketing game",
+            "ly_do": "Cho thấy hộp, trailer, bản đồ, Let's Play hay livestream không chỉ quảng bá mà còn định hình kỳ vọng và cách người chơi hiểu game trước cả khi bấm chơi."
+          },
+          {
+            "doi_tuong": "Người làm nội dung về game",
+            "ly_do": "Các chương về Let's Play, livestream và video essay phân tích chính công việc của streamer và người làm video, cùng ảnh hưởng của họ tới nhà phát triển."
+          },
+          {
+            "doi_tuong": "Người nghiên cứu và sinh viên",
+            "ly_do": "Một bộ khung khái niệm rõ ràng để nghiên cứu vùng bên lề của game, kèm nhiều nghiên cứu tình huống cụ thể và thư mục tham khảo phong phú."
+          }
+        ]
+      }
+    },
+    {
       "slug": "ludotopia",
       "title": "Ludotopia: Spaces, Places and Territories in Computer Games",
       "authors": [

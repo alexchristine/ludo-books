@@ -1,0 +1,77 @@
+# ptg-19
+
+[1] # Trình diễn
+
+[2] ## Quyền chủ động của người chơi trong chơi cùng khán giả
+
+[3] *RÜDIGER BRANDIS/CAN MERT BOZKURT*
+
+[4] ### GIỚI THIỆU
+
+[5] Với sự ra đời của hạ tầng mạng băng thông rộng, các dịch vụ phát video trực tuyến như YouTube và Twitch đã trở thành nguồn tiêu thụ đa phương tiện chủ đạo. Khi các nền tảng này trưởng thành, cộng đồng và nền văn hoá hình thành từ đó đã sản sinh ra một thế hệ nhà cung cấp nội dung mới, ban đầu là các luồng phát trực tiếp thương mại, rồi đến giải trí người lớn và các luồng phát trực tiếp game. Những luồng video phát trực tiếp này cho phép khán giả tương tác trực tiếp với người trình diễn và trò chuyện với nhau thông qua các khung chat. Chúng tôi gọi việc chơi game trực tiếp trước một lượng khán giả có tương tác là chơi cùng khán giả (Audience Gaming).
+
+[6] Các nghiên cứu hiện nay chủ yếu tập trung vào lý do mọi người xem người khác chơi game, các đặc điểm văn hoá – xã hội của họ, cách họ hình thành cộng đồng, cũng như động lực và phương thức tiếp cận của người trình diễn.^1^ Tuy nhiên, những khả dụng tính (affordance) mới đang phát triển về mặt tương tác trên các nền tảng phát trực tiếp—chẳng hạn như bình chọn nhanh (straw poll), tin nhắn quyên góp và các game tích hợp với luồng phát—vẫn chưa được nghiên cứu thấu đáo. Chơi cùng khán giả là kết quả của nền văn hoá phát trực tiếp mới hình thành. Hiện tượng này đã tác động đến quá trình sản xuất của những game như DEAD CELLS (2018), nơi khán giả có thể bình chọn xem thứ gì sẽ xuất hiện từ một chiếc rương trong game, hay HEARTHSTONE (2014), nơi người xem trên Twitch có thể tra cứu thông tin chuyên sâu về một ván đấu đang diễn ra: tương tự như sân khấu thời hiện đại, người xem đã trở thành người tham gia.^2^
+
+[7] So với những trải nghiệm nhiều người chơi cổ điển vốn chú trọng vào tính công bằng và cân bằng, bối cảnh chơi cùng khán giả mang trong mình một động lực quyền lực phức tạp hơn giữa streamer (hay người trình diễn) và khán giả. Mặc dù các streamer buộc phải chiều theo người xem hoặc đối mặt với phản ứng của họ, bản thân họ vẫn nắm quyền kiểm soát tối hậu đối với game và khung chat. Sau đây, chúng tôi sẽ phân tích và định nghĩa những khả dụng tính mới này cùng sự biến đổi về quyền chủ động (agency) của người chơi, thông qua việc phân tích các quá trình trình diễn nảy sinh từ những luồng phát chơi cùng khán giả với các game cho phép khán giả tham gia trực tiếp như DEAD CELLS đã nêu ở trên.
+
+[8] ### ĐỊNH NGHĨA CHƠI CÙNG KHÁN GIẢ
+
+[9] Để chơi cùng khán giả diễn ra, cần có ba tác nhân thiết yếu: một game, một người chơi phát sóng quá trình chơi của mình qua một kênh kỹ thuật số—chẳng hạn một streamer—và một lượng khán giả theo dõi streamer đó chơi. Streamer chơi game, ghi lại hình ảnh lối chơi và tuỳ chọn ghi hình cả bản thân họ qua video. Video này được phát trực tiếp đến khán giả thông qua một dịch vụ phát trực tiếp, và trong hầu hết các trường hợp, khán giả có thể phản hồi luồng video qua khung chat. Ngược lại, streamer có thể đáp lời khán giả trực tiếp ngay trên video hoặc tự mình dùng khung chat. Cho đến đây, quá trình này mô tả nền tảng mà từ đó chơi cùng khán giả nảy sinh trong văn hoá game kỹ thuật số. Gerald Schenke gọi đây là “Live Stream Gaming” (Chơi game phát trực tiếp),^3^ và nó mô tả các chức năng cốt lõi của những nền tảng phát trực tiếp như Twitch. Trái ngược với phát sóng truyền hình cổ điển, khung chat cho phép khán giả trực tiếp thảo luận với nhau về màn trình diễn và phản hồi lại streamer.
+
+[10] *Hình 1: Các kênh giao tiếp trong chơi cùng khán giả (dựa trên định nghĩa về “Live Stream Gaming” của Schenke)*
+
+[11] Nguồn: Đồ hoạ của Brandis/Bozkurt
+
+[12] Tuy nhiên, trong mô hình này, khán giả chỉ có thể giao tiếp với nhau và với streamer; chỉ có streamer mới tương tác được với game. Chơi cùng khán giả đòi hỏi thêm một kênh nữa, cho phép khán giả (hoặc ít nhất một số thành viên trong số họ) cũng có thể tương tác với game. Khi kênh này được kích hoạt, “Live Stream Gaming” trở thành chơi cùng khán giả. Hình thức tương tác này liên hệ trực tiếp với các cuộc bình chọn qua điện thoại trên truyền hình cổ điển, vốn cho phép và lôi cuốn khán giả tham gia vào các diễn biến trên màn ảnh.
+
+[13] ### SỰ TRỖI DẬY CỦA CÁC DỊCH VỤ PHÁT TRỰC TIẾP
+
+[14] Phát video trực tiếp, đặc biệt trong lĩnh vực trò chơi điện tử, đã là một ngành kinh doanh tăng trưởng ổn định kể từ giữa thập niên 2000.^4^ Nó là một phần của nền văn hoá game trực tuyến rộng lớn hơn, cùng với các diễn đàn thảo luận, trang wiki và kho nội dung game phong phú trên YouTube trải dài từ các video Let’s Play đến các bản tổng hợp. Khi các trang web phát trực tiếp bắt đầu phổ biến, các giải đấu game chuyên nghiệp vốn đã tìm cách tiếp cận lượng khán giả đông đảo hơn thông qua video theo yêu cầu trên YouTube, và phát trực tiếp (livestream) chính là bước tiến tiếp theo về mặt giá trị sản xuất. Tương tự, những người trình diễn game như các speedrunner—những người cố gắng phá đảo game trong thời gian ngắn nhất có thể—cũng bị thu hút đến các trang phát trực tiếp để chia sẻ kỹ năng và dễ dàng được công nhận thành tích hơn. Nhìn chung, văn hoá chia sẻ đi kèm với các nền tảng mạng xã hội, điện thoại thông minh cùng sự phát triển của mạng băng thông rộng đồng nghĩa với việc nhiều game thủ đã có đủ phương tiện để chia sẻ trải nghiệm của mình với người khác trên mạng.^5^
+
+[15] Có nhiều trang web phát trực tiếp như YouTube Live của Google hay Facebook Gaming. Trong số đó, nền tảng phổ biến nhất—ít nhất là ở thời điểm hiện tại—là Twitch. Đây là nền tảng nơi bất kỳ ai cũng có thể phát trực tiếp nội dung video và chủ yếu tập trung vào các nội dung liên quan đến game. Đây là dịch vụ phổ biến vượt trội với lượng người xem đồng thời trung bình hằng tháng tăng đều đặn, từ khoảng 80 nghìn vào tháng 9 năm 2012 lên 2,9 triệu vào tháng 1 năm 2021, đạt đỉnh cao nhất gần 6,5 triệu người xem trong cùng tháng đó.^6^
+
+[16] Bên cạnh video, Twitch còn có khung chat nơi các khán giả có thể gửi tin nhắn văn bản tới streamer và trò chuyện với nhau. Những thành viên tận tâm trong cộng đồng đã phát triển các bot tự động theo dõi khung chat để đo lường phản ứng khán giả, tạo bình chọn và thực hiện nhiều tính năng khác. Khi trang web phát triển lớn mạnh, Twitch đã mở API (giao diện lập trình ứng dụng), qua đó cung cấp cho các nhà phát triển thêm nhiều công cụ để tạo ra các tương tác nâng cao cho cả streamer lẫn khán giả.^7^
+
+[17] ### CÁC LOẠI HÌNH STREAMER
+
+[18] Các streamer và nội dung của họ có thể mang nhiều hình thức rất khác nhau. Trong bối cảnh chơi cùng khán giả, quy mô khán giả là yếu tố then chốt. Hãy thử so sánh một sân vận động bóng đá với một buổi đọc thơ nhỏ trong đêm diễn thơ tự do (open mic poetry slam). Cả hai đều có sân khấu và màn trình diễn, nhưng những phương thức tương tác khả dĩ dành cho khán giả lại hoàn toàn khác biệt. Trong khi sân vận động không cho phép một giọng nói cá nhân nào của khán giả được lắng nghe, thì chính tiếng reo hò, la ó hay đồng thanh hát vang của hàng nghìn người hâm mộ lại hợp thành thông điệp chung. Ngược lại, trong quán bar, từng giọng nói cá nhân thỉnh thoảng vẫn có thể cất lên từ phía khán giả và một hình thức trò chuyện trực tiếp hơn giữa người trình diễn và khán giả là hoàn toàn khả thi. Các luồng phát trực tiếp cũng có những phương thức tương tác tương tự.
+
+[19] Flores-Saviaga và cộng sự đã phân tích các quy mô khác nhau của những luồng phát Twitch nói tiếng Anh trong vòng một tháng vào năm 2017 nhờ sự hỗ trợ của Twitch API, và xác định năm nhóm streamer sau đây:
+
+[20] *Hình 2: Các loại hình streamer dựa trên lượng người xem*
+
+[21] Clique Streamers (Streamer nhóm nhỏ); Rising Streamers (Streamer đang lên); ChatterBoxes (Streamer hoạt ngôn); Spotlight Streamers (Streamer tâm điểm); Celebrities and Tournaments (Người nổi tiếng và Giải đấu)
+
+[22] 0–6 người xem – dựa trên quan hệ cá nhân – tỷ lệ giữ chân thấp
+
+[23] 6–1.879 người xem – cộng đồng nhỏ – chia sẻ bản sắc/trải nghiệm; 1.879–7.703 người xem – tiếng lóng địa phương, biểu tượng cảm xúc & bot – tỷ lệ giữ chân tốt hơn; 7.703–21.678 người xem – lượng khán giả lớn nhất – tương tác khán giả và thời gian chơi thường tách biệt rõ rệt; hơn 21.678 người xem – chuyên nghiệp và các giải đấu – khán giả kiểu sân vận động
+
+[24] Nguồn: Đồ hoạ của Brandis/Bozkurt
+
+[25] Clique Streamers (Streamer nhóm nhỏ) là những người mới bắt đầu phát trực tiếp hoặc tập trung vào một ngách rất hẹp nhắm tới nhóm khán giả nhỏ nhất. Họ dựa vào các mối quan hệ cá nhân giữa streamer và khán giả. Thường thì họ chưa (hoặc không) tổ chức bài bản và không có lịch phát sóng cố định. Vì vậy, họ có thể gặp khó khăn trong việc giữ chân người xem mới.
+
+[26] Rising Streamers (Streamer đang lên) xây dựng được các cộng đồng nhỏ xoay quanh những bản sắc hoặc trải nghiệm chung cụ thể. Họ đã mở rộng thành công ra ngoài vòng tròn xã hội quen biết của mình. Nếu duy trì lịch phát trực tiếp đều đặn, họ có thể đăng ký chương trình liên kết (affiliate program) của Twitch và bắt đầu kiếm tiền.
+
+[27] ChatterBoxes (Streamer hoạt ngôn) là các streamer phát sóng thường xuyên với cộng đồng đã định hình. Twitch cho phép các tài khoản liên kết sở hữu bộ biểu tượng cảm xúc (emoticon) riêng, khiến những cộng đồng này hình thành một thứ tiếng lóng nội bộ hoặc một kiểu phản ứng đặc trưng trước những gì diễn ra trên luồng phát.
+
+[28] Spotlight Streamers (Streamer tâm điểm) thu hút phần lớn nhất trong số lượng khán giả có tham gia tương tác và được Twitch quảng bá mạnh mẽ. Ở giai đoạn này, streamer bắt đầu trở thành những người trình diễn trước công chúng, và việc vừa chơi game vừa giao lưu với khán giả cùng lúc trở nên khó khăn hơn do số lượng tin nhắn đổ về trong khung chat quá lớn.
+
+[29] Các kênh Celebrities and Tournaments (Người nổi tiếng và Giải đấu) thu hút lượng khán giả đông đảo nhất, nhưng số lượng các kênh này rất ít. Một số là kênh chính thức của các game, chuyên phát sóng những sự kiện lớn với giá trị sản xuất cao và người dẫn chương trình chuyên nghiệp. Số khác thuộc về những streamer chuyên nghiệp nổi tiếng làm toàn thời gian với lịch phát cố định, trang thiết bị tốt và các nhà tài trợ doanh nghiệp. Khán giả của các kênh này giống như khán giả trong sân vận động và nhìn chung không tham gia tác động vào nội dung của luồng phát.^8^
+
+[30] ### KHÁN GIẢ VỚI TƯ CÁCH NGƯỜI CHƠI
+
+[31] Một trong những sự kiện tương tác khán giả quy mô lớn đầu tiên trên Twitch có tên là “Twitch Plays Pokémon”. Đây là một thử nghiệm xã hội do một nhà phát triển ẩn danh thực hiện và nhanh chóng tạo nên cơn sốt lan truyền. Theo Twitch, sự kiện này đã thu hút 1,16 triệu người truy cập trang web.^9^ Streamer đã thiết lập game POKÉMON RED VERSION (1996) trên trình giả lập và sử dụng Twitch API để cho phép khán giả xem luồng phát gửi trực tiếp các lệnh như “lên” và “xuống” vào game thông qua khung chat Twitch, qua đó mô phỏng thao tác nhập lệnh của một tay cầm chơi game. Toàn bộ lệnh nhập trong một khoảng thời gian nhất định sẽ được phân tích và chuyển thành một câu lệnh cụ thể để game thực thi. Trên thực tế, hàng nghìn người chơi đã phải phối hợp hành động cùng nhau để điều khiển duy nhất một nhân vật chính của game. Sau gần 17 ngày chơi liên tục, khán giả đã hoàn thành trò chơi thành công bất chấp những người tham gia nghịch ngợm cố tình phá ngang nỗ lực tập thể.^10^ Thành công của thử nghiệm này đã thúc đẩy Twitch phát triển thêm nhiều công cụ và mở rộng nền tảng cho nhiều phương thức gia tăng tính tương tác hơn nữa.
+
+[32] Kể từ đó, các nhà phát triển đã nắm bắt cơ hội để bổ sung các tính năng tăng cường cho hoạt động phát trực tiếp vào game của họ. Một ví dụ như vậy là ULTIMATE CHICKEN HORSE (2016). Đây là một game đi cảnh 2D mang tính cạnh tranh, trong đó người chơi vừa tự xây dựng màn chơi vừa cố gắng về đích trước đối thủ. Khi được chơi trên luồng phát trực tiếp, khán giả có thể tặng tài nguyên cho người chơi bằng cách gõ tên tài nguyên vào khung chat. Trái ngược với trải nghiệm chơi tập thể của “Twitch Plays Pokémon”, hình thức tích hợp này hướng tới việc lôi cuốn khán giả tham gia vào phiên chơi của một streamer.
+
+[33] *Hình 3: Twitch Plays Pokémon vào ngày thứ tám. Bên trái là khung hình gốc của game, còn bên phải hiển thị các lệnh nhập tập thể. Anarchy (Vô chính phủ) và Democracy (Dân chủ) là các tính năng được tích hợp sau khi dự án ra mắt nhằm đảm bảo game vẫn có thể tiếp tục ở những đoạn khó. Trong khi ở chế độ Anarchy, chỉ cần đa số đơn giản các lệnh nhập là đủ để kích hoạt sự kiện tiếp theo, thì Democracy đòi hỏi siêu đa số. Game sẽ tiến triển tuỳ theo chế độ nào được bình chọn.*
+
+[34] Nguồn: https://en.wikipedia.org/wiki/File:Twitch_plays_pokemon_animated.gif#/media/File:Twitch_plays_pokemon_animated.gif
+
+[35] Một ví dụ khác là game Battle Royale mang tên DARWIN PROJECT (2020). Công thức Battle Royale trở nên phổ biến nhờ những game như PLAYERUNKNOWN’S BATTLEGROUNDS (2017) và FORTNITE (2017). Đây là các game bắn súng nhiều người chơi, trong đó mỗi người chơi chỉ có một mạng duy nhất trong mỗi trận đấu và không được hồi sinh. Chúng cũng có bản đồ màn chơi thu hẹp dần theo thời gian, buộc người chơi phải tiến lại ngày càng gần nhau. DARWIN PROJECT khác biệt với các game Battle Royale khác ở chỗ giao cho một người chơi đảm nhận vai trò đạo diễn (director) của phiên chơi. Người đạo diễn không tham gia chiến đấu mà theo dõi và điều phối diễn biến của ván đấu. Họ có thể nói chuyện với người chơi qua chat thoại, cung cấp thông tin, tiếp tế máu hoặc đạn dược để hỗ trợ hoặc gây khó dễ (grief) cho họ. Một số streamer tận dụng tính năng này để điều hành trận đấu như người dẫn chương trình truyền hình, vừa bình luận vừa tạo nên một buổi diễn hấp dẫn. Khi game chạy ở chế độ streamer, các khán giả có thể bình chọn cho các người chơi ở những giai đoạn khác nhau của trận đấu, đóng vai trò như một hội đồng ra quyết định và có thể xoay chuyển cục diện phiên chơi.
+
+[36] *Hình 4: THE DARWIN PROJECT đang chạy một cuộc bình chọn cho khán giả xem tù nhân nào (người chơi đang tham gia trong game) sẽ được hồi máu*
+
+[37] Nguồn: https://blog.twitch.tv/assets/uploads/6ca7d444c8608ac4718aece43e65b36.jpeg
+
+[38] Tuy nhiên, game thể hiện rõ nét nhất mối quan tâm của Twitch đối với khái niệm chơi cùng khán giả lại là DEAD CELLS. Đây là một game chặt chém (hack ’n’ slash), nơi người chơi băng qua các hầm ngục và lăng mộ để chiến đấu với vô số kẻ thù. Game này là một trong những sản phẩm chủ lực được Twitch quảng bá nhờ việc khai thác sâu rộng các công cụ phát triển của Twitch. Vốn là một game chơi đơn, nhưng trò chơi có thể được chơi trên luồng phát trực tiếp, và sự tham gia của khán giả sẽ làm thay đổi hoàn toàn trải nghiệm chơi của người chơi chính. Giống như ULTIMATE CHICKEN HORSE, khán giả có thể bình chọn cho một số sự kiện nhất định trong game, chẳng hạn như quyết định người chơi sẽ nhận kỹ năng nào hay lối đi nào sẽ mở ra khi thiết kế màn chơi phân nhánh. Ngoài ra, thỉnh thoảng người chơi sẽ bắt gặp các chiếc rương Twitch, có thể nhận diện nhờ logo Twitch in trên đó. Khi ấy, người chơi phải chống chọi với từng đợt kẻ thù trong lúc khán giả lựa chọn xem thứ bên trong rương sẽ có lợi hay gây hại cho người chơi. Tuy nhiên, tính năng tương tác khán giả sâu rộng nhất lại là linh vật “Captain Chicken”. DEAD CELLS có một chú gà nhỏ đi theo người chơi khắp nơi. Khán giả có thể hoá thân thành chú gà này bằng cách gõ “pickme” vào khung chat, và một người sẽ được chọn ngẫu nhiên từ danh sách đăng ký. Tên của khán giả đó sau đó sẽ hiển thị ngay trong game bên cạnh chú gà, và họ có khả năng hồi máu cho người chơi theo từng khoảng thời gian.
