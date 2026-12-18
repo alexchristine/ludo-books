@@ -69,13 +69,15 @@ def yt_embed(b):
     if not vid and not lst: return ""
     # cc_load_policy=1: luôn bật phụ đề; cc_lang_pref: phụ đề theo ngôn ngữ của video (tiếng Anh, hoặc tiếng Việt cho bài nói tiếng Việt);
     # hl=vi: giao diện trình phát tiếng Việt. Phụ đề tự dịch của YouTube hiện trả về rỗng (12/2026) nên không dùng.
-    cc = "vi" if b.get("lang") == "vi" else "en"
+    # Video đã có phụ đề tiếng Việt do Ludo School dịch (trường "cc_vi": true) thì bật sẵn phụ đề tiếng Việt.
+    cc = "vi" if b.get("lang") == "vi" or b.get("cc_vi") else "en"
     src = (f"https://www.youtube-nocookie.com/embed/{vid or 'videoseries'}?enablejsapi=1&amp;rel=0&amp;cc_load_policy=1&amp;cc_lang_pref={cc}&amp;hl=vi"
            + (f"&amp;list={lst.group(1)}" if lst else ""))
     return (f'<div class="ytwrap"><iframe id="yt" data-cc="{cc}" src="{src}" title="{e(b["title"])}" loading="lazy" '
             'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
             'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
-            '<p class="ytnote">Phụ đề bật sẵn theo ngôn ngữ của video, phần lớn do YouTube tạo tự động nên có thể sai ở tên riêng và thuật ngữ. '
+            + ('<p class="ytnote">Phụ đề tiếng Việt do Ludo School dịch, đăng trên kênh của tác giả với sự cho phép. ' if b.get("cc_vi") and b.get("lang") != "vi" else
+               '<p class="ytnote">Phụ đề bật sẵn theo ngôn ngữ của video, phần lớn do YouTube tạo tự động nên có thể sai ở tên riêng và thuật ngữ. ') +
             'Tắt hoặc đổi phụ đề ở nút CC và biểu tượng bánh răng của trình phát.</p>'
             """<script>(function(){var f=document.getElementById('yt'),p=null;
 var done=0;function cc(){if(done||!p||!p.getOption||p.getPlayerState()!==1)return;done=1;try{var l=f.dataset.cc;if(p.loadModule)p.loadModule('captions');
