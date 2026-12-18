@@ -282,6 +282,64 @@
       "vi_translation": "Ludo School dịch, 2026"
     },
     {
+      "slug": "serious-games-cookbook",
+      "title": "Serious Games Cookbook: A beginner's guide to using and designing serious games",
+      "authors": [
+        "Matthew Whitby",
+        "Feng Mao",
+        "Katarzyna Stawarz",
+        "Shasta Marrero",
+        "Jo Lindsay Walton"
+      ],
+      "year": "2024",
+      "lang": "en",
+      "shelf": "thiet-ke",
+      "license": "CC BY-NC 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "level": "B1",
+      "translatable": true,
+      "source_name": "University of Warwick Press",
+      "source_url": "https://doi.org/10.31273/978-1-911675-13-6",
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/serious-games-cookbook-vi/so-tay-serious-game.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/serious-games-cookbook-vi/so-tay-serious-game.pdf"
+        }
+      ],
+      "note": "Sổ tay ngắn, thực hành, dẫn từ việc dùng serious game (chọn mục tiêu, chọn game, điều phối buổi chơi) tới tự thiết kế một game có thông điệp.",
+      "exceptions": "Bản dịch chia sẻ theo CC BY-NC 4.0. Có tranh minh hoạ của bản gốc; 14 ảnh chụp game của bên thứ ba chỉ giữ chú thích và link nguồn. Tài liệu tham khảo giữ nguyên tiếng Anh.",
+      "links": [],
+      "cover": {
+        "path": "assets/covers/serious-games-cookbook-vi.jpg",
+        "source_name": "Serious Games Cookbook (University of Warwick Press, 2024)",
+        "source_url": "https://doi.org/10.31273/978-1-911675-13-6",
+        "art": "Tranh mở chương Sử dụng Serious Game, Miranda Bennett Margrave",
+        "license": "CC BY-NC 4.0"
+      },
+      "about": {
+        "tom_tat": [
+          "Sổ tay của GamEngage, mạng lưới nghiên cứu dùng serious game cho thích ứng với biến đổi khí hậu, do nhóm tác giả từ Warwick, Cardiff, York và Sussex viết. Sách chia hai vai trò: người sử dụng serious game (mục tiêu của cuộc chơi, chọn game, điều phối trước và sau buổi chơi) và nhà thiết kế (bốn trục nội dung game, cơ chế chính là thông điệp, luôn nghĩ đến người chơi, chiến lược thay đổi thái độ).",
+          "Mỗi phần gồm tổng quan, tình huống ví dụ, nhiệm vụ, câu hỏi cần cân nhắc và game ví dụ như Daybreak, Eco, Fate of the World, Never Alone; cuối mỗi chương có danh sách kiểm tra."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Giáo viên, người làm đào tạo và điều phối hội thảo",
+            "ly_do": "Quy trình gọn để chọn game theo mục tiêu, điều chỉnh game có sẵn và tổ chức hoạt động trước, sau buổi chơi."
+          },
+          {
+            "doi_tuong": "Người mới làm game có thông điệp",
+            "ly_do": "Khung đơn giản để biến một thông điệp thành cơ chế, tránh bất hoà cơ chế – tự sự, và chơi thử có mục tiêu."
+          }
+        ]
+      },
+      "vi_title": "Sổ tay serious game",
+      "vi_translation": "Ludo School dịch, 2026"
+    },
+    {
       "slug": "the-nature-of-code",
       "title": "The Nature of Code",
       "authors": [
