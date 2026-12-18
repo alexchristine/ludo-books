@@ -14,7 +14,7 @@ Serious Games Cookbook là sổ tay thực hành của GamEngage, mạng lưới
 
 Tác giả: Matthew Whitby, Feng Mao, Katarzyna Stawarz, Shasta Marrero và Jo Lindsay Walton. Minh hoạ: Miranda Bennett Margrave.
 
-Bản dịch giữ nguyên tên game, tên người và tên tổ chức; danh mục tài liệu tham khảo ở cuối sách giữ nguyên tiếng Anh. Sách có tranh minh hoạ của bản gốc. Các hình chụp game của bên thứ ba (Hình 1–14) không được đưa vào; bản dịch giữ chú thích và đường dẫn nguồn để bạn đọc xem ảnh gốc.
+Bản dịch giữ nguyên tên game, tên người và tên tổ chức; danh mục tài liệu tham khảo ở cuối sách giữ nguyên tiếng Anh. Sách có tranh minh hoạ của bản gốc. Sách có đủ 14 hình chụp game của bản gốc, kèm nguồn như bản gốc; các hình này thuộc quyền của chủ sở hữu tương ứng và không thuộc giấy phép của bản dịch.
 
 Bản dịch tiếng Việt do Ludo School thực hiện và chia sẻ theo cùng giấy phép CC BY-NC 4.0: bạn được sao chép, chia sẻ và phỏng theo cho mục đích phi thương mại, miễn là ghi công tác giả và Ludo School, dẫn link giấy phép và nêu rõ những thay đổi.
 
@@ -166,9 +166,13 @@ Xem lại bốn lĩnh vực gợi ý cho việc sử dụng serious game và câ
 
 ***Climania - Climate Action Game project.*** Climania được thiết kế vừa là công cụ gắn kết cộng đồng vừa là công cụ giáo dục nhằm cung cấp thông tin cho người chơi về cách môi trường xây dựng chịu tác động trong các tình huống khẩn cấp về khí hậu. Trò chơi được phát triển như một phần của một dự án **NGHIÊN CỨU (RESEARCH)**, nhưng tùy vào đối tượng tham gia, nó hoàn toàn có thể dễ dàng ứng dụng trong các bối cảnh **GIÁO DỤC (EDUCATION)**, **GIẢI QUYẾT VẤN ĐỀ (PROBLEM SOLVING)** hoặc **NÂNG CAO NHẬN THỨC (RAISING AWARENESS)** (Hình 1).
 
+![](img/fig-01.jpg)
+
 *Hình 1. Climania. Một trò chơi vật lý của Shtebunaev và Carter. Ảnh lấy từ: https://carboncopy.eco/initiatives/climania-the-climate-action-board-game.*
 
 ***Alba: A Wildlife Adventure - UsTwo games.*** Alba là một trò chơi phiêu lưu thế giới mở, trong đó người chơi khám phá thế giới để giải cứu động vật hoang dã, dọn dẹp rác thải và lập danh mục các loài động vật. Vì mang lại một trải nghiệm giàu tính vui chơi hơn, Alba phù hợp hơn với mục tiêu **NÂNG CAO NHẬN THỨC** về tác động của việc xả rác hoặc **GIÁO DỤC** về các loài động vật khác nhau, hơn là bất kỳ mục tiêu của cuộc chơi nào khác (Hình 2).
+
+![](img/fig-02.jpg)
 
 *Hình 2. Alba: A Wildlife Adventure. Một trò chơi máy tính của Ustwo Games. Ảnh chụp màn hình lấy từ: https://www.albawildlife.com/.*
 
@@ -232,9 +236,13 @@ Hãy tìm một trò chơi và chơi thử (ngay cả khi bạn phải tự đi�
 
 **Earth Opoly - Late for the Sky.** *Earth Opoly* về cơ bản là một phiên bản điều chỉnh của *Monopoly*, giữ nguyên mức **ĐỘ PHỨC TẠP (COMPLEXITY)** thấp (phù hợp cho độ tuổi 8+), nhưng được điều chỉnh để trở nên **LIÊN QUAN (RELEVANT)** hơn với các thực hành thân thiện với Trái Đất. Trò chơi đáp ứng từ 2 đến 6 **NGƯỜI CHƠI (PLAYERS)**, kèm theo bộ luật thay thế cho **THỜI LƯỢNG (DURATION)** kéo dài 1 giờ. Những người chơi đã quen thuộc với *Monopoly* sẽ nhanh chóng nắm bắt được luật chơi, trong khi những điểm khác biệt sẽ thu hút sự chú ý của họ vào thông điệp mà *Earth Opoly* muốn truyền tải (Hình 3).
 
+![](img/fig-03.jpg)
+
 *Hình 3. EarthOpoly. Trò chơi vật lý của Late for the Sky. Nguồn ảnh: https://boardgamegeek.com/image/1013879/earthopoly.*
 
 **Ludwig - ovos.** *Ludwig* là một trò chơi phiêu lưu một người chơi, trong đó người chơi khám phá các hình thức sản xuất năng lượng khác nhau, từ đốt cháy nhiên liệu cho đến các phương pháp tái tạo. Trò chơi này rất **LIÊN QUAN** cho việc giảng dạy về phát triển bền vững và sinh thái học; tuy nhiên, vì đây là trò chơi **MỘT NGƯỜI CHƠI (SINGLE-PLAYER)** với **THỜI LƯỢNG** ước tính lên tới tám giờ, nó có thể không hữu ích trong hầu hết các bối cảnh. Thay vào đó, một buổi chơi có người dẫn dắt có thể tập trung vào một phần cụ thể (và liên quan hơn) của trò chơi (Hình 4).
+
+![](img/fig-04.jpg)
 
 *Hình 4. Ludwig. Trò chơi máy tính của ovos. Ảnh chụp màn hình từ: https://ovos.at/en/projekte/knowledge-rules-the-game/.*
 
@@ -282,9 +290,13 @@ Với một hoặc nhiều trò chơi đã chọn, hãy cân nhắc xem những 
 
 **Never Alone (Kisima Ingitchuna) - Upper One Games và E-Line Media.** *Never Alone* là một trò chơi giải đố đi cảnh (puzzle platformer) khám phá chân thực văn hóa dân gian của người bản địa Inupiat ở Alaska và mối gắn kết của họ với thế giới xung quanh. Trước khi chơi, sẽ rất hữu ích nếu người chơi được **CUNG CẤP BỐI CẢNH (PROVIDED CONTEXT)** về cách *Never Alone* kể lại trải nghiệm sống thực tế của cộng đồng người bản địa Alaska. Mỗi thước phim ngắn được chia sẻ trong game là một cơ hội để người chơi **CHIÊM NGHIỆM (REFLECT)** về sự khác biệt giữa trải nghiệm của họ với cộng đồng này (Hình 5).
 
+![](img/fig-05.jpg)
+
 *Hình 5. Never Alone (Kisima Ingitchuna). Trò chơi máy tính của Upper One Games. Ảnh chụp màn hình từ: http://neveralonegame.com/game/.*
 
 **The Climate Game - The Financial Times & Infosys.** *The Climate Game* là một trò chơi chiến lược, trong đó người chơi phải nỗ lực đưa lượng khí thải toàn cầu về mức phát thải ròng bằng không (net zero) vào năm 2050. Mỗi vòng chơi đưa ra nhiều lựa chọn và tài nguyên cần cân bằng (ví dụ: nỗ lực, CO₂ và số năm). Bạn có thể thực hiện một **HOẠT ĐỘNG MỒI** để nhấn mạnh tác hại của mức phát thải toàn cầu cao, đồng thời gợi mở trước một số cách để cắt giảm khí thải. Ngoài ra, **CHƠI LẶP LẠI (REPEATED PLAY)** sẽ cho phép người chơi cải thiện điểm số tổng thể và có khả năng đạt tới mức phát thải ròng bằng không (Hình 6).
+
+![](img/fig-06.jpg)
 
 *Hình 6. The Climate Game. Trò chơi trên web của The Financial Times. Ảnh chụp màn hình từ: https://ig.ft.com/climate-game/.*
 
@@ -407,9 +419,13 @@ Hãy cân nhắc từng trục trong bốn trục, xây dựng dựa trên loạ
 
 **Beyond Blue - E-Line Media & BBC Studios.** Beyond Blue là một **GAME KỸ THUẬT SỐ** mang tính **HIỆN THỰC (REALISTIC)**, trong đó người chơi **CÁ NHÂN (INDIVIDUAL)** khám phá các đại dương trên Trái Đất qua lăng kính của một nhà thám hiểm biển sâu kiêm nhà khoa học. Trò chơi tập trung tái hiện một dự án nghiên cứu ngoài đời thực, thay vì một hành trình giả tưởng như Abzu (Summers, 2018), làm nổi bật một cách **TƯỜNG MINH (EXPLICITLY)** những vấn đề môi trường mà các vùng biển trên Trái Đất đang phải đối mặt (Hình 7).
 
+![](img/fig-07.jpg)
+
 *Hình 7. Beyond Blue. Một trò chơi máy tính của E-Line Media. Ảnh chụp màn hình lấy từ: https://www.beyondbluegame.com/.*
 
 **ClimeOut - Snowflake Education.** ClimeOut là một **GAME VẬT LÝ (PHYSICAL GAME)** mang tính **XÃ HỘI (SOCIAL)**, trong đó các đội người chơi thi đấu với nhau trong một trong ba thể thức đối đầu: (1) Đố vui (Quiz): các câu hỏi dựa trên dữ kiện thực tế xoay quanh chủ đề khí hậu, (2) Thuật ngữ (Glossary): thi xem ai giải thích thuật ngữ khí hậu cho đồng đội nhanh nhất, và (3) Giải đố (Puzzle): thi xem ai điền chỗ trống và giải thích một biểu đồ, đồ thị hoặc chuỗi sự kiện nhanh nhất. Chủ đề ứng phó với biến đổi khí hậu được thể hiện **HIỆN THỰC** và **TƯỜNG MINH (EXPLICIT)** nhất có thể (Hình 8).
+
+![](img/fig-08.jpg)
 
 *Hình 8. ClimeOut. Một trò chơi vật lý của Snowflake Education. Hình ảnh lấy từ: https://snowflakeeducation.com/products/climeout-climate-change-learning-package-6-game-pieces.*
 
@@ -486,9 +502,13 @@ Hãy thiết kế cơ chế cốt lõi cho tựa game của bạn, tập trung v
 
 **New Shores: A Game for Democracy – Centre for Systems Solutions.** *New Shores* là một tựa game nhiều người chơi muốn truyền tải cách việc khai thác tài nguyên trên đảo có thể thúc đẩy tăng trưởng kinh tế hoặc xã hội, tuy nhiên nếu khai thác không giới hạn thì sẽ phá vỡ cân bằng môi trường. Để tránh số lượng thiên tai ngày càng gia tăng, người chơi có thể sử dụng các nỗ lực dân chủ để cân bằng giữa tăng trưởng và những mối nguy môi trường. Về mặt cơ chế, game đi theo hướng **ĐỊNH HƯỚNG HỆ THỐNG (SYSTEMS DRIVEN)**: các tài nguyên như than đá mang lại nhiều giá trị hơn nhưng lại tác động tiêu cực đến sức khỏe của hòn đảo, trong khi người chơi có thể chia sẻ tài nguyên, áp đặt các biện pháp trừng phạt lên người chơi khác và giao tiếp để thiết lập nền dân chủ của riêng mình (Hình 9).
 
+![](img/fig-09.jpg)
+
 *Hình 9. New Shores: A Game for Democracy. Một game trên nền tảng web của Centre for Systems Solutions (https://newshores.crs.org.pl/). Ảnh chụp màn hình lấy từ: https://games4sustainability.org/gamepedia/new-shores/*
 
 **Lumino City – State of Play & Noodlecake Studios.** *Lumino City* là một tựa game giải đố đi cảnh (puzzle platformer), trong đó người chơi di chuyển qua một thế giới được chế tác thủ công từ bìa cứng, giấy, đèn nhỏ và động cơ. Trọng tâm của game là trải nghiệm **ĐỊNH HƯỚNG CỐT TRUYỆN (STORY DRIVEN)**, nhưng mỗi cơ chế trong game đều hàm chứa thông điệp về việc ứng dụng công nghệ tái tạo thông qua việc đòi hỏi mỗi câu đố phải cung cấp năng lượng cho một khu vực bằng các phương pháp bền vững. Thông điệp cốt lõi càng được củng cố thêm nhờ một cuốn "cẩm nang bỏ túi" cung cấp thông tin về các ứng dụng của năng lượng tái tạo (Hình 10).
+
+![](img/fig-10.jpg)
 
 *Hình 10. Lumino City. Một game máy tính của State of Play. Ảnh chụp màn hình lấy từ: https://www.stateofplaygames.com/luminocity*
 
@@ -577,9 +597,13 @@ Hãy tưởng tượng bạn đang chơi phiên bản hoàn chỉnh của ý tư
 
 **Fate of the World – Red Redemption.** *Fate of the World* là một tựa game chiến thuật theo lượt **ĐỊNH HƯỚNG HỆ THỐNG**, trong đó người chơi phải quản lý nhu cầu toàn cầu song song với việc bảo vệ khí hậu Trái Đất. Cứ sau vài lượt, người chơi lại đối mặt với những tình huống biến động cần phải ứng phó. Người chơi có **QUYỀN CHỦ ĐỘNG** lựa chọn từ hàng loạt phương án (được thể hiện dưới dạng các lá bài) và sau đó nhận được **PHẢN HỒI** về cách những lựa chọn ấy tác động đến dân số, khí hậu, năng lượng, v.v. (Hình 11).
 
+![](img/fig-11.jpg)
+
 *Hình 11. Fate of the World. Một game máy tính của Red Redemption. Ảnh chụp màn hình lấy từ: https://store.steampowered.com/app/80200/Fate_of_the_World/*
 
 **Plasticity – Plasticity Games.** *Plasticity* là một tựa game giải đố đi cảnh **ĐỊNH HƯỚNG CỐT TRUYỆN (STORY DRIVEN)** lấy bối cảnh một thế giới bị bao phủ bởi rác thải nhựa. Game xoay quanh hành trình đầy cảm xúc khi rời xa mái ấm — điều mà hầu hết mọi người đều có thể **ĐỒNG CẢM (RELATE)** theo cách này hay cách khác. Nhưng khi game tiến triển, **QUYỀN CHỦ ĐỘNG** của người chơi trong việc đưa ra những lựa chọn có ý nghĩa sẽ thay đổi cả lối chơi lẫn thế giới xung quanh (tạo ra **PHẢN HỒI**) (Hình 12).
+
+![](img/fig-12.jpg)
 
 *Hình 12. Plasticity. Một game máy tính của Plasticity Games. Ảnh chụp màn hình lấy từ: https://store.steampowered.com/app/1069360/Plasticity/.*
 
@@ -633,9 +657,13 @@ Hãy xem lại bốn chiến lược và cân nhắc xem trò chơi của bạn 
 
 **Daybreak** - Matt Leacock và Matteo Menapace. Daybreak là một trò chơi hợp tác về việc ngăn chặn biến đổi khí hậu thông qua quá trình khử carbon trên toàn thế giới. Mỗi người chơi điều khiển một trong bốn cường quốc thế giới, qua đó **NHẬP VAI** thành những người chịu trách nhiệm cắt giảm lượng khí thải carbon toàn cầu. Mọi yếu tố trong trò chơi đều **LẶP LẠI** thông điệp cốt lõi về tác hại của khí thải carbon đối với môi trường, với cường độ thiên tai ngày càng gia tăng khi nhiệt độ tăng lên (Hình 13).
 
+![](img/fig-13.jpg)
+
 *Hình 13. Daybreak. Một trò chơi vật lý của Leacock, M & Menapace, M. Nguồn ảnh: https://www.dicebreaker.com/games/climate-crisis/news/daybreak-name-change.*
 
 **Eco** - Strange Loop Games. Eco là một trò chơi sinh tồn nhiều người chơi trực tuyến, trong đó thế giới mà người chơi sinh sống đang có một thiên thạch lao tới. Lối chơi cốt lõi xoay quanh việc người chơi thu thập tài nguyên (ví dụ: chặt cây hoặc khai thác mỏ) để xây dựng công trình, trong khi hệ sinh thái xung quanh phản ứng lại với hành động của họ. Khi trò chơi tiến triển, người chơi có thể theo dõi tác động mà các hành động gây ra cho thế giới của mình và ban hành luật để ngăn chặn các hoạt động gây hại. Trò chơi đặt ra **CÂU HỎI HƠN LÀ CÂU TRẢ LỜI**, bằng cách đơn giản nêu ra vấn đề và để người chơi tự hỏi làm thế nào để giải quyết, kết hợp với việc theo dõi sát sao sức khỏe hệ sinh thái một cách **LẶP LẠI** và **ĐAN XEN** với vòng lặp lối chơi cốt lõi là thu thập hoặc xây dựng (Hình 14).
+
+![](img/fig-14.jpg)
 
 *Hình 14. Eco. Một trò chơi máy tính của Strange Loop Games. Ảnh chụp màn hình lấy từ: https://store.steampowered.com/app/382310/Eco/.*
 

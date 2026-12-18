@@ -1,14 +1,13 @@
 """Ghép 5 phần đã dịch (Gemini) của Serious Games Cookbook: A beginner's guide to using and designing serious games
 (Whitby, Mao, Stawarz, Marrero, Walton; University of Warwick Press, 2024; CC BY-NC 4.0) thành sách tiếng Việt (EPUB và PDF).
-Có tranh minh hoạ của Miranda Bennett Margrave (thuộc sách). 14 hình chụp game của bên thứ ba (Hình 1–14) chỉ giữ chú thích và link nguồn,
-chờ Hùng duyệt; đổi SHOW_FIGS = True để đưa ảnh vào (img/fig-NN.png, trích từ PDF gốc; chưa đưa vào repo).
+Có tranh minh hoạ của Miranda Bennett Margrave (thuộc sách). 14 hình chụp game của bên thứ ba (Hình 1–14) được đưa vào kèm nguồn (Hùng duyệt, 18/12/2026; img/fig-NN.jpg trích từ PDF gốc).
 Dùng: python3 scripts/sgc_build_book.py"""
 import re, json, pathlib, subprocess
 from PIL import Image, ImageDraw, ImageFont
 R = pathlib.Path(__file__).resolve().parents[1]
 T = R / "translations/serious-games-cookbook"; OUT = R / "files/serious-games-cookbook-vi"; OUT.mkdir(parents=True, exist_ok=True)
 TITLE = "Sổ tay serious game"
-SHOW_FIGS = False
+SHOW_FIGS = True
 raw = []
 for n in range(1, 6):
     t = (T / f"raw/sgc-{n:02d}.md").read_text(encoding="utf-8")
@@ -46,7 +45,7 @@ for a, im, md in ILL:
 FIGN = [0]
 def fig(m):
     FIGN[0] += 1; n = int(m.group(1))
-    return (f"![](img/fig-{n:02d}.png)\n\n" if SHOW_FIGS else "") + m.group(0)
+    return (f"![](img/fig-{n:02d}.jpg)\n\n" if SHOW_FIGS else "") + m.group(0)
 book = re.sub(r"^\*Hình (\d+)\..*$", fig, book, flags=re.M)
 assert FIGN[0] == 14, FIGN[0]
 # Tài liệu tham khảo giữ tiếng Anh
@@ -72,7 +71,7 @@ Serious Games Cookbook là sổ tay thực hành của GamEngage, mạng lưới
 
 Tác giả: Matthew Whitby, Feng Mao, Katarzyna Stawarz, Shasta Marrero và Jo Lindsay Walton. Minh hoạ: Miranda Bennett Margrave.
 
-Bản dịch giữ nguyên tên game, tên người và tên tổ chức; danh mục tài liệu tham khảo ở cuối sách giữ nguyên tiếng Anh. Sách có tranh minh hoạ của bản gốc. Các hình chụp game của bên thứ ba (Hình 1–14) không được đưa vào; bản dịch giữ chú thích và đường dẫn nguồn để bạn đọc xem ảnh gốc.
+Bản dịch giữ nguyên tên game, tên người và tên tổ chức; danh mục tài liệu tham khảo ở cuối sách giữ nguyên tiếng Anh. Sách có tranh minh hoạ của bản gốc. Sách có đủ 14 hình chụp game của bản gốc, kèm nguồn như bản gốc; các hình này thuộc quyền của chủ sở hữu tương ứng và không thuộc giấy phép của bản dịch.
 
 Bản dịch tiếng Việt do Ludo School thực hiện và chia sẻ theo cùng giấy phép CC BY-NC 4.0: bạn được sao chép, chia sẻ và phỏng theo cho mục đích phi thương mại, miễn là ghi công tác giả và Ludo School, dẫn link giấy phép và nêu rõ những thay đổi.
 
