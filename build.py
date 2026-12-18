@@ -67,12 +67,20 @@ def yt_embed(b):
         vid = m.group(1) if m else None
     lst = re.search(r"youtube\.com/playlist\?list=([\w-]+)", blob)
     if not vid and not lst: return ""
-    src = f"https://www.youtube-nocookie.com/embed/{vid or 'videoseries'}?enablejsapi=1&amp;rel=0" + (f"&amp;list={lst.group(1)}" if lst else "")
+    # cc_load_policy=1: luôn bật phụ đề; hl=vi: giao diện trình phát tiếng Việt. Phụ đề được YouTube tự dịch sang tiếng Việt
+    # ngay trong trình phát (xem onApiChange bên dưới); Ludo Lab không lưu hay đăng bản dịch phụ đề nào.
+    src = (f"https://www.youtube-nocookie.com/embed/{vid or 'videoseries'}?enablejsapi=1&amp;rel=0&amp;cc_load_policy=1&amp;cc_lang_pref=vi&amp;hl=vi"
+           + (f"&amp;list={lst.group(1)}" if lst else ""))
     return (f'<div class="ytwrap"><iframe id="yt" src="{src}" title="{e(b["title"])}" loading="lazy" '
             'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
             'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
+            '<p class="ytnote">Phụ đề tiếng Việt do YouTube dịch tự động từ phụ đề gốc, có thể chưa chính xác. '
+            'Đổi hoặc tắt phụ đề ở nút CC và biểu tượng bánh răng của trình phát.</p>'
             """<script>(function(){var f=document.getElementById('yt'),p=null;
-window.onYouTubeIframeAPIReady=function(){p=new YT.Player('yt');};
+function vi(){try{var c=p.getOption('captions','track')||{},l=c.languageCode;if(!l||l==='vi'||/Ti\u1ebfng Vi\u1ec7t|Vietnam/.test(c.displayName||''))return;
+var t=(p.getOption('captions','translationLanguages')||[]).filter(function(x){return x.languageCode==='vi';})[0];
+if(t&&c.is_translateable!==false)p.setOption('captions','track',{languageCode:l,translationLanguage:t});}catch(e){}}
+window.onYouTubeIframeAPIReady=function(){p=new YT.Player('yt',{events:{onApiChange:vi,onStateChange:function(ev){if(ev.data===1)setTimeout(vi,800);}}});};
 var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s);
 document.addEventListener('click',function(ev){var a=ev.target.closest('a[data-t]');if(!a||!f)return;ev.preventDefault();var t=+a.dataset.t;
 if(p&&p.seekTo){p.seekTo(t,true);p.playVideo();}else{var u=f.src.replace(/[&?](start|autoplay)=\\d+/g,'');f.src=u+'&start='+t+'&autoplay=1';}
