@@ -55,7 +55,7 @@ for pno in range(START, END):
         x, y = l["bbox"][0], l["bbox"][1]
         size = round(spans[0]["size"], 1); font = spans[0]["font"]
         lead = "".join(s["text"] for s in l["spans"]).lstrip(" \t").startswith("\x03")
-        raw = re.sub(r"\s+", " ", "".join(s["text"] for s in l["spans"]).replace("\t", " ").replace("\x03", " ")).strip()
+        raw = re.sub(r"\s+", " ", "".join(s["text"] for s in l["spans"]).replace("\t", " ").replace("\x03", " ").replace("\x07", "")).strip()
         if not raw or y < 52 or y > 615: continue                              # tiêu đề chạy, số trang, chân trang DOI
         fut = font.startswith("Futura")
         if fut and size >= 21:                                                  # tên chương (2 cỡ: tên + phụ đề)
