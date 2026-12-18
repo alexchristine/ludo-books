@@ -1,0 +1,91 @@
+# gwa-22
+
+[1] Giọng thuyết minh của anh tạm dừng trong giây lát để người chơi có thể lắng nghe chỉ dẫn từ giọng nữ trong thông báo báo động ở đầu màn chơi. Lúc này, giọng nói ấy hướng thẳng tới người chơi:
+
+[2] > Này, người đằng kia, trong phòng động cơ. Bạn có thể cứu tất cả chúng tôi! Chùm tia đó đang cấp năng lượng cho Whisper Machine. Chúng ta có thể làm gián đoạn nó bằng cách đưa vào một tín hiệu nhiệt đủ lớn. Nếu bạn ... cơ thể bạn có thể chặn chùm tia đó. Đòi hỏi thế này thật quá sức, nhưng vì mạng sống của tất cả chúng tôi, bạn có làm không? Bạn có thể hy sinh bản thân mình không? (sđd.)
+
+[3] *Hình 6. The Beginner’s Guide, Escape From Whisper.*
+
+[4] Sau khẩu súng và mê cung, cơ chế game thứ ba này — một quyết định đạo đức đầy ý nghĩa — cũng hoá ra là giả. Nếu người chơi chần chừ không chịu bước vào chùm tia một lúc, Wreden liền can thiệp: “Đáng tiếc đây không phải điểm rẽ nhánh; lựa chọn duy nhất là bước vào chùm tia” (sđd.). ‘Điểm rẽ nhánh’ của màn chơi thực ra nằm ở chỗ khác. Khi người chơi bước vào chùm tia, góc nhìn thứ nhất nghiêng sang một bên rồi đổ sụp xuống sàn. Tuy nhiên, cái chết của nhân vật người chơi không phải là hồi kết cho chuyến tham quan có hướng dẫn của Wreden qua màn chơi Escape from Whisper.
+
+[5] > Để tôi tạm dừng ở đây một giây nhé. Điều bạn vừa trải qua — bước vào chùm tia rồi chết — có lẽ là điều Coda dự định ban đầu khi phát triển màn chơi này. Nhưng khi anh ấy biên dịch và chạy thử lần đầu tiên, có gì đó trục trặc, có một lỗi phần mềm ở đâu đó, và kết quả lại diễn ra thế này (sđd.).
+
+[6] Trò chơi được đặt lại từ đầu, và người chơi lại phải bước vào chùm tia một lần nữa. Thế nhưng thay vì hoạt ảnh chết, lần này avatar đột ngột bắt đầu bay lơ lửng rồi xuyên qua trần phòng động cơ. Góc nhìn từ bên ngoài cho thấy trạm không gian thực chất chẳng phải trạm không gian nào cả, mà chỉ là một chuỗi các căn phòng và hành lang, bao quanh bởi một skybox (hộp trời) thiếu kết cấu mặt sàn (» Hình 7).
+
+[7] > Chùm tia khiến bạn bắt đầu bay lơ lửng. Và đây là một khoảnh khắc quan trọng với anh ấy. Bởi đúng là về mặt kỹ thuật, đây là một glitch (lỗi hiển thị), nhưng Coda lại nhận ra một điều gì đó mang tính nhân bản trong nó, chẳng hạn như cảm giác nhỏ bé của ta trước một hệ thống hỗn loạn lớn lao hơn, hoặc trạng thái lơ lửng này có thể là thế giới bên kia, một chốn bình yên đặt cạnh tất cả sự cuồng loạn mà bạn vừa phải băng qua. Tôi thậm chí cũng không biết, tôi chẳng rõ anh ấy đã nghĩ gì, nhưng có một điều rõ ràng là sau khi làm ra thứ này, có điều gì đó đã ghim chặt trong đầu anh ấy, anh ấy muốn tạo thêm nhiều thiết kế thật kỳ quặc và mang tính thử nghiệm như vậy nữa. Thế là anh ấy dừng dự án này lại và chuyển sang hàng loạt trò chơi nhỏ xíu đi theo đủ mọi hướng (Everything Unlimited Ltd. 2015).
+
+[8] *Hình 7. The Beginner’s Guide, Escape From Whisper.*
+
+[9] Cùng với những lời này và góc nhìn từ bên ngoài, Escape from Whisper khép lại. Một lần nữa, việc mô tả trường đoạn này tỏ ra đầy khó khăn bởi lời bình thuyết minh tự phản chiếu can thiệp vào sự biểu đạt vốn đã khá phức tạp của kiến trúc màn chơi cùng những lỗi sai và khoảng hở được sắp đặt đầy chủ ý trong đó.
+
+[10] Dù kết cấu skybox bị thiếu (“đáy của vũ trụ”) và góc nhìn kết thúc về trạm không gian từ bên ngoài rốt cuộc chỉ là những vết nứt trên bề mặt ảo giác của kiến trúc màn chơi, vẫn dễ nhận thấy rằng những lỗi này được dàn dựng công phu hơn nhiều so với trong màn chơi Counter-Strike. Một lần nữa, Wreden đón đầu cách diễn giải thứ nhất về những vết nứt ấy ngay trong lời thuyết minh của mình. Anh đặt câu hỏi liệu Escape from Whisper phải chăng đơn giản là một trò chơi dang dở — “Trông có vẻ như trò chơi này đã bị bỏ dở giữa chừng khi đang phát triển” (sđd.) — nhưng rồi nhấn mạnh rằng những lỗi này là một phần của trò chơi và thậm chí định nghĩa chính trò chơi đó: “Tôi nghĩ chúng ta nên nói về các trò chơi của anh ấy theo đúng bản chất hiện có của chúng, thay vì những gì chúng không có” (sđd.). Cách tiếp cận này cũng định hình nhận xét tiếp theo trong lời thuyết minh của anh. Khi Wreden chỉ cho người chơi thấy phần kết cấu skybox bị thiếu, anh nói: “Tôi rất thích việc bạn có thể nhìn thấy đáy của vũ trụ từ căn phòng này.” Tất nhiên, câu đó có thể chỉ nghe như một lời bông đùa, nhưng cách dùng từ của Wreden lại hết sức đáng chú ý. Tại sao anh lại nói là vũ trụ, trong khi hoàn toàn có thể nói là trò chơi hay màn chơi?
+
+[11] ### Đi đến tận đáy (của đáy vũ trụ)
+
+[12] Để xem xét kỹ hơn cách dùng từ đầy thú vị của Wreden, phân tích cần lùi lại một bước, cụ thể là quay về câu hỏi lời thuyết minh và thế giới game có mối quan hệ với nhau như thế nào. Cách tiếp cận thứ nhất có thể xem lời thuyết minh của Wreden đơn thuần như một dạng bình luận âm thanh (audio commentary), vốn đôi khi xuất hiện dưới dạng một bản thu bổ sung trên đĩa DVD hay Blu-ray phát hành phim ảnh, và cũng có (dù rất hiếm) trong lĩnh vực trò chơi điện tử. Chẳng hạn, các tập Half-Life 2 (Valve 2006/2007) hay các game Portal (Valve 2007/2011) cung cấp một chế độ chơi thay thế, trong đó có những bong bóng thoại lơ lửng rải rác khắp thế giới game. Khi người chơi nhấp vào các bong bóng này, họ có thể nghe những giai thoại ngắn từ đội ngũ phát triển, thường tương ứng với phân đoạn mà người chơi đang đi qua. Trong những ví dụ này cũng như các trường hợp khác, bình luận âm thanh luôn là một chế độ thay thế, một lớp bổ sung được phủ lên trên thế giới game (hư cấu). Tuy nhiên, trong trường hợp của The Beginner’s Guide, ‘trò chơi’ và ‘lời bình của nó’ lại đan quyện mật thiết vào nhau. Không có trò chơi nào tách rời khỏi lời thuyết minh — ít nhất là không có trò chơi nào có thể chơi được.
+
+[13] Một cách tiếp cận khác là xem phần trình bày của Wreden về các trò chơi của Coda như một hình thức tái trung giới (remediation) (Bolter and Grusin 1999), tức một trò chơi nằm trong một trò chơi. Việc các game có khả năng tích hợp nhiều phương tiện truyền thông khác nhau vào thế giới game của chúng, và sự tích hợp đó có thể mang tính tự phản chiếu ít hay nhiều, không phải là hiện tượng mới.^6^ Chẳng hạn, thế giới game của Grand Theft Auto V (Rockstar North 2013) chứa đựng hàng loạt loại hình truyền thông khác: sách, tranh vẽ, đài phát thanh (trên ô tô), ti-vi và điện thoại thông minh. Ở một vài khoảnh khắc, Grand Theft Auto V còn tiến thêm một bước khi không chỉ tái tạo phong cách nghe nhìn của một phương tiện khác, mà còn tìm cách mô phỏng một thực hành truyền thông cụ thể, như đi xem phim hay chụp ảnh đường phố (PetaPixel 2013). Tuy vậy, ngay cả khi một trò chơi điện tử tích hợp một trò chơi điện tử khác vào thế giới game của mình, điều đó cũng không tự động phá vỡ bức tường thứ tư. Jesper Juul gọi các trò chơi nằm trong trò chơi này là “trò chơi được dàn dựng” (staged games) (2005, 132), “một trường hợp đặc biệt trong đó một trò chơi trừu tượng hoặc mang phần nào tính biểu trưng được chơi bên trong một thế giới công phu hơn” (sđd.). Người chơi Grand Theft Auto V có thể chơi trò chơi điện tử QUB3D, một dạng Tetris 3D, trên máy chơi game thùng đặt trong thế giới game. Các ví dụ khác bao gồm việc chơi Maniac Mansion (Lucasfilm Games 1987) trong Day of the Tentacle (LucasArts 1993), hay Lost Vikings (Silicon & Synapse 1993) trong StarCraft II: Wings of Liberty (Blizzard Entertainment 2010). Tuy nhiên, định nghĩa của Juul về trò chơi được dàn dựng dường như không áp dụng được cho các trò chơi của Coda trong The Beginner’s Guide. Các bản mẫu (prototype) của Coda không phải là những trò chơi “được chơi bên trong một thế giới công phu hơn”; chính chúng là thế giới đó.
+
+[14] Cả hai nỗ lực lý giải trên vì thế đều tỏ ra chưa đủ. Trong trường hợp bình luận âm thanh, lời thuyết minh của Wreden và các trò chơi của Coda sẽ tách bạch rõ ràng; còn trong trường hợp trò chơi được dàn dựng và các kiểu đan cài liên phương tiện khác, tuy không có sự tách bạch rạch ròi nhưng lại có một thứ bậc rõ ràng giữa hai lớp. Thế nhưng, The Beginner’s Guide dường như xoay quanh việc làm mờ đi chính những ranh giới và thứ bậc ấy. Những lỗi trong kiến trúc của thế giới game không vận hành như một sự gián đoạn. Kết cấu bị thiếu và lỗi xuyên vật thể (clipping error) trở thành một hình thức biểu đạt nghệ thuật — “thứ từng cản trở tính trong suốt của phương tiện như một sự méo mó nhận thức nay trở thành một chiến lược thẩm mỹ” (Rautzenberg 2009, 236).
+
+[15] Do đó, cách tiếp cận thứ ba là xem các bản mẫu của Coda không phải là những trò chơi-trong-trò chơi, mà là những thế giới-trong-thế giới. Về chủ đề tính siêu quy chiếu (metareferentiality), Hans-Joachim Backe đã khảo sát kỹ các hình ảnh (tranh vẽ, ảnh chụp, áp phích) trong thế giới game của Dishonored 2 (Arkane Studios 2016) và Prey (Arkane Studios 2017) trong tiểu luận Metareferentiality Through In-game Images in Immersive Simulation Games (2018). Cả hai game đều đưa người chơi vào các thế giới truyện đan cài, chứa đựng các cấu trúc mise-en-abyme (lồng ghép tự quy chiếu) và các phép vượt tầng (metalepsis) (Harpold 2007). Bên trong các thế giới ‘sơ cấp’ của chúng tồn tại những thế giới ‘thứ cấp’ khác được lý giải bằng phép thuật (Dishonored 2) hoặc một dạng công nghệ buồng mô phỏng toàn ảnh holodeck (Prey).
+
+[16] Đáng tiếc, đây không phải chỗ để phân tích chi tiết cách tiếp cận hết sức thú vị của Backe. Bài viết này chỉ bàn đến phần kết luận (đã được rút gọn rất nhiều) trong văn bản của ông, nơi ông lập luận rằng Dishonored 2 và Prey sử dụng các cấu trúc thế giới-trong-thế giới như một chiến lược biểu đạt nghệ thuật. Đặc biệt, Prey — game đan cài các thế giới game của mình qua nhiều tầng lớp — rất đáng quan tâm ở đây:
+
+[17] > Prey […] phơi bày tính giả tạo của thế giới ảo trong nó, chỉ để khẳng định tính chân thực của những phản ứng mà nó khơi gợi. [Trò chơi] đưa lên tiền cảnh và lạ hoá chính sự biểu đạt nghe nhìn của bản thân, thậm chí đi xa tới mức phủ nhận tầm quan trọng và tính thực tại của mọi sự kiện trong đó. […] Người chơi nhận thức được rằng mọi thứ chỉ là một trò chơi, hay một trò chơi trong một trò chơi, hay một trò chơi trong một trò chơi trong một trò chơi (nhấn mạnh trong nguyên bản, Backe 2018, 9–10).
+
+[18] Trong Prey, việc nhận ra rằng một số thế giới game không phải ‘thật’ mà chỉ là các mô phỏng (nằm trong mô phỏng, nằm trong mô phỏng …) không dẫn đến sự đứt gãy trong ảo giác tự sự của trò chơi. Trái lại, sự đan cài của những thế giới ảo khác nhau lại tỏ ra là mô-típ tự sự chính yếu của Prey.
+
+[19] > Lời siêu bình luận (metacommentary) của trò chơi không bắt nguồn từ việc phá vỡ bức tường thứ tư. Thay vào đó, nó bóc tách các tầng lớp của cấu trúc mise-en-abyme gồm những môi trường mô phỏng lồng vào nhau cho tới khi, sau cùng, chạm tới cái có vẻ là tầng ‘thực tế’ (actual) hay ngoài cùng. Chính thông qua sự khiêu khích khi tuyên bố mọi hành động trong game đều phi thực tế, người chơi tinh ý được thúc đẩy suy ngẫm về ‘tính thực tế’ nói chung của các hành động trong game, và nhận ra rằng Prey đang đặt vấn đề về việc một thứ gì đó trong game có nghĩa là gì khi nó là thật, ảo, hay hư cấu (nhấn mạnh trong nguyên bản, sđd., 9).
+
+[20] Với phép chia ba ở cuối đoạn trích trên, Backe quy chiếu tới một tiểu luận của Espen Aarseth mang nhan đề đầy gợi mở Doors and Perception: Fiction vs. Simulation in Games, trong đó tác giả lập luận rằng “nội dung game có ít nhất ba tầng bản thể luận khác nhau: cái thật (the real), cái ảo (the virtual) và cái hư cấu (the fictional)” (2007, 3). Ví dụ ông đưa ra là rồng, mê cung và những cánh cửa — hay chính xác hơn là các loại cửa khác nhau trong Return to Castle Wolfenstein (Gray Matter Interactive 2001):
+
+[21] > Hầu hết các cánh cửa [trong Return to Castle Wolfenstein] chỉ đơn thuần là lớp kết cấu dán trên tường trông giống cửa, nhưng chức năng hoàn toàn mang tính trang trí. Những cánh cửa khác thực sự vận hành như một cánh cửa; chúng có thể được mở ra, đóng lại, nhìn xuyên qua, đi xuyên qua và bắn xuyên qua (sđd.).
+
+[22] Loại cửa thứ nhất mang tính hư cấu, còn loại thứ hai mang tính ảo, bởi nó là
+
+[23] > một mô hình động quy định hành vi của nó và phản hồi lại thao tác đầu vào của chúng ta. Chính hành vi mô hình này làm nó khác biệt với một hư cấu, bởi ta có thể hiểu biết sự mô phỏng một cách mật thiết hơn nhiều so với cách ta hiểu biết sự hư cấu (sđd., 1).^7^
+
+[24] Hệ thống thuật ngữ này giờ đây cho phép mô tả công phu hơn trường đoạn cuối cùng của màn chơi Escape from Whisper:
+
+[25] —
+
+[26] > Thứ nhất, trò chơi chứa đựng một số yếu tố hư cấu (bối cảnh khoa học viễn tưởng);
+
+[27] —
+
+[28] Thứ hai, có các yếu tố ảo (những cánh cửa mở được, một khẩu súng vô dụng); —
+
+[29] > Thứ ba, màn chơi chứa đựng một mê cung vừa ảo vừa thật — ảo theo nghĩa vật lý, nhưng thật theo nghĩa khái niệm (bởi nó là một trò chơi vận hành theo luật lệ). Có vẻ thật trớ trêu khi Wreden buộc người chơi bỏ qua mê cung, tức ‘phần game’ của bản mẫu;
+
+[30] —
+
+[31] > Thứ tư, góc nhìn toàn cảnh từ trên cao (bird’s eye view) ở cuối màn chơi dường như vượt ra ngoài cả ba phạm trù “thật”, “ảo” và “hư cấu”.
+
+[32] Góc nhìn trạm không gian từ bên ngoài vừa là một glitch vừa không phải là một glitch. Nó nhấn mạnh — hay đúng hơn là ôm trọn — trò chơi và thế giới của nó như một đối tượng được kiến tạo. Ở một khía cạnh nào đó, nó phần nào đẩy trò chơi từ địa hạt “ảo” hướng về phía “thật” — dẫu tất nhiên nó không bao giờ chạm tới cái “thật”. Cách diễn giải như vậy chắc chắn còn đáng tranh luận, nhưng nó cung cấp một lời giải thích vì sao đoạn kết của màn chơi không đơn thuần bị cảm nhận như một lỗi kỹ thuật, một sự phá vỡ ảo giác tự sự. Hầu hết người chơi đều quen thuộc với cảnh tượng một avatar đột ngột rơi xuyên qua thế giới game hoặc lơ lửng bên trên thế giới do lỗi xuyên vật thể. Một mặt, những khung cảnh này chỉ đơn giản được coi là lỗi của game engine, nhưng mặt khác, từ đó đến nay chúng đã phát triển một đời sống thẩm mỹ riêng biệt (Bainbridge and Bainbridge 2007; Berry and Dieter 2015).^8^ The Beginner’s Guide tìm cách tích hợp thứ thẩm mỹ glitch này vào phần hư cấu của nó — hoặc có lẽ ngược lại mới đúng. Nhờ vậy, trò chơi trở thành một nghiên cứu tự phản chiếu và giàu chất thơ về chính tính ảo của nó, hay đúng hơn là về tính ảo của các đối tượng bên trong nó.
+
+[33] > Tuy nhiên, sự giả tạo này không phục vụ cho một cú lừa; nó chính là bản thân sự vật. Wreden dùng những lời nói dối, sự đánh lừa, trò bịp và cách dẫn lạc hướng của mình để phục vụ một dạng chân lý nào đó. […] Bất kể chúng do Wreden hay Coda tạo ra, những trò chơi này đều là những đối tượng tự thân, mỗi trò chơi vừa có một thực tại nội tại — các hệ thống và luật lệ của chúng — vừa có một thực tại ngoại tại — bản chất của chúng như những đối tượng được kiến tạo, những phương thức biểu đạt, và sau cùng là những trò chơi. Đó mới là điều mặc khải đích thực của The Beginner’s Guide (Martin 2015).
+
+[34] Theo cách này, The Beginner’s Guide có lẽ được mô tả chính xác nhất như một bảo tàng. Tuy nhiên, không đơn thuần là một bảo tàng ảo, bởi các trò chơi của Coda không phải là những hiện vật trưng bày thông thường.^9^ The Beginner’s Guide đúng hơn là một bảo tàng mỉa mai (ironic museum) (Bann 1978), một bảo tàng tự phơi bày bản thân là thứ được kiến tạo và lắp ghép. Bảo tàng mỉa mai hiện thực hoá sự đồng tồn tại bình đẳng giữa các lớp trình bày và diễn giải khác nhau. The Beginner’s Guide cho phép các hiện vật trưng bày của nó không ngừng dao động giữa cái thật, cái ảo và cái hư cấu — và nhân tiện, cho thấy rằng trò chơi điện tử là một phương tiện biểu đạt. Không phải không mang một nét mỉa mai nào đó khi trong trường hợp này, Davey Wreden quả thực không phải là tác giả mà là người giám tuyển (curator), điều có vẻ như là một vai trò mới đầy thú vị trong các lĩnh vực thiết kế game và nghiên cứu game.
+
+[35] **Chú thích**
+
+[36] 1. Tất nhiên, nhiều tác giả đã chứng minh điều hoàn toàn ngược lại, xem thêm chẳng hạn Backe and Thon 2019.
+
+[37] 2. Cần lưu ý rằng điều này liên quan đến câu hỏi tác giả xuất hiện trong văn bản như thế nào và dưới hình thức nào. Địa vị cận văn bản (paratextual) của một số nhà thiết kế game — chẳng hạn Shigeru Miyamoto hay Hideo Kojima — với tư cách các tác giả lớn (auteur) hay ngôi sao lại là một cuộc tranh luận khác (Aarseth 2005; Demirbaş 2008).
+
+[38] 3. Nguồn cảm hứng rõ rệt nhất có lẽ là Adaptation (đạo diễn: Spike Jonze, Mỹ 2002), một bộ phim tự phản chiếu do Charlie Kaufmann viết kịch bản (tác giả kịch bản của bộ phim tự phản chiếu Being John Malkovich, đạo diễn: Spike Jonze, Mỹ 1999). Adaptation kể câu chuyện về một nhà biên kịch (tên là Charlie Kaufmann) đang cố gắng (và tất nhiên là thất bại) chuyển thể cuốn sách The Orchid Thief (1998). Người chơi The Beginner’s Guide thậm chí có thể tìm thấy một phiên bản của The Orchid Thief trên giá sách ở Chương 10 của trò chơi.
+
+[39] 4. Để tìm hiểu sâu hơn về nguyên lý skybox, xem chương của Bonner trong tập sách này.
+
+[40] 5. Để có một khảo sát phê phán về vai trò của mê cung trong thế giới game kỹ thuật số, xem chương của Nohr trong tập sách này; về hành lang như một đặc trưng không gian cũng như việc sử dụng nó như một mô-típ tu từ (trope) và câu đố không gian, xem chương của Backe trong tập sách này.
+
+[41] 6. Gundolf S. Freyermuth đã đặt ra thuật ngữ “tính liên phương tiện chuyên sâu” (intensive transmediality) (2014, 141–42) cho hình thức tích hợp này. Về chủ đề này, xem thêm bài tiểu luận xuất sắc của Ewan Kirkland về Resident Evil’s Typewriter (2009).
+
+[42] 7. Hệ thống thuật ngữ này dường như có thể so sánh với “mô hình bậc hai” (second-order model) mà Rune Klevjer mô tả trong cách tiếp cận hiện tượng học của ông: “Các đối tượng ảo thời gian thực là những mô hình bậc hai — các mô hình thị giác của những mô hình thuật toán — xuất hiện trong trải nghiệm như các mô hình cụ thể bậc một thuộc loại giả vật lý. Những đối tượng ảo như vậy vừa đồng thời là thực thể thuật toán vừa là đối tượng hữu hình” (Klevjer 2019, 732).
+
+[43] 8. Về một cách tiếp cận nghiên cứu nghệ thuật đối với những góc nhìn và tình huống vượt ra ngoài giới hạn bản đồ (out-of-bounds) như vậy, xem chương của Hawranke trong tập sách này.
+
+[44] 9. Một bảo tàng ảo chỉ đơn giản sử dụng một không gian ảo (thường là World Wide Web) làm không gian trưng bày, chẳng hạn triển lãm mod nghệ thuật nổi tiếng của Anne-Marie Schleiner mang tên Cracking the Maze: Game Plug-ins and Patches as Hacker Art (1999). Xem thêm Niewerth 2018.
+
+[45] <<BIBLIO 9>>

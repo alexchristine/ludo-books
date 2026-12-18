@@ -628,6 +628,63 @@
       }
     },
     {
+      "slug": "game-world-architectonics",
+      "title": "Game | World | Architectonics: Transdisciplinary Approaches on Structures and Mechanics, Levels and Spaces, Aesthetics and Perception",
+      "authors": [
+        "Marc Bonner (chủ biên)"
+      ],
+      "year": "2021",
+      "lang": "en",
+      "shelf": "nghien-cuu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "level": "B1",
+      "translatable": true,
+      "source_name": "Heidelberg University Publishing",
+      "source_url": "https://heiup.uni-heidelberg.de/catalog/book/752",
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/game-world-architectonics-vi/game-the-gioi-kien-truc-tinh.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/game-world-architectonics-vi/game-the-gioi-kien-truc-tinh.pdf"
+        }
+      ],
+      "note": "Tuyển tập liên ngành nhìn thế giới game như một công trình kiến trúc: thế giới mở, skybox, level, mê cung, cảnh quan, tri giác và những vùng ngoài ranh giới bản đồ.",
+      "exceptions": "Bản dịch chia sẻ theo CC BY-SA 4.0. Có đủ hình và bảng của bản gốc, kèm nguồn; ảnh của bên thứ ba và bìa ấn bản gốc không thuộc giấy phép này. Thư mục tài liệu tham khảo giữ nguyên tiếng Anh.",
+      "cover": {
+        "path": "assets/covers/game-world-architectonics-vi.jpg",
+        "source_name": "Art Institute of Chicago",
+        "source_url": "https://www.artic.edu/artworks/7377",
+        "art": "Vòm Gothic, bản 14 trong loạt Nhà ngục tưởng tượng, Giovanni Battista Piranesi (1761)",
+        "license": "CC0"
+      },
+      "vi_title": "Game | Thế giới | Kiến trúc tính",
+      "vi_translation": "Ludo School dịch, 2026",
+      "about": {
+        "tom_tat": [
+          "Tuyển tập do Marc Bonner chủ biên (Heidelberg University Publishing, 2021) tập hợp các nghiên cứu từ một hội thảo quốc tế tại Đại học Cologne về kiến trúc tính của thế giới game: cách thế giới game được dựng nên, vận hành và được cảm nhận. Các tác giả đến từ nghiên cứu game, lịch sử nghệ thuật, kiến trúc, truyền thông, triết học và thực hành thiết kế.",
+          "Sách chia bốn phần. Phần một bàn về tính chân thực và thực hành văn hoá: Discovery Tour, bản đồ mod nông trại, nhiếp ảnh trong game. Phần hai bàn về thế giới mở: skybox, frustum culling, cảnh quan, điều nhịp bằng tầm nhìn trong Horizon Zero Dawn hay Breath of the Wild. Phần ba bàn về level và không gian: mê cung, hành lang của P.T., Antichamber, The Beginner's Guide, OneShot. Phần bốn bàn về tri giác: âm thanh, xúc giác, thực tế ảo và những vùng ngoài ranh giới bản đồ trong Grand Theft Auto."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Nhà thiết kế level và thế giới",
+            "ly_do": "Phân tích cụ thể các kỹ thuật như skybox, frustum culling, điều nhịp bằng tầm nhìn, quy tắc tam giác, mê cung và hành lang, kèm hình minh hoạ từ các game quen thuộc."
+          },
+          {
+            "doi_tuong": "Nghệ sĩ môi trường và người làm game 3D",
+            "ly_do": "Cho thấy cảnh quan, ánh sáng, âm thanh và xúc giác cùng tạo nên cảm giác về không gian và bầu không khí ra sao."
+          },
+          {
+            "doi_tuong": "Người nghiên cứu và sinh viên",
+            "ly_do": "Kết nối nghiên cứu game với kiến trúc, lịch sử nghệ thuật và triết học, kèm thư mục tham khảo và danh mục game phong phú."
+          }
+        ]
+      }
+    },
+    {
       "slug": "ludotopia",
       "title": "Ludotopia: Spaces, Places and Territories in Computer Games",
       "authors": [
