@@ -71,11 +71,31 @@
       'th, td': { border: '1px solid rgba(128,128,128,.55) !important', padding: '0.45em 0.6em !important', 'vertical-align': 'top', 'text-align': 'left' },
       th: { background: 'rgba(128,128,128,.14) !important', 'font-weight': '600' },
       'td p, th p': { margin: '0 0 .4em' } });
+    // Chế độ lật trang dùng cột CSS: trình duyệt không chia được một hàng bảng dài qua hai trang (mất chữ).
+    // Vì vậy ở chế độ này mỗi ô bảng hiện thành một khối riêng, có nhãn cột ở đầu, để chữ chảy tiếp sang trang sau.
+    if (!scrolled) rendition.themes.default({
+      'table, thead, tbody, tr, th, td': { display: 'block !important', width: 'auto !important' },
+      'thead': { display: 'none !important' },
+      'td': { 'border-top-width': '0 !important' }, 'tr': { 'border-top': '1px solid rgba(128,128,128,.55)', margin: '0 0 .8em' },
+      '.lbl': { 'font-weight': '600', 'font-size': '.92em', opacity: '.8', margin: '0 0 .25em' }
+    });
     rendition.themes.fontSize(size + '%');
     paint();
     // Lăn chuột và bấm hai bên mép trang để lật trang (chế độ lật trang)
     rendition.hooks.content.register(function (contents) {
       var doc = contents.document;
+      // Nhãn cột cho từng ô (dùng khi bảng hiện theo khối ở chế độ lật trang)
+      Array.prototype.forEach.call(doc.querySelectorAll('table'), function (tb) {
+        var hs = Array.prototype.map.call(tb.querySelectorAll('thead th'), function (h) { return h.textContent.trim(); });
+        if (!hs.length) return;
+        Array.prototype.forEach.call(tb.querySelectorAll('tbody tr'), function (tr) {
+          Array.prototype.forEach.call(tr.children, function (td, i) {
+            if (!hs[i] || td.querySelector('.lbl')) return;
+            var l = doc.createElement('div'); l.className = 'lbl'; l.textContent = hs[i]; td.insertBefore(l, td.firstChild);
+          });
+        });
+      });
+      if (scrolled) Array.prototype.forEach.call(doc.querySelectorAll('.lbl'), function (l) { l.style.display = 'none'; });
       doc.addEventListener('wheel', wheel, { passive: true });
       // Vị trí điểm chạm tính theo khung nhìn thật (iframe của epub.js rộng hơn màn hình rất nhiều)
       function side(clientX) {
