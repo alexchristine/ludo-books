@@ -33,7 +33,7 @@ def get(url, params=None, raw=False):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     for i in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=15) as r:
                 data = r.read()
             return data if raw else json.loads(data)
         except Exception as ex:
@@ -52,7 +52,9 @@ def wiki_title(link):
 
 def main():
     results, rows = {}, []
-    for a in AUTH:
+    print(f"Đang xử lý {len(AUTH)} tác giả...", flush=True)
+    for i, a in enumerate(AUTH, 1):
+        print(f"[{i}/{len(AUTH)}] {a['name']}", flush=True)
         if a.get("photo"):
             rows.append((a["slug"], "bỏ qua", "", "đã có ảnh")); continue
         wl = next((wiki_title(l["url"]) for l in a.get("links", []) if "wikipedia.org" in l["url"]), None)
