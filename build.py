@@ -662,7 +662,7 @@ def build_authors():
         # Ảnh tác giả: chỉ dùng ảnh do Hùng thêm vào (field "photo": {"path", "credit", "license"}); không có thì dùng chữ cái đầu
         ph = a.get("photo")
         ini = "".join(w[0] for w in a["name"].replace("&", "").split()[:2]).upper() if a["name"] else ""
-        portrait = (f'<figure class="aph"><img src="../{e(ph["path"])}" alt="Ảnh {e(a["name"])}" loading="lazy"><figcaption>{e(ph.get("credit", ""))}{(" · " + e(ph["license"])) if ph.get("license") else ""}</figcaption></figure>'
+        portrait = (f'<figure class="aph"><img src="../{e(ph["path"])}" alt="Ảnh {e(a["name"])}" loading="lazy"><figcaption>{(f'<a href="{e(ph["source"])}" rel="noopener">' + e(ph.get("credit", "")) + '</a>') if ph.get("source") else e(ph.get("credit", ""))}{(" · " + e(ph["license"])) if ph.get("license") else ""}</figcaption></figure>'
                     if ph else f'<div class="aph mono" aria-hidden="true">{e(ini)}</div>')
         body = (f'<p class="crumb"><a href="../tac-gia.html">Tác giả</a></p><article class="author">{portrait}'
                 f'<header><h1>{e(a["name"])}</h1>{f"<p class=\"sub\">{e(sub)}</p>" if sub else ""}<p class="bio">{e(a["bio"])}</p>'
@@ -672,7 +672,8 @@ def build_authors():
         key = unicodedata.normalize("NFD", (a["name"] if (" " not in a["name"] or any(ch in a["name"] for ch in "ăâđêôơưàáảãạễếềểệìíỉĩịòóỏõọùúủũụỳýỷỹỵ") or a["slug"] in {"okakura-kakuzo", "phung-ky", "feng-mao", "arte", "games-and-culture"}) else a["name"].split()[-1] + " " + a["name"]).lower())
         first = a["bio"].split(". ")[0].rstrip(".")
         titles = ", ".join(b["title"].split(":")[0] for b, _ in ws[:2]) + (f" và {n - 2} mục khác" if n > 2 else "")
-        rows_idx.append((key, f'<li><a href="tac-gia/{a["slug"]}.html"><b>{e(a["name"])}</b></a><span class="ad">{e(first)}</span><span class="aw">{e(titles)}</span></li>'))
+        av = (f'<img class="av" src="{e(ph["path"])}" alt="" loading="lazy">' if ph else f'<span class="av mono" aria-hidden="true">{e(ini)}</span>')
+        rows_idx.append((key, f'<li>{av}<a href="tac-gia/{a["slug"]}.html"><b>{e(a["name"])}</b></a><span class="ad">{e(first)}</span><span class="aw">{e(titles)}</span></li>'))
     rows_idx.sort()
     body = (f'<div class="prose wide"><h1>Tác giả</h1><p>{len(rows_idx)} người viết, nói và làm những tư liệu đang có trên Ludo Lab, '
             f'từ nhà văn thế kỷ 19 tới người làm game độc lập hôm nay. Mỗi trang có tiểu sử ngắn và các tác phẩm của họ trong thư viện.</p></div>'

@@ -11,7 +11,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Christopher_Alexander"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/christopher-alexander.jpg",
+    "credit": "Ảnh: Michaelmehaffy, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ChristopherAlexander2012_cropped.jpg"
+   }
   },
   {
    "slug": "sara-ishikawa",
@@ -163,7 +169,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Espen_Aarseth"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/espen-aarseth.jpg",
+    "credit": "Ảnh: Espen Aarseth, Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Espen_Aarseth_(cropped).jpg"
+   }
   },
   {
    "slug": "stephan-gunzel",
@@ -210,7 +222,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/H._G._Wells"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/h-g-wells.jpg",
+    "credit": "Ảnh: George Charles Beresford, Wikimedia Commons",
+    "license": "Phạm vi công cộng",
+    "source": "https://commons.wikimedia.org/wiki/File:H.G._Wells_by_Beresford.jpg"
+   }
   },
   {
    "slug": "lewis-carroll",
@@ -222,7 +240,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Lewis_Carroll"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/lewis-carroll.jpg",
+    "credit": "Ảnh: Lewis Carroll, Wikimedia Commons",
+    "license": "Phạm vi công cộng",
+    "source": "https://commons.wikimedia.org/wiki/File:LewisCarrollSelfPhoto.jpg"
+   }
   },
   {
    "slug": "edwin-a-abbott",
@@ -234,7 +258,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Edwin_Abbott_Abbott"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/edwin-a-abbott.jpg",
+    "credit": "Ảnh: không rõ người chụp, Wikimedia Commons",
+    "license": "Phạm vi công cộng",
+    "source": "https://commons.wikimedia.org/wiki/File:Abbott_older-medium.gif"
+   }
   },
   {
    "slug": "okakura-kakuzo",
@@ -246,7 +276,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Okakura_Kakuz%C5%8D"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/okakura-kakuzo.jpg",
+    "credit": "Ảnh: không rõ người chụp, Wikimedia Commons",
+    "license": "Phạm vi công cộng",
+    "source": "https://commons.wikimedia.org/wiki/File:Okakura_Kakuzo_Portrait_c1905.png"
+   }
   },
   {
    "slug": "william-morris",
@@ -258,7 +294,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/William_Morris"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/william-morris.jpg",
+    "credit": "Ảnh: Frederick Hollyer, Wikimedia Commons",
+    "license": "Phạm vi công cộng",
+    "source": "https://commons.wikimedia.org/wiki/File:William_Morris_age_53.jpg"
+   }
   },
   {
    "slug": "friedrich-schiller",
@@ -270,7 +312,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Friedrich_Schiller"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/friedrich-schiller.jpg",
+    "credit": "Ảnh: Ludovike Simanowiz, Wikimedia Commons",
+    "license": "Phạm vi công cộng",
+    "source": "https://commons.wikimedia.org/wiki/File:Friedrich_Schiller_by_Ludovike_Simanowiz.jpg"
+   }
   },
   {
    "slug": "bas-van-abel",
@@ -302,7 +350,13 @@
      "label": "Wikipedia tiếng Việt",
      "url": "https://vi.wikipedia.org/wiki/Phan_K%E1%BA%BF_B%C3%ADnh"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/phan-ke-binh.jpg",
+    "credit": "Ảnh: không rõ người chụp, Wikimedia Commons",
+    "license": "Phạm vi công cộng",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Phan_K%E1%BA%BF_B%C3%ADnh_(cropped).jpg"
+   }
   },
   {
    "slug": "ngo-quy-son",
@@ -323,7 +377,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Katie_Salen"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/katie-salen.jpg",
+    "credit": "Ảnh: USV, Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:KatieSalen.jpg"
+   }
   },
   {
    "slug": "eric-zimmerman",
@@ -334,7 +394,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Eric_Zimmerman"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/eric-zimmerman.jpg",
+    "credit": "Ảnh: Official GDC, Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eric_Zimmerman_game_designer_(cropped).jpg"
+   }
   },
   {
    "slug": "raph-koster",
@@ -345,7 +411,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Raph_Koster"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/raph-koster.jpg",
+    "credit": "Ảnh: Official GDC, Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Raph_Koster_at_GDC_2017_(33298678235)_(cropped).jpg"
+   }
   },
   {
    "slug": "jesse-schell",
@@ -356,7 +428,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Jesse_Schell"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/jesse-schell.jpg",
+    "credit": "Ảnh: Chris Cameron from Amsterdam, The Netherlands, Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jesse_Schell_(4670646737).jpg"
+   }
   },
   {
    "slug": "michael-sellers",
@@ -378,7 +456,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Johan_Huizinga"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/johan-huizinga.jpg",
+    "credit": "Ảnh: không rõ người chụp, Wikimedia Commons",
+    "license": "Phạm vi công cộng",
+    "source": "https://commons.wikimedia.org/wiki/File:Johan-huizinga1.jpg"
+   }
   },
   {
    "slug": "roger-caillois",
@@ -390,7 +474,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Roger_Caillois"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/roger-caillois.jpg",
+    "credit": "Ảnh: Dominique Roger, Wikimedia Commons",
+    "license": "CC BY-SA 3.0 igo",
+    "source": "https://commons.wikimedia.org/wiki/File:UNESCO_History,_Roger_Caillois_-_UNESCO_-_PHOTO0000002654_0001_(cropped).tiff"
+   }
   },
   {
    "slug": "scott-mccloud",
@@ -401,7 +491,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Scott_McCloud"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/scott-mccloud.jpg",
+    "credit": "Ảnh: Grendelkhan, Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Scott_McCloud.Making_Comics_Tour.RISD.gk.JPG"
+   }
   },
   {
    "slug": "richard-sennett",
@@ -412,7 +508,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Richard_Sennett"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/richard-sennett.jpg",
+    "credit": "Ảnh: Ot, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Richard_Sennett,_re-publica_2016_(cropped).JPG"
+   }
   },
   {
    "slug": "brian-upton",
@@ -454,7 +556,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Richard_Garfield"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/richard-garfield.jpg",
+    "credit": "Ảnh: Sonja Pieper from Karlsruhe, Germany, Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Richard_Garfield_(Spiel_2014_cropped).jpg"
+   }
   },
   {
    "slug": "k-robert-gutschera",
@@ -492,7 +600,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Sid_Meier"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/sid-meier.jpg",
+    "credit": "Ảnh: Official GDC, Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sid_Meier_-_Game_Developers_Conference_2017_-_01_(cropped).jpg"
+   }
   },
   {
    "slug": "martin-jonasson",
@@ -529,7 +643,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Robin_Hunicke"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/robin-hunicke.jpg",
+    "credit": "Ảnh: Official GDC, Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Robin_Hunicke_at_the_2018_GDC_Awards_(40916176642).jpg"
+   }
   },
   {
    "slug": "marc-leblanc",
@@ -550,7 +670,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Richard_Bartle"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/richard-bartle.jpg",
+    "credit": "Ảnh: J. G. Bartle, Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Richard_Bartle,_2011_(cropped).jpg"
+   }
   },
   {
    "slug": "jenova-chen",
@@ -561,7 +687,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Jenova_Chen"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/jenova-chen.jpg",
+    "credit": "Ảnh: Vincent Diamante, Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jenova_Chen_-_2007_(cropped).jpg"
+   }
   },
   {
    "slug": "samantha-keller",
@@ -592,7 +724,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Doug_Church"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/doug-church.jpg",
+    "credit": "Ảnh: Justin Hall, Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Doug_church.jpg"
+   }
   },
   {
    "slug": "daniel-cook",
@@ -608,7 +746,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Clint_Hocking"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/clint-hocking.jpg",
+    "credit": "Ảnh: SIJM MIGS, Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Clint_Hocking_cropped.jpg"
+   }
   },
   {
    "slug": "paul-graham",
@@ -664,7 +808,13 @@
    ],
    "also": [
     "into-the-night-rohrer-crawford"
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/chris-crawford.jpg",
+    "credit": "Ảnh: Avatar, Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chris-Crawford.jpg"
+   }
   },
   {
    "slug": "brian-moriarty",
@@ -680,7 +830,13 @@
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Jonathan_Blow"
     }
-   ]
+   ],
+   "photo": {
+    "path": "assets/authors/jonathan-blow.jpg",
+    "credit": "Ảnh: Gamelab Congreso Videojuegos, Wikimedia Commons",
+    "license": "Phạm vi công cộng",
+    "source": "https://commons.wikimedia.org/wiki/File:Jonathan_Blow_Gamelab_2018_crop_1_(cropped).jpg"
+   }
   },
   {
    "slug": "hung-vu",
