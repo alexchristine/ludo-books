@@ -259,5 +259,6 @@ Mỗi tác giả có trang riêng ở `tac-gia/<slug>.html`, liệt kê mọi t�
 - Dữ liệu ở `data/authors.json`. Mỗi mục có `slug`, `name`, `bio` (một đến ba câu tiếng Việt, chỉ ghi điều kiểm chứng được), có thể thêm `years`, `aka` (tên khác), `links` (Wikipedia hoặc trang chính thức).
 - Tên trong trường `authors` của `books.json` phải khớp `name` của một tác giả, hoặc nằm trong `names` của tác giả đó (dùng khi cùng một người được ghi theo nhiều cách, ví dụ "Alex Vu (Hùng Vũ)").
 - Đuôi ` (chủ biên)` được tự nhận ra, trang tác giả ghi vai trò "Chủ biên".
+- `photo`: ảnh chân dung, ví dụ `{"path": "assets/authors/ten.jpg", "credit": "Ảnh: ...", "license": "CC BY-SA 4.0"}`. Chỉ dùng ảnh tác giả gửi, ảnh bạn có quyền dùng, hoặc ảnh có giấy phép mở và ghi đúng nguồn. Ảnh khổ dọc, khoảng 320×400 px, đặt trong `assets/authors/`. Không có ảnh thì trang tự hiện chữ cái đầu.
 - `also`: danh sách slug các mục có người này nhưng không đứng tên tác giả (ví dụ Chris Crawford trong phim của ARTE).
 - Thêm sách mới mà tác giả chưa có trong `authors.json` thì `build.py` báo lỗi và dừng: thêm tác giả rồi build lại.

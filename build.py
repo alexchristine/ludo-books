@@ -659,7 +659,12 @@ def build_authors():
         links = "".join(f'<a href="{e(l["url"])}" rel="noopener">{e(l["label"])}</a>' for l in a.get("links", []))
         lst = "".join(row(b, "../").replace('<div class="meta">', f'<div class="meta">{"<span class=\"role\">" + e(role[0].upper() + role[1:]) + "</span> · " if role else ""}', 1) for b, role in ws)
         n = len(ws)
-        body = (f'<p class="crumb"><a href="../tac-gia.html">Tác giả</a></p><article class="author">'
+        # Ảnh tác giả: chỉ dùng ảnh do Hùng thêm vào (field "photo": {"path", "credit", "license"}); không có thì dùng chữ cái đầu
+        ph = a.get("photo")
+        ini = "".join(w[0] for w in a["name"].replace("&", "").split()[:2]).upper() if a["name"] else ""
+        portrait = (f'<figure class="aph"><img src="../{e(ph["path"])}" alt="Ảnh {e(a["name"])}" loading="lazy"><figcaption>{e(ph.get("credit", ""))}{(" · " + e(ph["license"])) if ph.get("license") else ""}</figcaption></figure>'
+                    if ph else f'<div class="aph mono" aria-hidden="true">{e(ini)}</div>')
+        body = (f'<p class="crumb"><a href="../tac-gia.html">Tác giả</a></p><article class="author">{portrait}'
                 f'<header><h1>{e(a["name"])}</h1>{f"<p class=\"sub\">{e(sub)}</p>" if sub else ""}<p class="bio">{e(a["bio"])}</p>'
                 f'{f"<p class=\"alinks\">{links}</p>" if links else ""}</header>'
                 f'<section class="aworks"><h2>Trên Ludo Lab <span>{n} mục</span></h2>{lst}</section></article>')

@@ -524,3 +524,10 @@ a.au:hover{color:var(--accent);text-decoration-color:currentColor}
 .alist .aw{font-size:13px;color:var(--muted);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .nav a,.themebtn{white-space:nowrap}
 @media (max-width:600px){.top{flex-wrap:wrap;row-gap:12px}.nav{gap:16px;width:100%;justify-content:space-between}.nav a,.themebtn{font-size:14px}}
+.author{display:grid;grid-template-columns:160px minmax(0,1fr);gap:0 40px;align-items:start}
+.author .aworks{grid-column:1/-1}
+.aph{margin:0;width:160px}
+.aph img{width:160px;height:200px;object-fit:cover;display:block;filter:grayscale(.15)}
+.aph figcaption{font-size:12px;line-height:1.4;color:var(--muted);margin-top:8px}
+.aph.mono{height:200px;display:flex;align-items:flex-end;padding:16px;background:var(--sunken);border-top:6px solid var(--deep);font:700 48px/1 var(--display);color:var(--ink);letter-spacing:.02em}
+@media (max-width:600px){.author{grid-template-columns:1fr}.aph,.aph img{width:112px}.aph img,.aph.mono{height:140px}.aph.mono{font-size:36px;padding:12px}.author header{margin-top:20px}}
