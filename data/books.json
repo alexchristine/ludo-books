@@ -3835,8 +3835,8 @@
       "year": "1996",
       "venue": "Journal of MUD Research",
       "shelf": "nghien-cuu",
-      "source_name": "Trang của Richard Bartle",
-      "source_url": "https://mud.co.uk/richard/hcds.htm",
+      "source_name": "Blog Hùng Vũ (bản dịch tiếng Việt)",
+      "source_url": "https://www.vutrihung.com/blog/co-chuon-ro-bich-nhung-kieu-nguoi-choi-phu-hop-voi-mud/",
       "note": "Nguồn gốc của bốn kiểu người chơi Achiever, Explorer, Socializer, Killer, rút ra từ quan sát game nhập vai trực tuyến MUD.",
       "thumb": {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/8b946d2deaf973a6f6273e0343a21a1d696c5979/ss_8b946d2deaf973a6f6273e0343a21a1d696c5979.600x338.jpg?t=1794836994",
@@ -3936,7 +3936,15 @@
           "Một thay đổi thiết kế (ví dụ cho phép PvP ở mọi nơi) sẽ dịch chuyển cộng đồng game của bạn về phía nào?",
           "Mô hình bốn kiểu có còn đủ cho game ngày nay, khi có thêm người xem stream, người sáng tạo nội dung?"
         ]
-      }
+      },
+      "vi_title": "Cơ, Chuồn, Rô, Bích: Những kiểu người chơi phù hợp với MUD",
+      "vi_translation": "Hùng Vũ dịch, đăng trên vutrihung.com, 2026",
+      "links": [
+        {
+          "label": "Bài gốc tiếng Anh: Hearts, Clubs, Diamonds, Spades (trang của Richard Bartle)",
+          "url": "https://mud.co.uk/richard/hcds.htm"
+        }
+      ]
     },
     {
       "license": "Bản quyền thuộc tác giả",
