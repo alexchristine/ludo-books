@@ -30,7 +30,9 @@ Chúng tôi xin giới thiệu *Serious Games Cookbook*, một tài liệu bao g
 
 Serious Games Cookbook được xây dựng để đóng vai trò như chất keo kết nối mang tính thiết kế giữa chuyên môn lĩnh vực và hoạt động phát triển (Bảng 1). Bạn có kiến thức chuyên sâu về thích ứng với biến đổi khí hậu hoặc kỹ năng phát triển phần mềm, nhưng lại chưa chắc chắn về cách sử dụng hay thiết kế serious game sao cho hiệu quả? Vậy thì Sổ tay này được tạo ra dành cho bạn. Bảng sau thể hiện rõ nhất các nhóm độc giả mục tiêu của Sổ tay:
 
+::: {.tabcap}
 *Bảng 1. Các nhóm độc giả mục tiêu của Serious Games Cookbook.*
+:::
 
 | Chuyên môn | Sử dụng & Thiết kế | Phát triển |
 | --- | --- | --- |
@@ -46,7 +48,9 @@ Serious game là những trò chơi được thiết kế cho mục đích vư�
 
 Đúng như tên gọi, cách tốt nhất để mô tả Serious Games Cookbook là xem nó như một cuốn "sổ tay công thức", cung cấp thông tin và hướng dẫn để bạn bắt đầu sử dụng hoặc thiết kế serious game. Sổ tay tập trung vào chủ đề biến đổi khí hậu, nhưng các nguyên lý trong đó có thể được áp dụng cho bất kỳ lĩnh vực nào. Các phần được sắp xếp theo trình tự để dẫn dắt bạn từng bước, kế thừa những bài học đã được trình bày ở các phần trước. Sổ tay được chia thành hai vai trò cốt lõi, mỗi vai trò tập trung vào một cách tiếp cận khác nhau đối với serious game.
 
+::: {.tabcap}
 *Bảng 2. Các vai trò trong Serious Games Cookbook.*
+:::
 
 | Người sử dụng | Nhà thiết kế |
 | --- | --- |
@@ -69,22 +73,28 @@ Mỗi khía cạnh cần cân nhắc bao gồm:
 
 Serious Games Cookbook này gồm ba chương. Sau phần Giới thiệu, hai chương tiếp theo lần lượt đề cập đến việc sử dụng (Bảng 3) và thiết kế (Bảng 4) serious game.
 
+::: {.tabcap}
 *Bảng 3. Nội dung trong chương Sử dụng Serious Game.*
+:::
 
 | Danh mục | Mô tả |
-| --- | --- |
+|------|--------------|
 | *Mục tiêu của cuộc chơi* | Khi quyết định sử dụng một serious game (dù trong bối cảnh giáo dục hay nghiên cứu), những mục tiêu bạn muốn người chơi đạt được trong lúc chơi sẽ quyết định bạn nên dùng game nào và vì sao. |
 | *Lựa chọn game* | Làm thế nào để xác định nên sử dụng game nào? Đôi khi kết quả tốt nhất lại đến từ việc lấy những trò chơi sẵn có (dù là serious game hay không) rồi điều chỉnh hoặc định khung lại nội dung cho phù hợp hơn với thông điệp cốt lõi của bạn. Khía cạnh cân nhắc này bắt đầu bắc nhịp cầu nối giữa việc sử dụng serious game và việc thử tạo ra chúng. |
 | *Điều phối game* | Sử dụng serious game không chỉ dừng lại ở việc chơi game, và chính cách trò chơi được giới thiệu với người chơi sẽ định hình kỳ vọng cũng như thái độ của họ khi bước vào buổi chơi. Tương tự, những gì diễn ra sau khi chơi đóng vai trò quan trọng trong việc khuyến khích suy ngẫm sau cuộc chơi hoặc đưa ra danh sách các bước tiếp theo khả thi. |
 
+::: {.tabcap}
 *Bảng 4. Nội dung trong chương Thiết kế Serious Game.*
+:::
 
 | Danh mục | Mô tả |
-| --- | --- |
+|------|--------------|
 | *Nội dung & chủ đề của game* | Một trong những lựa chọn đầu tiên cần đưa ra khi tạo một trò chơi là xác định dạng nội dung (từ hiện thực đến giả tưởng) và cách khai thác chủ đề (từ tường minh đến trừu tượng). |
 | *Cơ chế chính là thông điệp* | Người chơi tương tác với trò chơi thông qua các cơ chế của nó, vì vậy các hệ thống của game nên hỗ trợ hoặc thể hiện trực tiếp thông điệp và chủ đề mà bạn muốn truyền tải. |
 | *Luôn nghĩ đến người chơi* | Trong suốt quá trình phát triển game, bạn phải liên tục nhắc nhở bản thân về nhóm người chơi mục tiêu và cách mỗi quyết định thiết kế có thể tác động đến trải nghiệm tổng thể của người chơi. |
 | *Các chiến lược thay đổi thái độ* | Khi tạo một trò chơi nhằm giúp người chơi hiểu về một chủ đề, có nhiều chiến lược có thể được lồng ghép vào game để khuyến khích sự chiêm nghiệm hoặc sự chuyển dịch về niềm tin và thái độ. |
+
+![](img/ill-vac.png){.vix}
 
 ## Bối cảnh ra đời của serious game
 
@@ -126,15 +136,15 @@ Các phần tiếp theo của Serious Games Cookbook sẽ hướng dẫn bạn t
 
 Sự kết hợp giữa câu hỏi "vì sao" và "cái gì" khi sử dụng một serious game tạo nên mục tiêu của cuộc chơi — tức là sự thấu hiểu về mục đích và đích đến của việc chơi một trò chơi. Để giúp bạn xác định mục tiêu của cuộc chơi, chúng tôi đã nêu bật bốn lĩnh vực ứng dụng serious game cùng ví dụ về kết quả mong muốn cho từng lĩnh vực (Bảng 5).
 
+::: {.tabcap}
 *Bảng 5. Các lĩnh vực sử dụng serious game.*
+:::
 
 | Giáo dục | Giải quyết vấn đề |
 | --- | --- |
 | Serious game mang lại cơ hội để người chơi học tập qua trải nghiệm bằng cách trực tiếp chơi với những khái niệm mới. Kết quả mong muốn là người chơi rời buổi chơi với sự hiểu biết sâu sắc hơn về cách một sự việc vận hành hoặc có thêm kinh nghiệm áp dụng một kỹ năng mới. | Mục tiêu giải quyết vấn đề tập trung vào việc thử nghiệm và khám phá những cách thức khác nhau để xử lý một vấn đề thông qua trò chơi. Kết quả mong muốn là người chơi xác định được các bước tiếp theo khả thi để giải quyết vấn đề hoặc áp dụng một kỹ năng mới vào việc giải quyết vấn đề. |
 | **Nâng cao nhận thức** | **Nghiên cứu** |
 | Nâng cao nhận thức có nhiều điểm tương đồng với giáo dục, tuy nhiên lại phù hợp hơn ở ngoài khuôn khổ lớp học để tiếp cận công chúng rộng lớn hơn. Kết quả mong muốn của nâng cao nhận thức là người chơi rời đi sau khi đã suy ngẫm về những chủ đề mà bình thường họ sẽ không bao giờ nghĩ tới, và/hoặc tiếp nhận một góc nhìn hay thái độ mới trước những thách thức đang nổi lên. | Bối cảnh hướng đến nghiên cứu có thể bao gồm việc nghiên cứu cách một serious game vận hành trong những bối cảnh khác hoặc cách người chơi phản ứng trong lúc chơi. Kết quả mong muốn cho nghiên cứu thiên về đầu ra hơn, tức là người chơi có thể cung cấp dữ liệu (ví dụ: dưới dạng phản hồi, phỏng vấn, v.v.). |
-
-![](img/ill-vac.png){.vix}
 
 Khi xác định kết quả mong muốn cho người chơi, việc xác định chính xác đối tượng mục tiêu của bạn là ai vô cùng quan trọng. Họ là một lớp học sinh hay một phòng họp gồm các chuyên gia? Đối tượng tham gia chi phối mục tiêu của cuộc chơi chẳng kém gì lý do bạn muốn sử dụng serious game. Sự lệch pha giữa mục tiêu và đối tượng tham gia sẽ khiến tiềm năng của serious game rốt cuộc bị lãng phí.
 
@@ -182,7 +192,9 @@ Xem lại bốn lĩnh vực gợi ý cho việc sử dụng serious game và câ
 
 Khi đã hiểu rõ hơn lý do muốn sử dụng serious game (game nghiêm túc) và kết quả mình hướng tới, giờ là lúc bước vào phần thú vị: chọn trò chơi để sử dụng. Ngay cả khi có rất nhiều trò chơi để lựa chọn (như được nêu trong phần Ghi chú: Các nguồn tìm kiếm trò chơi), việc chọn ra trò chơi phù hợp nhất với mục tiêu của cuộc chơi vẫn đầy thách thức. Đó là lý do chúng tôi đưa ra bốn yếu tố cần ghi nhớ khi xác định xem một trò chơi cụ thể có phù hợp với bạn hay không (Bảng 6).
 
+::: {.tabcap}
 *Bảng 6. Các yếu tố cần cân nhắc khi chọn trò chơi.*
+:::
 
 | **Mức độ liên quan** | **Số lượng người chơi** |
 | --- | --- |
@@ -254,7 +266,9 @@ Giờ đây bạn đã cân nhắc lý do muốn sử dụng serious game và c�
 
 Nhằm hỗ trợ bạn điều phối trò chơi đã chọn trong một buổi chơi, chúng tôi trình bày ba ví dụ cho cả giai đoạn trước và sau khi chơi trong Bảng 7. Bạn có thể sử dụng bất kỳ số lượng hoặc sự kết hợp hoạt động nào tùy theo đối tượng mục tiêu, thời gian và nguồn lực sẵn có.
 
+::: {.tabcap}
 *Bảng 7. Các cách điều phối trò chơi.*
+:::
 
 | Hoạt động trước khi chơi | Hoạt động sau khi chơi |
 | --- | --- |
@@ -302,7 +316,9 @@ Với một hoặc nhiều trò chơi đã chọn, hãy cân nhắc xem những 
 
 ## Danh sách kiểm tra cho người sử dụng
 
+::: {.tabcap}
 *Bảng 8. Danh sách kiểm tra các nhiệm vụ cho người sử dụng.*
+:::
 
 | Nhiệm vụ | Đã xong |
 | --- | --- |
@@ -355,29 +371,37 @@ Khi phát triển một serious game, có nhiều khía cạnh cần được c�
 
 ![](img/ill-rua.png){.vix}
 
+::: {.tabcap}
 *Bảng 9. Trục vật liệu trong bốn trục sáng tạo nội dung game.*
+:::
 
 | Game vật lý | Game kỹ thuật số |
 | --- | --- |
-| Game vật lý thường yêu cầu người chơi có mặt trực tiếp xung quanh một bàn cờ, bộ bài hoặc không gian chơi (mặc dù một số game vật lý cũng có thể chơi từ xa, ví dụ như qua Zoom). Game vật lý có xu hướng mang lại trải nghiệm mang tính xã hội nhiều hơn.<br><br>Game vật lý nhìn chung cũng nhanh phát triển hơn, vì không đòi hỏi game engine hay lập trình. Tuy nhiên, một số game vật lý phụ thuộc vào các tài nguyên thiết kế riêng (ví dụ: token, thẻ bài hoặc bàn cờ đặt làm riêng) đòi hỏi kỹ năng kỹ thuật để sản xuất. Các game vật lý khác có thể dựa trên những vật liệu phổ thông hơn (ví dụ: xúc xắc, bộ bài tây thông thường, giấy và bút). | Bất kỳ trò chơi nào được chơi trên thiết bị điện tử (ví dụ: máy chơi game, máy tính hoặc điện thoại) đều là game kỹ thuật số. Định dạng kỹ thuật số phù hợp hơn để mô phỏng các tình huống phức tạp, và với khả năng kết nối mạng, nó cho phép người chơi cùng chia sẻ một trải nghiệm dù không ở trong cùng một căn phòng.<br><br>Mặc dù game kỹ thuật số có thể dễ tiếp cận hơn trong nhiều bối cảnh đa dạng, quá trình phát triển thường đòi hỏi nhiều kỹ năng kỹ thuật hơn so với game vật lý (ví dụ: lập trình, mạng máy tính hoặc thiết kế web). |
+| Game vật lý thường yêu cầu người chơi có mặt trực tiếp xung quanh một bàn cờ, bộ bài hoặc không gian chơi (mặc dù một số game vật lý cũng có thể chơi từ xa, ví dụ như qua Zoom). Game vật lý có xu hướng mang lại trải nghiệm mang tính xã hội nhiều hơn.<br /><br />Game vật lý nhìn chung cũng nhanh phát triển hơn, vì không đòi hỏi game engine hay lập trình. Tuy nhiên, một số game vật lý phụ thuộc vào các tài nguyên thiết kế riêng (ví dụ: token, thẻ bài hoặc bàn cờ đặt làm riêng) đòi hỏi kỹ năng kỹ thuật để sản xuất. Các game vật lý khác có thể dựa trên những vật liệu phổ thông hơn (ví dụ: xúc xắc, bộ bài tây thông thường, giấy và bút). | Bất kỳ trò chơi nào được chơi trên thiết bị điện tử (ví dụ: máy chơi game, máy tính hoặc điện thoại) đều là game kỹ thuật số. Định dạng kỹ thuật số phù hợp hơn để mô phỏng các tình huống phức tạp, và với khả năng kết nối mạng, nó cho phép người chơi cùng chia sẻ một trải nghiệm dù không ở trong cùng một căn phòng.<br /><br />Mặc dù game kỹ thuật số có thể dễ tiếp cận hơn trong nhiều bối cảnh đa dạng, quá trình phát triển thường đòi hỏi nhiều kỹ năng kỹ thuật hơn so với game vật lý (ví dụ: lập trình, mạng máy tính hoặc thiết kế web). |
 
+::: {.tabcap}
 *Bảng 10. Trục bối cảnh chơi trong bốn trục sáng tạo nội dung game.*
+:::
 
 | Cá nhân | Xã hội |
 | --- | --- |
-| Bất kỳ trò chơi nào được thiết kế để một người chơi duy nhất trải nghiệm trong bối cảnh cá nhân. Game cá nhân có lợi thế là cho phép người chơi tùy chỉnh trải nghiệm tốt hơn và thường đòi hỏi ít công tác tổ chức hơn nhiều để bắt đầu chơi.<br><br>Trò chơi mang tính trải nghiệm một người chơi đòi hỏi nhiều hơn từ cả hai phía (tức là trò chơi và người chơi). Trò chơi cần đáp ứng được các mục tiêu của dự án mà không cần hướng dẫn từ bên ngoài, trong khi người chơi phải tự duy trì động lực để chơi. | Game xã hội là bất kỳ trò chơi nào có sự tham gia của nhiều hơn một người chơi, dù trong bối cảnh cạnh tranh hay hợp tác. Với nhiều người hơn, trò chơi có thể khuyến khích sự thảo luận hoặc tranh luận xoay quanh một chủ đề cụ thể như một phần của cuộc chơi.<br><br>Vì có sự tham gia của nhiều người, game xã hội đòi hỏi một chút công tác điều phối/lập kế hoạch và có thể cần một người đóng vai trò điều hành (moderator), đặc biệt đối với nhóm đông. Thêm vào đó, một số game xã hội có thể dẫn đến việc những người chơi kém tự tin hoặc ít kỹ năng hơn bị bỏ lại phía sau. |
+| Bất kỳ trò chơi nào được thiết kế để một người chơi duy nhất trải nghiệm trong bối cảnh cá nhân. Game cá nhân có lợi thế là cho phép người chơi tùy chỉnh trải nghiệm tốt hơn và thường đòi hỏi ít công tác tổ chức hơn nhiều để bắt đầu chơi.<br /><br />Trò chơi mang tính trải nghiệm một người chơi đòi hỏi nhiều hơn từ cả hai phía (tức là trò chơi và người chơi). Trò chơi cần đáp ứng được các mục tiêu của dự án mà không cần hướng dẫn từ bên ngoài, trong khi người chơi phải tự duy trì động lực để chơi. | Game xã hội là bất kỳ trò chơi nào có sự tham gia của nhiều hơn một người chơi, dù trong bối cảnh cạnh tranh hay hợp tác. Với nhiều người hơn, trò chơi có thể khuyến khích sự thảo luận hoặc tranh luận xoay quanh một chủ đề cụ thể như một phần của cuộc chơi.<br /><br />Vì có sự tham gia của nhiều người, game xã hội đòi hỏi một chút công tác điều phối/lập kế hoạch và có thể cần một người đóng vai trò điều hành (moderator), đặc biệt đối với nhóm đông. Thêm vào đó, một số game xã hội có thể dẫn đến việc những người chơi kém tự tin hoặc ít kỹ năng hơn bị bỏ lại phía sau. |
 
+::: {.tabcap}
 *Bảng 11. Trục khám phá chủ đề trong bốn trục sáng tạo nội dung game.*
+:::
 
 | Chủ đề trừu tượng | Chủ đề tường minh |
 | --- | --- |
-| Chủ đề trừu tượng cho phép các mục tiêu của trò chơi được xử lý một cách kín đáo, điều này có thể đặt người chơi vào tâm thế cởi mở hơn khi tiếp nhận thông tin mới hoặc trái chiều.<br><br>Một hạn chế rõ ràng khi sử dụng chủ đề trừu tượng là chúng phụ thuộc vào việc người chơi diễn giải đúng, nghĩa là có khả năng họ hoàn toàn bỏ lỡ thông điệp hoặc rời khỏi cuộc chơi với một cách hiểu có vấn đề. | Chủ đề tường minh đảm bảo người chơi hoàn toàn nhận thức được trò chơi nói về điều gì và đang cố gắng dạy điều gì. Một chủ đề rõ ràng giúp người chơi dễ dàng đối diện với cảm xúc của bản thân hoặc chiêm nghiệm về hiểu biết hiện tại của họ đối với chủ đề đó.<br><br>Một nhược điểm tiềm ẩn của cách tiếp cận tường minh là người chơi có thể nảy sinh tâm lý kháng cự trước các nỗ lực thuyết phục, dẫn đến việc tin rằng bản thân họ miễn nhiễm một cách đặc biệt trước những hệ quả tiêu cực được trình bày (Oliver et al., 2016). |
+| Chủ đề trừu tượng cho phép các mục tiêu của trò chơi được xử lý một cách kín đáo, điều này có thể đặt người chơi vào tâm thế cởi mở hơn khi tiếp nhận thông tin mới hoặc trái chiều.<br /><br />Một hạn chế rõ ràng khi sử dụng chủ đề trừu tượng là chúng phụ thuộc vào việc người chơi diễn giải đúng, nghĩa là có khả năng họ hoàn toàn bỏ lỡ thông điệp hoặc rời khỏi cuộc chơi với một cách hiểu có vấn đề. | Chủ đề tường minh đảm bảo người chơi hoàn toàn nhận thức được trò chơi nói về điều gì và đang cố gắng dạy điều gì. Một chủ đề rõ ràng giúp người chơi dễ dàng đối diện với cảm xúc của bản thân hoặc chiêm nghiệm về hiểu biết hiện tại của họ đối với chủ đề đó.<br /><br />Một nhược điểm tiềm ẩn của cách tiếp cận tường minh là người chơi có thể nảy sinh tâm lý kháng cự trước các nỗ lực thuyết phục, dẫn đến việc tin rằng bản thân họ miễn nhiễm một cách đặc biệt trước những hệ quả tiêu cực được trình bày (Oliver et al., 2016). |
 
+::: {.tabcap}
 *Bảng 12. Trục bối cảnh thế giới trong bốn trục sáng tạo nội dung game.*
+:::
 
 | Bối cảnh hiện thực | Bối cảnh giả tưởng |
 | --- | --- |
-| Đúng như tên gọi, bối cảnh hiện thực trình bày thế giới game giống hệt (hoặc rất giống) với thực tế. Một trò chơi lấy bối cảnh Trái Đất năm năm sau trong tương lai vẫn được coi là bối cảnh hiện thực, vì nó dựa trên Trái Đất.<br><br>Người chơi có nhiều khả năng đồng cảm hơn với bối cảnh hiện thực, vì họ dễ dàng liên hệ từ những trải nghiệm quá khứ của chính mình. Tuy nhiên, nếu người chơi không có trải nghiệm nào liên quan, điều này có thể gây ra tác dụng ngược. | Bối cảnh giả tưởng có thể là bất cứ thứ gì, từ một hành tinh chưa được khám phá, các chiều không gian khác, những thế giới có phép thuật, cho đến những thế giới do robot thống trị. Các chủ đề phức tạp có thể trở nên dễ tiếp cận hơn trong một thế giới giả tưởng, vì các mối liên hệ với tình huống đời thực được làm mờ đi.<br><br>Tương tự như việc dùng chủ đề trừu tượng, bối cảnh giả tưởng dễ tiếp cận hơn, nhưng có khả năng khiến việc kết nối trò chơi với các ví dụ ngoài đời thực trở nên khó khăn hơn đối với người chơi. |
+| Đúng như tên gọi, bối cảnh hiện thực trình bày thế giới game giống hệt (hoặc rất giống) với thực tế. Một trò chơi lấy bối cảnh Trái Đất năm năm sau trong tương lai vẫn được coi là bối cảnh hiện thực, vì nó dựa trên Trái Đất.<br /><br />Người chơi có nhiều khả năng đồng cảm hơn với bối cảnh hiện thực, vì họ dễ dàng liên hệ từ những trải nghiệm quá khứ của chính mình. Tuy nhiên, nếu người chơi không có trải nghiệm nào liên quan, điều này có thể gây ra tác dụng ngược. | Bối cảnh giả tưởng có thể là bất cứ thứ gì, từ một hành tinh chưa được khám phá, các chiều không gian khác, những thế giới có phép thuật, cho đến những thế giới do robot thống trị. Các chủ đề phức tạp có thể trở nên dễ tiếp cận hơn trong một thế giới giả tưởng, vì các mối liên hệ với tình huống đời thực được làm mờ đi.<br /><br />Tương tự như việc dùng chủ đề trừu tượng, bối cảnh giả tưởng dễ tiếp cận hơn, nhưng có khả năng khiến việc kết nối trò chơi với các ví dụ ngoài đời thực trở nên khó khăn hơn đối với người chơi. |
 
 Cần nhấn mạnh rằng mỗi trục không phải là một lựa chọn nhị phân kiểu một trong hai; trên thực tế, mỗi trục nên được xem là một phổ liên tục có thể điều chỉnh xuyên suốt trò chơi để tạo hiệu quả. Ví dụ, bạn có thể thiết kế một trò chơi yêu cầu tất cả người chơi làm việc cá nhân trên một game kỹ thuật số trước khi trò chơi chuyển sang một nhiệm vụ xã hội mang tính hợp tác ở dạng vật lý. Hoặc trò chơi của bạn có thể đề cập đến các chủ đề quản lý nguồn nước bằng những chủ đề trừu tượng trong một thế giới giả tưởng (ví dụ: dòng dung nham vũ trụ hay các chất lỏng phép thuật của phù thủy), rồi sau đó chuyển sang bộc lộ tường minh các chủ đề đồng thời loại bỏ các yếu tố giả tưởng.
 
@@ -443,11 +467,13 @@ Một cách để thiết kế cơ chế thể hiện thông điệp của trò 
 
 Nhìn chung, người chơi tận dụng các cơ chế của trò chơi để đạt được mục tiêu của họ. Trong một trò chơi lấy cốt truyện làm trọng tâm, họ đưa ra những lựa chọn mà họ kỳ vọng sẽ dẫn mình tới một cái kết mong muốn, trong khi ở một trò chơi lấy hệ thống làm trọng tâm, họ thực hiện những hành động dẫn họ tới một kết quả dự kiến. Như đã đề cập trước đó, cần đặc biệt cẩn trọng để đảm bảo các cơ chế không vô tình khuyến khích thông điệp sai lệch, nhất là khi trò chơi của bạn có một trạng thái chiến thắng (win state) được xác định rõ ràng. Một giải pháp là cân nhắc xem lối chơi "tối ưu" sẽ như thế nào: nếu cách chơi tối ưu trong một trò chơi về bảo vệ cây xanh lại là chặt hạ tất cả chúng, thì các cơ chế đang thể hiện sai thông điệp.
 
+::: {.tabcap}
 *Bảng 13. Các cách tiếp cận để truyền tải thông điệp.*
+:::
 
 | Lấy cốt truyện làm trọng tâm | Lấy hệ thống làm trọng tâm |
 | --- | --- |
-| Các trò chơi lấy cốt truyện làm trọng tâm cố gắng sử dụng một trải nghiệm tự sự lôi cuốn và hấp dẫn cao (ví dụ: nhân vật, bối cảnh hoặc sự kiện) để truyền tải thông điệp cốt lõi tới người chơi. Do đó, các cơ chế trong trò chơi tồn tại nhằm hỗ trợ việc kể chuyện (và gián tiếp truyền tải thông điệp).<br><br>Một lựa chọn mang tính tự sự là ví dụ về một cơ chế lấy cốt truyện làm trọng tâm. Sức mạnh đằng sau cách tiếp cận lấy cốt truyện làm trọng tâm cho phép người chơi được đặt vào những trải nghiệm mới hoặc nhìn nhận một sự kiện qua lăng kính của người khác. | Các trò chơi lấy hệ thống làm trọng tâm thường gần với các mô phỏng hoặc trò chơi sandbox hơn, trong đó người chơi có nhiều cơ chế để tác động lên trò chơi theo những cách khác nhau, và cách trò chơi phản hồi chính là "hệ thống" của nó.<br><br>Lợi ích của cách tiếp cận lấy hệ thống làm trọng tâm là người chơi có thể chủ động khám phá cách hệ thống vận hành thông qua việc thử nghiệm. Ví dụ, với một cơ chế cho phép người chơi đặt các con đập dọc theo một dòng sông, cách các hệ thống của trò chơi phản hồi lại vị trí đặt đập có thể cho thấy người chơi đã thực hiện một hành động mong muốn hay không mong muốn (ví dụ: gây ngập lụt khu dân cư hoặc hạn hán). |
+| Các trò chơi lấy cốt truyện làm trọng tâm cố gắng sử dụng một trải nghiệm tự sự lôi cuốn và hấp dẫn cao (ví dụ: nhân vật, bối cảnh hoặc sự kiện) để truyền tải thông điệp cốt lõi tới người chơi. Do đó, các cơ chế trong trò chơi tồn tại nhằm hỗ trợ việc kể chuyện (và gián tiếp truyền tải thông điệp).<br /><br />Một lựa chọn mang tính tự sự là ví dụ về một cơ chế lấy cốt truyện làm trọng tâm. Sức mạnh đằng sau cách tiếp cận lấy cốt truyện làm trọng tâm cho phép người chơi được đặt vào những trải nghiệm mới hoặc nhìn nhận một sự kiện qua lăng kính của người khác. | Các trò chơi lấy hệ thống làm trọng tâm thường gần với các mô phỏng hoặc trò chơi sandbox hơn, trong đó người chơi có nhiều cơ chế để tác động lên trò chơi theo những cách khác nhau, và cách trò chơi phản hồi chính là "hệ thống" của nó.<br /><br />Lợi ích của cách tiếp cận lấy hệ thống làm trọng tâm là người chơi có thể chủ động khám phá cách hệ thống vận hành thông qua việc thử nghiệm. Ví dụ, với một cơ chế cho phép người chơi đặt các con đập dọc theo một dòng sông, cách các hệ thống của trò chơi phản hồi lại vị trí đặt đập có thể cho thấy người chơi đã thực hiện một hành động mong muốn hay không mong muốn (ví dụ: gây ngập lụt khu dân cư hoặc hạn hán). |
 
 ![](img/ill-ong.png){.vix}
 
@@ -518,7 +544,9 @@ Hãy thiết kế cơ chế cốt lõi cho tựa game của bạn, tập trung v
 
 Cho đến lúc này, chúng tôi đã tập trung vào tất cả các yếu tố thiết kế khác nhau của một tựa game, nhưng bạn không bao giờ được quên mất người chơi. Sau cùng, chính người chơi mới là người trực tiếp tương tác với tựa game của bạn và mọi quyết định thiết kế đều tác động đến trải nghiệm của họ. Có một phương pháp thiết kế game gọi là *thiết kế lấy người chơi làm trung tâm* (player-centred design), phương pháp này thừa nhận rằng game sinh ra là để chơi và điều chỉnh thiết kế sao cho phù hợp nhất với người chơi (Kumar et al., 2020). Không gì có thể thay thế được phản hồi trực tiếp từ những người chơi thử game của bạn; tuy nhiên, chúng tôi xin giới thiệu bốn khía cạnh trọng tâm trong trải nghiệm người chơi cần chú ý (Bảng 14). Mỗi khía cạnh xem xét những gì người chơi có thể làm trong game, cảm giác của họ trong lúc chơi, hoặc những điểm mà nếu không được chăm chút đầy đủ sẽ dẫn đến trải nghiệm kém thú vị hơn.
 
+::: {.tabcap}
 *Bảng 14. Các khía cạnh trọng tâm về người chơi.*
+:::
 
 | **Quyền chủ động của người chơi** | **Khả năng đồng cảm của người chơi** |
 | --- | --- |
@@ -615,7 +643,9 @@ Hãy tưởng tượng bạn đang chơi phiên bản hoàn chỉnh của ý tư
 
 Các nhà nghiên cứu đặc biệt quan tâm đến việc tìm ra những chiến lược giúp thay đổi thái độ của con người theo hướng hành vi vị xã hội hơn, do đó có rất nhiều cách tiếp cận khác nhau (và đôi khi mâu thuẫn với nhau). Nhằm hỗ trợ bạn trong quá trình thiết kế game, chúng tôi đã chắt lọc lại còn bốn chiến lược (Bảng 15). Khi được lồng ghép vào game, mỗi chiến lược sẽ giúp tăng thêm khả năng người chơi rời khỏi cuộc chơi với một góc nhìn mới hoặc một thái độ đã chuyển biến.
 
+::: {.tabcap}
 *Bảng 15. Các chiến lược thay đổi thái độ.*
+:::
 
 | **Đan xen nội dung** | **Đặt câu hỏi thay vì đưa câu trả lời** |
 | --- | --- |
@@ -669,7 +699,9 @@ Hãy xem lại bốn chiến lược và cân nhắc xem trò chơi của bạn 
 
 ## Danh sách kiểm tra cho nhà thiết kế
 
+::: {.tabcap}
 *Bảng 16. Danh sách kiểm tra các nhiệm vụ cho nhà thiết kế.*
+:::
 
 | Nhiệm vụ | Đã xong |
 | --- | --- |

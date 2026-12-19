@@ -17,3 +17,12 @@ nav#TOC{break-before:page}
 .figcap{font-size:0.86em;font-style:italic;color:#57514a;margin:0.3em 0 1.2em}
 .figcap p{margin:0;text-indent:0}
 img.vix{display:block;max-width:80%;max-height:8cm;margin:0.6em auto 0}
+
+/* Bảng: có đường kẻ, hàng tiêu đề nền nhẹ */
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:.9em;line-height:1.45;page-break-inside:auto}
+th,td{border:1px solid #9aa1ab;padding:.45em .6em;vertical-align:top;text-align:left}
+th{background:#eef0f3;font-weight:600}
+tr{page-break-inside:avoid;break-inside:avoid}
+td p,th p{margin:0 0 .4em}
+.tabcap{break-after:avoid;page-break-after:avoid}
+.tabcap p{margin:1em 0 .3em;font-size:.9em}

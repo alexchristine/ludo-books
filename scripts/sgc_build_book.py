@@ -17,6 +17,8 @@ book = raw[0] + "\n\n" + raw[1] + "\n\n" + raw[2] + " " + raw[3] + "\n\n" + raw[
 book = re.sub(r"\| Đã xong \| Nhiệm vụ \|\n\| --- \| --- \|\n((?:\| \| .*\|\n?)+)",
               lambda m: "| Nhiệm vụ | Đã xong |\n| --- | --- |\n" + "".join(f"| {l[4:-2].strip()} | |\n" for l in m.group(1).strip().split("\n")),
               book)
+# Bảng "Danh mục | Mô tả": cột đầu hẹp (30/70) thay vì chia đôi
+book = book.replace("| Danh mục | Mô tả |\n| --- | --- |", "| Danh mục | Mô tả |\n|------|--------------|")
 # Tranh minh hoạ của sách, đặt gần chỗ chúng xuất hiện trong bản gốc
 ILL = [  # (dòng neo, ảnh, đặt sau/ trước)
     ("| *Các chiến lược thay đổi thái độ* |", "ill-vac.png", "after_table"),
@@ -33,7 +35,7 @@ def put(book, anchor, img, mode):
     if mode == "after_para":
         j = book.find("\n\n", book.find("\n\n", i) + 2) if anchor.startswith("#") else book.find("\n\n", i)
         return book[:j] + "\n\n" + tag + book[j:]
-    j = book.find("\n|", i); k = j
+    k = book.rfind("\n", 0, i) if book[i] == "|" else book.find("\n|", i)   # neo nằm trong bảng: bắt đầu từ dòng đó
     while True:
         nl = book.find("\n", k + 1)
         if nl == -1 or not book[nl + 1:].startswith("|"): break
@@ -47,13 +49,15 @@ def fig(m):
     FIGN[0] += 1; n = int(m.group(1))
     return (f"![](img/fig-{n:02d}.jpg)\n\n" if SHOW_FIGS else "") + m.group(0)
 book = re.sub(r"^\*Hình (\d+)\..*$", fig, book, flags=re.M)
+# Chú thích bảng đứng ngay trên bảng: không để tách khỏi bảng khi sang trang
+book = re.sub(r"^(\*Bảng \d+\..*\*)$", r"::: {.tabcap}\n\1\n:::", book, flags=re.M)
 assert FIGN[0] == 14, FIGN[0]
 # Tài liệu tham khảo giữ tiếng Anh
 BIB = json.loads((T / "biblio.json").read_text(encoding="utf-8"))
 def esc(t): return t.replace("*", r"\*").replace("_", r"\_").replace("[", r"\[").replace("]", r"\]")
 book = book.replace("<<BIBLIO>>", "\n".join(f"::: {{.biblio}}\n{esc(x)}\n:::\n" for x in BIB))
 assert "<<BIBLIO" not in book
-book = book.replace("$", r"\$")
+book = book.replace("$", r"\$").replace("<br>", "<br />")   # EPUB là XHTML: thẻ <br> phải tự đóng
 book = re.sub(r"\n{3,}", "\n\n", book).strip()
 front = f"""---
 title: "{TITLE}"

@@ -65,7 +65,12 @@
       width: '100%', height: '100%', spread: scrolled ? 'none' : 'auto', minSpreadWidth: 1000,
       flow: scrolled ? 'scrolled-doc' : 'paginated', manager: 'default'
     });
-    rendition.themes.default({ body: { 'font-family': 'Literata, Georgia, serif', 'line-height': '1.65', padding: '0 4% !important' }, img: { 'max-width': '100%' }, a: { color: 'inherit' } });
+    rendition.themes.default({ body: { 'font-family': 'Literata, Georgia, serif', 'line-height': '1.65', padding: '0 4% !important' }, img: { 'max-width': '100%' }, a: { color: 'inherit' },
+      // Bảng: kẻ đường viền, nền nhẹ cho hàng tiêu đề, dùng màu bán trong suốt để hợp cả nền sáng, sepia và tối
+      table: { 'border-collapse': 'collapse', width: '100%', margin: '1em 0', 'font-size': '0.92em', 'line-height': '1.45' },
+      'th, td': { border: '1px solid rgba(128,128,128,.55) !important', padding: '0.45em 0.6em !important', 'vertical-align': 'top', 'text-align': 'left' },
+      th: { background: 'rgba(128,128,128,.14) !important', 'font-weight': '600' },
+      'td p, th p': { margin: '0 0 .4em' } });
     rendition.themes.fontSize(size + '%');
     paint();
     // Lăn chuột và bấm hai bên mép trang để lật trang (chế độ lật trang)
