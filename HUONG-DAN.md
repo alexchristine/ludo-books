@@ -251,3 +251,13 @@ Bài không gắn với một game cụ thể (ví dụ Maker's Schedule) giữ 
 
 ### Giao diện tối
 Site tự theo cài đặt sáng/tối của máy người đọc. Nút "Tối"/"Sáng" trên đầu trang cho người đọc tự chọn, lưu trong trình duyệt (`localStorage`, khoá `ludo-lab:theme`). Màu của giao diện tối nằm ở cuối `assets/style.css` (khối "Giao diện tối"); khi thêm màu cố định mới trong CSS, nhớ thêm màu tương ứng cho giao diện tối. Trang đọc sách mặc định theo giao diện của site nếu người đọc chưa chọn nền riêng.
+
+## Trang tác giả
+
+Mỗi tác giả có trang riêng ở `tac-gia/<slug>.html`, liệt kê mọi tác phẩm của họ trong thư viện. Danh sách tác giả nằm ở trang Tác giả trên thanh điều hướng.
+
+- Dữ liệu ở `data/authors.json`. Mỗi mục có `slug`, `name`, `bio` (một đến ba câu tiếng Việt, chỉ ghi điều kiểm chứng được), có thể thêm `years`, `aka` (tên khác), `links` (Wikipedia hoặc trang chính thức).
+- Tên trong trường `authors` của `books.json` phải khớp `name` của một tác giả, hoặc nằm trong `names` của tác giả đó (dùng khi cùng một người được ghi theo nhiều cách, ví dụ "Alex Vu (Hùng Vũ)").
+- Đuôi ` (chủ biên)` được tự nhận ra, trang tác giả ghi vai trò "Chủ biên".
+- `also`: danh sách slug các mục có người này nhưng không đứng tên tác giả (ví dụ Chris Crawford trong phim của ARTE).
+- Thêm sách mới mà tác giả chưa có trong `authors.json` thì `build.py` báo lỗi và dừng: thêm tác giả rồi build lại.

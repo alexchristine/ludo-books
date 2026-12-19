@@ -501,3 +501,26 @@ html[data-theme="dark"] .lv-A{color:#7fca8c}html[data-theme="dark"] .lv-B1{color
 .foot{margin:80px 0 0;padding:24px 0 48px;gap:8px 28px}
 @media (prefers-reduced-motion:reduce){.strip,.spines{scroll-behavior:auto}}
 @media (max-width:600px){.filters.kinds{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.filters.kinds::-webkit-scrollbar{display:none}.filters.kinds .chip{flex:0 0 auto}.nav{gap:16px}.band{margin-top:48px}}
+/* Tác giả (19/12/2026) */
+a.au{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:.2em;transition:color .15s var(--ease),text-decoration-color .15s var(--ease)}
+a.au:hover{color:var(--accent);text-decoration-color:currentColor}
+.author{max-width:880px;margin:32px 0 0}
+.author header{max-width:62ch}
+.author h1{font:700 clamp(30px,4vw,44px)/1.1 var(--display);text-transform:uppercase;margin:0 0 8px}
+.author .sub{color:var(--muted);margin:0 0 16px}
+.author .bio{font:400 19px/1.6 var(--sans);margin:0 0 16px}
+.alinks{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;font-size:15px}
+.aworks{margin:48px 0 0}
+.aworks h2{font:600 20px/1.3 var(--sans);margin:0 0 4px;padding-bottom:12px;border-bottom:1px solid var(--line-strong);display:flex;align-items:baseline;gap:12px}
+.aworks h2 span{font:400 14px/1 var(--sans);color:var(--muted);font-variant-numeric:tabular-nums}
+.aworks .row{padding-left:0}
+.role{color:var(--ink)}
+.alist{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:0 32px}
+.alist li{display:flex;flex-direction:column;gap:4px;padding:16px 0;border-top:1px solid var(--rule)}
+.alist b{font:600 17px/1.3 var(--sans)}
+.alist a{color:var(--ink);text-decoration:none}
+.alist a:hover b{color:var(--accent)}
+.alist .ad{font-size:14.5px;line-height:1.5;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.alist .aw{font-size:13px;color:var(--muted);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav a,.themebtn{white-space:nowrap}
+@media (max-width:600px){.top{flex-wrap:wrap;row-gap:12px}.nav{gap:16px;width:100%;justify-content:space-between}.nav a,.themebtn{font-size:14px}}

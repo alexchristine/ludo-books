@@ -17,6 +17,35 @@ for _b in BOOKS:  # sách đã có bản tiếng Việt: hiện tên tiếng Vi�
     if _b.get("vi_title"):
         _b["orig_title"], _b["title"] = _b["title"], _b["vi_title"]
 LIGHT_SHELVES = {"lien-nganh"}
+# Tác giả: data/authors.json. Tên trong books.json khớp theo "name" hoặc "names"; đuôi " (chủ biên)" được bỏ khi khớp.
+AUTHORS = json.loads((ROOT / "data/authors.json").read_text(encoding="utf-8"))["authors"]
+AUTH_BY = {}
+for _a in AUTHORS:
+    for _n in [_a["name"]] + _a.get("names", []):
+        AUTH_BY[_n] = _a
+SKIP_AUTHORS = {"và cộng sự"}
+
+
+def author_of(name):
+    """(mục tác giả hoặc None, vai trò) cho một tên trong trường authors."""
+    role = ""
+    if name.endswith(" (chủ biên)"):
+        name, role = name[:-11], "chủ biên"
+    return AUTH_BY.get(name), role
+
+
+def works_of(a):
+    """Các mục có tác giả này, kèm vai trò; thêm các mục trong 'also'."""
+    out = []
+    for b in BOOKS:
+        for n in b["authors"]:
+            x, role = author_of(n)
+            if x is a:
+                out.append((b, role)); break
+    for sl in a.get("also", []):
+        b = next(x for x in BOOKS if x["slug"] == sl)
+        if all(b is not y for y, _ in out): out.append((b, "xuất hiện trong"))
+    return out
 # Loại tư liệu: (tên, đơn vị đếm, động từ khi mở tại nguồn, thư mục trang)
 KINDS = {"sach": ("Sách", "cuốn sách", "Đọc", "sach"), "bai-viet": ("Bài viết", "bài viết", "Đọc", "tu-lieu"),
          "bai-bao": ("Bài báo nghiên cứu", "bài báo", "Đọc", "tu-lieu"), "video": ("Video essay", "video", "Xem", "tu-lieu"),
@@ -134,6 +163,10 @@ REQUIRED = ["slug", "title", "authors", "year", "lang", "shelf", "license", "lic
 def validate():
     """Kiểm tra data/books.json trước khi build. Báo lỗi bằng tiếng Việt và dừng nếu có lỗi."""
     errs, seen = [], set()
+    for b in BOOKS:   # mọi tác giả phải có trang trong data/authors.json
+        for n in b.get("authors", []):
+            if n not in SKIP_AUTHORS and not author_of(n)[0]:
+                errs.append(f'{b.get("slug")}: tác giả "{n}" chưa có trong data/authors.json')
     for i, b in enumerate(BOOKS, 1):
         name = b.get("title") or f"mục thứ {i}"
         if b.get("kind", "sach") not in KINDS:
@@ -193,6 +226,18 @@ def authors(b):
     return ", ".join(b["authors"])
 
 
+def authors_html(b, prefix=""):
+    """Tên tác giả, mỗi tên dẫn tới trang tác giả."""
+    out = []
+    for n in b["authors"]:
+        a, role = author_of(n)
+        if a:
+            out.append(f'<a class="au" href="{prefix}tac-gia/{a["slug"]}.html">{e(a["name"])}</a>' + (f' ({role})' if role else ""))
+        else:
+            out.append(e(n))
+    return ", ".join(out)
+
+
 def hosted(b):
     return bool(b["files"])
 
@@ -229,7 +274,7 @@ def stats_tag(prefix=""):
 
 
 def page(title, body, prefix="", current="", desc="", cls="", path="", image="assets/og/site.jpg", otype="website"):
-    nav = [("index.html", "Thư viện"), ("giay-phep.html", "Giấy phép"), ("gioi-thieu.html", "Giới thiệu")]
+    nav = [("index.html", "Thư viện"), ("tac-gia.html", "Tác giả"), ("giay-phep.html", "Giấy phép"), ("gioi-thieu.html", "Giới thiệu")]
     links = "".join(
         f'<a href="{prefix}{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in nav)
     return f"""<!DOCTYPE html>
@@ -313,8 +358,8 @@ def card(b, prefix=""):
     return f'<a class="card k-{b["kind"]}" href="{prefix}{url(b)}" data-slug="{b["slug"]}">{media_tile(b, prefix)}</a>'
 
 
-def row(b):
-    meta = authors(b) + (f", {b['year']}" if b["year"] else "")
+def row(b, prefix=""):
+    meta = authors_html(b, prefix) + (f", {e(b['year'])}" if b["year"] else "")
     vi = b["lang"] == "vi" or bool(b.get("vi_translation")) or bool(b.get("cc_vi"))   # cc_vi: video tiếng nước ngoài có phụ đề tiếng Việt
     tags = [] if b["kind"] == "sach" else [f'<span class="tag kd">{e(kind(b)[0])}</span>']
     if b["level"] in TAG_NAME:
@@ -330,16 +375,16 @@ def row(b):
         tags.append('<span class="tag">Dịch được</span>')
     if hosted(b):
         f = b["files"][0]
-        acts = f'<a href="doc.html?b={b["slug"]}">Đọc ngay</a><a href="{f["path"]}" download>Tải {f["type"].upper()}</a>'
+        acts = f'<a href="{prefix}doc.html?b={b["slug"]}">Đọc ngay</a><a href="{prefix}{f["path"]}" download>Tải {f["type"].upper()}</a>'
     elif b["level"] == "D":
-        acts = f'<a href="{url(b)}">Đọc giới thiệu</a>'
+        acts = f'<a href="{prefix}{url(b)}">Đọc giới thiệu</a>'
     else:
         acts = f'<a href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại nguồn</a>'
         if gt_url(b): acts += f'<a href="{e(gt_url(b))}" rel="noopener" title="Bản dịch máy của Kagi Translate">Đọc bản dịch máy</a>'
     return (f'<div class="row" data-slug="{b["slug"]}" data-kind="{b["kind"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if b.get("vi_translation") or b.get("cc_vi") else b["lang"]}" '
             f'data-q="{e((b["title"] + " " + b.get("orig_title", "") + " " + authors(b) + " " + b["note"]).lower())}">'
-            f'<a class="thumb" href="{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, "", "fc sm") if b["kind"] == "sach" else ('<img class="mt im" src="' + e(thumb_src(b)) + '" alt="" loading="lazy">' if thumb_src(b) else '<span class="mt k-' + b["kind"] + '" style="--c:var(--s-' + b["shelf"] + ')"></span>')}</a>'
-            f'<div><h3><a href="{url(b)}">{e(b["title"])}</a></h3><div class="meta">{e(meta)}</div></div>'
+            f'<a class="thumb" href="{prefix}{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, prefix, "fc sm") if b["kind"] == "sach" else ('<img class="mt im" src="' + e(thumb_src(b, prefix)) + '" alt="" loading="lazy">' if thumb_src(b, prefix) else '<span class="mt k-' + b["kind"] + '" style="--c:var(--s-' + b["shelf"] + ')"></span>')}</a>'
+            f'<div><h3><a href="{prefix}{url(b)}">{e(b["title"])}</a></h3><div class="meta">{meta}</div></div>'
             f'<div class="acts">{acts}</div><div class="tags">{"".join(tags)}</div></div>')
 
 
@@ -537,7 +582,7 @@ def build_book(b):
     year = f", {b['year']}" if b["year"] else ""
     body = f"""<p class="crumb"><a href="../index.html#{b['shelf']}">{e(s['name'])}</a>{"" if b["kind"] == "sach" else " · " + e(kind(b)[0]) + (f" · {e(b['venue'])}" if b.get("venue") else "") + (f" · {e(b['duration'])}" if b.get("duration") else "")}</p>
 {yt_embed(b)}<article class="book{' hasyt' if yt_embed(b) else ''}">{'' if yt_embed(b) else cover_html}
-<div><h1>{e(b['title'])}</h1>{f'<p class="orig">Tên gốc: <i>{e(b["orig_title"])}</i></p>' if b.get("orig_title") else ""}<p class="by">{e(authors(b))}{e(year)}</p>{vi}
+<div><h1>{e(b['title'])}</h1>{f'<p class="orig">Tên gốc: <i>{e(b["orig_title"])}</i></p>' if b.get("orig_title") else ""}<p class="by">{authors_html(b, "../")}{e(year)}</p>{vi}
 <p class="why">{e(b['note'])}</p>{incl}<div class="cta">{cta}</div>{about}{review}{vsum(b)}
 <h2 class="skip">Bạn được làm gì với {noun(b)} này</h2>
 <table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>{links}
@@ -602,6 +647,34 @@ def build_static_pages():
 
 
 
+def build_authors():
+    import unicodedata
+    (OUT / "tac-gia").mkdir(exist_ok=True)
+    rows_idx = []
+    for a in AUTHORS:
+        ws = works_of(a)
+        if not ws:
+            continue
+        sub = " · ".join(x for x in [a.get("aka", ""), a.get("years", "")] if x)
+        links = "".join(f'<a href="{e(l["url"])}" rel="noopener">{e(l["label"])}</a>' for l in a.get("links", []))
+        lst = "".join(row(b, "../").replace('<div class="meta">', f'<div class="meta">{"<span class=\"role\">" + e(role[0].upper() + role[1:]) + "</span> · " if role else ""}', 1) for b, role in ws)
+        n = len(ws)
+        body = (f'<p class="crumb"><a href="../tac-gia.html">Tác giả</a></p><article class="author">'
+                f'<header><h1>{e(a["name"])}</h1>{f"<p class=\"sub\">{e(sub)}</p>" if sub else ""}<p class="bio">{e(a["bio"])}</p>'
+                f'{f"<p class=\"alinks\">{links}</p>" if links else ""}</header>'
+                f'<section class="aworks"><h2>Trên Ludo Lab <span>{n} mục</span></h2>{lst}</section></article>')
+        (OUT / "tac-gia" / f'{a["slug"]}.html').write_text(page(f'{a["name"]} · Ludo Lab', body, prefix="../", desc=a["bio"], path=f'tac-gia/{a["slug"]}.html', otype="profile"), encoding="utf-8")
+        key = unicodedata.normalize("NFD", (a["name"] if (" " not in a["name"] or any(ch in a["name"] for ch in "ăâđêôơưàáảãạễếềểệìíỉĩịòóỏõọùúủũụỳýỷỹỵ") or a["slug"] in {"okakura-kakuzo", "phung-ky", "feng-mao", "arte", "games-and-culture"}) else a["name"].split()[-1] + " " + a["name"]).lower())
+        first = a["bio"].split(". ")[0].rstrip(".")
+        titles = ", ".join(b["title"].split(":")[0] for b, _ in ws[:2]) + (f" và {n - 2} mục khác" if n > 2 else "")
+        rows_idx.append((key, f'<li><a href="tac-gia/{a["slug"]}.html"><b>{e(a["name"])}</b></a><span class="ad">{e(first)}</span><span class="aw">{e(titles)}</span></li>'))
+    rows_idx.sort()
+    body = (f'<div class="prose wide"><h1>Tác giả</h1><p>{len(rows_idx)} người viết, nói và làm những tư liệu đang có trên Ludo Lab, '
+            f'từ nhà văn thế kỷ 19 tới người làm game độc lập hôm nay. Mỗi trang có tiểu sử ngắn và các tác phẩm của họ trong thư viện.</p></div>'
+            f'<ul class="alist">{"".join(r for _, r in rows_idx)}</ul>')
+    (OUT / "tac-gia.html").write_text(page("Tác giả · Ludo Lab", body, current="tac-gia.html", path="tac-gia.html", desc="Các tác giả có tác phẩm trên Ludo Lab: tiểu sử ngắn và danh sách tư liệu của từng người."), encoding="utf-8")
+
+
 def clean_urls():
     """Đường dẫn gọn: bỏ đuôi .html và index.html trong mọi liên kết nội bộ (GitHub Pages tự phục vụ x.html khi gọi /x)."""
     def fix(u):
@@ -631,6 +704,7 @@ def main():
     build_static_pages()
     if COLLS:
         build_collections()
+    build_authors()
     (OUT / "CNAME").write_text("lab.ludo.school\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     for old, new in DATA.get("redirects", {}).items():  # đường dẫn cũ chuyển sang trang mới
