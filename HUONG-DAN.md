@@ -262,3 +262,14 @@ Mỗi tác giả có trang riêng ở `tac-gia/<slug>.html`, liệt kê mọi t�
 - `photo`: ảnh chân dung, ví dụ `{"path": "assets/authors/ten.jpg", "credit": "Ảnh: ...", "license": "CC BY-SA 4.0"}`. Chỉ dùng ảnh tác giả gửi, ảnh bạn có quyền dùng, hoặc ảnh có giấy phép mở và ghi đúng nguồn. Ảnh khổ dọc, khoảng 320×400 px, đặt trong `assets/authors/`. Không có ảnh thì trang tự hiện chữ cái đầu.
 - `also`: danh sách slug các mục có người này nhưng không đứng tên tác giả (ví dụ Chris Crawford trong phim của ARTE).
 - Thêm sách mới mà tác giả chưa có trong `authors.json` thì `build.py` báo lỗi và dừng: thêm tác giả rồi build lại.
+
+### Lấy ảnh tác giả tự động
+
+Ảnh chân dung lấy từ Wikimedia Commons, chỉ nhận giấy phép mở (phạm vi công cộng, CC0, CC BY, CC BY-SA). Mở Terminal trong thư mục repo (Fork: Repository → Open in Terminal) và chạy:
+
+```
+git pull
+python3 scripts/lay_anh_tac_gia.py
+```
+
+Script chỉ lấy ảnh cho tác giả chưa có ảnh và có link Wikipedia trong `data/authors.json`, rồi tự commit và push. Sau đó nhắn Claude "xong": Claude kiểm tra giấy phép, gộp ảnh vào `authors.json`, build và đăng lên site. Lần đầu cần `pip3 install pillow`.

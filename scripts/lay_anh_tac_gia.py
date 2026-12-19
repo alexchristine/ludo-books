@@ -5,6 +5,9 @@ Chạy ở thư mục gốc repo ludo-books:
     pip install pillow
     python3 scripts/lay_anh_tac_gia.py
 
+Chạy xong, script tự commit và push ảnh mới cùng data/author-photos.json lên GitHub
+(bỏ bước này bằng: python3 scripts/lay_anh_tac_gia.py --no-push). Sau đó nhắn Claude "xong" để gộp ảnh vào trang tác giả.
+
 Kết quả:
     assets/authors/<slug>.jpg      ảnh 320x400, cắt khổ dọc
     data/author-photos.json        nguồn, tác giả ảnh, giấy phép của từng ảnh (Claude sẽ gộp vào authors.json)
@@ -12,7 +15,7 @@ Kết quả:
 
 Chỉ nhận ảnh phạm vi công cộng, CC0, CC BY, CC BY-SA. Bỏ qua ảnh fair use, non-free hoặc không rõ giấy phép.
 """
-import io, json, re, sys, time, urllib.parse, urllib.request
+import io, json, re, subprocess, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
 try:
@@ -94,6 +97,24 @@ def main():
     for r in rows:
         print(f"{r[0]:28} {r[1]:8} {r[2][:16]:16} {r[3]}")
     print(f"\nĐã lấy {len(results)} ảnh vào assets/authors/, thông tin nguồn ở data/author-photos.json")
+    if results and "--no-push" not in sys.argv:
+        push(len(results))
+
+
+def push(n):
+    """Commit và push ảnh mới. Nếu lỗi (chưa đăng nhập GitHub, mất mạng...) thì báo để commit bằng Fork."""
+    run = lambda *c: subprocess.run(["git", *c], cwd=ROOT, capture_output=True, text=True)
+    run("add", "assets/authors", "data/author-photos.json")
+    if not run("diff", "--cached", "--quiet").returncode:
+        print("Không có gì mới để commit."); return
+    c = run("commit", "-m", f"Ảnh tác giả từ Wikimedia Commons ({n} ảnh, chạy scripts/lay_anh_tac_gia.py)")
+    if c.returncode:
+        print("Commit lỗi:", c.stderr.strip() or c.stdout.strip()); return
+    run("pull", "--rebase", "-q")
+    p = run("push", "-q")
+    if p.returncode:
+        print("Đã commit nhưng push lỗi:", p.stderr.strip(), "\nHãy bấm Push trong Fork."); return
+    print("Đã commit và push lên GitHub. Nhắn Claude \"xong\" để gộp ảnh vào trang tác giả.")
 
 
 if __name__ == "__main__":
