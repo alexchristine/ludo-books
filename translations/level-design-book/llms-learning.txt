@@ -1,0 +1,18 @@
+# Book 4, Learning
+
+> This index lists part of the site. The index for the whole site is at https://book.leveldesignbook.com/llms.txt. Agents can also search and read this documentation through its [MCP server](https://book.leveldesignbook.com/~gitbook/mcp).
+
+## Pages
+
+- [Notes for educators](https://book.leveldesignbook.com/learning/notes.md): Advice for teachers using this book in the classroom
+- [Project plans](https://book.leveldesignbook.com/learning/projects.md)
+  - [Classic Combat](https://book.leveldesignbook.com/learning/projects/classic-combat.md): design exercise for a classic retro shooter type game
+  - [(Unfinished WIP pages)](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages.md)
+    - [Modern Combat](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/modern-combat.md): design exercise for a modern commercial action shooter game
+    - [Modern Stealth](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/modern-stealth.md): design exercise for a modern stealth game with cover and combat
+    - [Exercise: Direct Lighting](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/exercise-direct-lighting.md)
+    - [Exercise: Whiteboard 2D](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/exercise-whiteboard-2d.md)
+    - [Level Design Portfolio](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/level-design-portfolio.md)
+    - [Design Test: Adaptation](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/adaptation.md)
+    - [Exercise: Layout](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/exercise-floorplan.md)
+    - [Exercise: Verticality](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/verticality.md)

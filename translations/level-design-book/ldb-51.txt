@@ -1,0 +1,297 @@
+<<<PAGE appendix/resources/quake.md>>>
+# Quake resources
+
+Models, textures, sounds, tutorials, and other links for Quake mapping and modding
+
+## Get the Quake Level Design Starter Kit
+
+Download the [**Quake Level Design Starter Kit**](L537) **(Windows and Linux only)** by Jonathan Linat, which contains a lot of recommended tools and assets for single player Quake 1 mapping, all collected in one convenient bundle. This is the easiest way to get started.
+
+![](IMG419)
+
+## Communities
+
+If you're interested in Quake mapping and modding, **we strongly recommend joining a Quake community.** It's the best way to learn! Experienced people can give you tech help, advice, and feedback on your work. Some have even been modding Quake for 20+ years.
+
+* [Quake Mapping Discord](L538) is the biggest public social hub, beginner-friendly with frequent single player design jams and social opportunities
+  * For Quake 2, try [Map-Center discord](L539) instead.
+  * For multiplayer Quake, try [QuakeWorld.nu](L540) and [Quake.World discord](L541) instead.
+* [Slipseer](L542) is a new single player mapper-modder hub with downloads, assets, and free file hosting services.
+* [Quaddicted](L543) is the main single player Quake map archive, currently in the middle of an extensive rebuild (as of 2024).
+* [Func\_msgboard](L544) is the longest running Quake level design web forum, but maybe not as newbie-friendly as QM Discord or Slipseer
+* [The QuakeCast](L545) is a long-running podcast series where David "dumptruck\_ds" Spell interviews various Quake community members and discusses new releases
+
+{% embed url="<https://www.youtube.com/watch?v=ARsN0xldnys>" %}
+YouTube embed of ["Quake 2022 Community Preview"](L546) edited by dumptruck\_ds
+{% endembed %}
+
+## Mapping
+
+### How to make Quake maps
+
+* get **TrenchBroom** level editor (included in Level Design Starter Kit linked above)
+  * [more info and advice for TB](L184)
+  * [official download page](L506)
+* most people start with [David "dumptruck\_ds" Spell's video tutorials ](L547)[(full playlist)](L548)
+* or start with [Andrew Yoder's text tutorial ](L549)(covers basic setup + making your first room)
+* after you know the basics, check out the [Quake Builder video tutorials](L550) by MarkieMusic
+
+     *for useful map measurements and combat stats + design advice, see* [*Quake metrics*](L110)
+
+     *for more about releasing maps and mods, see* [*How to package a Quake map/mod*](L551)*.*
+
+{% embed url="<https://www.youtube.com/watch?v=gONePWocbqA>" %}
+YouTube video embed for ["Quake Mapping: TrenchBroom 2 Quickstart"](L509) by dumptruck\_ds 
+{% endembed %}
+
+### Recommended reading
+
+After you know the basics of map construction and feel somewhat comfortable in the editor, learn about more complex design and building patterns:
+
+* ["How to Make Rooms Look Good"](L552) (2001) on Quake architecture by Xenon
+* ["Curve tutorial"](L553) (200x) on building "CZG curves" by Christian Grawert
+  * ["Mapping for Quake: Advanced Curves" part 1 video](L554) + [part 2](L555) by David Spell
+  * ["Trenchbroom and Quake: Curved Tunnel"](L556) by MarkieMusic
+* ["The Door Problem of Combat Design"](L111) (2019) by Andrew Yoder is a solid introduction to tuning Quake [encounters](L7) 
+  * ["Balancing Skill Levels for Quake"](L270) (2024) by Lunaran is a good primer for various item placement / traversal design patterns
+* [Chris Holden's #quake #leveldesign tweets](L557)
+* ["Quake Renaissance"](L558) (2021) series about Quake culture by Robert Yang
+  * [part 1 ](L559)(id Software industry history)
+  * [part 2](L560) (25 years of Quake mod history primer)
+  * [part 3](L561) (guide to Quake player culture norms + well-known mods to play)
+* [Bal's Quake Mapping Tips & Tricks ](L498)(2022) by Benoit "Bal" Stordeur is a crucial must-read for intermediate / advanced Trenchbroom construction techniques.
+
+ *for more on Quake's influence on level design, see* [*History of the level designer*](L2)
+
+![map control theory diagram from ["The Door Problem of Combat Design"](L111) (2019) by Andrew Yoder](IMG414)
+
+![a chart of different light falloff settings for Quake 1; when and where would you use each light setting?](IMG415)
+
+### Compiling Quake maps
+
+To play Quake maps, you must **compile** (bake, package) the editable .MAP into a playable optimized .BSP file. You will need both tools and a graphical user interface (GUI).
+
+* **Compile tools:** [**EricW Tools**](L562) (already included in Quake Level Design Starter Kit)
+  * `qbsp.exe` builds 3D mesh + detects "leaks" ([video tutorial: how to fix leaks](L563))
+  * `vis.exe` calculates [PVS occlusion culling](L564) to optimize map performance
+  * `light.exe` bakes lightmaps and shadows, makes [lighting](L9) happen
+    * **STRONGLY RECOMMEND viewing** [**light.exe examples**](L535) **+** [**light.exe docs**](L565)
+* **Compiler GUI:** choose either [**TrenchBroom's built-in compile window**](L566) or [**Necro's Compiling GUI**](L567) (both already in the kit too)
+
+![example Quake bounce lighting settings from EricW's [light.exe documentation](L535); map is ad_azad by mfx](IMG416)
+
+### Example map source files
+
+* many mods package .MAP source files with the public release, just look in the mod folder
+* **`trenchbroom_quake_map_source.zip`** [(4.5 mb download)](L568) is a collection of the original Quake 1 .MAP source files ([as released by John Romero in 2006](L569)) but converted to modern file format (TrenchBroom compatible) + fixed texture references (with repackaged Quake101.wad), thanks to Atul "toolness" Varma
+
+{% file src="/files/kFk1eoO0TE1qainz4BK2" %}
+download mirror of "Trenchbroom Quake Map Source" by Atul 'toolness' Varma, last accessed 13 January 2022
+{% endfile %}
+
+     *for more about parsing and working with .MAP files in code, see* [*.MAP file format*](L499)
+
+![animated GIF of entry hallway in map E1M1 "The Slipgate Complex" by John Romero, for Quake 1 (1996)](IMG420)
+
+## Engines / source ports
+
+To play Quake (and playtest your own maps or mods) you need a **source port** -- a Quake engine that "ports" the original 1996 engine code and add many new features / compatibility.
+
+*We only list free open source ports in active ongoing development. (*[*see full list of source ports via QuakeWiki.org*](L570)*)*
+
+<table><thead><tr><th width="150">Source port</th><th>Description</th></tr></thead><tbody><tr><td><a href="https://github.com/andrei-drexler/ironwail"><strong>Ironwail</strong></a></td><td>current community-standard engine for single player; <strong>bundled in Quake Level Design Starter Kit</strong></td></tr><tr><td><a href="https://triptohell.info/moodles/qss/"><strong>Quakespasm-Spiked</strong></a></td><td>previous community-standard engine for single player</td></tr><tr><td><a href="https://fte.triptohell.info/">FTE</a></td><td>many features + wide compatibility beyond Quake 1 file formats, good for making standalone games</td></tr><tr><td><a href="https://www.nquake.com/">nQuake</a></td><td>common multiplayer Quake ("QuakeWorld") bundle but lacks many single player / graphics features</td></tr></tbody></table>
+
+![animated GIF of level entrance in e4m2 "The Tower of Despair" by Sandy Petersen, for Quake 1 (1996)](IMG421)
+
+## Assets / textures
+
+In Quake modding culture, it is generally considered normal and acceptable to rip models, sounds, and textures from other maps and mods, as long as you **credit the original authors**.
+
+However, if you rip textures and assets from a .BSP, you'll usually have an incomplete fraction of the full kit. It'll likely be difficult to use. In these cases (e.g. the Makkon set) **you're better off finding the full official public texture releases.**
+
+### Texture WADs
+
+Quake texture collections are stored in .WAD files. To use textures in a level, download a .WAD and then add the WAD path to the .MAP file using the level editor. *(Note: this is not the same as a Doom WAD. Quake WADs are only for map textures.)*
+
+When compiling a map into a playable .BSP file, all used textures are automatically embedded directly inside the .WAD file. You can rip textures from compiled maps using a tool like [BSP2WAD](L571).
+
+* [Prototype WAD](L572) by Khreathor is useful for blockout and prototyping.
+* [Quake101 WAD](L573) contains all the Quake textures in one collection, or you can just download [the textures used for each map](L574) if you want to stay strictly within a traditional theme.
+* [Knave](L575) is a medieval library themed texture set by Kell
+* [Makkon](L576) is the current most-popular texture set used in community Quake maps today
+
+#### Texture WAD archives
+
+* [Quaddicted WAD archive](L577) contains many .WADs but it's somewhat unorganized.
+* [Quaketastic](L578) has a similar pile of unorganized WAD files
+* [Slipseer](L579) has a small but growing archive of better organized WAD files
+
+![example textures from ["Koohoo" texture WAD](L536) by Vondur; example map is Ambulatory by Chris Holden](IMG417)
+
+### WAD Tools
+
+* The most common WAD creating / editing tools are [TexMex](L580) and [Wally](L581), which can browse WADs and convert textures for you easily.
+* If you are going to modify WADs frequently, you can automate the WAD building process via batch processing via command line interface (CLI) with [qpakman](L582).
+* Use TexMex or [BSP2WAD](L583) to extract textures from a compiled .BSP map file
+* Palletizing textures to fit Quake's fixed 256 color palette is tricky, because some of the colors are reserved as "fullbright" colors. You may also need EricW's ["defullbright"](L584) tool to remove these fullbright pixels.
+
+![image of the Wally WAD tool, screenshot by Valve Developer Union](IMG418)
+
+### Skyboxes
+
+Quake has two different sky systems. The original 1996 sky system is a two panel texture parallaxed over itself. Newer Quake engines support a more standard cubemap-style skybox made of 6 static .TGA textures, each corresponding to one side of the skybox.
+
+* <https://www.quaddicted.com/webarchive/kell.quaddicted.com/skyboxes.html>
+* <https://lvlworld.com/review/Quake%203%20Arena%20skybox%20collection>
+* <http://www.simonoc.com/pages/artwork.htm>
+* <https://www.slipseer.com/index.php?resources/makkon-skyboxes.139/>
+
+![screenshot of sci-fi hub map in Quake mod Alkaline, with textures by Makkon](IMG422)
+
+## Mods / dev kits
+
+Mods add new functionality and features for mappers to use in their levels. Listed below are common Quake mods and toolkits used by single player Quake mappers.
+
+{% hint style="info" %}
+When you release your map(s) or mod, **bundle the core mod files with your maps** to make a self-contained .ZIP with no external dependencies. For example: if you make a mod with Copper then you should include the Copper mod files in the ZIP. Big mods include slimmed-down *"dev kits"* you can use, which have just the core mod files.
+{% endhint %}
+
+### Arcane Dimensions
+
+[Arcane Dimensions](L585) is a popular recent mod / toolkit that adds many new monsters and features.
+
+1. install the latest version of Arcane Dimensions ([v1.81](L274) as of January 2022)\
+   if you want to make your own mod based on AD, get the slimmed-down dev kit instead
+2. add the `/ad/` mod folder and `ad_1_8.fgd` in your map editor
+3. read the included `ad_v1_80_documentation.txt` for info and advice
+4. open the [example test maps](L586) in an editor to learn how to use the new systems
+5. the [Arcane Dimensions QuakeC source code is available on GitHub](L587)
+
+{% file src="/files/z6DfFU2Syof7ojyTfUsg" %}
+download mirror of Arcane Dimensions v1.81 documentation TXT file, last accessed 14 January 2022
+{% endfile %}
+
+### Alkaline
+
+[Alkaline](L588) is a recent "base" themed mod / toolkit that adds sci-fi themed monsters and weapons.
+
+1. install [latest version of Alkaline](L588) (minimal dev kit available)
+2. add the `/alkaline/` mod folder and `alkaline.fgd` in your map editor
+3. read the included `docs.html` Alkaline mapping manual
+
+### Copper
+
+[Copper](L273) is a minimalist "refinement" mod that rebalances vanilla Quake gameplay and adds quality-of-life features for mappers. It is good for a "vanilla+" feel without vanilla bugs.
+
+1. install [latest version of Copper](L589)
+2. add the `/copper/` mod folder and `copper.fgd` in your map editor
+3. read the [official Copper - Mapping notes](L590) for info and advice
+
+### Progs\_dump
+
+[Progs\_dump](L591) is a recent dev kit mod that adds new mapper features, but doesn't add any new monsters or weapons, it's still basically the same old vanilla Quake gameplay. 
+
+However, because it exposes so much functionality, it's possible for mappers to add some new game features without coding in QuakeC.
+
+* [progs\_dump\_manual\_200.pdf](L592)
+* [official progs\_dump video tutorial series](L593)
+* [progs\_dump QuakeC source code is available on GitHub](L594)
+
+### Horde mode (2021 re-release)
+
+To map for the new "Horde" mode added in the Quake 2021 re-release:
+
+1. download the special Horde mode .FGD file and load it into your map editor
+2. in the editor, add a single `horde_manager` entity, this is the brain of horde mode
+3. in the editor, add `info_monster_start` entities for where you want monsters to show up. You can also toggle a `info_monster_start`, which lets you do progression stuff.
+
+{% file src="/files/wVCotGZdoFYYWrTeh2kF" %}
+download mirror of the MachineGames' Quake .FGD file for making Horde maps, last accessed 13 Jan 2022
+{% endfile %}
+
+See the example Horde mode .MAP source file for usage:
+
+{% file src="/files/BWQQdE8rpWSNFfQUsUqZ" %}
+download mirror of example horde mode .MAP source file, last accessed 13 Jan 2022
+{% endfile %}
+
+![screenshot from hub map in Quake mod Arcane Dimensions, by Simon 'sock' O'Callaghan et al](IMG423)
+
+## Modeling
+
+     *for a list of 3D art tools, see* [*Tools*](L595)
+
+To make custom monsters, weapons, items, or props, you must export a 3D model. 
+
+The original Quake models are stored in **.MDL** files in a sub-folder called `/progs/` . The MDL format reflects the memory limits of 1996 PCs:
+
+* Max triangles: 2048; max vertices: 1024
+* Textures: 8-bit palettized; max UVs: 1024
+* Max vertex animation frames: 256 at 10 FPS
+
+    *for more info on MDL file format and parsing, see* [*Quake MDL file format spec*](L596)
+
+The 2021 re-release, as well as more recent fan engines, have added much more modern [**MD5 (Doom 3 format)**](L597)) file support with much higher memory limits and skeletal animation support.
+
+* Model data stored in `.md5mesh` file
+* Animations stored in `.md5anim` file; can load multiple .md5anim files for one model
+* Textures are `.tga`, bind with `.mtr` material definition file
+* works in 2021 re-release engine ("KexQuake"), Quakespasm-Spiked, and FTE
+
+### Quake MDL
+
+Get the [Quake MDL importer / exporter for Blender v2.8+](L598) by Taniwha, Khreathor, and Jazzmickle.
+
+* see docs for [installation](L599), [scene setup](L600), [material setup](L601), and [animation notes](L602)
+* ["MDL for Blender 2.8 - Common Problems, Quirks, and Solutions" (11:03)](L603) by Fairweather
+
+{% file src="/files/tmchqjw34bGAcS4jG1Mk" %}
+download mirror of Quake MDL plugin file for Blender v2.8, last accessed 13 Jan 2022
+{% endfile %}
+
+Fairweather has made some great beginner video tutorials on using Blender to model for Quake, no prior Blender or 3D experience required:
+
+* [Modeling for Quake - Part 1 - Interface and Basic Navigation (8m 44s)](L604)
+* [Modeling for Quake - Part 2 - Poly Modeling Basics (15m 10s)](L605)
+* [Modeling for Quake - Part 3 - Creating the Mesh (12m 27s)](L606)
+* [Modeling for Quake - Part 4 - UV Mapping (20m 04s)](L607)
+* [Modeling for Quake - Part 5 - Texturing and Exporting (11m 56s)](L608)
+
+<div align="center"><img src="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2FH4FqUbkXBu0dzPBuDF1t%2FLDB_Quake_MDL_Blender.jpg?alt=media&token=dbc68f4f-232c-4027-8b01-f8c806ec546f" alt="modifying the Quake &#x22;Ranger&#x22; player MDL in Blender"></div>
+
+### Quake MD5
+
+Get the [MD5 Importer/Exporter for Blender 2.80+](L609) by KozGit.
+
+* read the documentation thoroughly, it's a little complicated
+* community is still figuring out best practices / pipeline... ask questions and shares notes in QM Discord #modeling-and-texturing
+
+## Coding
+
+Quake game code is written in a special programming language called QuakeC. It has many historical quirks and it can be tricky to learn, but once you figure it out, it's fun.
+
+#### **QuakeC tutorials and documentation**
+
+* <http://www.cataboligne.org/extra/qcmanual.html>
+* <http://pages.cs.wisc.edu/~jeremyp/quake/quakec/quakec.pdf>
+* <http://www.insideqc.com/qctut/>
+* <https://quakewiki.org/wiki/QuakeC_basics>
+* <https://quakewiki.org/wiki/QuakeC_tutorials>
+
+#### **Example QuakeC projects**
+
+* **"clean and fixed"** original Quake v1.06 source code with bug fixes: <https://github.com/Jason2Brownlee/CleanFixedQuakeC>
+  * useful as a base for a vanilla style mod
+* **progs\_dump** mapping toolkit source code: <https://github.com/dumptruckDS/progs_dump_qc/>
+* **official 2021 re-release** source code: <https://github.com/id-Software/quake-rerelease-qc> 
+
+#### **QuakeC tools**
+
+There's a [VS Code QuakeC extension](L610) by Joshua Skelton.
+
+FTEQCC is probably the most modern compiler available, with plenty of compilation options and enhancements. You can choose between GUI version and a command line version:
+
+* [FTEQCC GUI (Win64)](L611)
+* [FTEQCC (Win64)](L612)
+* [More download options](L613)
+* [FTEQCC site with all downloads and documentation](L614)

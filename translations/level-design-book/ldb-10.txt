@@ -1,0 +1,254 @@
+<<<PAGE process/combat/cover.md (tiếp)>>>
+## **What is cover?**
+
+**Cover** is any object or structure that blocks a sightline or shields someone from attack. 
+
+If a game has projectiles and walls, then it also has cover. It's an almost unavoidable feature in [combat](L29) games, as old as the genre itself. 
+
+However, cover implementation can vary from a simple arcade-like feel to a complex cover system with animation and scripting markup. Like any combat mechanic, the rest of the core game design can all affect how players actually use cover.
+
+![illustration of two different cover gameplay styles; cover as a maneuver (<em>around</em> cover) vs. cover as a tactic (<em>with</em> cover)](IMG76)
+
+### A brief history of cover in games
+
+*Space Invaders (1978)* has cover. But your time is better spent shooting, out of cover. Early first person shooters like *Doom (1993),* *Quake (1996),* and *Unreal (1998)* all feature this similar arcade-like focus on speedy shooting, where you sometimes take cover briefly before running and gunning again. Dodging is often a better strategy than standing still behind cover. Here, **cover is a maneuver**.
+
+More "realistic" shooters like *Half-Life (1998)* and *Counter-Strike (1999)* have a faster time-to-kill and so crouching behind cover is essential, and you need less shooting time anyway. Here, **cover is a tactic** that slows down all combat. You shoot *from* cover, instead of *around* cover. *Halo (2001)* later used a regenerating shield mechanic to stabilize this duck-and-cover rhythm further, directly rewarding the player for taking cover.
+
+![screenshots of (left) Space Invaders (1978), (center) Half-Life (1998), and (right) Metal Gear Solid (1998)](IMG77)
+
+In early 3D third person action games like *Metal Gear Solid (1998)* characters can hug walls or crouch behind crates. Here, taking cover becomes more of a distinct action / mode that characters enter into. This marks the beginnings of a cover system, though used more for stealth instead of combat.
+
+The somewhat obscure *Kill Switch (2003)* is the first generally recognized **cover shooter** with its formalized **cover system**, a mechanic where characters can dynamically snap to cover, posing their body and hitboxes to the cover geometry. *Gears of War (2006)* later popularized the cover system to define the modern cover shooter genre as we know it today, now common in series like The Last of Us, The Division, and Uncharted.
+
+![gameplay screenshots of early cover shooters; (left) Kill Switch (2003) and (right) Gears of War (2006)](IMG78)
+
+### Cover is movement
+
+The function of cover will depend on how players move around it / with it / through it.
+
+* **Cover as maneuver**, briefly stand behind an obstacle when you're not running and gunning, in fast-paced games with arcade feel. Occasional use for mob management. *Moving **around** cover.*
+* **Cover as tactic,** a general strategy where you regularly duck and cover, in realistic action games especially "gritty" 2000s shooters. Slows down otherwise rapid time-to-kill. *Moving **with** cover.*
+* **Cover as system**, an integral mechanic where being in-cover is a distinct state, in third-person cover shooters with body awareness. Cover is the default combat mode. *Moving **through** cover.*
+
+
+<<<PAGE process/combat/cover.md (tiếp)>>>
+## Cover design
+
+After the core combat and cover implementation is decided, level designers usually focus on just two aspects of cover design:
+
+* **cover shape**: geometry of an individual cover object, usually a wall or a box-like shape.
+* **cover placement**: overall [layout](L3) of cover shapes in an arena or encounter.
+
+
+<<<PAGE process/combat/cover.md (tiếp)>>>
+## Cover shapes
+
+Cover can take on a variety of shapes and functions. Sometimes cover is a distinct object, sometimes it is more like a general feature of a [landscape](L83).
+
+* Primary aspects: **Height**, **Width**, **Solidity**, and **Facing**.
+* Secondary aspects: **Verticality**, **Corners**, **Permanence**, and **Authorship**.
+
+### Height (Half / Low vs. Full / Tall)
+
+<div align="left" data-full-width="false">![](IMG79)</div>
+
+You can shoot over or jump over waist-height tables, but taking cover requires staying down and close. 
+
+Tall cover protects against elevated attackers but standing / sidestepping out can expose more.
+
+### **Width** (Narrow vs. Wide)
+
+<div align="left">![](IMG80)</div>
+
+Shallow narrow cover can leave you exposed, while deep wide cover provides reliable protection. 
+
+**Exposure** is useful to weaken NPC positions, make somewhere more dangerous, or encourage more movement.
+
+### **Solidity** (Soft vs. Hard)
+
+<div align="left">![](IMG81)</div>
+
+NPCs ignore you in non-solid soft cover like bushes or tall grass, but PvP is less generous. 
+
+**Softness varies.** Energy shields / bulletproof windows block bullets but not sight; grates block movement but not bullets; Counter-Strike has bullet penetration ("wall banging").
+
+### **Facing** (Directional vs. Freestanding)
+
+<div align="left">![](IMG82)</div>
+
+Directional cover leaves blind spots for attackers to **flank** or defending teammates to cover you, good for a frontline. 
+
+Free standing cover often leads to "ring around the rosie" dances, circling in duels, better for a climactic last stand. See [Angled movement](#angled-movement).
+
+### **Verticality** (Trench vs. Elevation)
+
+<div align="left">![](IMG83)</div>
+
+It feels good to clear a trench of NPCs, but usually feels bad yourself to get pinned down by a sniper or turret. 
+
+Elevation gives a stronger height advantage depending on **angle of attack.** See also [Flow: Verticality](L127).
+
+### **Corners** (Sharp vs. Round)
+
+<div align="left">![](IMG84)</div>
+
+Sharp "blind corners" (90+ degrees) protect you even up close. 
+
+Rounded corners leave you more exposed depending on the **curvature**. Longer curves are harder to hide behind. See also [Angled movement](#angled-movement).
+
+### **Permanence** (Dynamic vs. Static)
+
+<div align="left">![](IMG85)</div>
+
+Most cover is permanent and static, but **breakables** give temporary semi-hard cover like in F.E.A.R or Dark Souls. 
+
+**Moving cover** (especially half cover) should move slow (a payload cart) or be huge (a long train) or else it's hard to use.
+
+### **Authorship** (Designer vs. Player)
+
+<div align="left">![](IMG86)</div>
+
+Fortnite lets you **build** hard cover; Counter-Strike has **utility** (smoke grenades) to create soft cover. These games' maps have less developer authored cover because players fill-in open space with their own cover.
+
+
+<<<PAGE process/combat/cover.md (tiếp)>>>
+## Cover construction
+
+### Cover metrics
+
+     *For more on general level design measurements, see* [*Metrics*](L25)*.*
+
+**Cover metrics** are specific sizes and measurements to standardize cover objects.
+
+Consistent cover is useful for combat games that want to avoid ambiguity, or any action game with a cover system / body awareness animations that need to make assumptions about cover shapes.
+
+For Uncharted 4, Naughty Dog designers made sure all their cover objects and wall heights conformed to three height ranges:
+
+* *High cover.* Standing head height object, 1.75 or more meters.
+* *Low cover.* Standing waist height object, 1.0-1.25 meters.
+* *Not cover.* Knee-height object at 0.5 meters or less
+
+![annotated screenshot diagram with different cover height ranges in Uncharted 4, from ["Defining Environment Language for Video Games" by Emilia Schatz (via 80.lv)](L119)](IMG87)
+
+In contrast, **fuzzy cover** is a cover object that feels ambiguous or inconsistent.
+
+In the brutal unfair action RPG Dark Souls, sometimes you think you're safely protected behind cover but then you suddenly get one-shot killed anyway. Or consider a military sim shooter like ARMA, where you can actively control your stance in detail, dynamically adjusting pose and leaning to conform to cover, requiring mastery in a serious mil-sim way.
+
+So it all depends on your experience design goals. What do you want your cover to do? What are your mechanics? Are you making an Uncharted, a Dark Souls, an ARMA, or something else entirely?
+
+(TODO: fuzzy cover examples)
+
+### Cover scripting
+
+The simplest cover implementations don't need special scripting. You build a wall or place a crate and the cover is ready for use.
+
+More complex cover implementations need some scripting markup to help NPC AI use cover. Half-Life used **nodes**, possible fighting positions hand-placed by level designers. Half-Life 2 and Gears of War 1 implemented several types of specialized **cover nodes,** to signal the correct character animations to use for the cover system.
+
+Most games today would automate some or all of this cover markup process:
+
+* [Modular](L128) workflow: reuse hand-authored cover markup by reusing tiles or prefabs.
+* Baking workflow: automatically detect and bake cover markup, related to a navigation mesh ("navmesh") baking pass. Allow hand-authored overrides for edge cases.
+
+     *For more on NPC AI and nodes, see* [*Scripting: Navigation*](L129)*.*
+
+![(left) in-game debug visualization of hand-placed cover node network in map d3_c17_07 in Half-Life 2, [screenshot by Tom Edwards via Valve Developer Wiki](L120); (right) editor screenshot of hand-placed cover nodes in a Gears of War mod, [screenshot by Nick Urko via nickurko.com](L121)](IMG88)
+
+
+<<<PAGE process/combat/cover.md (tiếp)>>>
+## Cover placement
+
+Different games needs different cover [layouts](L3).
+
+* **Genres** like third person stealth have different cover needs vs. a first person shooter.
+  * In stealth: cover is a player tool to manage enemies, information, and visibility.
+  * In combat: all of the above, but also, cover is hard protection from enemy fire.
+* **Mechanics** strongly affect cover layout.
+  * Depending on damage systems / friendly fire, larger enemies can act as moving cover.
+* **Multiplayer** maps use cover as part of [map balance](L6), but single player levels can have "unfair" cover tailored for specific [encounters](L7) and player paths.
+
+<div data-full-width="false">![(left) typical layout for a stealth game vs. (right) typical layout for a cover shooter; adapted from diagrams [by Iuliu-Cosmin Oniscu via blog post "How to handle cover placement"](L122)](IMG89)</div>
+
+Consider these cover layouts for a stealth game (above left) and for a shooter (above right):
+
+| Stealth cover layout              | Cover shooter layout                          |
+| --------------------------------- | --------------------------------------------- |
+| Enemies begin exposed and unaware | Enemies begin unexposed, behind cover         |
+| Enemies control middle            | Middle is "no man's land"                     |
+| Rushing through = no cover        | Rushing through = some cover, viable          |
+| Side path is critical path        | Optional side path for observant players      |
+| Side path has vulnerable gaps     | Side path offers zero vulnerability as reward |
+
+Imagine swapping these layouts. They could work OK, but players would behave differently.
+
+If we played the stealth layout in a shooter, the player might headshot the defenseless enemies on sight and ignore the cover entirely. If we played the shooter layout in a stealth game, beginner players may fail to notice the guards hidden behind cover -- or if the guards were noticeable then the protected side paths would feel obvious and easy, like for a tutorial or the start of a mission.
+
+This hints at the difficulty of level design for combat-stealth games. Ideally, all cover placement must support two very different play styles / game states.
+
+![cover system combat gameplay screenshot from action-stealth game Deus Ex: Human Revolution (2011)](IMG90)
+
+### **Less cover is better**
+
+Often **less cover is better**. Cover blocks sightlines, which prevents players from noticing what's happening. Defense feels meaningless if you don't know what to defend against.
+
+* In a single player encounter, enemy cover should usually leave NPCs somewhat exposed somehow, or else the player won't notice them.
+* Too many wide tall cover objects can create confusing maze-like [flow](L10) and [wayfinding](L11), which is usually bad for most action games.
+
+For Gears of War, Epic Games designers argued **"in general, low cover is better than tall cover"** in a multiplayer cover shooter context:
+
+> *"In general, low cover is better than tall cover. \[With a wall] generally your interactions are limited to the ends of the wall \[and] you’re also greatly limiting player visibility and separating the player from all the action going on over the wall.*
+>
+> *If you lower the wall you’ve drastically increased the options for the player. They are now aware of things going on over the wall and can be on the lookout for flanks and enemy movement. They can pop up and shoot from anywhere along the wall, giving them far more choices in firing positions. They can stay crouched and feel sneaky as they maneuver for a better shot. And of course they can mantle over the wall. As soon as they start moving along a high wall they are detached and simply traversing the map, but with a low wall they’re still fully involved in the match."*
+>
+> \-- Epic Games, ["Multiplayer Map Theory (Gears of War)"](L130)
+
+![official layout diagram of Gears of War 1 team multiplayer map "Gridlock", by Epic Games](IMG91)
+
+Gridlock is a team multiplayer map for the cover shooter Gears of War. It's the most influential map in the series, and the only map that has been in almost every sequel.
+
+Epic Games attributes its success to its open spaces and usage of low cover:
+
+> > *"Gridlock is the clearest example of \[visible flanking]. With the abundance of low cover, lines of sight are running all over the map, allowing a good player to constantly be aware of enemy positions and potential flanks.* 
+> >
+> > *\[... You'll] often see a firefight rotate in orientation, occupying the same space, but with action happening on a different axis.* 
+> >
+> > *\[... Maps like this] have such long view distances that they reward the observant players who can see which direction the enemies scatter to once they leave the spawn areas."*
+> >
+> > \-- Epic Games, ["Multiplayer Map Theory (Gears of War)"](L130)
+
+### Angled movement
+
+Cover depends on **angles** -- the combatants' sightlines as they rotate around corners.
+
+To visualize the angles, imagine the edge of the corner as the central **axis** / **pivot**. As you rotate around the corner, your view angle gradually gets wider -- but so does your possible exposure.
+
+Real-life militaries and police call this **"slicing the pie"**: sidestepping around a corner, gradually accumulating more sightline "slices" of a room until you've cleared all angles.
+
+<div data-full-width="false">![animated GIF of  "slicing the pie" to clear a room; footage from Door Kickers, [via "The Kickers Tactical Guide" by TrialBySnu](L123)](IMG92)</div>
+
+**Directional cover** limits possible angles (how much "pie" you can have) while **freestanding cover** supports multiple angles (360 degrees of pie!) but that also means you have to choose which angles to defend against.
+
+For example, in Counter-Strike on Dust2's B site, both directional and freestanding cover have different vulnerability:
+
+> *"... there is a **cubby** in the wall where a large wooden gate is shut. This recess is deep enough for a player to hide behind the post and use it as cover against an attack from the upper tunnels \[highlighted in blue].*
+>
+> *... once the attacker has cleared the cubby, they can’t use this same cover against the defenders. The cover offered by this cubby is only useful against upper tunnels \[in blue]. Even worse, the cubby is exposed from the defender archway \[in purple, and window in red], which means attackers can’t use this cover when they are holding the B site against a defender retake..."*
+
+![(left) <strong>cubby</strong> perspective toward Upper Tunnels, (right) overview screenshot showing different angles, with Window in red and Defender Arch in purple; screenshots [by Andrew Yoder (via blog post "Judge A Map By Its Cover")](L124)](IMG93)
+
+![(left) <strong>tall box</strong> perspective toward Upper Tunnels, (right) overview screenshot showing different angles, with Window in red and Defender Arch in purple; screenshots [by Andrew Yoder (via blog post "Judge A Map By Its Cover")](L124)](IMG94)
+
+> *"... a player can use the **tall box** to hide from upper tunnels \[in blue], or to hide from window \[in red] and defender arch \[in purple].*
+>
+> *Freestanding cover leaves options open. A player can choose to peek from either side, loop around it, or disengage. They can choose to hold close to the cover and try to peek wide and fast, throwing their opponent’s aim, or they can try to back off and play from range. So long as they are in an even fight, they have options to play that cover to their advantage. Even in a 1v2, freestanding cover can help the outnumbered player juke and stay alive, burning precious seconds off the clock.*
+>
+> *Because of this versatility, freestanding cover tends to work best on objective sites where players may duel or attempt to run the clock down."*
+>
+> \-- Andrew Yoder, ["Judge A Map By Its Cover"](L124)
+
+Even if you're not playing a military shooter, you're still probably strafing around corners in a similar way, limiting your exposure as you clear the corner.
+
+Note how rounded corners or curved hallways would leave fewer angles to hide.
+
+![room clearing diagrams A-38 and A-47 from [US Marine Corps Warfighting Publication (MCWP) 3-35.3, Military Operations on Urbanized Terrain (MOUT)](L125)](IMG95)
+

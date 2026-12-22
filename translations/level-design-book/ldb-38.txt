@@ -1,0 +1,129 @@
+<<<PAGE culture/history-level-designer.md (tiếp)>>>
+## Future(s) of level design (2011-present)
+
+Level design is no longer just one thing, it has split into different practices and understandings:
+
+* **Postlevel design:** popular game genres today rely much less on traditional level designers
+* **Local level design:** players do informal level design for each other, rather than industry or craft
+* **Retro renaissance:** return to golden age construction and design values
+
+### Postlevel design
+
+We argue that Hammer was essentially the last level editor tool. Maybe there are no new level editor tools because *traditional level designers are no longer needed* for many popular game genres today.
+
+Consider [the perceived decline of big-budget AAA commercial single player 3D action games in the late 2010s](L394), the rise of the multiplayer battle royale format, and [the second death of the immersive sim genre](L395) -- a FPS-RPG hybrid subgenre that relied heavily on detailed level design. Perhaps popular trends and game genres have simply moved on, and the types of games that "need" traditional capital-L capital-D Level Designers are gradually losing relevance (and/or market value to investors.)
+
+Minecraft (2011) is the most popular first person game of all time, and Fortnite (2017) is perhaps the most popular shooter game of all time. Yet for our purposes, it is debatable whether Minecraft or Fortnite have level design. Minecraft relies on [procedural generation](L396) to seed randomized spaces without specific experience design intended by a human designer. [Pacing](L397) emerges from statistical resource distributions defined by [biome](L398) code. ["Building"](L399) is understood as a game system and amateur communal activity, not as level design. As for Fortnite, yes, players scavenge for resources in a developer-authored landscape, but gameplay quickly escalates into player-built forts and towers. Does level design meaningfully exist in a game where players routinely ignore the authored terrain and build their own level?
+
+{% embed url="<https://www.youtube.com/watch?v=bo8UElCrg3Y>" %}
+"Minecraft building" shares many concerns with level design, but it is also clearly not level design
+{% endembed %}
+
+This reality would've been utterly unthinkable back in the golden age of level design. Imagine going back in time to 1993 and telling celebrity rockstar level designer John Romero that the most popular first person game of all time in 2011 does not rely on professional level designers building content in a level editor tool. This genre framing was inconceivable back in the 1990s, but in the 2010s it is the new normal.
+
+The contemporary games as a service (GaaS) model emphasizes huge monolithic landscapes that go through dynamic seasons and demographic changes, instead of streams of static level content. Planning individual rooms is now safely below their concern. Is that still level design, as understood for the past 30-40 years? Obviously no.
+
+This conception of world design, community design, season design -- it's bigger than a video game level, and demands a very different skillset. Thus the postlevel designer is less like an architect, and more like a city planner, festival organizer, TV show runner, or climate engineer.
+
+### Local level design
+
+By most professional design standards, the Counter-Strike 1.6 community map [fy\_iceworld](L400) is poorly made. It is very small and symmetrical, team spawns have direct visibility to each other, the texturing and lighting are flat and bland, and there is basically zero detail or set dressing.
+
+Yet despite all these markers of low quality and poor taste, Iceworld is one of the most popular and iconic maps of all time. Its frantic scramble and quick turnover is genuinely fresh compared to the official mapcycle. Every CS 1.6 player knows this map, and even [Call of Duty: Modern Warfare cloned it](L401). 
+
+![screenshot of counter-terrorist team spawn in fy\_iceworld for Counter-Strike 1.6, by Fantasy](IMG328)
+
+As a counterweight to the heavily professionalized "serious" auteur level designer identity, we must also consider the more anonymous designers who built maps for their own gamer clans, favorite servers, local [PC bang](L402), and IRL friend groups. This type of community design practice ignores formal questions of supposed "good taste" or production value. Instead, these are spaces for fostering shared social moods, the equivalent of a childhood treehouse or clubhouse.
+
+Iceworld is a great example of **local level design,** informal level design that emphasizes a social context above any larger obligation to craft or career. Other examples of local level design include marriage proposal maps like [the Gary Hudston Project for Portal 2](L403) or the achievement trap joke maps like [achievement\_all\_v4 for Team Fortress 2](L404). Here, the formal level design and professional craft matter less than the cultural story surrounding it.
+
+### Retro renaissance
+
+(TODO: include Doom history too? Doomworld, Cacowards, community memory)
+
+In 2010, [Quakespasm](L405) debuted as a modern "source port" engine that embraces backwards compatibility and eschews "unfaithful" graphics upgrades, unlike heretical Quake engine forks like DarkPlaces or FTEQW that use modern shader aesthetics. [TrenchBroom](L406) debuted in 2011 as a modern multiplatform open source level editor that breaks from Worldcraft / Hammer lineage. The community mega mod [Arcane Dimensions](L407) launched in 2015 represents some of the strongest design work in Quake's history. This critical mass of new tools, resources, and community have triggered and sustained a Quake renaissance for the past decade.
+
+Much like historical renaissances and the larger indie games movement, the Quake renaissance represents a return / rebirth of perceived classical values retrofitted onto modern culture, economy, and technology. It is also a reaction against several contemporary trends:
+
+* **rejection of modern aesthetics** for "pure" low poly geometry on a fixed color palette, with carefully calibrated nostalgia (yes to colored lighting; no to 8-bit transparency)
+* **embrace of amateurism** counters industrial hyperspecialization; professional game developers miss the freedom of non-commercial generalist design
+* **resistance to platform capitalism** reconstructs Quake as a community-owned open source platform that is "worthless" to Quake's corporate IP holders
+* **level design for level designers** (e.g. [high modernism of GeoComp2](L408)) avoids [context collapse](L409) of modern social networks, both players and designers share deep history and memory
+
+![screenshot of Arcane Dimensions (2015-2018), a modern Quake mod emblematic of "retro renaissance" http://www.simonoc.com/pages/design/sp/ad.htm](IMG329)
+
+### The end of history?
+
+To be sure, there are still many new projects with great level design today, and there will be many more to come. However, we question whether future generations of new level designers can emerge without proper access to tools and resources. How many great potential designers are we losing? What else can level design become?
+
+In this history, we traced factors that enabled a golden age of level design:
+
+* available tools -- free developer-grade editor that enables expressive construction
+* sustainable audience -- large creative communities of supportive players and designers
+* artistic control -- generalist self-sufficiency to build and finish projects independently
+
+The extinction of level editors, the rise of closed platforms and games as services, the shift toward hyperspecialization, and the popularity of postlevel design genres, all threaten the future of the level designer.
+
+We don't foresee any of these industry trends reversing. Level design will steadily become less relevant and eventually drift out of public memory as another forgotten art, like sign painters or telegraph operators. And maybe that's OK.
+
+<<<PAGE culture/zero-player.md>>>
+# Zero player level design
+
+Essay about acrobatic community-made levels where players perform zero input
+
+In racing games like TrackMania and platforming games like Super Mario Maker, users have built complex “Press Forward” and “Auto-Mario” levels that propel the player’s game character to perform dazzling feats of acrobatic virtuosity, but with trivial or minimal player input. 
+
+We argue this type of “zero player level design” complicates typical ideas of gameplay and players: these zero player levels are playful design objects that play with not-playing, and emphasize the virtuosity of architectural choreography.
+
+{% hint style="info" %}
+ This article first appeared in [*VGA Reader Vol. 3*](L410) as [“Dancing About Architecture: on Zero Player Level Design"](L411) and has since been edited for inclusion in this book.
+{% endhint %}
+
+![Screenshot of the player’s car careening through elaborate PF “Hyperion’s Wrath” in Trackmania Nations Forever, from YouTube video “Trackmania \[PF\] - Hyperion’s Wrath | PRESS FORWARD” by user L4Bomb4, uploaded April 18, 2016.](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Ml2Wt5iE9RXJMSKpPRh%2F-Ml2YHu8w1O1RRcJhIK2%2Fzeroplayer03_hyperions_wrath%2B\(1\).png?alt=media\&token=dfa402bd-aa3b-447e-b70b-2c11dbe499ce)
+
+
+<<<PAGE culture/zero-player.md (tiếp)>>>
+## On local level design
+
+Many contemporary video games feature robust built-in editor tools that let players build new levels without the need for any specialized professional software or hardware. The accessibility and immediacy of these tools often attracts people who do not usually consider themselves to be game designers, and new design patterns often emerge organically out of these casual player-designer communities. These passionate amateurs use level design very differently from the industrial developer’s canonical design patterns, constituting a practice that I call "local level design.” 
+
+Local level design often happens in a very specific context and community to the original game. For example, in 2010, Valve changed how players unlocked items in its first person multiplayer shooter Team Fortress 2; to earn new upgrades, players suddenly had to grind achievement goals, such as killing a certain amount of enemies using a specific weapon. In response, the player community quickly established achievement grinding servers with specially designed achievement farming maps so that players could easily fulfill these achievement goals and acquire these upgrades more quickly than during typical unfocused play. Officially, Valve strongly disapproved of these new achievement servers and maps, arguing that it was tantamount to a cheat or an exploit. 
+
+![Figure 1, screenshot of a large cat shooting lasers at players in Team Fortress 2 achievement trap map "achievement\_all\_v4" from YouTube video "Team Fortress 2 - Laser Death Cat" by user jasonrawr uploaded Jun 25, 2010 https://www.youtube.com/watch?v=vb\_9vxXyqdU](IMG330)
+
+As a rebuttal to this moral crisis, a user named The303 made “achievement\_all\_v4”, a novel achievement trap map where everything seems like a normal achievement farming map for a few minutes, until a giant monstrous invincible cat erupts from the ground and attacks every player with powerful laser beams and cannons. At the end, any surviving players on the entire server are wiped-out via nuclear detonation. The goal of the map was clearly to trick players into thinking they were going to play on an achievement grinding map, but then punish them in a highly visible and humorous way. 
+
+Both the achievement grinding map and the ensuing achievement trap are clear examples of local level design as a form of discourse, and in this case, these maps acted as a moral dialogue reflecting on the community’s actions. It exemplifies how users frequently invent new ways of understanding the game's core building blocks and assumptions, thus discovering entirely new ways to use the game’s design language.
+
+I want to talk about a form of local level design that has emerged across several different games and genres: the “zero player level” that paradoxically calls for minimal or trivial player input to complete successfully. 
+
+These levels complicate typical ideas of player agency in games, and center the player-designer as an elegant choreographer rather than a wry commentator or skilled performer. This phenomenon intersects with how these communities develop (or debate) a game’s design language, how they understand the boundaries of their various design practices, and how the player community maintains its identity.
+
+{% embed url="<https://www.youtube.com/watch?v=vb_9vxXyqdU>" %}
+
+
+<<<PAGE culture/zero-player.md (tiếp)>>>
+## Press Forwards (PFs) in TrackMania
+
+Nadeo’s TrackMania racing games feature a built-in track editor prominently featured in the game’s advertising materials and main menu. To facilitate file sharing, the game client automatically downloads new user-made custom tracks when the player connects to a multiplayer server. A community-run database called TrackMania Exchange also lets players upload and archive their track files, and serves as a social hub for players to discuss and analyze favorite tracks and building techniques.
+
+TrackMania games usually feature a hundred or more tracks built by Nadeo that gradually increase in length, complexity, and difficulty. Early TrackMania games even forced players to race these tracks to earn currency, which they could use to unlock new blocks for the track editor. For new players, these pre-built included tracks establish a design norm of commonly accepted track design patterns, and many custom player-built tracks rely on these stock tracks to tutorialize certain skills and driving maneuvers. Later TrackMania games have since formalized track design into three game modes / genres: Race (tracks that emphasize competition with other cars), Platform (tracks that emphasize tricky jumps and drops), and Puzzle (tracks where progression and checkpoints are unclear). 
+
+![Figure 2, screenshot of the player's car driving through typical-looking stock track "D02-Race" in Trackmania Nations Forever, from YouTube video "Free Steam Games - #2 TrackMania Nations Forever ( + Gameplay )" by user TechmsTutorials uploaded Aug 4, 2012 https://www.youtube.com/watch?v=pZIoYjsotK0](IMG331)
+
+Notably, Nadeo does not include the community favorite “press forward” (PF) tracks in its taxonomy. 
+
+Instead of challenging players to hone their reflexes and wits on the track, the PF beckons the player to simply hold down the "forward" button and watch what happens as a more passive spectator. Through no skill of their own, the player’s car executes amazing stunts and maneuvers based on the track’s delicate Rube Goldberg-like orchestra of serendipitous aerodynamics -- a car might spin 1080 degrees in the air before barely grazing a ramp in just-the-right-way to land perfectly on the track below. Paradoxically, if the player makes any kind of choice like letting go of the "forward" key, or (god forbid) turning left by 0.1 degrees, any miniscule deviance leads to a disastrous crash. 
+
+The only way to fail a PF track is to play it and to make an actual choice. Successfully completing a PF requires the player essentially to give up their agency in the game world. In this sense, it is clear why Nadeo has sought to suppress the press forward. This is a radical design practice that resists the intended mode of playing TrackMania. It is a surprisingly existential video game world that basically punishes players for trying to wield any agency or control, and furthermore trivializes the achievements of skilled drivers who race on “normal” tracks. When virtuosity is guaranteed, it is no longer virtuous! The PF strikes at the heart of a local level design community and asks us, what makes a strong player community -- players or designers?
+
+{% embed url="<https://www.youtube.com/watch?v=uK7Y7zyP_SY>" %}
+Figure 3, video of the player's car careening through elaborate PF "Hyperion's Wrath" in Trackmania Nations Forever
+{% endembed %}
+
+The “play” and “skill” of the press forward is less about its performance, and more about its construction. The most widely-acclaimed PFs seem to focus on sheer size with complex level-over-level intersections and unanticipated improvisation of non-standard track pieces. For instance, ThunderClap’s PF “Hyperion’s Wrath” somehow directs the player’s vehicle to hit the track at a strange angle, drive across it seemingly sub-optimally, fall off, spin erratically, skid along a decorative chrome statue, and then land perfectly on a half-pipe. The design goal is to create a sort of uncanny performance that a human player could probably never achieve on a track that is otherwise invisible and illegible to humans. Instead, the track performs itself, and human players are merely its instrument.
+
+There is a notable variant on the PF: the “press nothing” (PN) which requires players to press absolutely nothing on the keyboard. These track designs accelerate the player’s car without any player input, usually with a path of “boost pad” track blocks placed directly after the player start. However, PNs are much less popular than PFs, perhaps because cars gradually lose velocity as they proceed through the track; to maintain sufficient speed, a PN designer must dedicate substantial space to boost pads at regular intervals, which compares unfavorably to the PF’s aesthetic of surreal immediacy. 
+
+![Figure 4, screenshot of a user building a simple incomplete track in the Trackmania Nations Forever editor, from YouTube video "Trackmania Nations Forever Editor Tratě \[CZ\]" by user LuccassCZ uploaded Sep 14, 2012 https://www.youtube.com/watch?v=JlNU1yecz7M](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MTL-COGEHYHWbDfIw3b%2F-MTL2DyB0989zo0OlAuk%2Fzeroplayer04_trackmania_nations_forever_editor.jpg?alt=media\&token=72fe62f1-448c-4cc2-9f2b-0f441b6cd265)
+

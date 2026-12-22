@@ -1,0 +1,256 @@
+<<<PAGE process/combat/balance.md (tiếp)>>>
+## Map balance
+
+Balancing various parts of a level involves comparing the **utility** of the area, the **cost** of accessing it, and the **information** available to players.
+
+* **Utility:** Is this area useful or interesting? Why would a player go here or stay here?
+* **Cost:** Is this area easy to reach or stay in? Do players need a lot of time / resources to do so? If the player is here, does that leave another place vulnerable?
+* **Information:** Are players aware this area exists? How much info must players track or memorize to utilize this area? Are there hidden costs? *Is it fun to misunderstand what happens?*
+
+Our goal in level design is *not* to maximize utility. A "perfect" map area that's always useful *(high utility)* and easy to reach *(low cost)* in an obvious location *(visible info)* isn't actually desirable in level design because all "rational" players will inevitably use it and rely upon it as a dominant strategy Why build the rest of the map if players won't use it?
+
+Ideally, every part of the map should have a specific usefulness that depends on the game state, with situational weaknesses to discourage players from staying for too long, filtered through limited information that lets players make entertaining mistakes.
+
+### Territory / map control
+
+A player's **territory** is the area of the level that they can track, defend, and generally benefit from. Note that the player does not necessarily have to be present inside the area in order to defend or benefit from it. The concept of territory is more abstract than that, it's more about who controls access to that area, and who can comfortably move into the area.
+
+For example, a 
+
+Every game with players and space can support a theoretical player-driven "meta" understanding of territory. When you play the board game Monopoly and accrue many adjacent properties, that area can be considered your territory. When you play basketball and have enough defenders near the basket, that area (the "paint") is now under your control.
+
+Team-based game modes with many players tend to formalize territory with king of the hill (KOTH) styled control points (CP), payload carts, or battle royal circles.
+
+**Map control** is the proportion of the player's territory against their opponent's territory. If you have much more territory and claim more key positions in the map, you have more map control.
+
+![map control diagram with "P" (player) on left, and "E" (enemy) territory on right -- from "The Door Problem of Combat Design" by Andrew Yoder ](IMG100)
+
+### Chokepoints
+
+Territories are usually bounded by **chokepoints**, smaller areas or passages that can be defended to deny territory to an enemy.
+
+In multiplayer PvP maps, distribute 3-4 chokepoints across the map, one chokepoint per lane. It should be impossible to cover all chokepoints from a single point.
+
+For example, in the Counter-Strike map de\_cache, the top lane (A) has two small chokepoints, the mid lane has one big chokepoint, and the bottom lane (B) has one big chokepoint. The Counter-Terrorist (CT) team's job is to protect the orange bombsites, which both begin firmly within their territory (the left side of the battle line). CTs have a safe way to rotate from mid to A, but Ts can attack A from two chokepoints. B is closer to both CTs and Ts, but rotating from B takes longer.
+
+|            | Ts go A         | Ts go Mid    | Ts go B         |
+| ---------- | --------------- | ------------ | --------------- |
+| CTs go A   | Fight           | Ts control B | CTs must rotate |
+| CTs go Mid | CTs can cover A | Fight        | CTs can flank B |
+| CTs go B   | CTs must rotate | Ts control A | Fight           |
+
+![battle line and chokepoint breakdown on de\_cache by Sal Garozzo and Shawn Snelling for Counter-Strike: Global Offensive, from GDC 2015: Community Level Design for Competitive CS:GO](IMG101)
+
+#### PvE territory
+
+    *For more on designing with NPCs and AI, see* [*Encounter design*](L7)*.*
+
+For single player / PvE game modes, territory is 
+
+#### PvP map control
+
+For competitive multiplayer (PvP) maps, maintaining map control is about defending key positions, and "denying" resources or important areas to opponents -- or, conversely, "pushing" into enemy territory to get more map control for you or your team. In this way, territory in multiplayer design is very fluid and constantly changing.
+
+In duel, deathmatch, or free-for-all multiplayer modes, territory and map control are rarely formalized within the game system. Instead, territory is a more player-driven understanding of how players flow around the map.
+
+(rapha video)
+
+To help coordinate more than a handful of players, team-based multiplayer shooters feature game modes that formalize territory in the form of control points, moving payloads, or battle royale circles.
+
+For combat games, it is also effective to conceptualize sightlines in terms of territory to defend. Which positions can be easily defended with a wide sightline, while which areas leave players vulnerable to a surprise attack? (FMPONE CS:GO talk) 
+
+Sniper alleys offer very long sightlines for long range attacks or suppression, while close quarters areas offer shallow sightlines. Most multiplayer combat games try to balance their maps with a mix of short and long sightlines, and cover is an easy way to tune the effectiveness of a particular sightline. 
+
+Some loose guidelines for measuring the effectiveness of a tactical position:
+
+* Can a hostile player sneak up on them? Are all possible enemy sightlines within a single defender's field of view?
+* Is cover spaced far apart, or close together?
+* Does the defending player have a height advantage?
+
+A position that is easily defended with high tactical value and no obvious weaknesses is a “camping spot.” In the 1990s, multiplayer FPS gamers complained a lot about campers; today, Call of Duty: Modern Warfare free for all is basically a game about moving between camping spots. There are no firm universal rules about cover design because every game will feature different weapons and different combat styles.
+
+That said, this book would like to suggest one firm universal rule about cover design: avoid “cover boxes”. A cover box is any repetitive object at waist-height with a boxy shape, and we encourage level designers to experiment with new cover shapes, or reconcile cover most seamlessly with the surrounding architecture. See also: Time to crate (TTC)
+
+who controls what areas, where the player thinks they can go
+
+single player combat, multiplayer combat
+
+sometimes formalized with "bases" and "capture points", but territory always exists in any game with conflict
+
+sometimes the conflict is "human vs world"... walking sims have walls, the walls are not part of the player's territory, etc.
+
+flowchart / graph / value diagram
+
+
+<<<PAGE process/combat/balance.md (tiếp)>>>
+## Symmetry
+
+In multiplayer PvP level design, the most straightforward way to balance a map is to use **symmetry,** to copy an identical layout / base / territory for each team.
+
+### Bilateral symmetry
+
+Take one half of the map, duplicate it, and then flip the copy or rotate it 180 degrees. Sew up the seams and connect the shared boundaries along the middle axis of symmetry. The most common type of symmetry used in level design. 
+
+Feels "artificial", requires extensive thoughtful art passing to differentiate the two areas
+
+example: 2fort, iceworld, MOBA maps
+
+### Radial symmetry
+
+Take part of the map, duplicate it, then move and rotate it. If desired, repeat more than once. This is a much more rare type of symmetry, because its strength is in how it accommodates more than two teams, yet most multiplayer games only field two opposing teams. 
+
+example: ???
+
+### Asymmetrical balance
+
+More "realistic"
+
+This is really hard to get right and it's very time consuming, and this is why CS:GO level design is really hard
+
+
+<<<PAGE process/combat/balance.md (tiếp)>>>
+## How to balance a level
+
+Balancing a level involves a lot of back and forth between modifying your level and playtesting it, over and over again. This process is called *iteration.*
+
+1. [**Layout**](L3) the level, with attention to [flow](L10).
+2. [**Blockout**](L4) the level, with attention to [metrics](L25).
+3. [**Playtest**](L5) multiple sessions with different sets of players.
+4. **Collect feedback** and combine with personal observations.
+5. Iterate another pass on the **blockout**.
+6. **Playtest** again.
+7. Repeat steps 4-6.
+
+
+<<<PAGE process/combat/balance.md (tiếp)>>>
+## Tuning
+
+**Tuning** is the process of tweaking angles, sizes, and distances until the level feels balanced.
+
+If something isn't working, but don't know what to do with it, then err on making it more powerful. If you make it weaker, players will simply use it less, and you won't get any data or feedback on it.
+
+On the first pass, double or halve the value. Small differences cannot be felt.
+
+### Time to kill (TTK)
+
+### Travel time and flow
+
+#### Trick jumps
+
+*Trick jumps* and unorthodox flow can offer a difficult and time-consuming route for players to flank their opponents. When designing these optional routes, balance the risk of failing the route with the reward.
+
+For example, in the trick jump pictured below on de\_cache for Counter-Strike: Global Offensive, a CT player must (1) run on the garage overhang, (2) jump with mid-air control around a corner onto an air conditioning unit, then (3) jump onto a junction box and onto a roof to sneak behind an opponent. 
+
+The co-designer Sal Garozzo notes that this trick jump is helpful but time consuming and risky. If you spend too long trying to complete the trick jump, then you leave your team at a disadvantage, and also the enemy players will constantly hear you jumping on these loud metal surfaces. Trick jumps are best when they're not obligatory -- optionally a teammate could boost you up to the roof as well.
+
+![CT trick jump on de\_cache for Counter-Strike: Global Offensive, from GDC 2015: Community Level Design for Competitive CS:GO](IMG102)
+
+### Sightlines and cover
+
+    *For more on managing the player's view, see* [*Metrics*](L25) *and* [*Composition*](L26)*.*
+
+A **sightline** is an imaginary uninterrupted line that connects the player’s camera position to an important part of the level within the player's **field of view.**
+
+A large busy view with many deep sightlines will overwhelm the player about what is relevant, while offering only a few shallow sightlines will leave players ignorant and unable to plan movement. 
+
+For PvE gameplay, err on too much cover. You generally want to offer more options and routes for the player to defeat enemies. If there is only one clear path with cover, then the gameplay will feel more rote and less creative.
+
+For PvP gameplay, err on too little cover. The game mode will likely already support ways for players to create their own cover (Counter-Strike: Global Offensive features smoke grenades and flashbangs, Overwatch features tank enemies and shield mechanics) and too much cover will make it too difficult to track what's happening.
+
+![sightline analysis on de\_cache by Sal Garozzo and Shawn Snelling in Counter-Strike: Global Offensive, from GDC 2015: Community Level Design for Competitive CS:GO ](IMG103)
+
+Good sightline design involves:
+
+* Balancing the rate of visual information that the player must process and track
+* Varying the quantity and length of sightlines; different areas should afford different visibility
+* Offer multiple sightlines to the same **landmark** from different vantage points
+
+(corners diagram)
+
+When balancing sightlines, pay special attention to corners. A rounded / beveled corner offers wider sightlines than a sharper corner. Imagine someone was chasing you: it's difficult to break line of sight along a curved hallway, while a sharp T-junction with blind corners lets someone easily break a sightline and escape.
+
+### Cover
+
+When map geometry exists mainly to break sightlines and hide from projectiles, then it functions as **cover**. Some common types of cover:
+
+* **Soft cover** visually obscures the fighter, blocking sight but not projectiles \
+  *examples: water, foliage, shadows, grates, thin walls / doors in games with bullet penetration mechanics*
+* **Hard cover** protects the fighter from projectiles, and usually blocks sightlines as well.\
+  *examples: bulletproof transparent glass window, thick opaque walls or terrain*
+* **Half cover** is a waist-high object that protects the top-half of a standing figure (exposing their head, torso, and weapon) or an entire crouching figure. Half-cover depends on elevation; an attacker firing from a higher vantage point will be able to hit even a crouching figure, while an attacker from a lower vantage point might have trouble seeing even a standing figure. 
+* **Full cover** is a tall object that fully protects someone standing. However, in most first person shooters, a defender behind full cover cannot easily see or fire back without stepping out of cover.
+
+(cover diagram)
+
+Cover boxes are easy to parse but feel artificial and unnatural
+
+Use slopes to create cover
+
+#### Cover is mechanic-dependent
+
+Again, just like anything in level design, our definitions depend on how the game implements its mechanics.
+
+For example, Counter-Strike features a bullet penetration mechanic ("wallbanging") that lets players shoot through thin objects made of weak materials. So while a corrugated metal wall or wooden board might function as *hard cover* in most games, these thin objects function as *soft cover* in Counter-Strike. 
+
+On the CS:GO map de\_crown, co-designer Sal Garozzo notes that this double-door chokepoint (pictured below) has these thin rectangular wooden cutouts specifically to offer players a trade-off: they can shoot through these walls to make sure no one is hiding there to ambush them on the other side... but if they try to wallbang and no one is there, then they have wasted some bullets and also made a loud gunfire sound that gives away their position. Wallbanging transforms cover into a betting mechanic.
+
+![wallbang spots on de\_crown for Counter-Strike: Global Offensive, from GDC 2015: Community Level Design for Competitive CS:GO](IMG104)
+
+### Height / grading
+
+Height advantage (and ceiling) and explosive radius, gravity and grenades
+
+### Game feel
+
+For the multiplayer team shooter Wolfenstein: Enemy Territory, players complained the two teams' weapons were [unbalanced](L6). Supposedly one team's Thompson submachine gun was more powerful than the other team's MP40 gun. Now within the game code, the guns literally had the same stats and damage tuning values. But when Splash Damage designers analyzed the player stats, they discovered players were indeed getting more kills with the Thompson vs the MP40 *even though there was no functional gameplay difference between the two weapons.* The players were right about the effect, even though it seemed like they were wrong about the reasoning.
+
+The only differences were the 3D models and the sounds. So to balance the two guns, the developers made the Thompson sounds "less bass-y". That's it.
+
+{% embed url="<https://www.youtube.com/watch?v=RDxiuHdR_T4>" %}
+
+There are two main takeaways about playtesting and game balance here:
+
+* Players are often correct about the "effect" of a design problem, but may not be able to accurately identify the cause. Suggestions are often wrong, but the underlying problem that prompted the suggestion is real. Data can help confirm player perceptions, but does not necessarily imply the design solution.
+* Game design and balance is not just a technical mathematical science, but also a conceptual psychological art. What might seem one type of problem could actually be caused by something else. A holistic view of your game is crucial.
+
+
+<<<PAGE process/combat/balance.md (tiếp)>>>
+## Against map balance
+
+We balance maps because supposedly good balance makes for a more enjoyable game experience. But what if bad balance still makes for enjoyable levels?
+
+In the early 2000s when multiplayer FPS culture centered around dedicated servers, 
+
+D-Day style beach landing assault maps are all about the massive unbalance of power. It wouldn't fulfill the Omaha Beach fantasy unless you died 10 times in the spawn area.
+
+Frustration is about expectation and attitude. If players enjoy losing, then amplifying that loss will result in even more enjoyment, right?
+
+### Masocore
+
+
+<<<PAGE process/combat/balance.md (tiếp)>>>
+## Now what?
+
+* read about Flow and Encounters
+* try a layout balancing exercise
+
+
+<<<PAGE process/combat/balance.md (tiếp)>>>
+## Further reading
+
+### Game balance
+
+* ​["Design in Detail: Changing the Time Between Shots for the Sniper Rifle from 0.5 to 0.7 Seconds for Halo 3"](L140) by Jaime Griesemer from GDC 2010 is a classic highly-recommended game design deep dive into weapon balance and Halo's multiplayer design.
+* ["The Heresy of Zone Defense"](L141) (1995) by Dave Hickey is one of the greatest pieces of sportswriting of all time, exploring how rules, players, and territory work(ed) in US pro basketball. But keep in mind the NBA legalized zone defense in 2001 and adopted the [three-second rule](L142): *"no offensive player, with or without the ball, could remain in the key, for three seconds or more."*
+* ["Hearthstone's Card Balance Philosophy"](L143) by Eric Dodds, lead designer of Hearthstone, lists several factors that go into balancing a popular card game. Although these design principles do not directly relate to level design, it's still a helpful lens into general game balancing philosophy. 
+* ["Game Balance and Yomi"](L144) by David Sirlin is about balancing a competitive card game called Yomi, and how Sirlin approaches tiers. He also disagrees with some of the conventional balancing advice on this page, so if you're a balance nerd, definitely check out his take.
+
+### Map balance
+
+* [Matthew "Lunaran" Breit wrote about map balance](L145) as it pertained to Quake multiplayer arena maps circa 1999, and was pretty influential among level designers and competitive players. Today he's slightly embarrassed about it all and disavows much of it, but we think it's funny to watch him squirm, so we're linking to it anyway. Even if he was wrong, enough people believed he was right.
+
+<<<PAGE process/layout.md>>>
+# Layout
+
+How to draw a top-down floor plan for a level, with flow and typology
+

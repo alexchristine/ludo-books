@@ -1,0 +1,208 @@
+<<<PAGE process/preproduction/pacing.md (tiếp)>>>
+## To review\...
+
+**Pacing** is the ideal order and rhythm of activities / events in the level. A **beat** is an activity / event.
+
+* Single player levels usually have clear critical paths and big **setpieces**.
+* For encounter-heavy games with combat and puzzle systems, a **pile of beats** approach works well -- build a bunch of encounters and puzzles first, then arrange them after, maybe into a **teach-test-twist** pattern.
+* Multiplayer pacing emerges more from [layout](L3) rather than authored events.
+* Open world / non-linear pacing needs a looser "zone" approach.
+
+Pacing design documents may include:
+
+* **Beat sheet:** written outline, a list (or board) of beats
+* **Flowchart:** visual outline with arrows and logic
+* **Graph**: graph the beats based on a player metric, like "intensity"
+
+These docs often become obsolete while you work on the game. You can either update these docs, or ignore them.
+
+### Further reading on pacing
+
+* A lot of industry theory about pacing / plotting comes from film and TV screenwriting, where [Robert McKee](L71)'s influential book *Story: Substance, Structure, Style and the Principles of Screenwriting* (1997) looms large. Critics argue that McKee's methods result in stale formulaic storytelling, but for better or worse, it's hard to deny his influence.
+* The narrative design field has spent much more time thinking about pacing than level designers. Anytime an author talks about "plot", they're talking about pacing, and you can relate their insights to level design.
+
+<<<PAGE process/preproduction/research.md>>>
+# Research
+
+How to study, analyze, and breakdown other levels / real world reference
+
+## Why do research?
+
+Your level does not exist by itself. Your level exists within a community of other people making levels, within a history of people making levels before (and after) you. Look at how others tackled design problems, and learn from their successes and failures.
+
+Research also helps you get started with your project. Instead of staring at a blank page, you will have a collection of inspirations and influences to help you design your level.
+
+To understand a level design problem better, do some research. Collect **references** of other levels and real-world structures, then **breakdown** a specific reference to go deeper into detail and study its construction. To pick out more general patterns, assemble a **moodboard** composed of many reference images all at once.
+
+{% hint style="info" %}
+To collect references, compose breakdowns, and assemble moodboards, you'll need to use a 2D art tool like Photoshop. See the [list of 2D art tools](L72).
+{% endhint %}
+
+## Reference
+
+To draw people, look at a lot of people; to paint landscapes, look at a lot of landscapes. No one has a perfect understanding of anatomy, light, or shape, without research. 
+
+Level design and architecture are no different. Study different places (both virtual and physical) and those **references** will lead you to build new places. 
+
+Reference helps you build contrast:
+
+* To make something new, learn what has already been done before, and then break it.
+* To make something feel weird, establish a sense of normalcy first, and then break it.
+
+### Real world reference
+
+If realism and plausible *sense-of-place* are important to your project, then do research before  [layout](L3) or [blockout](L4).
+
+To research a real world location:
+
+* Visit the place physically in-person (when there isn't a worldwide pandemic)
+* Visit the place "virtually" via Google Street View
+* For famous buildings and monuments, search for blueprints and plans in government / architectural archives, or even 3D scans on [SketchFab](L73)
+
+From there, perform a **study**: a prototype that will never appear in the game. Sketch the layout or make a blockout, with attention to accuracy rather than gameplay. **Observe the place as it is, rather than what you imagine it is.**
+
+This type of recreation exercise goes beyond mere observation, and forces you to answer questions about construction and flow that you never would've asked yourself before. 
+
+You won't use this layout or blockout, but afterwards it will improve your actual layout or blockout.
+
+![recreating an authentic British village in Untitled Goose Game; from "Google Maps, Not Greyboxes: Digital Location Scouting for Untitled Goose Game" for GDC 2021 by Jake Strasser (via YouTube)](IMG36)
+
+### In-game reference
+
+Imagine building a level with a tunnel / underpass. Research could involve studying other games and levels with similar structural features. What will make it work?
+
+So you may want to search for famous maps with prominent tunnels and underpasses, like de\_dust.
+
+Fortunately, [the creator of de\_dust Dave Johnston wrote about ](L74)designing the underpass:
+
+> *My past mapping experience was mostly creating tight interiors rather than not vast exteriors, and so I was feeling very lost. Desperate, I shoe-horned a bend in the road leading to a downward slope, and at the end of it - an underground cavern.* 
+>
+> *It didn’t work, of course. While the CT spawn area was light and airy, this giant room was gloomy, boxy and felt dead compared to the sunny exterior I’d already made. Observing it also lacked any gameplay potential, I swiftly deleted it. Dust would be an outdoor map.*
+>
+> *\[...] The shallow decline into the underpass is perhaps one of my favourite aspects, both aesthetically and as a player who spent many hours armed with a Steyr Scout at the crest popping off opponents’ heads.*
+
+![underpass in de\_dust by Dave Johnston for Counter-Strike 1.6](IMG37)
+
+Johnston's commentary offers some tips for building an underpass: avoid building something gloomy, cavernous, and dead. Compare that first attempt to a long, sunny, shallow ramp leading downward into an interior tunnel with low clearance. This [balance](L6) results in a risky sniper alley with subtle verticality and long sightlines.
+
+However, the point is not to study de\_dust. Pay attention to this research process:
+
+1. I wanted to know more about the de\_dust underpass
+2. I googled `"de_dust underpass"`
+3. I read the designer's commentary and why he designed the underpass
+4. As a result, I'm now paying attention to new aspects that I didn't notice before
+
+#### Other ways of studying a reference
+
+* Play the level and analyze it yourself, take notes or make sketches
+* Search websites, fan forums, guides, and wikis to see what others said about it
+* Search for gameplay video on YouTube or Twitch, watch what the player does
+* Ask someone else what they think or notice about its design
+
+## Breakdown
+
+To study a reference further, **breakdown** its component parts and examine its construction. Environment artists often breakdown their work into smaller parts to demonstrate its proportions and structural patterns.
+
+The most direct way to breakdown a level is to open it in a level editor or some sort of 3D viewer, and fly around in it and study it. 
+
+{% hint style="warning" %}
+Sometimes you can decompile the map file or download ripped map geometry like at [Models Resource](L75) or at [noclip.website](L76). Do this only for personal educational purposes, and do not redistribute it or reuse this work as your own.
+{% endhint %}
+
+But when you don't have access to the map source file or the map geometry, which is *most of the time,* then breakdown some photos or a screenshots with a **paintover**.
+
+Import the screenshot(s) into Photoshop / your 2D art tool of choice (see [list of 2D art tools](L72)) and highlight the main lines, shapes, and objects. Markup any repetition or patterns with the same color, with attention to tiered stacks or symmetry.
+
+In the Brooklyn Bridge paintover below, notice how the top half has two pointed Gothic-style archways, with strong trim segmenting each vertical division along its height; the rest of the structure is some boxy beige brick forms. There's also clear left-right symmetry, which means we could save time by building one side of the tower and then copy-pasting / duplicating to the other side. If we're studying a real world reference, we can also look for schematics and plans to better understand shapes and proportions.
+
+![example paintover breakdown of a Brooklyn Bridge tower, with color blocks highlighting symmetry and repetition](IMG38)
+
+![example concept art breakdown by Lea Kronenberger; concept art by Chong Fei Giap (via Beyond Extent)](IMG39)
+
+## Moodboard
+
+When a deep breakdown doesn't help or when you have a lot of different references, it's more useful to study them together as a collection. A **moodboard** is composed of many references and images that all convey similar subjects, experiences, or feelings. Grab photos, movie stills, game screenshots, illustrations, concept art, whatever! When you study them all together as a whole, you'll tease out common patterns or trends. 
+
+Moodboards are essential for pinpointing otherwise vague experience goals. Let's say you want to make a level that is scary. Well, what do you mean by "scary"? Did you mean an unsettling type of fear that something is just slightly "off", or maybe you meant grotesque monstrous zombies. But then what kind of zombies, the slow confident shambler or the unhinged running horror?
+
+When you collect references and compare them, you will discover you actually have a more specific idea of your desired experience. Moodboards help you explain your intent to yourself as well as any collaborators and teammates, who might have different takes or perceptions too.
+
+![example moodboard (screenshots from Hitman), blockout, and art pass for an "Italian Villa" project by Stavaas (via Polycount)](IMG40)
+
+## To review\...
+
+**Research** helps you plan and build your level.
+
+* To do research, gather a bunch of **reference** material.
+  * To analyze the reference closely, make a **study** -- a mini recreation / copy, with attention to accuracy and observation
+* Study a specific reference in detail with a **breakdown**, a visual analysis
+  * **Paintover** the reference image, add **labels** and notes
+* Look for patterns in a **moodboard** made of many references.
+
+## Now what?
+
+* Use research to inform the [**layout**](L3) and [**blockout**](L4).
+
+<<<PAGE process/preproduction/worldbuilding.md>>>
+# Worldbuilding
+
+How to conceptualize and design the fictional history of the game world
+
+
+<<<PAGE process/preproduction/worldbuilding.md (tiếp)>>>
+## What is worldbuilding?
+
+**Worldbuilding** is the high level conceptual process of designing the setting and history of the fictional game world. 
+
+We inherit this process from fiction writing, especially from science fiction and fantasy (SFF) writers who often construct "bibles" that detail backstory, lore, and characters' relationships in exhausting encyclopedic detail. 
+
+Your worldbuilding docs could describe the planet's climate, detailed political histories that predate in-game events, or even mundane details like when does everyone get up in the morning, or what the protagonist's mother enjoys for dinner.
+
+![map of "Dunwall", the fictional city featured in Dishonored (2012) by Arkane Studios; strongly inspired by London](IMG42)
+
+
+<<<PAGE process/preproduction/worldbuilding.md (tiếp)>>>
+## Worldbuilding for games
+
+### Avoid premature worldbuilding
+
+Because this is a level design book and not a narrative design book, we take a predictable stance here: ***avoid premature worldbuilding.*** Worldbuilding is work, and if you do too much worldbuilding too early, then it is also unproductive unnecessary wasted work. At first, **worldbuild only what you need.**
+
+Throughout pre-production, the shape and content of your game world might change drastically. If you start worldbuilding small details too early, then it'll likely be wasted work. What if you write 10 pages about the history of a house, only for the house level to be cut from the project? What if you write 20 pages about some monsters and their culture, only for you or your team to scope down later and replace the monsters with recycled human NPCs? Avoiding detail helps you stay flexible and less frustrated with the project.
+
+While worldbuilding can be fun and useful, for novices it more often distracts from the basic core work of telling a compelling story with characters and actions. Remember that your favorite epic fantasy, sci-fi, and superhero worlds have been constructed over decades (or centuries) by thousands of experienced professionals with substantial funding over countless iterations. When working alone, worldbuilding yourself into a hole is a great way to avoid making a game.
+
+### Embrace functional worldbuilding
+
+[Clint Hocking coined *ludonarrative dissonance*](L78) to describe situations when the player's performance ("ludo") and the designer's intended story ("narrative") don't work together ("dissonance").
+
+However, the vast majority of players tend to tolerate a great deal of dissonance in their game worlds. Fan wiki commentators will debate lore consistency, and game critics will point out embarrassing incoherence, but the average player will shrug and move on. Shooter games feature walls that are utterly impervious to nuclear explosives and world-ending magic energy. Every RPG routinely revives dead characters during the game, but arbitrarily kills off characters permanently, with no elaboration on the metaphysics of permadeath. Every action hero is a sociopath who murders thousands of people with no remorse. None of this incoherence feels particularly dissonant to its audience.
+
+So in this book we embrace a **functionalist** attitude toward game narrative: fictional storyworlds in video games serve a crucial design function to smooth over the inherent incoherence of interactive systems. That is, ***story solves game problems.*** 
+
+* Design problems: is the player "moving through repetitive corridors and shooting squares", or is the player *"escaping an alien invasion of a vast underground military complex"?* 
+* Technical problems: is the monster "unable to navigate water due to broken pathfinding AI", or is the monster *"afraid of water"?*
+
+
+<<<PAGE process/preproduction/worldbuilding.md (tiếp)>>>
+## Minimal worldbuilding
+
+For most level design projects, we recommend starting with a minimal psychological approach: ***worldbuild the bare minimum necessary*** to establish the level setting and support experience goals. 
+
+To plan a basic level, you only need to worldbuild enough to answer three basic questions:
+
+1. **(Past) Who made this place?** (Why? How will the player know?)
+2. **(Present) Who lives here now?** (Why? How will the player know?)
+3. **(Future) How can the player affect this place?** (Why? How will the player know what happened? How will the inhabitants react?)
+
+These answers can be simple. Here's an example for an action game level with minimal story: 
+
+1. Who made this place? **A human family built a log cabin.** \
+   *(How will the player know?... It'll look like a log cabin, built at human scale, with human furniture and multiple beds inside.)*
+2. Who lives here now? **Some monsters ate the humans.** \
+   *(How will the player know?... There are monsters and old bones inside, and no living humans.)*
+3. How can the player affect this place? **The player can kill the monsters.**\
+   *(How will the player know?...  The monsters are hostile and will attack the player on-sight.)*
+
+Even this short premise already has so much potential for future storytelling. What type of log cabin is it, how big was the family, why did they settle in this exact spot? Why did monsters attack the humans? What if there was an alternate way to resolve this encounter, without killing the monsters? How can the theme of "family vs monster" resonate throughout the rest of the level, or the rest of the game?
+

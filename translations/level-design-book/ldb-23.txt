@@ -1,0 +1,235 @@
+<<<PAGE process/blockout/metrics.md (tiếp)>>>
+## How to use metrics
+
+Some ways to bring metrics into your level design process:
+
+* **Build a metrics zoo test map**
+  * Prototype core player metrics
+  * Use world-aligned grid textures
+  * Test modular kit
+* **Metrics debug tools, editor previews**
+* **Codify shared building metrics**
+
+### Build a metrics zoo test map
+
+Build a "metrics zoo" / "metrics playground" developer-only test map that exhibits the different gameplay objects, modules, and prefabs across all your levels.
+
+1. [**Blockout**](L4)**.** Make a simple level with various rooms, hallways, and floor heights.
+2. **Playtest for usability.** Walk around with gravity, jump on objects, be a general nuisance.
+3. **Playtest for feel.** Pay special attention to the sizes of walls, doors, and floors. Does the height of the stair steps feel right? Do doors feel too narrow or too short?
+4. [**Iterate**](L5)**.** After each metrics revision, playtest and walk through again. Repeat.
+
+![example metrics map with measurements by Tyler McCombs (via Twitter account @TylerDanger)](IMG211)
+
+#### Some example core player physics metrics
+
+* **Basic movement**
+  * Walk speed, run speed
+  * Maximum step height, maximum angle slope incline
+  * Minimum hallway width, minimum ceiling height
+* **Jump, fall, drop, height**
+  * Maximum jump height, maximum jump distance, running jump distance
+  * Gravity strength, fall speed
+  * Fall damage height threshold for 1% damage vs 100% damage lethal fall
+
+![internal fall damage metrics diagram for Mirror's Edge, from "Level Design Challenges & Solutions - Mirror's Edge" by Elisabetta Silli (via Slideshare)](IMG212)
+
+### Use world-aligned grid textures
+
+When blocking out, use some kind of world texture with a little surface detail. 
+
+* Do not use flat solid colors, these lose visual scale and depth cues while prototyping.
+* Do not use detailed textures, these are visually busy, can distort scale, and are distracting.
+
+We recommend using placeholder grid / checkerboard textures, anything with repeating lines at regular intervals that will help you eyeball distances and proportions as you build your blockout. Check our [**Resources**](L21) for links to various prototyping texture packs.
+
+![gridded prototyping textures (Prototype.wad) and "church" blockout by Khreathor (via artist's website and download page)](IMG213)
+
+While building, make sure the texture scale stays constant and independent of the 3D object scale. 
+
+To ensure a constant scale in your game engine:
+
+* **Quake / Half-Life / Source:** make sure your level editor's **"texture lock" is disabled**, and set all brush faces to use world axis alignment. For [TrenchBroom](L184), see ["TrenchBroom Manual: Working With Textures"](L238).
+* **Any modern game engine:** configure the shader or material to use a **triplanar projection** with a tilting grid texture. This has the added benefit of automating UV unwraps across all objects, so you can focus more on geometry rather than texture alignment.
+  * **Unity:** visual shader editor has a built-in [Triplanar Node](L239), or to go deep on coding your own shader see [Ben Golus' post "Normal Mapping for a Triplanar Shader"](L240)
+  * **Unreal:** material editor has a built-in [WorldAlignedTexture Node](L241), or to go deep into coding your own shader see [Ryan DowlingSoka's post "Triplanar, Dithered Triplanar, and Biplanar Mapping in Unreal"](L242)
+
+![screenshot of internal metrics test level for Psychonauts 2; note the gridded prototyping textures! ([via "Behind the Code: Designing Raz's Jump" by Devin Kelly-Sneed](L231))](IMG205)
+
+### Test modular kit metrics
+
+With a **modular kit**, you build a level with pre-made tiles and components that snap together.
+
+What's the best size for a doorway? You don't have to worry anymore; that metric is baked into the doorway module. In modular construction, you measure once, and basically copy-and-paste that measurement across the entire level.
+
+However, it is common to iterate on a modular kit on the fly -- adjusting tile sizes and measurements, refining and art passing modules later, etc. If you make big changes to the modular kit's design assumptions, such as tile grid size or granularity, then you will likely have to rebuild everything because the new kit won't work for levels that used the old kit.
+
+The best way to test the metrics and scale of a modular kit is to use it! Blockout with it, try to build hallways that loop back on themselves, then playtest and walk around in it.
+
+     *For about modular construction, see* [*Modular kit design*](L128)*.*
+
+![3D tiles ("modules") with pre-measured metrics used for blockouts for Skyrim, image by Joel Burgess (via JoelBurgess.com)](IMG214)
+
+### Metrics debug tools and guides
+
+For action games with a heavy focus on player movement and platforming, it can be difficult to predict whether a wall is too high to jump, or a gap too wide, etc. An in-editor metrics measurement tool / visualization / trajectory preview can help resolve these ambiguities.
+
+For Psychonauts 2, developers implemented a "jump preview" editor visualization so that level designers could easily predict a player's jump arc:
+
+> *"The jump metrics tool is designed to be placed into the level when the game is not running to visualize Raz’s jump arc. This can be used to help place objects along an action path so they’ll be reachable by the intended jump type. The tool runs the jump simulation code at edit time, while the game is not running. Any changes to the jump tuning would be reflected by the preview arc."*
+>
+> \-- Devin Kelly-Sneed, ["Behind the Code: Designing Raz's Jump"](L231)
+
+![screenshot of "jump preview" editor visualization, showing a double jump and a single jump arc in a metrics test level from Psychonauts 2; image by Devin Kelly-Sneed ([via DoubleFine.com: "Behind the Code: Designing Raz's Jump"](L231))](IMG206)
+
+### Codify shared building metrics
+
+Beyond player metrics like maximum movement speed or jump height, you can also set recommended building metrics for yourself as a guideline -- and these shared guidelines across a design team can help make construction and collaboration easier. Some examples:
+
+#### [**Combat**](L29) **metrics**
+
+* What is "close range" or "long range"? How big is a "big fight"?
+* How tall is [cover](L104), how high should a window be?
+
+#### [**Pacing**](L24) **metrics** 
+
+* How long should each map or chapter be altogether? How far should the exit be, how much backtracking should be allowed? 
+* How far apart should the various map objectives be? 
+* How many resources or rewards can be placed in each stretch of the level?
+
+#### [**Storytelling**](L32) **metrics**
+
+* How long is this NPC dialogue, and how far can the player travel while they are talking? 
+* How many narrative assets such as audio logs, readables, codex collectibles, etc. should be placed in a given part of the level?
+
+[**Optimization**](L243) **metrics**
+
+* If we are streaming in chunks of level data, how big should each chunk be?
+* How long does the level transition hallway or sequence need to be, to mask the level streaming time? 
+* How many different meshes, materials, or shaders, can we load for each level?
+
+Some example combat metrics for Team Fortress 2, based on [observation and analysis from the TF2maps community](L244):
+
+* *Close range weapons: 256 units or less*
+* *Medium range weapons: 1024 or less (and projectiles become easier to dodge, etc)*
+* *Rocket spam and snipers: 2048*
+* *Maximum drop height without fall damage: 256*
+
+These metrics are reflected in the arena design of Team Fortress 2 maps like Badwater Basin below. Most drops are 256 units high, with maybe a few drops at 320 to apply a small penalty for any falling players. However there aren't many 512 unit drops because that would limit player options too harshly, and also render close range weapons much less effective.
+
+ *For examples of detailed metrics, see* [*Doom metrics*](L109) *and* [*Quake metrics*](L110)*.*
+
+![editor screenshots of Badwater Basin (Team Fortress 2) with common height measurements; most walls are 128 or 256 units high, while walkable platforms without railings are 64 or 128 units high... by Grazr (via tf2maps.net forum thread: "\[GUIDE\] Scale and your map.")](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-M6zsoGe-6rLKaVgmCzG%2F-M6zvLbI0a4STat9tjsV%2FLDB_TF2Maps_Scale_Grazr.jpg?alt=media\&token=e18156c6-5b41-4fb5-a347-92fc59e33d84)
+
+
+<<<PAGE process/blockout/metrics.md (tiếp)>>>
+## Metrics of perception
+
+What affects the player's perception of size and speed? Basically anything on the screen.
+
+### Camera height
+
+> *"Some animals are lightning fast. Others are pitifully slow. But slow and fast are relative terms. Four miles per hour doesn't feel very fast to a human: it's approximately one body-length per second. But to a small insect it's approximately 100 body-lengths per second. A human traveling that fast would be going 20,000 miles per hour! This is why some animals' brains process visual stimuli much faster than ours, and why they have better reflexes (think about how hard it is to swat a fly). What does it feel like to comprehend the world at such speeds?"*\
+> \
+> \-- Alex Reisner, creator of [SpeedOfAnimals.com](L245)
+
+If you are prototyping a game, finalize the camera height / eye offset as soon as possible, because it will affect how big the entire game world and all its characters feel. The camera height is one of the key variables that affect the player's sense of a virtual body, because "slow" and "fast" are relative to body size. 
+
+For suggested eye heights, see the [Basic metrics](L246) section above.
+
+![diagram showing how a mouse experiences the world at the average US adult human equivalent of 157.1 mph, by Alex Reisner (via SpeedOfAnimals.com)](IMG215)
+
+### Local reference points, composition, texturing, fog
+
+TODO: more local context, objects along the line of movement
+
+### Camera field of view (FOV)
+
+Your sense of perceived speed depends on how much you are seeing and the rate of visual change within your vision. A high [field of view](L247) (FOV) will zoom-out to produce fisheye distortion that increases apparent speeds at the edge of the screen (periphery). 
+
+Note that there are three ways to measure field of view -- horizontal, vertical, and diagonal -- but for games we generally refer to the horizontal FOV so that it scales well with widescreen setups.
+
+![diagram illustrating field of view (FOV), image by Jelosantisterio via Wikimedia.org (under CC-BY-SA 3.0 license)](IMG216)
+
+Some players prefer high FOVs because they can see more of the world around them and gain better situational awareness, and there have also been studies that suggest a high FOV helps some players mitigate motion sickness while playing first person games. 
+
+On top of the base FOV setting, many third person action games shift to a higher FOV when the player sprints or accelerates. This FOV change gives a greater sensation of speed, even if the actual speed increase is negligible. In contrast, some virtual reality games purposely occlude and mask peripheral vision to decrease this sense of acceleration and mitigate [VR sickness](L248).
+
+{% embed url="<https://www.youtube.com/watch?v=kefxd8IpUOA>" %}
+video from front of a train with different fields of view that affect the perceived speed; [by Akiyoshi Kitaoka ](L249)
+{% endembed %}
+
+The default Quake (1996) field of view was 90 degrees, and competitive players often set their camera to 120 degrees so that they could see more of their surroundings. This made more sense when CRT monitors and TVs had a 4:3 aspect ratio, but feels different on a modern 16:9 widescreen display. 
+
+Today, most commercial 3D action games tend to offer accessibility settings with an FOV range slider for users to adjust the camera to their personal comfort, usually between 60 and 90 degrees, but default to a narrower FOV. A high FOV distorts the image in an unrealistic / unflattering way. Meanwhile, a lower FOV zooms-in and "flattens" the view depth, giving a greater sense of closeness and intimacy with the game world. If your game is about looking up-close at characters' faces, you would err on a narrower FOV so that the faces don't look strange or distant.
+
+Portrait photographers often try different lens focal lengths to get the most flattering distortion and closeness with their subject. 20 mm (84° FOV) narrows the face with extreme proximity, 70-100 mm (29-20° FOV) is more naturalistic, and a long 200 mm (10° FOV) telephoto lens widens and flattens the face with a longer distance from the subject.
+
+![animated GIF of portraits with different focal lengths by Dan Vojtech (via DanVojtech.cz)](IMG217)
+
+### **Sound design, HUD / UI, and NPC AI as speed metrics**
+
+The brain processes all senses together. Vision isn't just a matter of seeing, it is also a matter of sound, memory, knowledge, etc.
+
+To demonstrate, there is [a well-known experiment in game feel](L250) involving two identical circles sliding past each other to swap places. Without any sound, the circles will appear to be just exchanging positions, but if you play a collision sound when the circles intersect, then the circles will appear to collide and bounce off each other instead.
+
+For a more direct example of how other stimuli affect our sense of speed, consider the ZX Spectrum port of Super Hang-On (1987). In this single player motorcycle racing game, the "turbo" button temporarily increases the player's max speed limit to 324 km/h, beyond the normal limit of 280 km/h. However, the game does not render faster nor does the player actually move faster; instead, the engine sound gets louder, numbers get bigger, and opponent NPCs slow down. These contextual cues combine to give a faster feel without actually adjusting the camera nor the player.
+
+{% embed url="<https://youtu.be/JgA0sf7R6oA?t=32>" %}
+footage of ZX Spectrum port of Super Hang-On (1987) with use of "turbo" ability at 0:39  
+{% endembed %}
+
+
+<<<PAGE process/blockout/metrics.md (tiếp)>>>
+## The church of metrics: "rational game design"
+
+A game industry practice known as **rational game design (RGD) / rational level design (RLD)** focuses on measuring metrics to plot parameterized game mechanics against game difficulty in a coordinate space, with the goal of mapping out a game's possibility space in a quantified way. 
+
+Basically, give everything in the game a number, and then add up all the numbers to help guide your design decisions. If you don't like how the numbers add up, change them. This general workflow looks like:
+
+1. Design game mechanics, and identify various parameters and modifiers.
+2. Plan levels across the entire game with different combinations of mechanics and modifiers.
+3. Quantify parameters for each mechanic (e.g. 0% difficulty jump is a 3 m wide gap between platforms, while a 100% difficulty jump is 10 m wide, etc.)
+4. Iterate on each level's metrics to conform to desired difficulty scores and target values.
+
+![RLD spreadsheet and diagram from "The Rational Design Handbook: An Intro to RLD" by Luke McMillan ](IMG218)
+
+### Criticism of rational game design
+
+Supporters claim this design method represents a more "rational" and "scientific" approach to plotting and pacing the player experience. Unfortunately there are very few public resources on how to practice RGD, which is convenient because that means we can't actually evaluate its methodology or claims -- its evangelists can always claim that we haven't read the proper holy scriptures, and so we don't truly understand how to practice it. What little documentation here is cobbled together from the few articles and resources available online, with much of the material guarded as a trade secret by Ubisoft.
+
+We caution against any uncritical belief in any single design method, especially something that touts supposed objectivity / ahistorical understandings of "form follows function." And we remain skeptical of any method that claims to capture conceptual depth with a number. The more technical the design formula, the more formulaic the design will be -- a common critique leveled at many Ubisoft games.
+
+But if RGD / RLD serves as a useful design tool that yields good results for the type of game you're making, then there's no harm in using it with *moderation*. Collecting data, measuring spaces and distances, and playtesting are all certainly good design practices. Just don't drink too much of this *rationality Kool-Aid.*
+
+![RGD variety matrix for Rayman Legends with two possible level arrangements at the bottom, by Chris McEntee ](IMG219)
+
+
+<<<PAGE process/blockout/metrics.md (tiếp)>>>
+## To review\...
+
+**Metrics** are useful measurements to help blockout levels at a consistent scale. If a level feels weird or awkward to play, it may need better attention to metrics.
+
+To recreate a real world place, don't copy the exact measurements -- video game scale is often weird and inconsistent. Instead, **scale depends more on your intuition of "what feels right."**
+
+To use metrics, **blockout a metrics test map / zoo / playground** with simple gridded textures, and then **walk around in it**. If you're using a modular kit, then build a test level and walk around in it, to make sure the modules are at the right scale and dimensions you need. 
+
+The most important level design metrics to consider are usually **player physics metrics** like movement speed, stair step height, and jump distance. You'll also probably want common **building metrics** like typical doorway width, window height, wall height, etc.
+
+Metrics reflect human perception, which is affected by anything on screen or even game audio.
+
+Many metrics are just "good numbers" and guidelines you give yourself, they're not a scientific infallible way to perfect level design. **Metrics are useful, but metrics are not magic.**
+
+
+<<<PAGE process/blockout/metrics.md (tiếp)>>>
+## Now what?
+
+* Use metrics to build a [blockout](L4).
+
+### Further reading on metrics
+
+* Examples of detailed metrics breakdowns:
+  * [Doom metrics](L109)
+  * [Quake metrics](L110)
+* TF2Maps.net: ["Scale and your map"](L244) guide by Grazr. Even if you're not making a Team Fortress 2 map, it is useful to see how they derive their suggested metrics here.
+* [Source Engine / Half-Life 2 metrics (Valve Developer wiki)](L251)

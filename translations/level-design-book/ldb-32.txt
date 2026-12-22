@@ -1,0 +1,201 @@
+<<<PAGE process/lighting/three-point.md>>>
+# Three point lighting
+
+Photographic / cinematic lighting theory with three light types
+
+**Three point lighting** is lighting design theory used in film, theater, and photography, with three different types of lights: 
+
+(1) **Key light** is the main dominant light source that illuminates most of the subject or area. In most levels, this is usually a directional light (sunlight) or a bright powerful spotlight with high falloff constant (like a floodlight). Task light.
+
+(2) **Fill light** brightens darker areas to avoid plunging everything into shadow. To fill a game level, we usually use ambient light and (many) invisible soft dim point lights floating in the middle of the room, but wide-angled dim spotlights are also useful when you want to direct the fill and, for example, avoid any fill splashing onto the ceiling. Ambient light, wash.
+
+(3) **Rim light** highlights edges to pop the foreground from the background. Accent light.
+
+![](IMG271)
+
+*(And in portrait photography, sometimes a fourth **background light** brightens up the backdrop to smooth out awkward shadows from the key and fill.)*
+
+Notice how the key light and fill light in this example are roughly perpendicular to each other, while the rim/back light is behind the subject. Pay special attention to the light positions and directions! **The light source placement, relative to other lights, determines their function.**
+
+![](IMG272)
+
+However, the big problem with using three point for games is that it assumes you have complete control over the camera. What if the player controls the camera? 
+
+Three point light types depend on the light's orientation relative to the camera -- a rim light is a rim light because it grazes the subject, but if you approach from a different angle, now there's no more rimming action -- now the rim light is a key light! If it looks like a dim shadowy silhouette from the front, it'll glow like a deer in headlights from the back. The light placement matters, but the camera placement matters too.
+
+So in order to use three point theory effectively in games with free movement and a free camera, you need to predict how the player will utilize both.
+
+In a first person game, that means knowing roughly where the player will be walking and looking. Fortunately, we already have a tool to constrain the player's movement and rotation: it's your level layout! If you frame a subject a certain way, or limit an approach to a certain direction, then you can place lights for that perspective. **Your** [**layout**](L3) **is a lighting tool.**
+
+![](IMG273)
+
+### Cinematic lighting
+
+The most common use of three point lighting in games is for **lighting characters in cinematics / cutscenes.** Because you have more camera control in a cutscene, you should draw upon more filmic lighting techniques -- because you're basically making a movie.
+
+TODO: summarize text from these cinematic lighting cheat sheets by Derek L. Brand, senior concept artist on Psychonauts 2 at Double Fine <https://twitter.com/DerekLBrand/status/1440089196467609608>
+
+![lighting characters with key lights, internal documentation used for Psychonauts 2 by Derek L. Brand https://twitter.com/DerekLBrand/status/1440089196467609608 ](IMG274)
+
+![lighting characters with fill lights, internal documentation used for Psychonauts 2 by Derek L. Brand https://twitter.com/DerekLBrand/status/1440089196467609608 ](IMG275)
+
+![lighting via exposure and value analysis, internal documentation used for Psychonauts 2 by Derek L. Brand https://twitter.com/DerekLBrand/status/1440089196467609608 ](IMG276)
+
+<<<PAGE process/lighting/d6-lighting.md>>>
+# D6 lighting
+
+Spatial interior design lighting theory with six lighting strategies
+
+**D6 lighting** uses the six faces of an ordinary six-sided game die (1d6) (⚀ ⚁ ⚂ ⚃ ⚄ ⚅) to help you remember different lighting strategies. 
+
+This strategy is about lighting for [flow](L10), not just lighting from a specific view or camera perspective. It represents a more architectural and spatial approach to lighting a level, and in most cases, we encourage you to prioritize this type of lighting theory over three point lighting.
+
+### ⚀ 1. Focal point
+
+Place a lone light source to emphasize a specific point or place, to suggest the player approach this exact location. 
+
+A point light treats all angles equally, while the directionality of a spotlight suggests more of a specific angle of approach or intention. Imagine a lone window, campfire, car headlights, flood light, a dramatic lone stage light angled down.
+
+### ⚁ 2. Focal frame
+
+Place two similar light sources next to each other to frame something in the space between. It will suggest an approach that is perpendicular to the frame.
+
+Frame an entrance or exit. Torches, sconces.
+
+### ⚂ 3. Path / boundary
+
+Angle spotlights toward a wall to "wash" the surface evenly
+
+### ⚃ 4. Space
+
+### ⚄ 5. Space with focal point
+
+### ⚅ 6. Space with framed path
+
+<<<PAGE process/lighting/darkness.md>>>
+# Lighting for darkness
+
+how to light night / evening scenes for dark mood while preserving readability
+
+When lighting scenes for night or shadowy low light conditions, game developers generally follow the film industry convention (["Hollywood Darkness"](L338)): **make it *****feel***** dark, but don't actually make it dark.** 
+
+Early filmmakers shot their night scenes with a "day-for-night" technique: film in the early morning and artificially darken the image with a blue filter. Today, artificial lighting and better cameras mean contemporary filmmakers can shoot "night-for-night" scenes too. Some cinematographers (e.g. [Steve Yedlin for *Knives Out (2019)*](L339)) even combine both techniques, compositing day-for-night and night-for-night shots together to create an impressionistic look.
+
+If we light our level "accurately" with pitch-black darkness, then players can't see where to go and become frustrated.
+
+ *This page builds on terms and concepts from the main* [*Lighting*](L9) *page.*
+
+## General night setup
+
+In real-life, moonlight is white (reflected light from the sun)... In film and games, moonlight is blue-ish. Full moon will cast stark projected shadows, cloudy evenings will cast few shadows
+
+Fill lights = dim subtle blueish point lights with no shadows and soft falloff
+
+Don't apply flat ambient to all shadows; you want SOME shadows to terminate into 0% black, or else you're not using the full dynamic range. Use directional ambient
+
+Remember: don't rely on dark albedo textures to darken the scene! Let the lights create the sense of darkness. If you burn shadows into your textures,  your textures will be less reusable and harder to relight, and you will force your lighting into overbright ranges to compensate.
+
+Rim lighting to emphasize silhouettes while leaving most of the subject in shadow
+
+With so much reliance on blue, blorange is common, but try to avoid vanilla blorange by introducing a third color or tweak hue ranges
+
+![moodboard of different lighting scenarios for "Numbani" in Overwatch 2, image by Fabien Christin (via PlayOverwatch.com)](IMG277)
+
+In the image above from Overwatch 2, note the brightness, contrast, and color palette in the night time lighting scenario (bottom-right). What makes a night scene feel like a night scene?
+
+* it's actually pretty bright; what makes it feel dark is increased contrast and specular
+* characters are darker silhouettes vs. brighter horizon
+* it's not just boring blorange; there's a lot of purple and yellow mixed in
+
+## Shadow design
+
+![Shadow diagram by James Gurney, from https://gurneyjourney.blogspot.com/2010/02/light-and-form-part-1\_15.html](IMG278)
+
+## Against "Hollywood darkness" in games
+
+Lighting your game in a "Hollywood darkness" style results in a more polished commercial feel that matches popular mainstream visual culture.
+
+As in film, some artists purposely want to avoid this style and its implications. If that type of mood isn't appropriate for your project's experience goals (i.e. you want to make something disconcerting, confusing, jarring, visually experimental) then you may wish to disregard much of the advice on this page.
+
+### Lighting as mechanic
+
+Games with heavy use of dynamic lighting and flashlights, especially horror games, may want to selectively let high tension scenes go to pitch black darkness.
+
+## Sources / Further Reading
+
+* [**"How to Light for Darkness | 5 Cinematography Techniques"**](L340) is a great 15 minute introduction to lighting and production design for night scenes by cinematographer Valentina Vee. Although she focuses on film industry techniques, much of her visual thinking is applicable to games.
+* **"**[**Lighting a Night Time Scene in Source 2's Hammer**](L341)**"** is a 4-part 3.5 hour video series where environment artist [Helder Pinto](L342) (Crysis, Overwatch) lights a Portuguese street scene at night with extensive commentary. Much of his workflow is specific to Source 2's Hammer tool, but the general thinking is applicable to any tool or engine.
+
+<<<PAGE process/env-art.md>>>
+# Environment Art
+
+refining shapes and adding visual detail, while maintaining clarity and functionality
+
+
+<<<PAGE process/env-art.md (tiếp)>>>
+## What is environment art?
+
+**Environment art** (or "env art") is the cosmetic decoration of a level or game world, while preserving its core functionality and gameplay.
+
+This work involves building up a library of modules, props, textures, materials, and other art assets, and then **art passing** the level by painting / placing decor to supplement the underlying design.
+
+![diagram comparing level design vs Level Design vs environment art, using process images of "Gallente Research Facility" from Dust 514 by CCP Games](IMG282)
+
+Before the 2000s, level designers often made their own environment art too. But today, a level designer is usually supposed to make as little visual art as possible, and the environment artist is usually supposed to wait for a mature [blockout](L4) before beginning an art pass. However, when working in a small team, level designers will likely have to source or make their own environment art, and vice versa.
+
+Here **we will focus on general environment art principles** and high level concerns, so that level designers can better understand the art process and collaborate with environment artists. **This is not an environment art book.**
+
+     *For links to free textures, materials, and models, see* [*Resources*](L21)*.*
+
+     *For links to dedicated environment art communities, sites, and books, see* [*Community*](L22)*.*
+
+![animated GIF showing iterated blockout and art pass process for "Deathstorm" in Sniper Elite 4 (2017) (via Twitter)](IMG283)
+
+
+<<<PAGE process/env-art.md (tiếp)>>>
+## How to plan env art
+
+Before you begin an art pass, you should to be able to answer these questions:
+
+* *Theme.* What is the time of day, climate, and location for the level?
+* *Gameplay.* Which parts need emphasis? What should be simple, what should be detailed?
+* *Style.* Realistic or stylized? What type of realism, what type of style?
+* *Palette.* What's the overall color palette, what's the mood? What kinds of shapes?
+* *Production.* Which parts need to be done first, and which should be last (or never)?
+
+  *For more on planning, see* [*Pre-production*](L23) *and* [*Research*](L37)*.*
+
+![internal concept art, photo reference, and silhouette studies for The Last Of Us Part 2 (2020), board by John Sweeney](IMG284)
+
+### Concept art
+
+**Concept art** is generally any visual art used for planning the game, but not used in the game itself. 
+
+Sometimes the goal of concept art is to convey a desired theme or overall mood, while other times it must communicate technical specifications and details for art assets. Ask yourself, is this concept art meant to inspire, or is it trying to solve a specific visual design problem? 
+
+Inspirational mood art is most useful during pre-production (especially when pitching a commercial project to a publisher) or early production, but detailed technical art is more useful later in production.
+
+{% hint style="danger" %}
+**If you use someone's concept art, credit them** -- or even contact the artist and ask for permission before you begin. Attribution is very important if you're looking for a job; everyone knows everyone, and failing to credit someone will look like a red flag.
+{% endhint %}
+
+![first person concept art (paintover?) of "underground vault" environment concept for Portal 2 (2011)](IMG285)
+
+### Paintovers
+
+A **paintover** is a type of concept art that starts with a 3D screenshot and then an artist literally "paints over" the underlying screenshot to visualize the next version.
+
+It is very common to paintover a [blockout](L4) screenshot to plan an art pass. This workflow saves a lot of time because the artist doesn't have to manually draft the perspective calculations for basic shapes. For this reason, even 2D artists should have at least some basic knowledge of 3D art tools, so they can potentially build their own blockouts for paintovers.
+
+Sometimes the artist fully renders some finished-looking concept art (see image above)... but usually the paintover is about providing direct feedback between artists: suggested edits, corrections, and notes (see image below).
+
+![annotated paintover with notes for "The Quarry" by Adam Dencker [(via Artstation.com)](L343)](IMG279)
+
+### Model sheets
+
+A **model sheet** is a more specific type of concept art for individual art assets that includes orthographic views for production artists to work from, as well as contextual mockups to show how that asset should be used within the game. 
+
+In the concept art / model sheet pictured below, note how we get a good sense of how this octagonal ice crystal platform model will fit into the whole environment theme. Furthermore, the orthographic top and bottom views answer the prop artist's questions about construction and color, and can be easily brought into a 3D modeling tool as reference. The orthographics emphasize the golden corner trim of each platform, while the bottom-right illustration shows how the corner trims tile together for an interlocking visual effect -- together, it helps the environment artist understand which details are important to preserve and carry over to the in-game asset.
+
+![combination concept art, model sheet, and paintover by Sarah Morris for Spyro: Reignited](IMG286)
+

@@ -1,0 +1,213 @@
+<<<PAGE process/combat/cover.md (tiếp)>>>
+## Against cover
+
+Sometimes ~~**less**~~ ***no***** cover is better.**
+
+In a tutorial or boss fight, you may prefer a very simple flat open arena design to teach the player clearly, or to keep focus on the setpiece or story moment. Cover blocks sightlines, *which can be bad* when you want the player to notice or track something.
+
+Sometimes it's best to keep an area "empty" and open, to allow for more player expression or systems to fill-in. Like a Fortnite map provides plenty of empty space for players to build their own cover.
+
+Or consider Counter-Strike's Dust2 map:
+
+> *"If you aren’t familiar with the specifics of Counter-Strike, the empty stretch of road on long A may look like bad level design. In Call of Duty, this area would be a death trap, and common Call of Duty layout patterns would suggest the area needs flank routes and more cover here. However, in Counter-Strike these paths are possible in exchange for utility..."*
+
+![screenshot of player-deployed smoke grenade used on "Long A" path in Counter-Strike 2's Dust2 map; [by Andrew Yoder from blog post "Judge A Map By Its Cover"](L124)](IMG96)
+
+> *"... Smoke grenades deny vision. Smoking a threshold or t-junction can deny a path or allow a safe crossing. Smoking a corner create pockets of hidden information and off angles for enemies to worry about. Players can also deploy a smoke in the open, like the one pictured above, to create new angles for players to fight around. Smokes behave like cover objects in how they conceal information."*
+>
+> \-- Andrew Yoder, ["Judge A Map By Its Cover"](L124)
+
+### Cover boxes
+
+Repetitive standardized cover can lead to a **cover box** feel -- spaces that feel strangely artificial with numerous conveniently-spaced consistently-sized rectangular objects.
+
+If you don't mind levels feeling "videogame-y" then this often isn't a problem.
+
+But arguably for a game like The Last Of Us which trades on immersive cinematic realism, then it can feel jarring or even patronizing when a place suddenly feels like a film set / arena waiting to swarm the player. Or maybe it's charmingly videogame-y?
+
+![screenshot of "Docks" level from The Last Of Us with many rectangular waist-height cover objects ("cover boxes"); level by Andres Rodriguez, Johnathan Sek, Scott Greenway, and Elisabetta Silli [(via Artstation)](L126)](IMG97)
+
+
+<<<PAGE process/combat/cover.md (tiếp)>>>
+## To review\...
+
+**Cover** is anything that blocks sightlines / attacks, usually in a combat or stealth context.
+
+**Cover is movement**, which differs with core game design. Most arcade games are about moving *around* cover, more realistic games are about moving *with* cover, while cover shooters require moving *through* cover. **Emphasizing more cover = usually slows down combat.**
+
+**Cover shapes** vary with Height *(half vs. full),* Width *(wide vs. narrow),* Solidity *(soft vs. hard),* and Facing *(directional vs. freestanding).* You can also consider Verticality *(trench vs. elevation),* Corners *(sharp vs. round),* Permanence *(dynamic vs. static),* and Authorship *(designer vs. player).*
+
+Use **cover metrics** if you need consistent cover shapes. **Cover systems** often need consistent shapes. But sometimes **fuzzy cover** is fun too.
+
+**Cover placement** depends on mechanics and player experience goals. A stealth game will need a different cover layout from a cover shooter, or even two stealth games may differ a lot. **Less cover is better** usually. The overall strength of a cover placement depends on **angled movement.**
+
+**Sometimes *****no***** cover is best.** Open space enables more focus on a tutorial, boss, setpiece, or player-authored cover.
+
+
+<<<PAGE process/combat/cover.md (tiếp)>>>
+## Now what?
+
+* For a single player level, cover factors into [encounter design](L7).
+* For a multiplayer map, cover is part of [map balance](L6).
+
+### Further reading
+
+* ["Judge A Map By Its Cover" by Andrew Yoder](L124) is an analysis of Counter-Strike 2's most popular map Dust2, specifically its cover patterns and sightlines. Many ideas and examples from this page come from Yoder's post.
+* [Multiplayer Map Theory (Gears of War) - Official UDK Docs](L130) by Epic Games is multiplayer level design theory written for modders of the original Gears of War 1 back in 2006. Much of it is still relevant for cover shooter design today.
+* ["How to handle cover placement" by Iuliu-Cosmin Oniscu](L122) talks about cover layouts from a Ubisoft-ian open world perspective, with an emphasis on encounter design and pacing.
+
+<<<PAGE process/combat/balance.md>>>
+# Map balance
+
+The player's options throughout the level, the fairness of where the player can go
+
+
+<<<PAGE process/combat/balance.md (tiếp)>>>
+## Why balance a level?
+
+**Map balance** is the real and perceived fairness of player positioning throughout a level. Will the player blame themselves for not understanding how to use the level, or will they blame the level designer for putting them in an impossible situation?
+
+A well-balanced level supports a variety of play styles and keeps players invested in the outcome, while a poorly balanced map might drive players to quit out of frustration or apathy.
+
+Although we can generalize balance to apply to any level, balance is mostly important for combat-oriented levels and competitive multiplayer maps. 
+
+#### Single player has no balance
+
+For games about defeating an AI opponent, the idea of "balance" makes no sense. Almost all cooperative "Player vs Enemy" (PvE) and single player games are purposely unbalanced in the players' favor.
+
+Enemy AI will purposefully take bad positions with obvious weaknesses because the game is designed to be completed promptly. Here, a "fair" level gives players ample information and opportunity to triumph. **The purpose of the AI opponent is to lose in an interesting way.** Essentially we must rig the game in the players' favor, and give the player compelling opportunities to rig it further.
+
+So when we talk about map balance, we mean *multiplayer map balance,* not single player / PvE.
+
+    *For more on single player / PvE / co-op combat, see* [*Encounter*](L7) *instead.*
+
+
+<<<PAGE process/combat/balance.md (tiếp)>>>
+## Game balance
+
+First let's review the basics of general game balance.
+
+### Counters
+
+In [rock paper scissors (RPS)](L131) each move **counters** another. Competitive games frequently rely on a RPS metaphor for balance. Fighting games like Street Fighter boil down to Attack Throw Block (attack beats throw, throw beats block, block beats attack). Strategic war games like Starcraft are Infantry Artillery Cavalry (infantry beats cavalry, cavalry beats artillery, artillery beats infantry). This pattern varies across games and genres (Melee, Spellcaster, Ranged... Shotgun, Sniper, Rifle... Tank, Support, DPS... Carry, Top, Mid, Jungler, Support).
+
+From this perspective, **balance means offering counters.** If the player never has any possible counters for their opponent's move or strategy, then the system is unbalanced. **Any balanced counter system needs 3+ options**, so that countering a counter (["yomi"](L132)) is a third option distinct from their original first option as well as their opponent's second option. (e.g. "Rock Paper" doesn't work.)
+
+![diagram comparing Rock Paper Scissors vs Attack Throw Block (right image by David Sirlin, from https://www.sirlin.net/articles/designing-yomi)](IMG98)
+
+### Dilemmas, payoffs, dominant strategies
+
+The prisoner's dilemma is a 1950s thought experiment designed by a US military think tank and it is a core concept in [game theory](L133):
+
+> Two members of a criminal gang are arrested and imprisoned. Each prisoner is in solitary confinement with no means of communicating with the other. \[...] Each prisoner is given the opportunity either to betray the other by testifying that the other committed the crime, or to cooperate with the other by remaining silent. The possible outcomes are:
+>
+> * If A and B each betray the other, each serve two years in prison
+> * If A betrays B but B remains silent, A will be set free and B will serve three years in prison
+> * If A remains silent but B betrays A, A will serve three years in prison and B will be set free
+> * If A and B both remain silent, each serve only one year in prison
+
+Here are the possible outcomes expressed as a **payoff matrix**, where years in prison are expressed as negative points and the goal is to maximize the highest score:
+
+|                                | B stays silent (cooperate)       | B betrays (defect)                |
+| ------------------------------ | -------------------------------- | --------------------------------- |
+| **A stays silent (cooperate)** | A: **-1** year,  B: **-1** year  | A: **-3** years,  B: **0** years  |
+| **A betrays (defect)**         | A: **0** years,  B: **-3** years | A: **-2** years,  B: **-2** years |
+
+In this standard version of prisoner's dilemma, game theorists argue that players should always defect. Why? Imagine you are A. If B cooperates, then you should defect, because 0 years in prison is better than 1 year in prison; and even if B defects, then you should still defect, because 2 years in prison is better than 3 years in prison. 
+
+{% embed url="<https://www.youtube.com/watch?v=S0qjK3TWZE8>" %}
+the Prisoner's Dilemma was most popularly dramatized in the UK game show Golden Balls' final round "Split or Steal"
+{% endembed %}
+
+For this reason, defecting is a **dominant strategy** because it doesn't matter what the other player does. Always defecting will earn you a win at best, and a tie at worst. In terms of costs / points, you literally cannot lose if you always betray the other player. To understand why, [watch the most famous moment from the UK game show Golden Balls](L134), where contestant Nick Corrigan uses this dominant strategy against fellow contestant Ibrahim Hussein to sublime effect.
+
+From this perspective, **balance means avoiding dominant strategies in your system**, and a dominant strategy is a play pattern that earns the highest theoretical payof&#x66;**.** If there is a dominant strategy, then theoretically all rational players will choose it, which makes the rest of the strategies irrelevant, and thus, unbalanced.
+
+### Feedback loops
+
+A heater is a simple self-balancing system. When a heater detects that it is too cold, it heats up; when the heater detects that it is too hot, it stops heating itself. In [system dynamics](L135), this *negative feedback loop* is a **balancing loop** because it stabilizes the system's state. In contrast, imagine a heater that heats up more when it gets hotter, eventually catching on fire and burning down a house -- this is a *positive feedback loop*, a **reinforcing loop** that strengthens its own effect.
+
+In games, **balancing loops help weaker players recover from mistakes**. For example, racing games often "rubber band" those in last place by gifting them faster speed bonuses (e.g. an AI car in Gran Turismo) or better items (e.g. a blue shell powerup in Mario Kart), thus making a race feel more exciting and competitive. However, this can also lead to accusations of unfairness, or drawn-out matches that feel like artificial stalemates. **Reinforcing loops help stronger players increase their advantage,** like in any game where resources beget even more resources (e.g. in Counter-Strike, money buys better guns, which make kills easier, which earns more money, which buys better guns... etc.).
+
+(feedback loop diagram)
+
+### Balancing for feel
+
+Game balance may now seem like a mathematical thing you can prove -- if all the counters and feedback loops and numbers add up, then your game or level is now perfectly balanced! 
+
+Behold, the *perfectly balanced* payoff matrix for standard rock paper scissors:
+
+|                      | B plays Rock   | B plays Paper  | B plays Scissors |
+| -------------------- | -------------- | -------------- | ---------------- |
+| **A plays Rock**     | A: 0  ,  B: 0  | A: 0  ,  B: +1 | A: +1  ,  B: 0   |
+| **A plays Paper**    | A: +1  ,  B: 0 | A: 0  ,  B: 0  | A: 0  ,  B: +1   |
+| **A plays Scissors** | A: 0  ,  B: +1 | A: +1  ,  B: 0 | A: 0  ,  B: 0    |
+
+In theory, rock paper scissors is *perfectly balanced* and all options are always equally viable. There is no reinforcing loop that causes a runaway streak of winning, past rounds do not affect future rounds. Does that *perfect balance* make rock paper scissors the greatest game ever made? On the contrary, some might say the perfect balance ultimately makes it a boring game to play! All the moves feel the same, there's no way to take a big risk for a big reward streak, and 33% of the possible outcomes result in nothing happening.
+
+Unbalanced counters, dominant strategies, or out-of-control negative feedback loops aren't necessarily bad in a game. If a dominant strategy makes our experience goals happen, then go ahead and keep the dominant strategy in there. Even if it's less of a dilemma, using a dominant strategy can still feel dramatic and impactful. Victories may not feel triumphant unless they are big victories.
+
+{% tabs %}
+{% tab title="example: "Chicken"" %}
+In the [chicken game](L136)) we imagine two cars driving toward each other, with a very exciting shared penalty if both cars "defect" and collide in a crash.
+
+|                               | B swerves (cooperate)   | B stays straight (defect)            |
+| ----------------------------- | ----------------------- | ------------------------------------ |
+| **A swerves (cooperate)**     | A: **0**  ,  B: **0**   | A: **-1**  ,  B: **+1**              |
+| **A stays straight (defect)** | A: **+1**  ,  B: **-1** | (Crash) A: **-1000**  , B: **-1000** |
+| {% endtab %}                  |                         |                                      |
+
+{% tab title="example: "Avalanche"" %}
+What if we wanted "rock" to feel like a big dramatic decision?
+
+|                      | B plays Rock              | B plays Paper      | B plays Scissors    |
+| -------------------- | ------------------------- | ------------------ | ------------------- |
+| **A plays Rock**     | A: **-10**  ,  B: **-10** | A: 0  ,  B: **+5** | A: **+15**  ,  B: 0 |
+| **A plays Paper**    | A: **+5**  ,  B: 0        | A: 0  ,  B: 0      | A: 0  ,  B: +1      |
+| **A plays Scissors** | A: 0  ,  B: **+15**       | A: +1  ,  B: 0     | A: 0  ,  B: 0       |
+| {% endtab %}         |                           |                    |                     |
+
+{% tab title="example: "Journey"" %}
+Journey is a game where players can "chirp" near each other to recharge the other player's jump energy. Cooperation is a clear dominant strategy here, but that's the point.
+
+|                              | B chirps (cooperate)      | B doesn't chirp (defect)  |
+| ---------------------------- | ------------------------- | ------------------------- |
+| **A chirps (cooperate)**     | A: +1 jump  ,  B: +1 jump | A: +0 jump  ,  B: +1 jump |
+| **A doesn't chirp (defect)** | A: +1 jump  ,  B: +0 jump | A: +0 jump  ,  B: +0 jump |
+| {% endtab %}                 |                           |                           |
+| {% endtabs %}                |                           |                           |
+
+This is all just to say: **a balanced game / level is often undesirable.**
+
+(todo: image)
+
+### Fairness
+
+**Fairness** is the player's overall psychological perception of balance. Even in a balanced system, players may still perceive unfairness -- or players might think an unbalanced system is fair. 
+
+A balanced PvP map provides opportunities to both attackers and defenders, with trade-offs and counters to occupying any given territory. **Competitive multiplayer maps should offer teams an average near-equal \~50% win rate.**
+
+In general, **prioritize fairness over balance.** It is less about perfect math, and more about understanding the player's experience and response. Unless you want to take a specific stance as an artist, then players are the source of truth. If all your players say 2+2=5, then consider changing the math in your game.
+
+{% hint style="info" %}
+Game designers define "fairness" differently. [David Sirlin defines fairness](L137) as "players of equal skill have an equal chance to win, no matter their start conditions."
+{% endhint %}
+
+(image: fairness)
+
+#### Match / tournament design
+
+Map balance and fairness always happens within the larger context of the entire game. Rules and procedures affect how players use the map, especially in competitive multiplayer.
+
+* *Switching sides.* Map balance matters less when teams switch sides / roles during the game, because theoretically, all players have equal opportunity to exploit (or suffer) any imbalance. This approach is common in many sports, where teams switch sides at half time.
+* *Tier lists.* Very common for MOBAs and fighting games. Sort different levels, characters, or equipment into "tiers" and balance only within that tier. e.g. B-ranked options should have rough parity with each other, but no one would expect a C-rank choice to defeat an S-rank choice. Sirlin argues all S-tier or F-tier characters should be redesigned.
+* *Tournaments.* There's a whole science to bracket design for competitive multiplayer tournaments, which you could argue is basically meta level design. Open or closed, round robin, elimination? What if one team is better at a certain map than another? Can teams veto maps? What's the map pool?
+
+![photo of the Green Monster wall at Fenway Park by "wallyg" under CC-BY license (https://commons.wikimedia.org/wiki/File:Fenway\_Park\_Home\_Plate\_and\_Green\_Monster.jpg)](IMG99)
+
+For example, pictured above is the ["Green Monster"](L138), an unusually tall green wall at the back of left field at Fenway Park, a Major League Baseball field in Boston, USA. In terms of level design and map balance, the Green Monster offers a huge advantage to the defensive team on the field; the Green Monster is so tall (11.3 meters) that it is very difficult for a batter to hit a home run over the wall.
+
+But within the larger context of an entire baseball game with multiple innings where teams repeatedly switch roles, it is *fair* because both teams will be at a similar disadvantage. **The overall game design frames how we understand balance**, and sometimes map balance is even somewhat irrelevant.
+
+(Baseball nerds debate whether the Green Monster is bad for batters. Batters can aim for the wall and bounce the ball off of it, which is more difficult for left fielders to catch. [Left-handed pitchers often suffer worse stats at Fenway](L139) because right-handed batters score more of these "wall ball doubles".)
+

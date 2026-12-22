@@ -1,0 +1,231 @@
+<<<PAGE process/blockout/massing/prospect-refuge.md>>>
+# Prospect-refuge
+
+psychological / architecture theory about how people seek vantage and safety
+
+**Prospect-refuge theory** is a widespread belief in architecture that humans have an "inborn desire" to seek out ***prospect*** (vantage points / lookouts) and ***refuge*** (enclosures safe from threats / view). 
+
+This book argues that prospect-refuge, as traditionally understood, **has limited application to level design**. Risk / safety / information in video games often differs greatly from real world architectural assumptions. (And frankly, we're also skeptical whether it's useful for real world architecture.)
+
+At the end of this page, we suggest an alternative application of prospect-refuge theory, using already existing terms and concepts in level design.
+
+(TODO: prospect refuge illustration with big red Xs)
+
+## History
+
+In his 1975 book *The Experience of Landscape,* geographer Jay Appleton combined psychologist Daniel Berlyne's "arousal theory" with early evolutionary psychology to form his prospect-refuge theory. It's worth tracing how this happened.
+
+In the 1950s and 1960s, Berlyne experimented with lab rats and curiosity. He argued that when a lab rat (or a human) sees a new space, they feel "aroused" as they process the unfamiliar environment. 
+
+Note that Berlyne does not mean sexual arousal, but instead something more like *engagement* -- a general state of increased energy expenditure and mental responsiveness. That is, a more *complex* and *novel* environment stimulates more arousal / engagement. 
+
+However, too much complexity and novelty is negative. In his 1960 book *Conflict, Arousal and Curiosity*, Berlyne cautions that too much of this environmental arousal can lead to anxiety and uncertainty. When graphed below, it is a "U-shaped" effect:
+
+!["Wundt curve" adapted by Berlyne's model, from "Back to the inverted-U for music preference: A review of the literature" (2017)](IMG202)
+
+The basic premise of evolutionary psychology is that humans are just like any other animal with survival instinct. Appleton reasoned that Berlyne's environmental arousal also aided human evolutionary fitness. Increased mental responsiveness would've been useful for a caveman / early human to parse threats and find safe places from predators.
+
+Outside of psychology, no really cared about this until 1988, when architectural historian Grant Hildebrand popularized Appleton's prospect-refuge. Hildebrand wanted to strengthen modernist architecture's claims to universal design and function, and so psychology was an effective way to argue why architect Frank Lloyd Wright's buildings supposedly had intrinsic psychological appeal -- culminating in his 1999 book *Origins of Architectural Pleasure.* (Maybe these men were indeed alluding to sexual arousal.)
+
+## Criticism
+
+There are several ways to critique prospect-refuge theory, including its science and philosophy:
+
+* Berlyne's behaviorism and psychology of aesthetics
+  * does studying lab rats' aesthetics actually teach us anything about human aesthetics?
+  * can art and aesthetics be studied in this way at all?
+* Appleton's addition of evolutionary psychology
+  * there is [widespread criticism of evolutionary psychology](L226)
+  * even if evo psych is real, is it relevant to video games?
+* The field of psychology is currently in a [replication crisis](L227), where famous experiments and theories cannot be validated or reproduced
+  * can we replicate the U-shape curve? ([2021 study: ](L228)maybe not)
+  * can we replicate prospect-refuge effect? ([2016 meta-analysis of 34 other studies](L229): prospect is real, but refuge is not)
+
+At first glance, prospect-refuge theory seems very applicable to games. It is about survival and safety, like many 3D action games. But for the many reasons listed above, we think it is better not to rely on it.
+
+## How to use prospect-refuge in level design: **maybe don't.**
+
+We argue that these same ideas are more useful if we utilize **already existing terms and concepts in level design instead**. These industry-specific terms have less philosophical baggage and offer more technical specificity, especially for combat games.
+
+* Instead of prospect, use sightline / vista.
+* Instead of refuge, use cover / enclosure / base / safe house.
+
+## Instead of prospect...
+
+A **sightline** is a line of empty space where one area can be seen from another area.
+
+A **vista** is a vantage point with access to many distant sightlines. It is most useful in single player level design to convey progression beats, preview landmarks, and offer layout information -- especially for an arena layout before an encounter begins.
+
+(TODO: link to specialized sightline and vista pages)
+
+## Instead of refuge...
+
+The problem with the word "refuge" is that it implies safety. But the video games, the player's sense of safety is complicated, and extends far beyond the level design.
+
+For many action games, threat assessment is a core mechanic / skill that players must develop over time, dependent on the overall combat design.
+
+Survival and death systems also vary greatly between games: some may reward players for death, or even penalize survival.
+
+### Safety as game state
+
+A dozen hours into the action RPG Elden Ring (2022), the player enters a "debate parlor" in a magical castle. When most players reach this point, it will feel very dangerous. 
+
+* In Elden Ring, the most difficult boss enemies tend to inhabit highly decorated landmark areas. So the unique art assets here differentiate the room from past rooms, it stands out as a special area of high importance.
+* The player has reached this point after fighting through 3-5 encounters, and is probably wondering where the next save point is. Past boss arenas featured convenient save points before the fight; this one does not, and pushes players to risk their progress.
+
+(screenshot: debate parlor entry)
+
+Suddenly, a giant glowing wizard wolf begins growling at the player. 
+
+* The wolf has a name and a large health bar, indicating it is a dangerous boss enemy.
+* The medium-sized room makes the large wolf feel even larger. It will be difficult to dodge the wolf's attacks. 
+* Furniture and clutter further limit the player's mobility and options. (Until the boss destroys the furniture, opening up more floor space, making the fight a bit easier.)
+* Epic dramatic music begins playing.
+
+(screenshot: battle begins proper)
+
+Note all the factors that make the situation feel dangerous: the UI, consistent use of environment art, the past encounters and progression system, even the music.
+
+After defeating the boss, only a quiet "grace" campfire-like save point remains. This landmark boss arena now functions as a safe house, territory won by the player after a difficult battle. The chaotic half-demolished parliament chamber now takes on the mood of a peaceful ruin.
+
+This is the same room, but it undergoes three different state changes before, during, and after the encounter.
+
+* sense of safety depends less on layout / blockout / architecture, and instead more on the wider game systems / encounter design patterns
+* game worlds change ownership and function much more frequently than in the real world
+* something won't "look safe" if past levels featured traps or ambushes
+
+Thus, "refuge" is a situation / game state, not a formal quality of architecture. No shape or layout is intrinsically safe.
+
+### Enclosure
+
+So what word should we use instead of refuge?
+
+We propose **enclosure**: the degree that an area is surrounded by cover.
+
+**Cover** is any object that blocks a sightline and/or combat.
+
+TODO: base / safe house
+
+![examples of refuge-as-enclosure design strategies; from "Form and Fabric in Landscape Architecture" by Catherine Dee](IMG203)
+
+##
+
+<<<PAGE process/blockout/metrics.md>>>
+# Metrics
+
+The proportions and distances of the level, how big the level feels
+
+
+<<<PAGE process/blockout/metrics.md (tiếp)>>>
+## What are metrics?
+
+In level design, **metrics** are the sense of scale, distance, and measurements across the entire level / game. 
+
+All level designers use at least two types of core metrics:
+
+* **Player metrics** (or physics metrics) are factual numbers measured in-engine like player size, movement speed, maximum jump height, etc.
+  * *describes* game physics, *derived* from the game engine
+  * *example: "player size" is a specific fact that can be measured and verified*
+* **Building metrics** are suggested floor / wall dimensions and guidelines that you codify for yourself based on your desired [experience goals](L150)
+  * *prescribes* game feel, *decided* by designer(s)
+  * *example: "regular hallway size" is a guideline; what does "regular" mean for each project?*
+
+![comparing player size (physics) vs environment metrics, from "GDC 2013: Skyrim’s Modular Approach to Level Design" by Joel Burgess and Nate Purkeypile (full talk and slides via JoelBurgess.com)](IMG207)
+
+Depending on the project, you might need *combat metrics* or *puzzle metrics* too.
+
+But beware of over-reliance on metrics. Numbers and measurements may give the illusion of infallible design laws -- the illusion that following these numbers will give you the perfect level. You must reject this illusion! You cannot measure your way to a good game experience. Metrics are a helpful design tool to help you make decisions, but **metrics are not magic**.
+
+{% hint style="info" %}
+Note that "metric" is also a generic word for "measurement", it's not just a level design word. Across the game industry, we also have mobile game metrics ("KPI"), audience metrics, marketing metrics, monetization metrics... anything that can be measured.
+{% endhint %}
+
+
+<<<PAGE process/blockout/metrics.md (tiếp)>>>
+## Scale
+
+Metrics help you establish **scale**, the general sense of how big the game world feels.
+
+In level design we usually follow real world architecture built at a [**human scale**](L232)**.** That means making sure rooms don't feel too small or too big for people. Proper scaling is very important when working in a realistic style, because it makes the level feel more plausible -- it will feel more like a real place built by humans and inhabited by humans.
+
+But imagine a game about being a cat, it would need some rooms that feel too big (because cats are smaller than humans.) Or imagine a car game -- it would need houses that feel too small (because cars are bigger than humans). 
+
+For games we **"build at the player's scale"**, which may or may not be a human scale.
+
+### Video game scale is weird
+
+The human scale is helpful, but video game spaces are not human. Video games often rely on an exaggerated sense of scale that does not correspond to any consistent real world measure. 
+
+In Doom, the player ("Doomguy") is 32 pixels wide, which translates to 1 meter wide. The shotgun is 63 pixels long, which is almost 2 meters (6 ft. 5 in.) long. Oh, and Doomguy runs at 30 units per frame, which is 40-50 MPH depending on which [hotly debated scaling system](L233) you use. Either way, [Doom scale doesn't make any sense](L234), but it feels nice to play anyway.
+
+In The Elder Scrolls: Skyrim, the world area is about 14 square miles, the tallest mountain is 766.5 meters above sea level, and the player runs (not sprints) at 11.7 mph without tiring. That means the entire "province" of Skyrim is half the size of Manhattan, the tallest mountain is shorter than the Burj Khalifa in Dubai, and every peasant is a high performance marathon runner. By any real world measure, it is very small and weird. And yet, Skyrim somehow still feels like a large vast natural landscape with a huge alpine mountain, populated by typical people of average fitness.
+
+![the tallest mountain in Skyrim is more like the Matterhorn in Disneyland than any actual real world mountain](IMG208)
+
+So when building video game spaces, remember that it should merely "feel" realistic as part of the mood, atmosphere, or aesthetic. 
+
+But if you approach level design too much like real world architecture, then ironically, your levels will feel too big, complicated, and implausible.
+
+Don't follow real world scale.
+
+### Scale advice
+
+* "Big" levels feel big, but are actually much smaller than in the real world.
+* Players regularly move at very fast speeds... that feel normal in the game world.
+* The game world feels internally consistent, even if the specific numbers seem silly to think about.
+
+Unfortunately it's not scientific. You'll only know "it feels right" when you're walking around inside your level and playtesting.
+
+That's why we recommend considering metrics at the [blockout](L4) phase. You can't really test metrics with a paper layout, but if you wait too late (like after an art pass) then it will be very time-consuming to make big changes. You might even have to redesign the entire level.
+
+![metrics for rooftop arena blockout by Ketul Majmudar for Spiderman (PS4) via blog post "Making Combat Spaces for SpidermanPS4"](IMG209)
+
+
+<<<PAGE process/blockout/metrics.md (tiếp)>>>
+## Basic metrics
+
+In theory, you can build your game or level at whatever scale you want. In practice, physics implementations assume a default scale, and asset stores supply environment art at a common humanoid scale. Following convention is... convenient.
+
+{% hint style="info" %}
+For your convenience we provide common metrics for popular game engines below, but we encourage you to check out our full list of [Tools](L20).
+{% endhint %}
+
+### Common player sizes
+
+<table><thead><tr><th width="176">Game / Engine</th><th width="145">Default units</th><th width="261">Bounding box (width, height)</th><th>Eye height</th></tr></thead><tbody><tr><td>Unity</td><td>Meters</td><td>1.0 x 1.8 m (or 1.0 x 2.0 m)</td><td>1.5 m - 1.7 m</td></tr><tr><td>Unreal</td><td>Centimeters</td><td>60 x 176 cm (half-height: 88)</td><td>152 cm (88+64)</td></tr><tr><td>Quake / Half-Life / Source Engine</td><td>Inches?*</td><td>32 x 72 in</td><td>64 in</td></tr><tr><td>(US, real-life)</td><td>Inches</td><td>20 x 69 in <em>(average adult)</em></td><td>66 in</td></tr></tbody></table>
+
+* **Bounding box / collision sizes are usually much bigger than the actual character model.** This bigger thicker size is for more stable movement. It's not a hitbox.
+* Note that **in-game eye height is usually below where actual eyes would be**. Many FPS games put your eyes in your neck or chest. For more detail, see [Metrics of perception - Camera height](#camera-height).
+* *\* Quake, Half-Life, Source Engine / "Quake lineage" games use "inches" lightly (eg.* [*in Team Fortress 2, everyone is 7 feet tall*](L235)*) and don't really make sense.*
+
+### Common modern architecture dimensions
+
+<table><thead><tr><th width="185">Game / Engine</th><th>Interior walls (depth, height)</th><th>Minimum hall width</th><th>Doors (width, height)</th><th>Steps (height, depth)</th></tr></thead><tbody><tr><td>Unity</td><td>0.1 x 3.0 m</td><td>2.0 m</td><td>1.25 x 2.5 m</td><td>0.1 x 0.15m</td></tr><tr><td>Unreal </td><td>20 x 300 cm</td><td>150 cm</td><td>110 x 220 cm</td><td>15 x 25 cm</td></tr><tr><td>Quake / Half-Life / Source Engine</td><td>16 x 128 in</td><td>64 in</td><td>56 x 112 in</td><td>8 x 12 in</td></tr><tr><td>(US, real-life)</td><td>6 x 96 in</td><td>48 in</td><td>36 x 80 in</td><td>7 x 11 in ("7-11")</td></tr></tbody></table>
+
+* The minimum hallway width should be at least double the player width. Even then, it will feel a bit narrow and uncomfortable.
+* Modern doors should be narrower than hallways to allow space for a door frame.
+* Modern flights of stairs have landings / platforms every 12-16 steps. Long or tall stairs will feel industrial, monumental, or otherwise non-domestic.
+* Modern stairs should follow a 30-35 degree slope. `arctan(7/11) = 32 degrees`
+* In Source 1 and older engines, level grids followed power-of-two numbers. Unity users often prefer 1.0's and 10's. Unreal users are split based on their age. Use whatever number roundings that you and your collaborators prefer.
+* When building in a realistic modern style, do some [research](L37) beforehand: gather plans, blueprints, schematics, or even read through local building codes.
+
+![building a deck that conforms to building codes by CorporateM (via Wikipedia, CC-BY-SA 4.0 Intl license) ](IMG210)
+
+### Deviating from conventional metrics
+
+Deviate meaningfully from typical metrics, proportions, and spaces.
+
+Steep stairs will feel more harrowing and awkward than shallow stairs, and if that's the [experience goal](L236) you want, then go for it. Often the best part of a level is the uncommon and unexpected. But to make something feel unusual, you must contrast it with enough usual common elements first.
+
+#### What if the level is stylized / isn't realistic?
+
+Even with stylized non-realistic art styles, metrics still need to feel **internally consistent** to the game world / design norms. For example, the steps in Quake 1 maps are often 16 inches tall, but the rest of the game world is appropriately big and chunky to match that proportion. 
+
+#### What if the level isn't modern?
+
+Do [research](L37) on the type of architecture you're using. For example, traditional Japanese architecture uses the [*ken* (間)](L237)) proportional system. Italian Renaissance architects used the golden ratio (1 : 1.618) in the vein of Ancient Greek and Roman architecture, etc.
+
+   *For more information on planning, see* [*Pre-production*](L23) *and* [*Research*](L37)*.*
+
+![diagram and chart with "ken" measurement system used in a traditional Japanese room ([via Musashino Art University glossary](L230))](IMG204)
+

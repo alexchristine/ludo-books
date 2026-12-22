@@ -1,0 +1,147 @@
+<<<PAGE culture/history-level-designer.md (tiếp)>>>
+## The golden age (1993-2002)
+
+We argue that level design experienced a golden age from approximately 1993 to 2002. During this period, level design tools were widely available to the public, level design became a much more common pastime, and level designers enjoyed unprecedented prestige and power in game culture.
+
+### Level designer as rockstar
+
+During the golden age, level designers enjoyed unprecedented prestige in game culture.
+
+Perhaps the most prominent level designer in history was co-founder of id Software and lead designer John Romero, who possessed a rockstar-like name recognition among gamers in the mid 1990s. This reputation even prompted publisher Eidos to commission a notorious magazine ad for Daikatana (2000) threatening gamers that "John Romero's About To Make You His Bitch. Suck It Down." Thus the level designer was the chief creative voice of early first person shooters and the game industry as a whole. For better or worse.
+
+![Electronic Games (vol 2 issue 11, Jan 1995) cover, "The Doom Boom" feature, and the infamous "John Romero's About To Make You His Bitch. Suck It Down." magazine ad for Daikatana (2000)](IMG319)
+
+{% hint style="info" %}
+[Romero later apologized](L382):*"You know, I never wanted to make you my bitch..."*  Also note that the 1990s were a time of [edgy ironic grungy "Gen X" marketing](L383) coinciding with [the invention of a modern male gamer identity](L384) that embraced harmful stereotypes.
+{% endhint %}
+
+Other Doom level designers like American McGee also garnered their own lesser amount of name recognition and power. PC Gamer commissioned official Half-Life mods by Neil Manke, plastering his name on magazine covers. The designer of the iconic Counter-Strike map de\_dust Dave Johnston won a modest following and interview requests from journalists. Cliff Bleszinski, designer of dozens of Unreal 1 and Unreal Tournament maps at Epic Games, nurtured a Romero-like rockstar public persona as CliffyB. There was even a prolific Quake mapper who called himself The Levelord and people were like, ok sure. For better or worse, these were the people who would garner fawning profiles in popular gamer magazines, back when those were still a thing.
+
+### Level design as the final say
+
+Everyone in the game industry, or at least those working on the big most-prestigious 3D action games, seemed to agree: level design was the most important part, and level designers enjoyed immense power and control over the final shape of the game.
+
+> *"Level design is where rubber hits the road."* [*- Jay Wilbur, id Software business manager 1991-1997*](L385)\
+> \
+> *"A level designer has a very responsible position, because maps are where the game takes place."   -* [*John Romero in 1999*](L386)\
+> \
+> *"The LD is the one who is taking everyone else’s hard work and tying it together into a cohesive package." -* [*Cliff Bleszinski, "The Art and Science of Level Design" at GDC 2000*](L387)
+
+![screenshot of Valve Hammer Editor 3.5 editing the map "c1a0" from Half-Life 1, from https://developer.valvesoftware.com/wiki/File:Hammer35.png](IMG320)
+
+This sense of responsibility stems from the technical importance of level designers in early game engine workflows and pipelines. Level editor tools really were where the code, graphics, audio, and story assets, all came together. Nothing existed in the game unless the level designer put it there. For example, if a designer didn't like a certain texture, sound, or AI behavior, then they could simply omit it from their levels -- and thus, it would never get used in the game.
+
+Thus level designers had the "final say" and informal institutional veto power over game content. And when they claimed ownership over their levels, the centralized nature of level editor workflows meant they could essentially claim ownership over the whole game experience too.
+
+### High modernism
+
+We argue the golden age of level design culminated in 2002 with [GeoComp2](L388), an unofficial Quake 3 Arena community level design competition that emphasized plain texturing, sweeping abstract geometric forms, and detailed design discussion. 
+
+GeoComp2 entries emphasized auteurism with perceived elegance and functional purity, pairing the aesthetics of high level competitive FPS play with the tenets of modernist architecture. Most importantly, there was a conscious effort toward facilitating a detailed design language and critique.
+
+For each entry, a community jury debated the merits of each map with specialized terminology and ideas unique to level design. Did the level designer have a fresh personal style, and attempt novel ideas that had never been seen before? How does the "brushwork" (level geometry) feel? These types of craft-oriented questions can only be asked by an advanced design community with a shared history, language, and understanding. 
+
+![overview of "Minima" by Bengal, custom multiplayer map for Quake 3 Arena](IMG321)
+
+> *"... The map is king of the hill style map split into 2 blocks interconnected with a massive array of jump pads and teleporters. The brushwork is strangely broken but architectural complete in a sort of w\[ei]rd artist way! The brushwork seems to sweep upwards offers impressive structures towering above the players. \[...] The map seems to have an nosta\[l]gic feel which almost needs to be dripping in fur. \[...] Nothing about the architecture seems to repeat and all aspects of the brushwork seems fresh and original. even thou\[gh] the map is sy\[m]metrical from left to right the architecture is not. For example the floor spaces have strange cut patterns which break the sym\[m]etrical theme of the map in a very striking way..."*
+>
+> \-- Simon "sock" O'Callaghan's critique of ["Minima" by Bengal](L389), for GeoComp2
+
+![screenshot of "Minima" by Bengal, custom multiplayer map for Quake 3 Arena](IMG322)
+
+The aim behind GeoComp2 was not to make a popular map, or even a "fun" map -- it was to advance the craft of level design. Any fandom for Quake 3 or id Software was secondary. This was a clear example of level designers making maps primarily for other level designers, to articulate an aesthetic that transcends the game itself. 
+
+For this reason, we argue that GeoComp2 represents a historic milestone for how level designers viewed and organized their work. It represents a zenith of self-regard, when level designers consciously evoked the aesthetics of high modernist architects like Le Corbusier and Frank Lloyd Wright. It was a community-organized showcase for avant-garde design that emphasized concept, craft, and aesthetics, instead of commercial viability or building an audience.
+
+### A gilded age
+
+Final Doom was published by id Software but developed by community modder group TeamTNT. Various id-adjacent studios riding the 90s FPS boom, like Ritual Entertainment and Ion Storm, hired heavily from mod communities. Valve purchased the rights and hired the modders behind Team Fortress and Counter-Strike. Going retail or "breaking in" to the industry were seen as the just rewards for the most deserving of modders, elevated to the status of professional. This cult of meritocracy still persists in a level design culture that heavily emphasizes portfolios of shipped titles.
+
+But for many modders, the golden age was merely a gilded age where many modders labored in obscurity for little recognition or reward. Auteurism in any industry also hurts many collaborators, who see their contributions forgotten when society credits the most famous figures for the entire project. ([Just ask Sandy Petersen](L390).)
+
+The golden age of level design was simply the time when level design enjoyed relatively high status in game culture. Today, industry level designers are much more anonymous members of huge 100+ / 1000+ person development teams. There will never be another rockstar level designer like John Romero because the game industry now works with levels as assets instead of platforms.
+
+(todo: insert illustration)
+
+
+<<<PAGE culture/history-level-designer.md (tiếp)>>>
+## Fall from grace (2003-2010)
+
+### The end of generalism
+
+In the golden age, level designers often served as all-in-one all-purpose developer. Doom mappers setup their own lighting, Half-Life designers choreographed their own scripted sequences, Thief: The Dark Project mission designers wrote in-game readables, and Counter-Strike mappers mixed their own ambient audio. This informal distribution of labor allowed them to claim ownership over the final product, and thus justify their auteur status. 
+
+When one person performs several different jobs or roles on a project, this is called **generalism**. Modders, solo devs, and small indie teams still abide by generalism out of necessity. However, generalism quickly proved incompatible with ballooning AAA game budgets and production value arms races. As early as 2000, the industry already predicted a future of **specialization** in level design, with a more specific and formalized distribution of labor:
+
+> *"... it is no longer possible for one LD to maintain "ownership" of a level as computers and gaming machines are becoming more and more capable of rendering extremely detailed environments. The talent that is hired must be comfortable with the idea of others modifying and improving their work.*
+>
+> *There is a direct correlation between the detail that a technology is capable of and the amount of ownership that one designer has over a particular level. With* [*Moore’s law*](L391) *holding true (processor speed doubles every eighteen months) and 3d accelerators constantly raising the bar the detail that game engines are capable of is staggering. It is simply impossible for one driven person to build the necessary amount of detail into level locations in the allocated time, and the more detail technology can push the more people will be required to work on levels.*
+>
+> *In addition to having dedicated world texture artists and environment concept designers the need will soon emerge for dedicated "prop" people; artists who create content that will fill up previously static and barren environments. \[...] Teams may soon see the addition of "scripting" people who are responsible for storyboarding in-game events as well as assisting in the design and direction of these events. \[...]* 
+>
+> *Right now there are companies that have artists lighting levels, as well as doing custom texture work on a per-surface basis. The level designer will evolve to the role of the glue of a project, the hub at which everything comes together."*\
+> \
+> \-- [Cliff Bleszinski, "The Art and Science of Level Design" at GDC 2000](L387)
+
+Remember how level designers were creative directors? In 2000, CliffyB wanted to "evolve" level designers into glue. Evolution indeed!
+
+However, some level designers didn't enjoy being the glue, because it turns out when the game falls apart, you end up blaming the glue.
+
+![slides from "Unscaping the Goat" by Ed Byrne for Level Design In A Day, GDC 2011](IMG323)
+
+In his GDC 2011 talk "Unscaping the Goat", industry designer Ed Byrne alluded to a culture of blame in AAA game studios. Because artists, game designers, and programmers, had well-established tools, duties, and deliverables, they would blame level designers and their vaguely-defined informal labor for complex problems. As Bleszinski predicted, a single "level owner" could no longer claim so much responsibility and control over the experience. It was time for level designers to step down from their once-privileged position.
+
+### Shift to specialization
+
+Many of Bleszinski's predictions came true across the entire industry. Big budget game studios today routinely hire huge teams of dedicated environment artists, prop artists, lighting artists, and level scripters. Industry level designers today rarely paint their own textures, model their own props, setup their own lighting, or choreograph their own cutscenes.
+
+Yet Bleszinski also seems to have underestimated how much level designers would specialize. Industry level designers today also routinely do not build their own blockouts, nor setup their own NPCs and battles -- instead, we now have dedicated level architects, level builders, combat designers, encounter designers, and mission designers.
+
+![2001 Crytek "3D-Level Designer" job post from https://web.archive.org/web/20010404230927/http://www.crytek.de/hp/jobs.htm#level](IMG324)
+
+In 2001, a company called Crytek put out a job posting for a "3D-Level Designer" to work on their new game Far Cry. According to this ad (see above) a level designer was someone with experience using 3DS Max, art skills, and a degree in architecture.
+
+![excerpt of 2008 Crytek "Level Designer" job post from https://web.archive.org/web/20080725092336/http://www.crytek.com/jobs/frankfurt/level-designer/](IMG325)
+
+In 2008, Crytek put out another job posting to work on Crysis. Now a level designer was someone versed in "systemic design", "systemic sensory based AI Systems", "simulation design"... in contrast with 2001, there was now no mention of 3D art or architecture.
+
+![excerpt of 2012 Crytek "Technical Level Designer" job post from https://web.archive.org/web/20120725093804/http://crytek.com/career/offers/overview/frankfurt/design-content/technical-level-designer](IMG326)
+
+Then in 2012, Crytek was looking to hire... a tech level designer, someone who would work with programmers to optimize levels, perform maintenance, and profile implementations, perhaps in the same sense as a tech artist.
+
+At the bottom of the ad, it listed "prior level design experience" as an optional preference! Wait, so now making levels would be "nice to have" for a level design position? Level design specialized so hard that it necessitated a level design position that didn't require experience in level design!
+
+As a major engine vendor with thousands of employees at its height, we argue that Crytek's changing attitude was somewhat representative of industry practice as a whole: 
+
+Level design started as an artistic visually-oriented discipline inherited from real world architecture, but after escalating project scopes and industry-wide shifts toward specialization, it has now fragmented into dozens of specializations increasingly divorced from the original holistic conception of level design.
+
+### The last level editor (2004)
+
+Half-Life 2 (2004) was a landmark first person shooter that popularized the use of physics-based gameplay and detailed facial animation. Its level designers still had substantial control over level geometry, texturing, lighting, and scripting with an editor tool called Hammer. The underlying game engine Source 1 descended from idTech1, the core tech for Quake and Half-Life, and so it was the last major game engine to rely heavily on mid 1990s building techniques known as [CSG](L204) / [BSP](L392). 
+
+As designer Joe Wintergreen [argues in the video below](L393), this type of construction might feel a bit old and primitive today, but it supports a wide range of expressive construction without forcing level designers to learn specialized 3D art tools. This workflow also promoted a tight loop between level geometry and gameplay iteration.
+
+{% embed url="<https://www.youtube.com/watch?v=xOBEy-zIotE>" %}
+
+For this reason, we argue that Hammer was essentially "the last level editor" because it hit a sweet spot of public availability, popularity, functionality, technology, and market conditions. Since its initial release in 2004, no other tool for any other game has attained quite the same traction or influence. Just take a look at the sorry state of our [Tools](L20) page! It's sad how much is broken, and how little we can recommend.
+
+A variety of factors have sunk any would-be successors to Hammer:
+
+* restrictive and exploitative EULA, ceiling on future utility and output
+* editor tools withheld to preserve developer monopoly on DLC
+* oversimplified editor with severe limits, not what devs actually use
+* game is unpopular or obscure, no sustainable community of users or players
+* depends on proprietary middleware / servers, not feasible to release publicly
+
+### Multipurpose game engines (2010+)
+
+Recall the importance of the level editor to the level designer's consolidation of power during the golden age. The level editor was literally where you binded assets and code together to implement gameplay.
+
+Today, that binding function has become the main focus of generalized multipurpose game editors integrated into modern 3D game engines Unity, Unreal, and Godot. The game editor is where artists and coders do their work too, it's no longer reserved solely for the level designer. 
+
+In fact, these tools don't even have robust built-in 3D construction capability anymore. Industrial hyperspecialization meant level construction was now understood an art task, not a generalized design task -- prompting middleware engine providers to neglect construction tools. The continued lack of these tools perpetuates the cycle of sidelining level designers. 
+
+It's ironic that this tool design descends from level editor tools, yet level designers arguably can't really use them to do level design today. 
+
+![screenshot of the popular Unity v3.0 (2010) editor interface, and its total lack of built-in 3D tools beyond a transform gizmo](IMG327)
+

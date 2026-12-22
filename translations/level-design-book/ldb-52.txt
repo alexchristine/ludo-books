@@ -1,0 +1,113 @@
+<<<PAGE appendix/communities.md>>>
+# Communities
+
+links to level design communities, websites, discords, podcasts, blogs, social media
+
+## Find a level design community
+
+There are many benefits to joining a level design **community**:
+
+* help with design problems / troubleshooting tools
+* provide critical feedback for your work
+* motivation and encouragement
+
+## **Ideally, join a game-specific community** 
+
+A game specific community can offer focused help / experience, and they are much more likely to playtest your work and give good feedback. 
+
+     ***For game-specific level design communities, see the "Community" column in*** [***Tools***](L20)***.***
+
+![look at all these happy people sharing the same space; this too could be you if you join a level design community](IMG424)
+
+## G**eneralist level design communities**
+
+* [**#blocktober**](L615) is an annual internet tradition where level designers post [blockout](L4) screenshots on Twitter during the month of October. The most popular tweets usually come from AAA industry level designers posting blockouts of their work from famous commercial games.
+* [**MapCore**](L616) is one of the longest running active message boards for level design, and focuses mainly on Source Engine games (CS:GO, Team Fortress 2) but many members also regularly mod other games and use Unity and Unreal. Mix of modders and industry users.
+* [**The Design Den**](L617) is a Discord community for level designers founded by Ryan Smith.
+
+## Environment art communities
+
+* [**Polycount**](L618) is best for 3D environment artists, lighting artists, and anyone concerned more with the visual side of level design. Projects skew heavily towards Unreal Engine 4 scenes with Maya / Max / ZBrush / Blender know-how. No one here will ever playtest your project, but they will happily critique screenshots or video. Mix of students and industry users.
+* [**80 Level**](L619) features news, articles, and guides for game / film / VFX artists. It is often very technical and tool focused, usually focusing on pipeline and workflow with visual-oriented breakdowns of particular scenes or projects.
+* [**Beyond Extent**](L620) features interviews with environment artists, articles and guides, as well as a podcast. Like other CG art communities, it focuses on tools and techniques.
+
+## Theory, writing, criticism
+
+### Venues / publications
+
+* [**GDC Level Design Summit**](L621) (formerly Level Design Workshop, Level Design In A Day) is a full day of talks from industry and indie level designers every year. After many years it has found a medium-sized audience at GDC. Unfortunately there's no convenient list of past sessions, but maybe we'll put that together someday. \
+       *Open submissions every summer / autumn.*
+* [**Heterotopias**](L622) is probably the premier level design criticism publication at the moment, featuring short blog posts as well as long-form features and interviews. \
+       *Commissions and pitches year-round, pays writers.*
+* [**Rock Paper Shotgun**](L623) has hosted several design-focused series, such as [What Works and Why](L624) (game design breakdowns), [The Mechanic](L625) (more game design breakdowns) and [Level With Me](L626) (interviews with level designers). \
+       *Commissions and pitches year-round, pays writers.* 
+
+![GDC is the main venue for industry level design knowledge; video still from GDC 2015 "Transitioning from Linear to Open World Design with Sunset Overdrive" by Liz England (Insomniac Games)](IMG425)
+
+### Blogs / streams / podcasts
+
+* [**The Architectural Imagination**](L627) is a free Harvard-branded online course about architectural theory and history that runs every year, popular among industry level designers for its conceptual focus.
+* [**Steve Lee**](L628) makes videos about his experience as AAA level designer and gives advice for level design portfolios and resources.
+* [**Iuliu-Cosmin Oniscu**](L629) writes posts about open world AAA production and encounter systems, usually with a Ubisoft-like approach.
+* [**Andrew Yoder**](L630) blogs about encounter design and multiplayer level design. He also uploads occasional level design video commentaries on [his YouTube channel](L631).
+* [**JP LeBreton**](L632) streams [WAD Wednesdays](L633), playing a few randomly chosen Doom levels each week.
+* [**Level Design Podcast**](L634) is a podcast hosted by Mark Drew, Jonathan Wilson, Valentina Chrysostomou, and Rob McLachlan. 
+* [**Level Design Lobby**](L635) is a podcast hosted by Max Pears.
+* [**Game Maker's Toolkit (GMTK)**](L636) is a very popular game design analysis YouTube channel by Mark Brown. He often critiques levels and makes good points, but we want to caution you, he doesn't quite have the personal experience of actually working as a level designer.
+
+### Screenshot accounts
+
+Below are some fun Twitter accounts which exist solely to post screenshots of community levels; they're good to follow because seeing more levels will help you train your eye for level design, and it's fun to see what other people make.
+
+* [@Slipseer](L637) posts Quake 1 map screenshots
+* [@GoldsourceGold](L638) posts GoldSrc (Half-Life 1 engine) map screenshots
+* [@WADb0t](L639) posts custom Doom WAD screenshots
+* [@dot\_\_UNR](L640) posts Unreal / Unreal Tournament 1999 map screenshots
+* [@Tf2Dot](L641) posts Team Fortress 2 community map screenshots
+* [@TaffingAbout](L642) posts Thief and Thief 2 fan mission screenshots.
+* [@dot\_bsp](L643) the original level design screenshot account (?) posts GoldSrc screenshots (on hiatus as of 2019)
+
+<<<PAGE appendix/about.md>>>
+# About this book / authors
+
+about this book project, its authors, and any credits
+
+The Level Design Book is a free nonprofit project run by volunteers.
+
+## About this book
+
+Level design is a bit of a dying art. Modern industrial workflows and the popularity of procedurally generated content mean that level design, as traditionally understood in the 1990s, feels increasingly less relevant to contemporary game genres and trends.
+
+And yet, many games (and companies) still need level designers -- and today's beginner level designers don't have any good learning resources to use. 
+
+The past generation of level designers came of age in the 1990s / 2000s, benefiting immensely from the unique bespoke online level design communities of Web 1.5 -- easily sharing and building knowledge with peers. Today, all that knowledge is much less accessible and discoverable. The entire internet has been commodified into a handful of all-purpose social media networks, and search engines have generally become much worse / less helpful.
+
+There are many ways out of a dark age, but here we're going to try a renaissance model and revive the old ways: write words on a page *(and edit these words!!),* hand-curate links, and centralize information on an independent website external to a social network.
+
+### Roadmap
+
+* Stage 1: write a book with solid text, links, and illustrations; good coverage on all topics
+* Stage 2: transform into a living book; follow inspirations like Nature of Code and Book of Shaders, which offer design tools and exercises within the text itself
+  * build a simple web embeddable 3D level design tool with blockout, playtest, and basic game elements
+  * interactive examples
+* Stage 3: ???
+
+## About the authors
+
+### Core authors / editors
+
+*These people have written the bulk of the text in this book, and collectively edit contributions.*
+
+Robert Yang is the founder of this project. As an indie game developer, he is most well-known for his Radiator games about sexuality and intimacy. In the past, he also contributed levels to projects like Black Mesa Source, and conducted interviews with level designers for Rock Paper Shotgun. (<https://debacle.us>)
+
+### Contributors
+
+*These people have contributed substantial research, writing, or assets to the book.*
+
+[Andrew Yoder](L644) has worked on Paladins and Warframe, and specializes in multiplayer social spaces and combat design.
+
+### Additional credits
+
+The Level Design Book logo is made of icons from The Noun Project by [Maxim Kulikov](L645) and [Priyanka](L646).
+
+And generally, much of the material from this book comes from many different authors. We strongly believe in the importance of crediting, and we attempt to cite and link back as much as possible. All this attributed content belongs to these respective creators.

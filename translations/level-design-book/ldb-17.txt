@@ -1,0 +1,306 @@
+<<<PAGE process/blockout.md (tiếp)>>>
+## Why build a blockout?
+
+A **blockout** (also **blockmesh** or **graybox**) is a 3D rough draft level built with simple 3D shapes, but without any details or polished art assets. 
+
+The goal is to prototype, test, and adjust the foundational shapes of the level.
+
+In the image below, notice the differences between the blockout version and the final shipped version. A shape might start as a gray block -- then after months of [playtesting](L5) and [art passing](L8), the block becomes a stack of barrels... or maybe gets deleted entirely.
+
+![comparison of blockout vs final art-pass for "Docks" in Call of Duty: Modern Warfare (2019) by Brian Baker ](IMG150)
+
+Blockouts **support experimentation**. 
+
+It is "cheap" to delete or rebuild some rough blockout geometry, but throwing away finalized [art passed](L8) work is "expensive" and wasteful. 
+
+When you are not confident about the level structure, it is best to keep it "cheap" until it is ready to become "expensive."
+
+You can't playtest a design document or a layout sketch, **but you can playtest a blockout** and evaluate its [flow](L10), [balance](L6), [encounter design](L7), and [metrics](L25). This is the design phase when you finally start to discover whether the ideas will work or not. The blockout is just the beginning.
+
+> *"... If we consider that \[Neon White] shipped with over 100 levels, the team made “double” that amount in scrapped levels, and \[the level] Smackdown alone had more than 50 changes made to it, we’re faced with thousands of tweaks and redesigns throughout the entire game. \[...] Three years later, Smackdown is complete."*
+>
+> *-- from* [*How A Neon White Level Is Made*](L176) *by Blake Hester, Game Informer #350*
+
+![early blockout of "Smackdown" in Neon White (2022) by Ben Esposito, Russell Honor, and Carter Piccollo [(via Game Informer)](L176)](IMG149)
+
+
+<<<PAGE process/blockout.md (tiếp)>>>
+## Key concepts
+
+When blocking out, consider these aspects:
+
+* [**Massing**](L13) is the general sense of volume and weight conveyed by the shapes.
+  * *Is this structure thick / heavy, or thin / light? What kind of place is this?*
+  * [Landscapes](L83) need special consideration.
+  * [Composition](L26) is currently over-emphasized in level design culture today.
+* [**Metrics**](L25) are the general scale, dimensions, and proportions of the level. 
+  * *Is this area too big or small? Can the player fit in this room?*
+  * examples of useful measurements: [Doom metrics](L109), [Quake metrics](L110) 
+* [**Wayfinding**](L11) is the player's navigation process for learning the map structure.
+  * *How to help the player find the* [*critical path*](L14) */ level exit? Does the player feel too lost?*
+* [**Playtesting**](L5) is when you run an experiment to see if the level meets its design goals.
+  * *Can most players complete the level? Do the* [*encounters*](L7) *work? Is it* [*balanced*](L6)*?*
+  * Playtesting is really important. This is the whole point of making a blockout.
+
+{% embed url="<https://www.youtube.com/watch?v=5Cv30vCgPso>" %}
+example blockout video - ["Uncharted: The Lost Legacy - Train Level Early Prototype" ](L177)by Matthew Gallant
+{% endembed %}
+
+
+<<<PAGE process/blockout.md (tiếp)>>>
+## Construction methods
+
+There are five common 3D level construction methods in games:
+
+* **Primitives:** arrange simple basic shapes like cubes and boxes.
+* **Brushes / modeling:** construct 3D shapes in the level editor.
+* **Modular kit:** connect pre-made pieces together, like Lego.
+* **Sculpting:** "paint" organic 3D shapes, useful for landscapes.
+* **Splines:** create math curves that procedurally generate geometry
+
+### Primitives
+
+**Primitives** are simple 3D shapes, like the default gray cubes and boxes built into a game editor. 
+
+Move / rotate / scale the shapes. Arrange them together, stack them on top of each other, make more complex groups of shapes. 
+
+This is a surprisingly powerful blockout method. You can always use this method in any 3D engine or tool, but you'll hit limitations with blocking out anything beyond simple boxy buildings. 
+
+<details>
+
+<summary>Advice for blocking out with primitives...</summary>
+
+Pay attention to [**metrics**](L25)**,** establishing scale is tricky.
+
+To make a **ramp**: make a long wide thin cube, then rotate to slope downward. To make **stairs**: avoid suffering and just make a ramp instead
+
+To make a **doorway:** leave a gap between two walls, no door frame. To make a **window:** make doorway-like gap, then fill in with a short waist-height wall
+
+</details>
+
+![dimensional massing diagram by Francis Ching, from "Architecture: Form, Space, and Order"](IMG151)
+
+### Brushes / modeling
+
+**Brushes** are simple low polygon 3D shapes modeled in the level editor. 
+
+This was the main level construction method across the industry from 1990s-2000s. 
+
+We strongly recommend this method because it offers the most control and handmade feel, but unfortunately most modern game engines often have poor brush modeling tools. It can be tricky to figure out a workflow here.
+
+<details>
+
+<summary>Advice for blocking out with brushes / low poly...</summary>
+
+Use a **3D modeling tool** that emphasizes low poly geometry.
+
+* Unity: [ProBuilder](L178) is OK, but [SabreCSG](L179) / [RealtimeCSG](L180) are more focused
+* Unreal: use [CubeGrid](L181) + [Modeling Tools](L182) (or [Mesh Tool](L183))
+* if the engine can use .MAP or .BSP files, use [TrenchBroom](L184)
+
+Use a **big coarse grid size** based on [metrics](L25), specifically *player width.*
+
+* [Doom](L109) or [Quake](L110): 32u wide player = set grid to 32 or 64
+* Unity: 1m wide player = set grid to 1 or 2
+* Unreal: 60uu wide player = set grid to 50 / 100, or 64 / 128
+
+</details>
+
+![simple 3D modeling with "brushes" in TrenchBroom; GIF demonstration by Benoit "Bal" Stordeur](IMG152)
+
+### Modular kit
+
+Snap together pre-made pieces of architecture from a kit of **modular parts**. 
+
+However, if the kit is badly designed or poorly configured, it'll be hard to use. If you're a beginner, you probably shouldn't try to make your own kit -- just download one instead.
+
+    *For more on planning, measuring, and constructing modular kits, see* [*Modular kit design*](L128)*.*
+
+    *For links to download free modular prototyping kits, see* [*Resources.*](L21)
+
+<details>
+
+<summary>Advice for blocking out with modular kit...</summary>
+
+**Configure the Grid and turn on Grid Snapping** (how-to: [Unity](L185), [Unreal](L186))
+
+* use a large coarse grid based on module size
+* e.g. if wall modules are 5m wide, then set grid to 5
+
+**Use vertex snapping** to align modules precisely (how-to: [Unity](L187), [Unreal](L188))
+
+Just **download a pre-made kit.**
+
+</details>
+
+!["graybox" blockout modular kit used for prototyping levels in Skyrim, image by Joel Burgess](IMG153)
+
+### Sculpting
+
+Most modern engines have a **sculpting tool** that lets you paint and deform a flat plane. 
+
+We use this only for making big smooth shapes like terrain and landscapes; it's bad for hard surfaces like buildings.
+
+But if landscapes are central to a project, there's no way to avoid sculpting.
+
+    *For more on sculpting and designing terrain, see* [*Landscape*](L83)*.*
+
+<details>
+
+<summary>Advice for blocking out with a sculpt...</summary>
+
+**Sculpting is often a distraction for beginners.** Making a mountain with a single click is so fun and empowering that you'll forget to do any level design. Be careful! Don't let sculpting tools seduce you!
+
+**Use a large brush size** and focus on big core shapes first.
+
+**Define ground planes** with the [Set Height (Unity)](L189) or [Flatten Target (Unreal)](L190) brush
+
+**Sculpt slopes as stepped terraces** to define the gradient, then smooth it.
+
+**Avoid erosion / auto-generator tools,** you need control over the design.
+
+</details>
+
+![sculpting landscapes for the "Nagrand" region in World of Warcraft: Legion](IMG154)
+
+### Splines
+
+**Splines** are invisible curves that generate geometry along the path. 
+
+These curves are also *non-destructive*; you can adjust a spline at any point and regenerate its geometry.
+
+A spline is ideal for blocking out curvy linear forms like roads or rivers, where it can also automatically deform the surrounding landscape. 
+
+It's also possible to generate non-linear areas and buildings with splines too, but this type of workflow isn't common and usually requires custom tooling.
+
+<details>
+
+<summary>Advice for blocking out with splines...</summary>
+
+Like sculpting, **splines are often a distraction for beginners.** Playing with splines is so fun that you'll forget to do any level design. Don't let splines seduce you!
+
+**Spline tooling varies.** They became common only in the mid 2010s. Unreal has excellent built-in support for [Blueprint Splines](L191). Unity users are less lucky and have to try various plugins like [SplineMesh](L192) or [code your own splines](L193).
+
+**Splines aren't magic.** If you want to make anything more complicated than roads, rivers, or bridges, it will usually require custom tooling and a lot of art support.
+
+</details>
+
+![animated GIF of a procedurally generated bridge defined with a spline in Unreal Engine 4; by Peter Severud (via Artstation)](IMG155)
+
+{% hint style="warning" %}
+**Why not use a 3D art tool like Blender, Maya, Max, or SketchUp to blockout?**
+
+People debate thi&#x73;**.** Here's our take: 3D art tools don't let you tune gameplay, collision, encounters, or items. Playtests become slower and less frequent.
+
+*Example: on an unnamed AAA game, moving a rock requires a multi-step hour-long process: (1) load debug build, (2) find which file has the object, (3) open Maya, (4) edit file, (5) recompile game, (6) load debug build again to confirm change.*
+{% endhint %}
+
+
+<<<PAGE process/blockout.md (tiếp)>>>
+## How to blockout
+
+Here's a general process. If you're a beginner, or you're at the start of a new project, try to do everything. You will gradually personalize your own process and style.
+
+1. **Sketch layout**
+2. **Add ground plane, scale figures, walls**
+3. **Playtest**
+4. **Diverge, iterate, and playtest again**
+5. **Repeat step 4 until done**
+
+### **1. S**ketch [layout](L3)
+
+It can be difficult to blockout without any plan, especially for beginners. Even a simple scribble can help a lot.
+
+Look at the layout sketches below. The left sketch emphasizes the scale of each space, the middle sketch focuses on the relationships between the areas, while the right sketch is a more detailed floor plan drawing. Any of these sketches can work, any of them can help you plan a blockout. 
+
+Just draw something!
+
+![example: three similar but different layout drawing styles that can maybe help you plan the blockout... any of these are fine to get you started, JUST DRAW SOMETHING](IMG156)
+
+### 2. Add ground plane, scale figures, and walls
+
+**Create a ground plane** (or a big flat cube) near the center of the 3D space (0, 0, 0). 
+
+Use a light-colored gridded prototyping texture so that you can visually estimate sizes and scales. This floor object will help "ground" the rest of the level geometry, providing a horizon line and context for everything else to rest upon.
+
+**Add a player-humanoid scale figure** to help establish scale. 
+
+If you don't have any humanoid assets, create a roughly human-shaped block to serve as a placeholder. The scale figure helps establish consistency and clearance for the player.
+
+    *For more on common hallway / wall sizes and humanoid dimensions, see* [*Metrics*](L25)*.* 
+
+    *For links to free prototyping and blockout textures, see* [*Resources*](L194)*.*
+
+![example: a gray ground plane with a yellow scale figure standing on it](IMG157)
+
+**Build a wall segment** that's approximately **150-200% as tall as the scale figure**.
+
+If you're working in a modern game engine, sizes don't have to be exact -- the sense of proportion is most important to establish here. 
+
+If you are blocking out with a [modular kit](L128), just place a standard wall module next to the figure.
+
+**Texture the wall with a different color** from the ground plane. Color and brightness provide important context for understanding what the space is made of, and how these various floor and wall planes relate to each other. If you are afraid of colors affecting your blockout too much, then at least use textures with different shades of gray.
+
+![example: added a white wall segment that's twice the height of the scale figure](IMG158)
+
+**Copy & paste wall segments** to build up more space until you have at least one room or hallway. Some tools feature special "duplicate" or "clone" commands: in Hammer, hold Shift and drag the brush; in UE4, hold Ctrl+Shift and drag the wall object.
+
+Intersections are OK. Messy is OK.
+
+To make a doorway or window, just leave a gap between wall segments, and fill it in later. Entryways and hallways should be at least twice as wide as the scale figure.
+
+![example: copy-and-pasted / duplicated more wall segments, based on the first wall ](IMG159)
+
+### 3. Playtest
+
+**Do a simple self-playtest:** **walk around the space, within the game engine, with full player gravity, collision, and speed.** 
+
+The purpose of the blockout is to experiment. To verify the results of the experiment, you must test the prototype. *Do NOT just fly around in the editor view,* that won't help you imagine the player experience.
+
+* [**Massing**](L13)**.** Do the level's shapes make sense? Is it confusing to look at?
+* [**Metrics**](L25)**.** Does the player fit through every door and passage? Do the stairs / ramps work? Can the player jump where they're supposed to jump?
+* [**Flow**](L10)**.** Does movement feel slow or fast, smooth or complex? What type of movement is ideal for your intended design goals?
+
+![example GIF: walking around the half-built space in the game engine, playtesting as soon as possible](IMG160)
+
+### 4. Diverge and iterate
+
+**Diverge from original plans and respond to the playtest.**
+
+99% of the time, your blockout will not survive a playtest. Rooms will feel awkward, doorways too narrow, the layout too confusing. But this is exactly why we blockout! 
+
+Want to rebuild huge sections of your blockout? *Go for it.* Want to delete an entire room? *Do it.* Need to split a courtyard into two smaller areas? *You have permission.* 
+
+![example: following a layout sketch, more areas blocked out with more scale figures](IMG161)
+
+Keep an open mind about what your playtests and walkarounds are telling you. 
+
+**Continue adding new scale figures, walls, and floors.**
+
+**Then playtest again.**
+
+![example GIF: the original blockout felt too cramped, so what if we widened the space and deleted the walls?](IMG162)
+
+### 5. Continue iterating
+
+Keep an open mind and continue this cycle of modification + playtesting. Continue developing the blockout. Build, then walk around in it, then modify, then playtest again... and repeat. This design process is called **iteration**, because we are making new *iterations* that build off of the strengths of the previous version. 
+
+As you gradually build more and more of the level, it may surprise you how much it changes over time. Let the map surprise you.
+
+![](IMG163)
+
+
+<<<PAGE process/blockout.md (tiếp)>>>
+## Common blockout problems
+
+* **(most common) My blockout feels too small / too big.**
+  * Use more scale figures during construction.
+  * Playtest more often and catch scaling problems sooner.
+  * Too big? Delete unnecessary rooms and compress what's left.
+  * Too small? Expand outermost walls, then expand the center to fill up the new space.
+  * Or delete everything and rebuild. It's just a blockout.
+* **I have anxiety and stare at the empty level editor screen without making anything.**
+  * Sketch a layout drawing, and then try to follow that plan.
+  * Just blockout one simple room. You can always delete it later. The point is to get rid of the blank page. In drawing, this is "activating the canvas"; in writing, this is a ["shitty first draft."](L195)
+  * Do something else and return to the blockout later.
+

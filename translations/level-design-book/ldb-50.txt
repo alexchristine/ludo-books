@@ -1,0 +1,96 @@
+<<<PAGE appendix/resources/talks.md>>>
+# Recommended talks
+
+List / archive of level design talks and presentations, with links to videos and slides
+
+Below, we recommend level design talks that are: (1) from experienced designers, (2) aimed at other level designers, (3) free to access.
+
+{% hint style="info" %}
+*If it's not here, that doesn't mean it's bad. For example, GDC paywalls talks for 2 years, so many recent talks aren't here.*
+{% endhint %}
+
+Talks are grouped by topic, more recent at the top. ⭐ = especially influential / famous
+
+* [**General level design talks**](#general-level-design-linear-design-talks)
+* [**Combat / encounter design talks**](#combat-encounter-design-talks)
+* [**Non-linear / sandbox / open world design talks**](#non-linear-sandbox-open-world-design-talks)
+
+## General level design talks
+
+     *see also:* [*How to make a level*](L16)
+
+<table data-full-width="false"><thead><tr><th width="296">Talk Name</th><th width="74">Year</th><th width="288">Talk Description</th><th width="260" data-type="files">Slides PDF</th></tr></thead><tbody><tr><td><strong>Designing the Museum Flashback: 'The Last of Us Part II'</strong> (<a href="https://www.youtube.com/watch?v=4vQ_HGUtZmk">YouTube</a>, <a href="https://gdcvault.com/play/1027964/Level-Design-Summit-Designing-the">GDC Vault</a>)</td><td>2022</td><td>by Evan Hill; <a href="https://book.leveldesignbook.com/process/env-art/storytelling.md">storytelling</a> and <a href="https://book.leveldesignbook.com/process/preproduction/pacing.md">pacing</a> for a walking sim level, and an overview of the level production process at Naughty Dog.</td><td><a href="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2Fn1jJoOBDuiwMMcxSXUFF%2FGDC2022_MuseumFlashback_EvanHill.pdf?alt=media&token=bfd442bc-f7f1-4cae-a407-d90b98ac2d28">LastOfUsMuseum_EvanHill.pdf</a></td></tr><tr><td><strong>Just Me &#x26; My Pitch: The Confused Art of Showing a Layout</strong> (<a href="https://gdcvault.com/play/1027998/Level-Design-Summit-Just-Me">GDC Vault</a>)</td><td>2022</td><td>by Simon-Albert Boudreault; abstract production process theory for iterating on <a href="https://book.leveldesignbook.com/process/layout.md">layouts</a>, how to run a design meeting.</td><td><a href="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2FZ6fA2jcGPzPtGsZASTwG%2FGDC2022_JustMeAndMyPitch_Boudreault.pdf?alt=media&token=403bba80-68bd-4626-892b-72313985ef02">JustMeAndMyPitch_Boudreault.pdf</a></td></tr><tr><td>⭐ <strong>Modular Level Design of Fallout 4</strong> (<a href="https://www.youtube.com/watch?v=QBAM27YbKZg">YouTube</a>, <a href="https://gdcvault.com/play/1023202/-Fallout-4-s-Modular">GDC Vault</a>)</td><td>2016</td><td>by Joel Burgess and Nathan Purkeypile; an authoritative primer to <a href="https://book.leveldesignbook.com/process/blockout/metrics/modular.md">modular kit design</a>, essential for environment artists.</td><td><a href="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2F6AoGljf7W6cWD6MiJyl2%2FGDC2016_Fallout4Modular_BurgessPurkeypile.pdf?alt=media&token=c903f1c2-81eb-4d71-83b3-ce9f2a992406">Fallout4Modular_BurgessPurkeypile.pdf</a></td></tr><tr><td><strong>Wayfinding and Storytelling</strong> (<a href="https://gdcvault.com/play/1022117/Level-Design-in-a-Day">GDC Vault</a>)</td><td>2015</td><td>by Brendon Chung; <a href="https://book.leveldesignbook.com/process/blockout/wayfinding.md">wayfinding</a> and <a href="https://book.leveldesignbook.com/process/env-art/storytelling.md">storytelling</a>, but maybe more about <a href="https://book.leveldesignbook.com/process/layout/flow.md">flow</a>. Lots of videos, slides not recommended.</td><td><a href="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2FWeDcQoZf70LsazAJ5qhs%2FGDC2015_WayfindingStorytelling_BrendonChung.pdf?alt=media&token=efd4f795-4887-45bb-8356-ae46fa8f13e8">WayfindingStorytelling_BrendonChung.pdf</a></td></tr><tr><td>⭐ <strong>Everything I Learned About Level Design I Learned from Disneyland</strong> (<a href="https://gdcvault.com/play/1305/Everything-I-Learned-About-Level">GDC Vault</a>)</td><td>2009</td><td>by Scott Rogers; the original theme park level design talk. Despite its influence, we disagree with much of it, see: <a href="https://book.leveldesignbook.com/studies/irl/disneyland.md">Disneyland</a>.</td><td></td></tr></tbody></table>
+
+## Combat / encounter design talks
+
+     *see also:* [*Combat*](L29)
+
+<table data-full-width="false"><thead><tr><th width="288">Talk Name</th><th width="71">Year</th><th width="288">Talk Description</th><th width="260" data-type="files">Slides PDF</th></tr></thead><tbody><tr><td><strong>Creating Conflict: Combat Design for AAA Action Games</strong> (<a href="https://gdcvault.com/play/1023860/Creating-Conflict-Combat-Design-for">GDC Vault</a>)</td><td>2016</td><td>by Michael Barclay, Pete Ellis, Sam Howels; three talks on combat <a href="https://book.leveldesignbook.com/process/preproduction/pacing.md">pacing</a>, <a href="https://book.leveldesignbook.com/process/combat/encounter.md">encounter design</a>, and open world combat.</td><td><a href="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2FwESGELTFh3bvVepmczec%2FGDC2016e_CreatingConflictCombat_BarclayHowelsEllis.pdf?alt=media&token=37201746-1df2-4dde-bb7c-63d807a9887c">CreatingConflictCombat_BarclayHowelsEllis.pdf</a></td></tr><tr><td><strong>Community Level Design for Competitive CS:GO</strong> (<a href="https://www.youtube.com/watch?v=ocqmuBq4Ts4">YouTube (2014)</a>, <a href="https://gdcvault.com/play/1021868/Community-Level-Design-for-Competitive">GDC Vault</a>, <a href="https://archive.org/details/GDC2015Garozzo">Archive.org</a>)</td><td>2015</td><td>by Shawn "FMPONE" Snelling and Sal "Volcano" Garozzo; sightlines and readability in PvP maps for Counter-Strike.</td><td><a href="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2FMBSI3YYkCaAcUQ9gVvDF%2FCompetitiveCSGO_GarozzoSnelling.pdf?alt=media&token=80dd4152-8a00-4648-bda3-58ffdd72c97a">CompetitiveCSGO_GarozzoSnelling.pdf</a></td></tr><tr><td>⭐ <strong>Design in Detail: Changing the Time Between Shots for the Sniper Rifle from 0.5 to 0.7 Seconds for Halo 3</strong> (<a href="https://www.youtube.com/watch?v=8YJ53skc-k4">YouTube</a>, <a href="https://gdcvault.com/play/1012211/Design-in-Detail-Changing-the">GDC Vault</a>)</td><td>2010</td><td>by Jaime Griesemer; influential <a href="https://book.leveldesignbook.com/process/combat/balance.md">balance</a> and tuning workflow talk, not directly about level design but still relevant to any combat game. See also: <a href="https://book.leveldesignbook.com/studies/mp/chill-out.md">Chill Out</a>.</td><td><a href="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2FBP1yp5mVWX2pNIElPApK%2FDesignInDetailSniperHalo_Griesemer.pdf?alt=media&token=b26260b2-64bb-415f-a703-1495836471d6">DesignInDetailSniperHalo_Griesemer.pdf</a></td></tr></tbody></table>
+
+## Non-linear / sandbox / open world design talks
+
+<table data-full-width="false"><thead><tr><th width="288">Talk Name</th><th width="71">Year</th><th width="288">Talk Description</th><th width="260" data-type="files">Slides PDF</th></tr></thead><tbody><tr><td><strong>Designing Radically Non-Linear Single Player Levels</strong> (<a href="https://www.youtube.com/watch?v=CTBor4rhnQs">YouTube</a>, <a href="https://gdcvault.com/play/1025883/Level-Design-Workshop-Designing-Radically">GDC Vault</a>)</td><td>2019</td><td>by Aubrey Serr; affordance theory for systemic non-linear sandbox <a href="https://book.leveldesignbook.com/process/layout.md">layouts </a>via immersive sim examples.</td><td><a href="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2Fsjw1Wjyj3RBJm9rNc8Cj%2FGDC2019_AubreySerr_RadicallyNonlinear.pdf?alt=media&token=9cc95337-f794-475f-8f9d-6a2068a3eb4b">RadicallyNonlinear_AubreySerr.pdf</a></td></tr><tr><td><strong>'Hitman' Levels as Social Spaces: The Social Anthropology of Level Design</strong> (<a href="https://www.youtube.com/watch?v=SpRJuinc9AM">YouTube</a>, <a href="https://www.gdcvault.com/play/1025879/Level-Design-Workshop-Hitman-Levels">GDC Vault</a>)</td><td>2019</td><td>by Mette Podenphant Andersen; <a href="https://book.leveldesignbook.com/process/layout.md">layouts</a> for non-linear sandbox maps in Hitman 2 (2018) as sociological spaces.</td><td><a href="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2F3R2CzUcZ6rdk8MSwBbe2%2FGDC2019_MettePodenphantAndersen_HitmanSocial.pdf?alt=media&token=f1173881-161e-4319-b0bd-fb3986839b47">HitmanSocial_MettePodenphantAndersen.pdf</a></td></tr><tr><td><strong>'Mooncrash': Resetting the Immersive Simulation</strong> (<a href="https://www.youtube.com/watch?v=rXm5zCdiNT0">YouTube</a>, <a href="https://gdcvault.com/play/1025732/-Mooncrash-Resetting-the-Immersive">GDC Vault</a>)</td><td>2019</td><td>by Rich Wilson; <a href="https://book.leveldesignbook.com/process/preproduction/pacing.md">pacing</a> and progression for Prey (2017) DLC adapting the immersive sim into a semi-proc-gen roguelike.</td><td><a href="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2FWfnTsAbNdgo1A92lGe4U%2FGDC2019_Mooncrash_RichWilson.pdf?alt=media&token=90d4c1b9-6506-4939-b120-1b01cf2fff7d">Mooncrash_RichWilson.pdf</a></td></tr><tr><td><strong>Level Design in 'Hitman': Guiding Players in a Non-Linear Sandbox</strong> (<a href="https://www.youtube.com/watch?v=hc8_W2PERZE">YouTube</a>, <a href="https://gdcvault.com/play/1023849/Level-Design-in-HITMAN-Guiding">GDC Vault</a>)</td><td>2016</td><td>by Mette Podenphant Andersen and Jacob Mikkelsen; tutorial and <a href="https://book.leveldesignbook.com/process/blockout/wayfinding.md">wayfinding </a>for Hitman 1 (2016) Paris chateau level.</td><td><a href="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2FdljRtpSC6bttmjA4eLpx%2FGDC2016_HitmanGuiding_AndersenMikkelsen.pdf?alt=media&token=90573cfb-4cc2-4bcd-b185-e025416f810b">HitmanGuiding_AndersenMikkelsen.pdf</a></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table>
+
+## See also
+
+* [GDC Extras archive at Archive.org](L520)
+* [YouTube playlist: NYU Practice talks](L521)
+
+<<<PAGE appendix/resources/books.md>>>
+# Recommended books
+
+Recommended level design books... other than this one
+
+As discussed in the [introduction](L522), remember that there's different types of level design. Thus, there's different types of level design books.
+
+* **We generally don't recommend any pre-2000s level design book.** A lot has changed in 20+ years. The game industry and culture is very different, not to mention the tools, workflow, and language.
+* As discussed on our [license / copyright](L15) page, **we generally avoid including content from other level design books.** **You should borrow / buy these books yourself.**
+
+## Generalist level design books
+
+Generalist books approach level design as one aspect of a much larger design problem. These types of books are usually written by academics who have studied this topic from multiple angles. 
+
+If you are more of a big picture type of thinker, or if you're suspicious of the game industry, then these are the books for you. 
+
+However, zooming-out also means missing out on more specific technical details. This philosophical focus can feel unhelpful for beginners wrestling with a level editor.
+
+* [***An Architectural Approach to Level Design***](L523) *(2014)* by Christopher Totten is a theory-heavy generalist level design textbook. Totten connects a lot of core architecture education (basic drafting, parti, prospect and refuge, etc.) to some game examples. A good roundup of conceptual design theory.
+* [***Level Design: Processes And Experiences*** ](L524)*(2017)* edited by Christopher Totten is a collection of case studies covering many level design topics from a variety of academics, critics, and devs. This diverse survey is useful for gauging our collective understanding of level design, but all these different contexts vary greatly in aim and approach. What does a Yakuza player's personal essay have in common with a research overview of PCG methods? An interesting question, though the answer won't readily apply to beginners.
+* [***A Game Design Vocabulary***](L525) *(2014)* by Anna Anthropy and Naomi Clark is a robust all-in-one introductory game design textbook with streamlined game design language and several good chapters relating to platformer level design. Probably the best 2D level design book. Great for a junior high / high school / teenager with an interest in game or level design but who might not know where to start.
+
+## Industry level design books
+
+Industry books are written by working level designers who have shipped some 3D AAA action shooter games. They tend to have a narrower focus than generalist academics, zooming-in on specific techniques and situations. For beginners, this will seem better than non-industry academic philosophers.
+
+To become this specific, there is a price -- these books must make a lot of assumptions about genre and audience, and they rarely imagine any larger overarching theory. It often reads like a pile of random do's and don'ts. But if your creative goals match the industry's, then you'll find a lot of useful advice here.
+
+* [***Hows and Whys of Level Design***](L526) *(2008)* by Sjoerd "Hourences" De Jong is among the best 3D level design books available, though some of it has aged poorly since 15+ years ago. Yet De Jong is an experienced industry developer who has built lots of 3D levels, and much of that work experience reflects his straightforward advice and examples. Given the book's age, familiarize yourself with the [history of the level designer](L2), or else De Jong's golden age fascination with low poly construction might not make sense.
+* [***Let's Design: Combat***](L527) *(2020)* by Max Pears is maybe the first (and only) encounter design book ever, with lots of diagrams with cute cartoon illustrations. However, note that Pears assumes you're not just making a shooter, but a fairly specific military-themed shooter with specific enemy types and weapons, etc. Still, he offers a lot of useful language and patterns for combat games.
+* [**Building Game Worlds** (coming in 2023+?)](L528) by Tommy Norberg is an upcoming level design book based on [his popular level design tweets](L529). Honestly, we think the image-heavy format isn't the best, often oversimplifying player psychology and flattening nuance. Regardless, lots of people benefit from his advice and insight, so it's hard to ignore his influential perspective.
+
+## Game reference books / art books
+
+Prestige AAA release often feature companion "art books" which show lots of process images and asset breakdowns from production, for a "behind the scenes" look and feel. These books tend to focus on environment art, with lots of concept art and asset breakdowns.
+
+* [***Half-Life 2: Raising the Bar***](L530) *(2004)* by David Hodgson is perhaps the most celebrated game art book of all time. Back in the 2000s when Valve still regularly made single player games with great craft and secrecy, this book offered a rare look into Valve's history and archives. Today it's a bit sad to read; it's a record of a golden age long past, when Valve was an inspiring design leader rather than just our benevolent landlord.
+* [***The Art of Dishonored 2***](L531) *(2016)* by Ian Tucker follows Valve's torchbearer Arkane Studios and their highly involved creative process. Arkane is one of the last AAA studios still making prestige single player story-shooter games with golden age level design sensibilities, and many level designers still look up to them.
+* [***Virtual Cities: An Atlas and Exploration of Video Game Cities***](L532) *(2020)* by Konstantinos Dimopoulos isn't an official artbook, but rather an urban planner's study of several video game cities, packaged as a virtual travel guide. Dimopoulos writes from the imagined perspective of a real world tourist, not a player nor a dev, so this is less of a behind-the-scenes thing and more of an extended [worldbuilding](L38) analysis.
+
+## Architecture books
+
+Understanding the basics of real world architecture is useful for level design.
+
+* [***101 Things I Learned in Architecture School***](L533) by Matthew Frederic is the classic architecture and fast design primer that most industry level designers have at least skimmed through. It's enough architecture education to talk at a party, and its brevity ensures you'll actually finish reading it. However, since it is so short, it doesn't actually study any specific buildings -- which is like studying literature without reading any books. This is good for an overview of concepts, but it won't give you any examples to practice applying those concepts.
+* [***Architecture: Form, Space and Order***](L534) by Francis Ching often gets assigned in first year university architecture courses, but it's still approachable enough for non-architects to engage. Ching's confident hand drawn examples urge the reader to focus on timeless fundamentals rather than flashy CAD aesthetics. There's a specificity and attention to actual buildings which is missing from Frederic's abbreviated approach. However, where Frederic will spell something out very clearly, Ching is more elusive and expects you to do more of the thinking yourself.
+* [***A Pattern Language: Towns, Buildings, Construction***](L174) by Christopher Alexander et al. is a famous architecture and urban design handbook that tries to detail good design principles for homes, neighborhoods, and cities. Rules like "bedrooms should have windows with daylight" or "every neighborhood needs a walkable market street with a local cafe." For level designers, the rules themselves are less important than Alexander's methodology: his vocabulary and grammar are a powerful way to describe and design a world, very useful for open world design and worldbuilding.
+
+### Architectural reference
+
+* Grammar of Architecture
+
+## To review\...
+
+* Generalist level design books try to understand it from many angles
+* Industry level design books focus on specific genres and styles
+* Architecture books offer a third perspective: what if you had to live in your levels, what if level design was thousands of years old?
+* Try to read everything, the future isn't just in one place

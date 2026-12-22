@@ -1,0 +1,116 @@
+<<<PAGE studies/irl/disneyland.md (tiếp)>>>
+## Prior level design analysis of Disneyland
+
+The GDC 2009 talk ["Everything I Learned About Level Design I Learned From Disneyland"](L456) by Scott Rogers is largely responsible for our industry's popular understanding of Disneyland. In his talk, Rogers focuses on a few core lessons with plenty of photographic examples:
+
+* [Pacing](L24): each Disneyland attraction presents several clear thematic beats as you progress through it.
+* [Wayfinding](L11): Disneyland organizes each themed area around a central "weenie", a large highly visible landmark with long sightlines that draws visitors toward it. Walt Disney called them weenies because he argued these "sausages" (landmarks) attracted "dogs" (visitors).
+* [Flow](L10): to give the illusion of freedom and encourage movement variation, paths often branch inconsequentially and always lead the visitors back to a critical path.
+* [Storytelling](L32): every attraction incorporates a consistent progression of architectural details, set dressing, and other environmental storytelling to immerse visitors as they wait in line for the ride.
+
+Disneyland's Main Street is known mainly as an example of [forced perspective](L457), creating an illusion of height with less space. Buildings along Main Street are built at 3⁄4 scale on the first level, then 5⁄8 on the second story, and 1⁄2 scale on the third—reducing the scale by 1⁄8 each level up.
+
+A more recent 2019 Full Indie Summit talk ["Put A Castle In the Middle - Design Lessons from Disneyland and Zelda"](L458) by Shane Neville emphasizes similar points: weenies, environmental storytelling, wide paths for exploration. Similar to Rogers, Neville is also a big Disney fan and takes Walt Disney's words as gospel.
+
+![weenie analysis slides from "Everything  Learned About Level Design I Learned from Disneyland" by Scott Rogers, GDC 2009 (https://mrbossdesign.blogspot.com/2009/03/everything-i-learned-about-game-design.html) ](IMG391)
+
+Now, their design points and assumptions aren't wrong. Many Disneyland visitors attend the park with the goal to glean lots of details and ride as many rides as possible, to be "guided" and explore a space. 
+
+However, as level designers, we know that our intent doesn't always translate to the reality of the player experience, and the design intent behind Disneyland should not be taken at face value either. Rogers and Neville make good points, but their passionate fan-love of Disneyland doesn't give the full picture.
+
+What if Disneyland isn't the best place to emulate? What if, in fact, it has problems and flaws? Even if Disneyland is successful, what if it isn't applicable to video games? 
+
+And if Disney's park design team is so talented, how can we reconcile that with the embarrassing failures of [California Adventure](L459) and [Euro Disney](L460) -- what if Disneyland was just a fluke? If Disney can't even reliably launch new theme parks, are these theme park design principles truly useful?
+
+{% embed url="<https://youtu.be/SFE8RlKlLCE?t=471>" %}
+"Defunctland" episode about "The Failure of Euro Disneyland" and how French audiences hated what was essentially a copy of the Anaheim park, even though it was "well-crafted"; detailed discussion of Euro Disney begins at 7:50 
+{% endembed %}
+
+
+<<<PAGE studies/irl/disneyland.md (tiếp)>>>
+## "You Have To Pay For The Public Life"
+
+The most famous piece of architectural criticism on Disneyland focuses on its larger social function within Southern California. Despite its marketing, Disneyland does not exist in a magical dimension completely detached from mundane human misery: it is located within Anaheim, California, a dense urbanized suburb in northern Orange County. We must understand Disneyland in relation to its surroundings.
+
+In his article ["You Have To Pay for the Public Life" (1966)](L461), postmodern architect [Charles Moore](L462)) begins with three observations:
+
+1. Most European cities, as well as many US east coast cities, follow a Mediterranean model with a large public square at its center -- open land that we all agree to set aside for communal public use. We imbue this space with a public importance, a "monumentality" that compels us to flock to that space and walk around.
+2. Californian cities don't have real urban centers. Downtown Los Angeles and San Francisco have relatively little foot traffic, least of all near their comparatively lifeless city halls. The closest thing to public monumental architecture in Los Angeles is the freeway interchange.
+3. Californians drive cars everywhere and "float" with little attachment to an urban center, which merges with Hollywood's promise of freedom. Artifice, fantasy, and performance sit at the center of Southern Californian culture. We can become anything we want.
+
+Moore then critiques public architecture across California, arguing that none of it actually anchors the public. But he also allows, in his own postmodern way, that maybe walking is overrated and driving everywhere is a helluva drug. He points to the [Santa Barbara County Courthouse's](L463) grand arch and strangely tall walls -- a drive through film set, fake architecture that succeeds at its intent. Californian civic architecture, at its best, breaks free from the European tradition while feeling more Spanish than Spain.
+
+![Santa Barbara Country "Courthouse" in 1965, photos by Charles Moore from "You Have To Pay For The Public Life"](IMG392)
+
+However, Moore argues that Californians actually do want to walk around in an urban center, and the proof of that is Disneyland. He was the first architect to write about it seriously, just 10 years after it opened:
+
+> "Disneyland, it appears, is enormously important and successful just because it recreates all the chances to respond to a public environment, which Los Angeles particularly no longer has. It allows play-acting, both to be watched and to be participated in, in a public sphere. In as unlikely a place as could be conceived, just off the Santa Ana Freeway, a little over an hour from the Los Angeles City Hall, in an unchartable sea of suburbia, Disney has created a place, indeed a whole public world, full of sequential occurrences, of big and little drama, full of hierarchies of importance and excitement, with opportunities to respond at the speed of rocketing bobsleds (or rocketing rockets, for all that) or of horse-drawn streetcars. An American Main Street of about 1910 is the principal theme, against which play fairy-tale fantasies, frontier adventure situations, jungles, and the world of tomorrow. And all this diversity, with unerring sensitivity, is keyed to the kind of participation without embarrassment which apparently at this point in our history we crave. \[...]
+>
+> No raw edges spoil the picture at Disneyland; everything is as immaculate as in the musical comedy villages that Hollywood has provided for our viewing pleasure for the last three generations. Nice looking, handsomely costumed young people sweep away the gum wrappers almost before they fall to the spotless pavement. Everything works, the way it doesn’t seem to any more in the world outside. 
+
+> As I write this, Berkeley, which was the proud recipient not long ago of a set of fountains in the middle of its main street, where interurbans once had run and cars since had Disneyland parked, has announced that the fountains are soon being turned off for good, since the chief public use developed for them so far has been to put detergent in them, and the city cannot afford constantly to clean the pipes. Life is not like that in Disneyland; it is much more real: fountains play, waterfalls splash, tiny bulbs light the trees at night, and everything is clean.
+
+![Main Street USA (left) and New Orleans Square (right) at Disneyland in 1966, photos by Charles Moore from "You Have To Pay For The Public Life"](IMG393)
+
+Moore argues that [Main Street, USA](L464) is the most important part of Disneyland because it mimics what Americans want to believe about themselves, while fairy tale themed Fantasyland is the weakest part because it feels too much like make-believe. The political fantasy is more powerful than the fantastical fantasy.
+
+Moore also reviewed various Disneyland rides in a follow-up book *The City Observed: Los Angeles—A Guide to Its Architecture and Landscapes (1984).* Here's what he said about The Haunted Mansion:
+
+> The Haunted Mansion is a badly flawed ride, if only for the smug and supercilious treatment it bestows on ghosts, just because they are dead. Even so, it is surely one of the most skillful, sophisticated and engrossing spatial sequences on the planet. It is useful to see the ride as a progression from outside the event, where the observer and the observed are at some distance, to the inside, where the observer, mind and body, has entered into the observed, so that it finally envelops him and even at the end makes an attempt to enter him.
+
+### Level design as privatization of public life
+
+More than fifty years later, Moore's central analysis still bears out. 
+
+Disneyland represents a civic promise that many Californians no longer expect from their local government. Disney can then charge middle class people for the privilege of roleplaying as if they didn't live in a failing city spiraling down in a crisis of declining public services and constant threat of drought. Clean sidewalks, functioning street fountains, and bright colors only feel remarkable when you live on a dirty sidewalk with broken fountains and peeling paint. 
+
+To escape misery, you just have to pay for a ticket. If you can afford it.
+
+Disneyland forces us to ask, what is ethical and socially-responsible level design? Who lives in our levels and what type of "public life" do our maps make possible? If levels are Disneylands, then what's the video game equivalent of the surrounding suburb Anaheim?
+
+![satellite map of Disneyland (center) in context to the surrounding city of Anaheim in 2021](IMG394)
+
+
+<<<PAGE studies/irl/disneyland.md (tiếp)>>>
+## Architecture of reassurance
+
+Subsequent architecture critics have since largely labored in Moore's shadow, either amplifying the social critique to condemn Disneyland's craven capitalism, or emphasizing the nihilistic postmodern attitude to embrace Disneyland as a bold future alongside beacons like Las Vegas.
+
+In 1997, the Canadian Center of Architecture ran an exhibition ["The Architecture of Reassurance: Building the Disney Theme Parks"](L465) curated by Karal Ann Marling which sought a third way -- to trace the history of the park's development, and maybe even measure some of its influence on American urbanism:
+
+> Primarily, Walt was dissatisfied with Los Angeles and with other American cities of his era, the 1940s and 1950s. He was dissatisfied because the American city, it seemed to him, had become an utterly chaotic environment: cars rocketing here and there, unplanned suburbs, no sense of visual coherence, no sense of safety and reassurance. Walt Disney was also interested, however, in theming. Specifically, he was interested in what the American city had been in the past, the frontier West, the life of the small town as he remembered it at the turning of the century. He was interested finally, I think, in creating a place where people could feel safe and reassured.
+>
+> We call this exhibition “The Architecture of Reassurance” because at every point in the design of Disney’s theme parks you feel safe, secure—you feel as though you know where you are in space.
+
+![photo of "Main Street U.S.A." installation with concept art and models, from "The Architecture of Reassurance" (1997) at CCA. https://www.cca.qc.ca/en/articles/issues/9/let-us-assure-you/32768/touring-the-architecture-of-reassurance](IMG395)
+
+Harvard Design Magazine writer Tom Vanderbilt outlined the exhibition's argument in ["It’s a Mall World After All: Disney, Design, and the American Dream"](L466), again focusing on Main Street:
+
+> Although “Main Street” is just one attraction of many in the theme parks, it was closest to Disney’s heart—it was based not on a Disney product but on Disney’s personal history and memories. It is also the attraction that most embodies “the architecture of reassurance”: all those architectural and environmental touches, ranging from harmonious color schemes to the absence of garbage (a Main Street “newspaper” was discontinued early on because the discarded copies were thought to clutter to the street) to the famous 5/8 building scale (which “made the street a toy,” as Disney put it), which work together to offer an accessible landscape where Disney and visitors alike could feel instantly “at home.” More Frank Capra than Frank Lloyd Wright, Disney’s Main Street is a populist paradise designed to make vacationers feel comfortable, not awed by the achievements of would-be fountainheads. \[...]
+>
+> \[...] “Main Street was aesthetically unthreatening,” writes Marling, “different, in that respect, from strip malls and real streets where every store battled with its neighbor in a disquieting cacophony of visual stimuli.” \[...] Disney was so wedded to his Main Street memory that he first tried to populate the place with the kinds of retailers one finds in a small town, rather than with the trinket vendors and fast-food outlets typical of amusement parks. “Disneyland struggled to maintain a tenant list of shoe stores and other specialized apparel shops not because people came to the park to buy loafers and underwear but because the Main Street Walt remembered used to have them,” Marling writes. But apparently visitors’ fantasies did not include buying goods available at home (and more and more in shopping malls, not on Main Street), so eventually the stores sold just Disney merchandise. \[...]
+
+![photo of Main Street U.S.A. at Disneyland, circa 1960 by Tom Simpson; under CC-NC-ND 2.0 license](IMG396)
+
+> One of the lasting impressions from The Architecture of Reassurance is of how little is actually needed to create a sense of place—a realization apparently lost upon a generation of suburban builders. The comforting buildings of Disney’s Main Street disguise a ’50s strip-mall shell, Marling points out, while a structure like the Contemporary Hotel—a prefabricated hotel similar to the roadside chains—seemed progressive simply because a monorail passed through its lobby. The ingenious use of color, light, trompe l’oeil, and a bit of imagination go much further than do the much-hyped “utilidors,” monorails, and other grand infrastructural schemes in Disney’s parks. As in cities, the larger monuments of the park (Disney called them “wienies”) were located to orient and draw visitors—and most tourists, after all, behave much the same way in Disneyland as they do in cities: taking photos, buying things, seeking out attractions, orienting themselves by landmarks. Of course, in Walt’s parks, no maps were needed; the architecture was its own narrative. “We tell ourselves stories in order to live,” Joan Didion once wrote, and it comes as little surprise that the childhood stories lived out in real time and space in Disneyland should have endured in the adult minds of those who seek to recreate places whose true aspects were as dimly and fondly remembered as fairy tales.
+
+For better or worse, Disneyland inspired a wave of small-town preservation and traditional urbanism across America with its safe nostalgic vision of early 1900s village life. 
+
+### Level design of reassurance
+
+Disneyland's appeal to nostalgia at a small toy-like scale is powerful, promising safety and predictability for the player. 
+
+However, at this point we must ask ourselves -- will every player experience this wave of nostalgia? Does every Disneyland visitor fondly reminisce their idyllic suburban childhood -- or is that just for the visitors who experienced idyllic suburban childhoods?
+
+Reassurance and nostalgia need older audiences. In this sense, Disneyland is for adults, not children.
+
+![photo of Main Street U.S.A. at Disneyland, circa 1960 by Tom Simpson; under CC-NC-ND 2.0 license](IMG397)
+
+As an eerie parallel, the US eldercare industry has also taken note of Main Street's powerful memory function.
+
+There are now emerging "[memory towns"](L467), fake villages built inside vacant warehouses, modeled after small 1950s US town squares. They seek to recreate walkable streets, a retro diner, and nostalgic music, all designed to stimulate the memories of Alzheimer's patients who grew up in small American towns like this.
+
+But again, this type of IRL level design assumes a very specific type of player. What about the players who grew up in dense cities? What about the players who grew up outside of America?
+
+![photos of Glenner Park, a "memory town" built inside a warehouse in New Jersey, USA](IMG398)
+

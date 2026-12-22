@@ -1,0 +1,326 @@
+<<<PAGE process/layout/criticalpath.md>>>
+# Critical path
+
+the minimum / main player path to complete a single player level
+
+The **critical path** (or **golden path**) is the main intended player path / procedure to complete the level and progress. 
+
+* usually for single player levels with scripted progressions, not multiplayer
+* highlights the most important ("critical") parts of the level.
+* represents an *ideal player flow* that ignores optional side areas
+
+That last point is important. A critical path represents your *ideal* design goals and requirements, but it is not the reality. Most players will wander, explore, linger, or even just get confused.
+
+## How to plan a critical path
+
+In a layout drawing, the critical path markup helps other designers and collaborators understand the level's [pacing](L24). What happens and where?
+
+1. Draw an initial [layout](L3).
+2. Mark and label where the player starts and exits.
+3. Mark, label, and number any major [beats](L169).
+4. If it won't look too confusing, then draw the player's route with arrows.
+
+     *For more on drawing floor plans, see* [*Layout*](L3)*.*
+
+![example level layout with marked critical path and numbered gameplay beats](IMG139)
+
+## Critical path as scoping tool
+
+In engineering, project managers use [critical path method (CPM)](L170) to figure out which tasks must happen first and why. Charting the critical path helps them understand the logic and flow for the project.
+
+We can use critical paths for level design in a similar way, to help manage project [scope](L36).
+
+* How important is each part of the level? 
+* If something isn't on the critical path, then only some players will see it. Is it worth making?
+
+![the yellow hatched area could be removed without affecting the critical path ](IMG140)
+
+The critical path helps us imagine what a "minimal viable" layout looks like. 
+
+For example, in the layout drawing above, the yellow hatched area is not on the critical path. So is it still worth making? If we cut this area, then we will have less work to do.
+
+Maybe the level is still too big and too much work. Maybe we need to delete more. 
+
+What if we deleted all the side areas? Does it still fulfill our experience design goals? Maybe we need to redesign the critical path entirely...
+
+![what if we cut ALL "unnecessary" areas? now it's less work to build but does it still fulfill our experience goals?](IMG141)
+
+## Against critical paths?
+
+Designing around a critical path is potentially a reductive way for thinking about a space. 
+
+Critical paths instrumentalize the world in terms of resources, gates, and objectives, a checklist of activities imposed on the player by a level designer. Can games and levels be more than just "content" for users to consume? What if your project requires a high degree of realism, plausibility, or sense of place? Building around a critical path usually results in a "video game-y" feeling space. 
+
+Instead, some designers prefer to assemble a critical path *after* an already-complete [layout](L3) and [blockout](L4), to flow around existing level geometry. Martin Hollis, producer of Goldeneye 007 (1997) for Nintendo 64 explains their level design process:
+
+> *"The level creators, or architects were working without much level design, by which I mean often they had no player start points or exits in mind. Certainly they didn’t think about enemy positions or object positions. Their job was simply to produce an interesting space. After the levels were made, Dave or sometimes Duncan would be faced with filling them with objectives, enemies, and stuff. The benefit of this sloppy unplanned approach was that many of the levels in the game have a realistic and non-linear feel. There are rooms with no direct relevance to the level. There are multiple routes across the level. This is an anti-game design approach, frankly. It is inefficient because much of the level is unnecessary to the gameplay. But it contributes to a greater sense of freedom, and also realism. And in turn this sense of freedom and realism contributed enormously to the success of the game.”*\
+> \
+> \-- Martin Hollis, producer of Goldeneye 007 (N64) as quoted in ["Anti-Design / Backwards Game Design in Goldeneye 007" by Chris DeLeon](L171)
+
+![level geometry for "Surface" in Goldeneye 007 (1997) captured by Chris DeLeon https://imgur.com/a/MY59R](IMG142)
+
+## Critical path example: Deathloop (2021)
+
+In the diagram below of the "Complex" level from the first person RPG Deathloop (2021), level designer Sylvain Menguy highlights critical paths for a non linear single player map. They document an afternoon configuration and an evening configuration, along with the player's probable paths to the area boss.
+
+> *The game has 4 main maps, playable on 4 time periods through the day (morning, noon, afternoon, and evening), where the player can freely explore the level, engage combats, discover puzzles, or even solve the “murder puzzle” which structures the main adventure of the game...*
+
+This approximate layout diagram omits needless details in favor of a big picture, and that's useful for communicating [pacing](L24). Notice how the white arrows shown below don't match the map terrain exactly, but still convey a lot of information about the intended routes. Even though the player begins with 3 lanes, these lanes always converge to two entrances to the boss arena on the other side of the map.
+
+![layout flow diagram of map "Complex" in Deathloop (2021) by Sylvain Menguy, via SylvainMenguy.com](IMG143)
+
+> *The map was made from the start to allow for multiplayer gameplay, with another player invading in the afternoon or evening. The reading of the layout is thus different between these 2 periods, and the encounters with the antagonist Julianna, who comes to chase Colt and make his life harder, are also different.*
+>
+> *This shared layout between time periods always gives several navigation options, dead ends and long corridors from which you cannot extricate yourself are prohibited, to make a smoother experience and allow you to quickly rotate between areas..."*
+>
+>  [- Sylvain Menguy](L172)
+
+"Rotating" is when player(s) must change focus ("rotate") to another map area, usually in team-based multiplayer shooters like Counter-Strike: Global Offensive. It's interesting that Menguy adopts multiplayer level design thinking for a single player level.
+
+     *For more on rotating in multiplayer design, see* [*Map balance*](L6)*.*
+
+## To review\...
+
+The **critical path** is the ideal player route to progress through a single player level.
+
+It is mainly a planning and scoping tool. It helps communicate [pacing](L24) within a [layout](L3) drawing. And if you need to scope down the project, it can help you decide what parts of a level to cut.
+
+However, prioritizing the critical path can result in more artificial feeling spaces. Some level designers design a space first, and then figure out a critical path later.
+
+## Now what?
+
+* Read more about [layouts](L3) and [flow](L10).
+* [Circulation](L151) is helpful to think about too.
+
+<<<PAGE process/layout/parti.md>>>
+# Parti
+
+the core idea / concept of a layout
+
+In architecture, the **parti** is the central idea / concept of a project. Can you reduce the building down to its most important structural aspects in 1 sentence?
+
+Similarly, level design benefits from defining a central core idea that anchors the rest of the design. If you're able to pitch your level with a clear parti statement or sketch, then your collaborators (or even the player) will understand your intent better.
+
+### Parti in architecture
+
+![plan, section, and photo of Price Tower, designed by Frank Lloyd Wright (images from https://es.wikiarquitectura.com/edificio/torre-price/)](IMG144)
+
+Price Tower, "The Tree that Escaped the Crowded Forest"
+
+section: central "trunk" core (elevators) that "branch" out for each floor
+
+plan: a square with a cross in the middle
+
+<<<PAGE process/layout/typology.md>>>
+# Typology
+
+Abstract layout patterns for level design, with concrete examples
+
+## What's a typology?
+
+A **typology** is a layout design pattern, a class system that helps us think about layouts. It *abstracts* the layout -- it simplifies and generalizes the structure.
+
+{% hint style="info" %}
+**Why say "typology" instead of "type"?** It's not just academics being pretentious. Adding the "-ology" part reminds us that it is a big field of study, a system of ideas connected to other ideas. "Types" is too general.
+{% endhint %}
+
+![architectural diagram "formal typologies of dense residential architectures", by Maja Baldea (via Density Architecture blog)](IMG145)
+
+In the real world architecture diagram above, Maja Baldea thinks about different ways to organize apartment buildings. She *abstracts* (simplifies, generalizes) these buildings as windowless blocks because she's not interested in little details, she's thinking about the overall shape, [massing](L13), and [composition](L26), to **classify different types** of residential buildings.
+
+Typologies are useful for:
+
+* classifying different types of level design
+* reasoning about map [balance](L6) and [encounter](L7) design
+* open world / battle royale type projects, since a variety of typologies will usually lead to a variety of game content
+* shared design language, aids collaboration and teamwork
+
+## Elements
+
+Beyond walls, floors, and ceilings, there's also some common *gameplay elements* frequently found in most levels:
+
+* [**Cover**](L104). Half cover vs. full cover, hard cover vs. soft cover.
+* [**Gates**](L173). Hard gate vs. soft gate, lock and key, forward gating vs. backward gating.
+
+## Room typologies
+
+**Room typologies** are generalized patterns for a single area / "chunk" of the level. 
+
+{% hint style="info" %}
+We use "room" as a generic term for "space." A room could be a garden, cave, etc. This dates back to 90s game engines, where outdoor spaces were rooms with sky ceilings.
+{% endhint %}
+
+### Corridor
+
+![](IMG146)
+
+Straight-on linear progression through the space, like a hallway, river, or canyon. Anything with a one-way trajectory through a predictable sequence of spaces could be considered a corridor.
+
+* High degree of authorship, control, and certainty. You know where the player must go and how much time the player will likely take.
+* To speed it up, add downward slopes, one-way drops, and bright lighting
+* To slow it down, add side areas, alcoves, and spotty lighting
+
+#### Corridor example: house in P.T
+
+The first person horror game P.T. (2014) made players walk down the same hallways over and over, with a looping mechanic that teleports the player back to the start once they open the door at the end. It is a powerful use of the corridor, and would've suffered with a more open layout.
+
+![Floorplan and critical path for P.T. (2014) by Kojima Productions; to complete the game, the player must solve hidden puzzles and loop through the same set of hallways at least 12 times](IMG147)
+
+Note the strong control of sightlines, forcing the player to stare through a window at the corner, or to detour into the bathroom to notice the mirror and sink. Horror tropes and ominous alcoves discourage players from moving too quickly, while linearity and familiarity culminate in a sense of foreboding, dread, and doom. All we can do is go deeper, and there is no escape. 
+
+### Switchback / Hairpin
+
+A dead-end corridor with a visible exit when you backtrack.
+
+* Similar to corridor, offers a lot of control and authorship
+* Obscuring the exit encourages the player to explore the dead-end first
+* Brief confusion, mild sense of exploration and navigation
+
+Switchback example: cave in Dear Esther
+
+### Ring Around The Rosie / Combat Bowl
+
+Small open area with [cover](L104) in the middle, usually full cover like a pillar or column, resulting in a spinning / rotating flow. Especially common in fast-paced combat games, where players can "dance" / circle-strafe around the central cover while blocking enemy attacks.
+
+* Add a one-way drop to force a specific flow, and/or introduce some verticality
+
+### Arena / Point of Interest (POI)
+
+![](IMG148)
+
+An **arena** is an open area with several lanes of [circulation](L151) and some [cover](L104) in the middle.
+
+* open world and battle royale designers use **points of interest (POIs)**, big arenas anchored by a large landmark with multiple entrances and exits
+* in single player, arenas usually need [gating](L173); gate players from leaving the arena early, but also gate the entrance to prevent players from pulling all the enemies into a chokepoint
+
+#### Example: Dead Simple in Doom 2
+
+(TODO: draw Dead Simple floorplan and critical path)
+
+## Level typologies
+
+**Level typologies** are generalized layout patterns for multiple rooms / entire levels.
+
+### Hub-and-spoke
+
+A larger multi-area pattern with a central area (hub) and several smaller areas / passages extending off of it (spokes). To explore different spokes, the player must return to the hub.
+
+* Gives unifying identity to different spokes, conveys logic to the structure
+
+* Needs lots of work to update the hub with each visit, or else it'll feel like backtracking
+
+* Can be a useful pacing tool, returning to a hub can feel like a relaxing reward
+
+* Gated hubs block off most spokes at the start, the player gradually unlocks shortcuts
+
+*
+
+#### Example: Medical Pavilion in BioShock 1
+
+BioShock 1 features multiple hub-and-spokes. In the beginning Medical Pavilion chapter 1
+
+### Loopback
+
+(TODO: diagram)
+
+A linear progression that loops back on itself, most common in open world dungeons.
+
+* Similar to Corridor: lots of control and certainty with less player indecision
+* Helps an area feel structurally non-linear and plausible, even if progression is initially linear
+* Subtle loopbacks feel like closing the loop of a natural inevitable circuit
+* Overly convenient loopbacks can feel like contrived shortcuts that plead for the player's gratitude, and thus feel artificial or implausible
+
+#### Example: (some dungeon) in Skyrim
+
+(example: skyrim layout and screenshot)
+
+The open world fantasy RPG Skyrim features many dungeons where the player must return to the overworld after completing the dungeon. However, backtracking often feels monotonous or rote after an area has been cleared out... (TODO: finish)
+
+### Branching chokepoints / string of pearls
+
+### Pass-through
+
+### Time cave
+
+## Multiplayer typologies
+
+Multiplayer layouts tend to be more nonlinear, circuitous, and bidirectional, emphasizing high replay value with reusable areas. Many team-based games feature bases / spawn rooms where players can safely join the game, as well as capture points for the teams to attack and defend.
+
+### Base / spawn room
+
+### No man's land
+
+### Sniper nest / sniper alley
+
+### Figure 8
+
+most common in classic CTF maps, Blood Gulch, etc
+
+### Connector / Pivot
+
+In multiplayer team games with bases and routes toward capture points
+
+Example: CS:GO
+
+### Three lane
+
+Example: League of Legends, DOTA, Call of Duty: Modern Warfare... also common in CS:GO (1 lane for each bomb site, and middle connector lane)
+
+## Against typology?
+
+Once you classify something, you're potentially trapping yourself within the limits of those classifications. Sometimes it may be more helpful to ignore typologies and refuse categorization.
+
+## To review\...
+
+A **typology** is a way to classify different categories of level layouts. These words and labels help us talk and think about layout.
+
+**Room typologies** are patterns for designing single areas, like corridors, switchbacks, ring-around-the-rosies / combat bowls, and arenas / POIs.
+
+**Level typologies** are patterns arranging multiple rooms in sequence, like loopback, pass-through, branch and bottleneck, hub-and-spoke, and time cave.
+
+## Further reading / sources
+
+*  ["A Pattern Language"](L174) (1977) by architect Christopher Alexander et al. is the classic typology manual of modern architecture and urban planning today, pioneering the New Urbanism movement.
+* ["On the ‘Three Typologies’"](L175) (2017) by architect Luke Jones is a wonderful essay about how architects still aren't quite sure how to classify architecture.
+
+<<<PAGE process/layout/typology/gates.md>>>
+# Gates
+
+In level design, a **gate** is anything that blocks player [flow](L10), usually along a [critical path](L58). 
+
+Gating is an abstract concept, it is not necessarily a literal gate or door. It could be a magic barrier, an NPC blocking a doorway until you complete their quest, or an avalanche of rocks that falls behind the player. Anything that blocks player movement is functioning as a gate.
+
+Gating is also a verb: *"we have to gate the player inside the arena until they complete the boss fight..."*
+
+## Gate types
+
+### Strictness
+
+* **Hard gate:** players must always complete the encounter with no shortcuts *(e.g. wait until a timer elapses, defeat all enemies, loot a key from a defeated boss)*
+* **Soft gate:** can potentially exit early, but must usually complete the encounter *(e.g. exit mechanism requires staying in a vulnerable position, so most players clear the arena first)*
+* **Hidden exit:** the player must explore the arena to find the exit *(e.g. an exit hidden in a corner that most players won't notice until after clearing the arena)*
+
+### Direction
+
+* **Forward gate:** player's forward progress is blocked.
+* **Backward gate / one-way entrance**: player cannot backtrack.
+
+## Lock and key gates
+
+A **lock and key gate** is a hard gate that prevents the player from passing through until they find the "key" somewhere else in the level. This key is abstract -- it can be a literal key item that the player picks up, or it could be a button.
+
+Some best practices with implementing lock and key gating:
+
+* **Show the lock before the key.** When the player finally finds a key, they might remember the locked door they encountered earlier. If you do it the other way around, it will feel less like the player solved a problem, and more like they accidentally stumbled on the lock with the key already.
+* **Remind the player about the lock when they get the key.** Maybe the key is on a balcony overlooking the lock, or the button is aligned with a window facing the lock. Nonrealistic projects could script a brief cutscene that shows the unlock.
+* **If the lock requires multiple keys, the lock's visual design should hint at the key count.** For example, a locked door that requires three keys should have three keyholes.
+
+## Shortcuts
+
+A **shortcut** is a hard gate that the player can unlock from the other side, allowing easier backtracking and/or better flow between areas. Exploration games often feature one way doors, climbable ladders that drop down, or elevators that turn on.
+
+<<<PAGE process/blockout.md>>>
+# Blockout
+
+How to build a basic 3D version of the level with massing, metrics, wayfinding, and playtesting.
+
