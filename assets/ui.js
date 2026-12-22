@@ -70,4 +70,20 @@
     var bar = document.createElement('i'); bar.className = 'rp'; bar.setAttribute('aria-hidden', 'true'); a.appendChild(bar);
     requestAnimationFrame(function () { bar.style.transform = 'scaleX(' + pct / 100 + ')'; });
   });
+
+  /* Ảnh của game: bấm để xem lớn ngay trên trang; bấm lần nữa hoặc Esc để đóng */
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a.gs'); if (!a || ev.metaKey || ev.ctrlKey) return;
+    ev.preventDefault();
+    var box = document.createElement('div'); box.className = 'glb'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Ảnh phóng to');
+    var img = document.createElement('img'); img.referrerPolicy = 'no-referrer'; img.alt = ''; img.src = a.dataset.img || a.href;
+    var x = document.createElement('button'); x.type = 'button'; x.textContent = 'Đóng';
+    box.appendChild(img); box.appendChild(x); document.body.appendChild(box); x.focus();
+    var sp = LM.spring(16, 0.75);
+    LM.play(box, [{ opacity: 0 }, { opacity: 1 }], { duration: 160, easing: LM.easeOut });
+    LM.play(img, [{ transform: 'scale(.94)' }, { transform: 'none' }], { duration: sp.duration, easing: sp.easing });
+    function close() { document.removeEventListener('keydown', key); box.remove(); a.focus(); }
+    function key(e) { if (e.key === 'Escape') close(); }
+    box.addEventListener('click', close); document.addEventListener('keydown', key);
+  });
 })();

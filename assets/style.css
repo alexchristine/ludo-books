@@ -722,3 +722,23 @@ html[data-theme="dark"]{--s-game:#9cc08f}
 .grel h2{font:600 18px/1.35 var(--sans);margin:0 0 4px;padding-bottom:12px;border-bottom:1px solid var(--line-strong)}
 .grel .row{padding-left:0}
 .bh a{font-size:14.5px}
+.ti.fitc{background:#111}.ti.fitc img{object-fit:contain}
+.gshots{margin:8px 0 32px}
+.gshots h2{font:600 18px/1.35 var(--sans);margin:0 0 12px}
+.gsgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gsgrid figure{margin:0}
+.gsgrid .gs{display:block;aspect-ratio:16/9;background:var(--sunken);overflow:hidden}
+.gsgrid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s var(--ease)}
+.gsgrid .gs:hover img{transform:scale(1.03)}
+.gsgrid figcaption{font-size:12px;line-height:1.4;color:var(--muted);margin-top:4px}
+.gsgrid figcaption a{color:inherit}
+.gshots .small{margin-top:12px}
+.glb{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.86);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.glb img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.glb button{position:absolute;top:16px;right:16px;font:inherit;font-size:14px;padding:8px 12px;border:1px solid rgba(255,255,255,.5);border-radius:8px;background:transparent;color:#fff;cursor:pointer}
+@media (max-width:600px){.gsgrid{gap:8px}}
+@media (prefers-reduced-motion:reduce){.gsgrid img{transition:none}}
+img[src*="Passage"]{image-rendering:pixelated}
+.gsgrid .gs img[src*="Oanquan"],.gsgrid .gs img[src*="Passage"],.gsgrid .gs img[src*="Components"],.gsgrid .gs img[src*="Clans"]{object-fit:contain}
+.row[data-kind="game"] .mt.im{width:112px;height:63px;object-fit:contain;background:#111;margin-top:4px}
+@media (max-width:600px){.row[data-kind="game"] .mt.im{width:84px;height:47px}}

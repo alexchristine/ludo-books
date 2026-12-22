@@ -79,6 +79,12 @@ e = html.escape
 # để trống thì trang không hiện khung bình luận.
 GISCUS = {"repo": "alexchristine/ludo-books", "repo_id": "R_kgDOWRXJVg", "category": "Announcements", "category_id": "DIC_kwDOWRXJVs4DNV4p"}
 
+ABOUT_GAMES = ('<h2 id="game-tuyen-chon">Game tuyển chọn</h2><p>Mục Game tuyển chọn không phải danh sách game hay nhất, được khen nhiều nhất hay bán chạy nhất. '
+               'Một trò chơi có mặt ở đó khi đáp ứng ít nhất một trong bốn tiêu chí:</p><ol>'
+               + "".join(f"<li><b>{n}.</b> {t}</li>" for n, t in CRITERIA.values()) +
+               '</ol><p>Danh mục gồm cả game điện tử, trò chơi trên bàn và trò chơi dân gian. Ludo Lab chỉ giới thiệu, không lưu và không phân phối bản sao game nào; '
+               'hình ảnh là ảnh chính thức nhúng từ trang của nhà phát hành, hoặc ảnh giấy phép mở có ghi nguồn.</p>')
+
 ABOUT_DISCUSS = ('<h2>Thảo luận</h2><p>Mỗi mục trong thư viện có khung thảo luận ở cuối trang. Ai cũng đọc được, nhưng để viết bình luận '
                  'bạn cần một tài khoản GitHub (<a href="https://github.com/signup" rel="noopener">đăng ký miễn phí</a>). '
                  'Ludo Lab dùng cách này để chặn spam. Bình luận lưu công khai trong mục Discussions của '
@@ -364,7 +370,8 @@ def media_tile(b, prefix="", big=False):
         play = '<span class="play" aria-hidden="true"></span>' if b["kind"] in ("video", "bai-noi") else ""
         if b.get("series"): play += f'<span class="np">{len(b["series"]["parts"])} phần</span>'
         stack = " stack" if b.get("series") else ""
-        return (f'<div class="tile{big}{stack}"><div class="ti"><img src="{e(thumb_src(b, prefix))}" alt="" loading="lazy">{play}</div>'
+        fit = " fitc" if b["kind"] == "game" else ""   # poster của game: hiện trọn, không cắt mất logo
+        return (f'<div class="tile{big}{stack}"><div class="ti{fit}"><img src="{e(thumb_src(b, prefix))}" alt="" loading="lazy" referrerpolicy="no-referrer">{play}</div>'
                 f'<div class="tt"><span class="sk">{e(b["series"]["label"] if b.get("series") else tile_label(b))}</span><b>{e(b["title"])}</b><span class="sm">{e(meta_line(b))}</span></div></div>')
     if b["kind"] in ("video", "bai-noi"):
         return (f'<div class="screen{big}" style="--c:var(--s-{b["shelf"]})"><span class="play" aria-hidden="true"></span>'
@@ -431,7 +438,7 @@ def row(b, prefix=""):
         if gt_url(b): acts += f'<a href="{e(gt_url(b))}" rel="noopener" title="Bản dịch máy của Kagi Translate">Đọc bản dịch máy</a>'
     return (f'<div class="row" data-slug="{b["slug"]}" data-kind="{b["kind"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if vi else b["lang"]}" '
             f'data-q="{e((b["title"] + " " + b.get("orig_title", "") + " " + authors(b) + " " + b["note"] + " " + " ".join(p["title"] + " " + p.get("orig_title", "") for p in parts_of(b))).lower())}">'
-            f'<a class="thumb" href="{prefix}{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, prefix, "fc sm") if b["kind"] == "sach" else ('<img class="mt im" src="' + e(thumb_src(b, prefix)) + '" alt="" loading="lazy">' if thumb_src(b, prefix) else '<span class="mt k-' + b["kind"] + '" style="--c:var(--s-' + b["shelf"] + ')"></span>')}</a>'
+            f'<a class="thumb" href="{prefix}{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, prefix, "fc sm") if b["kind"] == "sach" else ('<img class="mt im" src="' + e(thumb_src(b, prefix)) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' if thumb_src(b, prefix) else '<span class="mt k-' + b["kind"] + '" style="--c:var(--s-' + b["shelf"] + ')"></span>')}</a>'
             f'<div><h3><a href="{prefix}{url(b)}">{e(b["title"])}</a></h3><div class="meta">{meta}</div></div>'
             f'<div class="acts">{deco(acts)}</div><div class="tags">{"".join(tags)}</div></div>')
 
@@ -463,7 +470,7 @@ def build_index():
 <ul class="legend">{legend}</ul></section>
 <section class="band"><div class="bh"><h2>Nghe và xem</h2></div><div class="strip">{listens}</div></section>
 <section class="band"><div class="bh"><h2>Bài đọc ngắn</h2></div><div class="strip">{reads}</div></section>
-{f'<section class="band"><div class="bh"><h2>Game tuyển chọn</h2><a href="#game">Xem tiêu chí và danh sách</a></div><div class="strip">{games}</div></section>' if games else ""}
+{f'<section class="band"><div class="bh"><h2>Game tuyển chọn</h2><a href="gioi-thieu.html#game-tuyen-chon">Tiêu chí chọn</a></div><div class="strip">{games}</div></section>' if games else ""}
 <section class="band catalog"><div class="bh"><h2>Toàn bộ thư viện</h2></div></section>
 <div class="filters kinds" role="group" aria-label="Loại tư liệu"><button class="chip" data-k="" aria-pressed="true">Tất cả</button>{"".join(f'<button class="chip" data-k="{k}" aria-pressed="false">{e(v[0])}</button>' for k, v in KINDS.items() if cnt[k])}</div>
 <div class="filters" role="group" aria-label="Lọc"><button class="chip" data-f="hosted" aria-pressed="false">Đọc ngay trên trang</button><button class="chip" data-f="tr" aria-pressed="false">Dịch được sang tiếng Việt</button><button class="chip" data-f="vi" aria-pressed="false">Tiếng Việt</button><button class="chip" data-f="cur" aria-pressed="false">Giới thiệu</button><span class="count" id="count" aria-live="polite"></span></div>
@@ -506,6 +513,17 @@ def yes(t):
 
 def no(t):
     return f'<span class="no">Không.</span> {t}'
+
+
+def gshots(g):
+    """Vài ảnh của game: ảnh chính thức nhúng từ nguồn, hoặc ảnh giấy phép mở kèm tên tác giả. Bấm để xem lớn."""
+    if not g.get("shots"): return ""
+    figs = ""
+    for x in g["shots"]:
+        cap = f'<figcaption><a href="{e(x["credit_url"])}" rel="noopener">{e(x["credit"])}</a></figcaption>' if x.get("credit") else ""
+        figs += f'<figure><a class="gs" href="{e(x.get("full") or x["url"])}" data-img="{e(x["url"] if x.get("credit") else (x.get("full") or x["url"]))}" rel="noopener"><img src="{e(x["url"])}" alt="" loading="lazy" referrerpolicy="no-referrer"></a>{cap}</figure>'
+    note = f'<p class="small">{e(g["shots_note"])} <a href="{e(g["shots_src"])}" rel="noopener">Nguồn</a>.</p>' if g.get("shots_note") else '<p class="small">Ảnh giấy phép mở từ Wikimedia Commons, ghi tác giả và giấy phép dưới từng ảnh.</p>' if all(x.get("credit") for x in g["shots"]) else ""
+    return f'<section class="gshots"><h2>Hình ảnh</h2><div class="gsgrid">{figs}</div>{note}</section>'
 
 
 def rights_d(b):
@@ -597,7 +615,8 @@ def build_book(b):
                       + (f'<figcaption>Bìa do Ludo Lab dựng từ tranh <i>{e(c["art"])}</i>, {e(c.get("license", ""))}, qua <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>' if c.get("art") else f'<figcaption>Ảnh bìa: <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>'))
     else:
         t = b.get("thumb") or {}
-        cap = (f'Ảnh: tranh <i>{e(t["art"])}</i>, {e(t.get("license", ""))}, qua <a href="{e(t["source_url"])}" rel="noopener">{e(t["source_name"])}</a>' if t.get("art")
+        cap = (f'{e(t["credit"])} (<a href="{e(t["source_url"])}" rel="noopener">nguồn</a>)' if t.get("credit")
+               else f'Ảnh: tranh <i>{e(t["art"])}</i>, {e(t.get("license", ""))}, qua <a href="{e(t["source_url"])}" rel="noopener">{e(t["source_name"])}</a>' if t.get("art")
                else f'Ảnh: {e(t["game"])}, ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ <a href="{e(t["source_url"])}" rel="noopener">Steam</a>' if t.get("game")
                else f'Ảnh: <a href="{e(t["source_url"])}" rel="noopener">{e(t["source_name"])}</a>' if t else "")
         cover_html = (f'<figure class="tfig">{media_tile(b, "../", True)}<figcaption>{cap}</figcaption></figure>' if t else media_tile(b, "../", True)) if b["kind"] != "sach" else (f'<div class="cover{light}" style="--c:var(--s-{b["shelf"]})" aria-hidden="true"><div class="ct">{e(b["title"])}</div>'
@@ -642,6 +661,7 @@ def build_book(b):
     if b["kind"] == "game":
         g = b["game"]
         review = ('<ul class="crit">' + "".join(f'<li><b>{e(CRITERIA[c][0])}</b><span>{e(CRITERIA[c][1])}</span></li>' for c in g["criteria"]) + "</ul>" + review
+                  + gshots(g)
                   + '<section class="about"><h2>Chơi để học gì</h2><ul class="whyfor">' + "".join(f"<li>{e(x)}</li>" for x in g["learn"]) + "</ul></section>"
                   + ('<section class="grel"><h2>Đọc và xem cùng</h2>' + "".join(row(by_slug(x), "../") for x in g["related"]) + "</section>" if g.get("related") else ""))
     about = ""
@@ -738,7 +758,7 @@ def build_static_pages():
 <h2>Bản dịch của Ludo School</h2>
 <p>Ludo School chỉ dịch những tác phẩm được phép dịch: tác phẩm đã thuộc phạm vi công cộng, tác phẩm có giấy phép mở cho phép phỏng theo, hoặc khi tác giả đồng ý bằng văn bản. Tác phẩm còn bản quyền thì Ludo Lab không dịch, chỉ giới thiệu và dẫn về nơi mua hoặc mượn; với bài viết tiếng nước ngoài, Ludo Lab có thể soạn phần đọc kèm bằng tiếng Việt, tóm lược ý chính bằng lời của mình.</p>
 <p>Mỗi bản dịch được đối chiếu với bản gốc từng đoạn để không sót ý, giữ nguyên tên riêng và tài liệu tham khảo, rồi được duyệt trước khi đăng. Bản dịch chia sẻ theo đúng giấy phép của bản gốc và ghi công cả tác giả lẫn Ludo School.</p>
-<p>Thấy lỗi dịch, hay muốn đề xuất một tác phẩm nên dịch? Hãy nói với chúng tôi ở kênh #ludo-lab trên <a href="https://community.ludo.school">Discord Ludo School</a> (tag Góp ý bản dịch hoặc Đề xuất tư liệu), hoặc gửi email tới <a href="mailto:contact@ludo.school">contact@ludo.school</a>.</p>{ABOUT_DISCUSS if GISCUS["category_id"] else ""}</div>"""
+<p>Thấy lỗi dịch, hay muốn đề xuất một tác phẩm nên dịch? Hãy nói với chúng tôi ở kênh #ludo-lab trên <a href="https://community.ludo.school">Discord Ludo School</a> (tag Góp ý bản dịch hoặc Đề xuất tư liệu), hoặc gửi email tới <a href="mailto:contact@ludo.school">contact@ludo.school</a>.</p>{ABOUT_GAMES}{ABOUT_DISCUSS if GISCUS["category_id"] else ""}</div>"""
     (OUT / "gioi-thieu.html").write_text(page("Giới thiệu · Ludo Lab", about, current="gioi-thieu.html", path="gioi-thieu.html"), encoding="utf-8")
     nf = '<div class="prose"><h1>Không tìm thấy trang này</h1><p>Đường dẫn có thể đã đổi. <a href="index.html">Quay lại thư viện</a>.</p></div>'
     (OUT / "404.html").write_text(page("Không tìm thấy · Ludo Lab", nf), encoding="utf-8")

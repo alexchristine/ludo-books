@@ -241,7 +241,7 @@ Mỗi game là một mục `"kind": "game"`, `"shelf": "game"`, `"level": "D"` t
 "game": {"form": "Game điện tử", "platforms": "PC và nhiều hệ máy", "criteria": [1, 2], "learn": ["Chơi để học gì 1", "..."],
          "related": ["slug-bai-doc-lien-quan"], "cta": "Xem trên Steam"}
 ```
-`criteria` là các số 1 đến 4 theo bốn tiêu chí: 1 mở rộng giới hạn của game, 2 điển hình cho một triết lý thiết kế, 3 tay nghề, 4 giàu tính giáo dục. `form` có thể là "Game điện tử", "Board game", "Nhập vai trên bàn", "Game thẻ bài sưu tập", "Trò chơi dân gian". Tác giả của game không cần có trang trong `authors.json`. Ảnh: nhúng ảnh chụp màn hình chính thức từ Steam (trường `thumb` như các bài đọc ngắn); game không có trên Steam thì để trống, trang tự dùng thẻ chữ. Danh sách ban đầu nằm trong `scripts/add_games_2026-12-22.py`.
+`criteria` là các số 1 đến 4 theo bốn tiêu chí: 1 mở rộng giới hạn của game, 2 điển hình cho một triết lý thiết kế, 3 tay nghề, 4 giàu tính giáo dục. `form` có thể là "Game điện tử", "Board game", "Nhập vai trên bàn", "Game thẻ bài sưu tập", "Trò chơi dân gian". Tác giả của game không cần có trang trong `authors.json`. Ảnh đại diện (`thumb`) là poster có logo: ảnh bìa trên Steam, hoặc ảnh chính thức từ trang nhà phát hành; trò chơi dân gian dùng ảnh giấy phép mở trên Wikimedia Commons. `game.shots` là danh sách vài ảnh `{"url", "full"}`, thêm `credit` và `credit_url` nếu là ảnh giấy phép mở. Mọi ảnh đều nhúng từ nguồn, không lưu trong repo. Xem `scripts/add_game_images_2026-12-22.py`. Danh sách ban đầu nằm trong `scripts/add_games_2026-12-22.py`.
 
 ### Nhãn (tag) trên thẻ
 - Mức A hiện "Public Domain"; mức B chỉ hiện tên giấy phép (ví dụ "CC BY-NC 4.0"); mức C "Miễn phí tại nguồn"; mức D "Giới thiệu"; mức E "Tác giả cho phép".

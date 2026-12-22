@@ -39,7 +39,7 @@
     {
       "id": "game",
       "name": "Game tuyển chọn",
-      "blurb": "Không phải danh sách game hay nhất hay bán chạy nhất. Mỗi game ở đây được chọn vì nó mở rộng giới hạn của game như một loại hình, là điển hình cho một triết lý thiết kế, đưa một khía cạnh làm game lên tầm tay nghề, hoặc dạy được nhiều điều. Gồm cả game điện tử, trò chơi trên bàn và trò chơi dân gian."
+      "blurb": "Những trò chơi đáng chơi để học nghề, từ game điện tử tới trò chơi dân gian."
     }
   ],
   "books": [
@@ -6757,10 +6757,31 @@
           "a-theory-of-fun-for-game-design",
           "rules-of-play"
         ],
-        "cta": "Chơi tại tetris.com"
+        "cta": "Chơi tại tetris.com",
+        "shots": [
+          {
+            "url": "https://www.datocms-assets.com/145957/1767735092-welcometotetris.png?dpr=0.5",
+            "full": "https://www.datocms-assets.com/145957/1767735092-welcometotetris.png?dpr=0.5"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Game_Boy_and_Tetris.jpg/960px-Game_Boy_and_Tetris.jpg",
+            "full": "https://commons.wikimedia.org/wiki/File:Game_Boy_and_Tetris.jpg",
+            "credit": "Sammlung der Medien und Wissenschaft, CC BY 4.0",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:Game_Boy_and_Tetris.jpg"
+          }
+        ],
+        "shots_note": "Ảnh chính thức, nhúng từ trang của tetris.com; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://tetris.com/"
       },
       "source_name": "tetris.com",
-      "source_url": "https://tetris.com/"
+      "source_url": "https://tetris.com/",
+      "thumb": {
+        "url": "https://www.datocms-assets.com/145957/1746150304-tetris_logo_render_color_r.png?auto=format",
+        "source_name": "tetris.com",
+        "source_url": "https://tetris.com/",
+        "credit": "Logo chính thức của Tetris, nhúng từ tetris.com",
+        "fit": "contain"
+      }
     },
     {
       "slug": "super-mario-bros",
@@ -6799,10 +6820,40 @@
           "mechanics-and-character-design",
           "game-feel"
         ],
-        "cta": "Tìm tại Nintendo"
+        "cta": "Xem tại trang Nintendo",
+        "shots": [
+          {
+            "url": "https://assets.nintendo.eu/video/private/f_auto,q_auto/zlxquvboxqwstt0ajaad.jpg",
+            "full": "https://assets.nintendo.eu/video/private/f_auto,q_auto/zlxquvboxqwstt0ajaad.jpg"
+          },
+          {
+            "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_supermariobros/WiiUVC_SuperMarioBros_02_TM_Standard.png",
+            "full": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_supermariobros/WiiUVC_SuperMarioBros_02_TM_Standard.png"
+          },
+          {
+            "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_supermariobros/WiiUVC_SuperMarioBros_03_TM_Standard.png",
+            "full": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_supermariobros/WiiUVC_SuperMarioBros_03_TM_Standard.png"
+          },
+          {
+            "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_supermariobros/WiiUVC_SuperMarioBros_04_TM_Standard.png",
+            "full": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_supermariobros/WiiUVC_SuperMarioBros_04_TM_Standard.png"
+          },
+          {
+            "url": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_supermariobros/WiiUVC_SuperMarioBros_06_TM_Standard.png",
+            "full": "https://www.nintendo.com/eu/media/images/06_screenshots/games_5/virtual_console_wii_u_3/wiiuvc_supermariobros/WiiUVC_SuperMarioBros_06_TM_Standard.png"
+          }
+        ],
+        "shots_note": "Ảnh chính thức, nhúng từ trang của Nintendo; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://www.nintendo.com/en-gb/Games/NES/Super-Mario-Bros--803853.html"
       },
       "source_name": "Nintendo",
-      "source_url": "https://www.nintendo.com/"
+      "source_url": "https://www.nintendo.com/en-gb/Games/NES/Super-Mario-Bros--803853.html",
+      "thumb": {
+        "url": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/virtual_console_nintendo_3ds_7/SI_3DSVC_SuperMarioBros_image1280w.jpg",
+        "source_name": "Nintendo",
+        "source_url": "https://www.nintendo.com/en-gb/Games/NES/Super-Mario-Bros--803853.html",
+        "credit": "Ảnh chính thức, nhúng từ trang của Nintendo"
+      }
     },
     {
       "slug": "civilization",
@@ -6841,10 +6892,17 @@
           "interesting-decisions",
           "can-game-design-teach-us-how-the-world-works"
         ],
-        "cta": "Xem series Civilization"
+        "cta": "Xem series Civilization",
+        "shots": []
       },
       "source_name": "trang của series Civilization",
-      "source_url": "https://civilization.2k.com/"
+      "source_url": "https://civilization.2k.com/",
+      "thumb": {
+        "url": "https://assets.2k.com/1a6ngf98576c/6IxFnUHU6m3reUhIaLONmI/1abb91427cfe1c9d200dec562e06670f/Civilization_Brand_Logo_AppConfig_Thumbnail_1920x1080.png",
+        "source_name": "2K",
+        "source_url": "https://civilization.2k.com/",
+        "credit": "Logo của series Civilization, nhúng từ trang của 2K (bản 1991 không còn trang chính thức)"
+      }
     },
     {
       "slug": "shadow-of-the-colossus",
@@ -6882,10 +6940,44 @@
           "video-games-and-the-human-condition",
           "games-agency-as-art"
         ],
-        "cta": "Tìm tại PlayStation"
+        "cta": "Tìm tại PlayStation",
+        "shots": [
+          {
+            "url": "https://image.api.playstation.com/cdn/UP9000/CUSA08034_00/FREE_CONTENT93kedkduxE272m8TtXcX/PREVIEW_SCREENSHOT1_158449.jpg",
+            "full": "https://image.api.playstation.com/cdn/UP9000/CUSA08034_00/FREE_CONTENT93kedkduxE272m8TtXcX/PREVIEW_SCREENSHOT1_158449.jpg"
+          },
+          {
+            "url": "https://image.api.playstation.com/cdn/UP9000/CUSA08034_00/FREE_CONTENTvWBmNr6YXiy3ahuKgKb1/PREVIEW_SCREENSHOT2_158449.jpg",
+            "full": "https://image.api.playstation.com/cdn/UP9000/CUSA08034_00/FREE_CONTENTvWBmNr6YXiy3ahuKgKb1/PREVIEW_SCREENSHOT2_158449.jpg"
+          },
+          {
+            "url": "https://image.api.playstation.com/cdn/UP9000/CUSA08034_00/FREE_CONTENT0Z60nqzA0xkKbqIL3bdv/PREVIEW_SCREENSHOT3_158449.jpg",
+            "full": "https://image.api.playstation.com/cdn/UP9000/CUSA08034_00/FREE_CONTENT0Z60nqzA0xkKbqIL3bdv/PREVIEW_SCREENSHOT3_158449.jpg"
+          },
+          {
+            "url": "https://image.api.playstation.com/cdn/UP9000/CUSA08034_00/FREE_CONTENTBVyIMiWkNYrJyTkyMpYI/PREVIEW_SCREENSHOT5_158449.jpg",
+            "full": "https://image.api.playstation.com/cdn/UP9000/CUSA08034_00/FREE_CONTENTBVyIMiWkNYrJyTkyMpYI/PREVIEW_SCREENSHOT5_158449.jpg"
+          },
+          {
+            "url": "https://image.api.playstation.com/cdn/UP9000/CUSA08034_00/FREE_CONTENTG2PwE7ra0blhEOg6CkjY/PREVIEW_SCREENSHOT6_158449.jpg",
+            "full": "https://image.api.playstation.com/cdn/UP9000/CUSA08034_00/FREE_CONTENTG2PwE7ra0blhEOg6CkjY/PREVIEW_SCREENSHOT6_158449.jpg"
+          },
+          {
+            "url": "https://image.api.playstation.com/cdn/UP9000/CUSA08034_00/FREE_CONTENTtGNhUPTzsvq2XSJoCsSY/PREVIEW_SCREENSHOT7_158449.jpg",
+            "full": "https://image.api.playstation.com/cdn/UP9000/CUSA08034_00/FREE_CONTENTtGNhUPTzsvq2XSJoCsSY/PREVIEW_SCREENSHOT7_158449.jpg"
+          }
+        ],
+        "shots_note": "Ảnh chính thức, nhúng từ trang của PlayStation; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://www.playstation.com/en-us/games/shadow-of-the-colossus/"
       },
       "source_name": "PlayStation",
-      "source_url": "https://www.playstation.com/"
+      "source_url": "https://www.playstation.com/en-us/games/shadow-of-the-colossus/",
+      "thumb": {
+        "url": "https://image.api.playstation.com/vulcan/img/rnd/202010/2823/TcLaQrg7bZt09VnqinmU92YH.jpg",
+        "source_name": "PlayStation",
+        "source_url": "https://www.playstation.com/en-us/games/shadow-of-the-colossus/",
+        "credit": "Ảnh bìa chính thức (bản làm lại 2018), nhúng từ trang của PlayStation"
+      }
     },
     {
       "slug": "dwarf-fortress",
@@ -6923,17 +7015,35 @@
           "story-machines-vol-1",
           "story-machines-vol-2"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/72780d67585fda02ff95373c9cfc0a7b35193341/ss_72780d67585fda02ff95373c9cfc0a7b35193341.600x338.jpg?t=1794843644",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/72780d67585fda02ff95373c9cfc0a7b35193341/ss_72780d67585fda02ff95373c9cfc0a7b35193341.1920x1080.jpg?t=1794843644"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/539fd25e713be0c3f995b71256971d774934c41c/ss_539fd25e713be0c3f995b71256971d774934c41c.600x338.jpg?t=1794843644",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/539fd25e713be0c3f995b71256971d774934c41c/ss_539fd25e713be0c3f995b71256971d774934c41c.1920x1080.jpg?t=1794843644"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_a1478493de292f1c57a9522d00ee5b692ce0e4c7.600x338.jpg?t=1794843644",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_a1478493de292f1c57a9522d00ee5b692ce0e4c7.1920x1080.jpg?t=1794843644"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_f8aa4e5f896a8ecb7abf3a8c7c4ae176ba40f3ae.600x338.jpg?t=1794843644",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_f8aa4e5f896a8ecb7abf3a8c7c4ae176ba40f3ae.1920x1080.jpg?t=1794843644"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/975370/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/975370/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/539fd25e713be0c3f995b71256971d774934c41c/ss_539fd25e713be0c3f995b71256971d774934c41c.600x338.jpg?t=1794843644",
-        "game": "Dwarf Fortress",
-        "source_name": "Dwarf Fortress trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/34e18f5695fffd64458b78110930abc5258ccd14/header.jpg?t=1794843644",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/975370/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/539fd25e713be0c3f995b71256971d774934c41c/ss_539fd25e713be0c3f995b71256971d774934c41c.1920x1080.jpg?t=1794843644"
+        "credit": "Ảnh bìa chính thức của Dwarf Fortress, nhúng từ Steam"
       }
     },
     {
@@ -6970,10 +7080,31 @@
         "related": [
           "into-the-night-rohrer-crawford"
         ],
-        "cta": "Tải miễn phí tại trang tác giả"
+        "cta": "Tải miễn phí tại trang tác giả",
+        "shots": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Passage_3_by_Jason_Rohrer_screenshot.png",
+            "full": "https://commons.wikimedia.org/wiki/File:Passage_3_by_Jason_Rohrer_screenshot.png",
+            "credit": "Screenshot by AVRS, video game by Jason Rohrer., Public domain",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:Passage_3_by_Jason_Rohrer_screenshot.png"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Passage.png",
+            "full": "https://commons.wikimedia.org/wiki/File:Passage.png",
+            "credit": "Jason Rohrer, Public domain",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:Passage.png"
+          }
+        ]
       },
       "source_name": "trang của Jason Rohrer",
-      "source_url": "https://hcsoftware.sourceforge.net/passage/"
+      "source_url": "https://hcsoftware.sourceforge.net/passage/",
+      "thumb": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Passage_3_by_Jason_Rohrer_screenshot.png",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Passage_3_by_Jason_Rohrer_screenshot.png",
+        "credit": "Ảnh: Screenshot by AVRS, video game by Jason Rohrer., Public domain, qua Wikimedia Commons",
+        "fit": "contain"
+      }
     },
     {
       "slug": "portal",
@@ -7012,17 +7143,35 @@
           "why-nathan-drake-doesnt-need-a-compass",
           "the-compass-puzzle-game-design"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002582.600x338.jpg?t=1745368554",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002582.1920x1080.jpg?t=1745368554"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002583.600x338.jpg?t=1745368554",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002583.1920x1080.jpg?t=1745368554"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002584.600x338.jpg?t=1745368554",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002584.1920x1080.jpg?t=1745368554"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002585.600x338.jpg?t=1745368554",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002585.1920x1080.jpg?t=1745368554"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/400/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/400/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002584.600x338.jpg?t=1745368554",
-        "game": "Portal",
-        "source_name": "Portal trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/header.jpg?t=1745368554",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/400/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002584.1920x1080.jpg?t=1745368554"
+        "credit": "Ảnh bìa chính thức của Portal, nhúng từ Steam"
       }
     },
     {
@@ -7062,17 +7211,35 @@
           "video-games-and-the-human-condition",
           "preventing-the-collapse-of-civilization"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007887.600x338.jpg?t=1734027955",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007887.1920x1080.jpg?t=1734027955"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007889.600x338.jpg?t=1734027955",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007889.1920x1080.jpg?t=1734027955"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007885.600x338.jpg?t=1734027955",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007885.1920x1080.jpg?t=1734027955"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007890.600x338.jpg?t=1734027955",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007890.1920x1080.jpg?t=1734027955"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/26800/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/26800/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007890.600x338.jpg?t=1734027955",
-        "game": "Braid",
-        "source_name": "Braid trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/header.jpg?t=1734027955",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/26800/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007890.1920x1080.jpg?t=1734027955"
+        "credit": "Ảnh bìa chính thức của Braid, nhúng từ Steam"
       }
     },
     {
@@ -7111,17 +7278,35 @@
           "downwells-dual-purpose-design",
           "the-chemistry-of-game-design"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_8fb56a4fb17d6c777c12952d6642652b063b5528.600x338.jpg?t=1632912566",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_8fb56a4fb17d6c777c12952d6642652b063b5528.1920x1080.jpg?t=1632912566"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_1fa00992272eea478c750d925c9eda920fa760a8.600x338.jpg?t=1632912566",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_1fa00992272eea478c750d925c9eda920fa760a8.1920x1080.jpg?t=1632912566"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_b2d531be63261ac6627511b8a0ea7fe1c2ddb8b6.600x338.jpg?t=1632912566",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_b2d531be63261ac6627511b8a0ea7fe1c2ddb8b6.1920x1080.jpg?t=1632912566"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_e23190283d54bd6a5765976bb52938cb997195d4.600x338.jpg?t=1632912566",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_e23190283d54bd6a5765976bb52938cb997195d4.1920x1080.jpg?t=1632912566"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/239350/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/239350/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_8fb56a4fb17d6c777c12952d6642652b063b5528.600x338.jpg?t=1632912566",
-        "game": "Spelunky",
-        "source_name": "Spelunky trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/header.jpg?t=1632912566",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/239350/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_8fb56a4fb17d6c777c12952d6642652b063b5528.1920x1080.jpg?t=1632912566"
+        "credit": "Ảnh bìa chính thức của Spelunky, nhúng từ Steam"
       }
     },
     {
@@ -7160,10 +7345,36 @@
           "play-matters",
           "floor-games"
         ],
-        "cta": "Tìm tại minecraft.net"
+        "cta": "Tìm tại minecraft.net",
+        "shots": [
+          {
+            "url": "https://store-images.s-microsoft.com/image/apps.40856.13510798885735219.85bdba62-631e-4ad9-9829-189064a9ffee.4eefc6c0-8a38-4a23-b219-547fcc435d17?w=800",
+            "full": "https://store-images.s-microsoft.com/image/apps.40856.13510798885735219.85bdba62-631e-4ad9-9829-189064a9ffee.4eefc6c0-8a38-4a23-b219-547fcc435d17?w=1920"
+          },
+          {
+            "url": "https://store-images.s-microsoft.com/image/apps.2227.13510798885735219.85bdba62-631e-4ad9-9829-189064a9ffee.da22b613-aa6a-4418-8540-970ae02e11d6?w=800",
+            "full": "https://store-images.s-microsoft.com/image/apps.2227.13510798885735219.85bdba62-631e-4ad9-9829-189064a9ffee.da22b613-aa6a-4418-8540-970ae02e11d6?w=1920"
+          },
+          {
+            "url": "https://store-images.s-microsoft.com/image/apps.26021.13510798885735219.b1dc1d11-ab4b-4d8d-832b-53c9622207e3.60aac159-6c05-47b2-92de-c7dc3a2233ac?w=800",
+            "full": "https://store-images.s-microsoft.com/image/apps.26021.13510798885735219.b1dc1d11-ab4b-4d8d-832b-53c9622207e3.60aac159-6c05-47b2-92de-c7dc3a2233ac?w=1920"
+          },
+          {
+            "url": "https://store-images.s-microsoft.com/image/apps.47244.13510798885735219.b1dc1d11-ab4b-4d8d-832b-53c9622207e3.742c4e8c-a009-4234-a2d5-89b613234d95?w=800",
+            "full": "https://store-images.s-microsoft.com/image/apps.47244.13510798885735219.b1dc1d11-ab4b-4d8d-832b-53c9622207e3.742c4e8c-a009-4234-a2d5-89b613234d95?w=1920"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của Mojang, nhúng từ Microsoft Store; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://www.xbox.com/games/store/minecraft-for-windows/9NBLGGH2JHXJ"
       },
       "source_name": "minecraft.net",
-      "source_url": "https://www.minecraft.net/"
+      "source_url": "https://www.minecraft.net/",
+      "thumb": {
+        "url": "https://store-images.s-microsoft.com/image/apps.415.13510798885735219.53a3b855-fde7-4304-925c-9db1cd1c34a8.b07e27c9-cdb1-4433-982b-7df0888f871c?w=800",
+        "source_name": "Microsoft Store",
+        "source_url": "https://www.xbox.com/games/store/minecraft-for-windows/9NBLGGH2JHXJ",
+        "credit": "Ảnh bìa chính thức, nhúng từ Microsoft Store"
+      }
     },
     {
       "slug": "dark-souls",
@@ -7202,17 +7413,35 @@
           "a-different-approach-to-difficulty",
           "how-games-do-health"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_3a71463e4ccaf28c5c27f6cf8d32a3a125f45404.600x338.jpg?t=1778518110",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_3a71463e4ccaf28c5c27f6cf8d32a3a125f45404.1920x1080.jpg?t=1778518110"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_92b2ba470cbfdb8839b649b3f478e5531dd81a17.600x338.jpg?t=1778518110",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_92b2ba470cbfdb8839b649b3f478e5531dd81a17.1920x1080.jpg?t=1778518110"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_626cc310dc9ac7fb146011582c864a35e5f3e381.600x338.jpg?t=1778518110",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_626cc310dc9ac7fb146011582c864a35e5f3e381.1920x1080.jpg?t=1778518110"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_f1617a419eb3b0cd877ec71230c59aa2672b62dc.600x338.jpg?t=1778518110",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_f1617a419eb3b0cd877ec71230c59aa2672b62dc.1920x1080.jpg?t=1778518110"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/570940/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/570940/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_f1617a419eb3b0cd877ec71230c59aa2672b62dc.600x338.jpg?t=1778518110",
-        "game": "Dark Souls",
-        "source_name": "Dark Souls trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg?t=1778518110",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/570940/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_f1617a419eb3b0cd877ec71230c59aa2672b62dc.1920x1080.jpg?t=1778518110"
+        "credit": "Ảnh bìa chính thức của Dark Souls, nhúng từ Steam"
       }
     },
     {
@@ -7252,17 +7481,35 @@
           "iyashikei-in-game-design",
           "how-pyre-sings-your-story"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.600x338.jpg?t=1729099361",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.1920x1080.jpg?t=1729099361"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_c7741b2d22bdd5e5765816c9ef1b1e675616ce81.600x338.jpg?t=1729099361",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_c7741b2d22bdd5e5765816c9ef1b1e675616ce81.1920x1080.jpg?t=1729099361"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_040366eaf8bdf1dfb5a16ba5e503742ce96f2f6d.600x338.jpg?t=1729099361",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_040366eaf8bdf1dfb5a16ba5e503742ce96f2f6d.1920x1080.jpg?t=1729099361"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_ed77e7844e32c4cb181ce585fa1a368285c66ec5.600x338.jpg?t=1729099361",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_ed77e7844e32c4cb181ce585fa1a368285c66ec5.1920x1080.jpg?t=1729099361"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/638230/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/638230/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.600x338.jpg?t=1729099361",
-        "game": "Journey",
-        "source_name": "Journey trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/header.jpg?t=1729099361",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/638230/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.1920x1080.jpg?t=1729099361"
+        "credit": "Ảnh bìa chính thức của Journey, nhúng từ Steam"
       }
     },
     {
@@ -7300,17 +7547,35 @@
           "thiet-ke-cach-game-ke-chuyen",
           "ludonarrative-dissonance"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_a1d08145ac2d3e85e8db440ccfeb7f7ad3c8247a.600x338.jpg?t=1678266428",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_a1d08145ac2d3e85e8db440ccfeb7f7ad3c8247a.1920x1080.jpg?t=1678266428"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4b50458fbc4afe2917803b59a35afb3e5d61c960.600x338.jpg?t=1678266428",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4b50458fbc4afe2917803b59a35afb3e5d61c960.1920x1080.jpg?t=1678266428"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_958285f31774906eb4def9d98a83e7926ceb3be2.600x338.jpg?t=1678266428",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_958285f31774906eb4def9d98a83e7926ceb3be2.1920x1080.jpg?t=1678266428"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_d24155eecb65aaff7367b791bc7d4910fe59b303.600x338.jpg?t=1678266428",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_d24155eecb65aaff7367b791bc7d4910fe59b303.1920x1080.jpg?t=1678266428"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/239030/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/239030/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4b50458fbc4afe2917803b59a35afb3e5d61c960.600x338.jpg?t=1678266428",
-        "game": "Papers, Please",
-        "source_name": "Papers, Please trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/header.jpg?t=1678266428",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/239030/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4b50458fbc4afe2917803b59a35afb3e5d61c960.1920x1080.jpg?t=1678266428"
+        "credit": "Ảnh bìa chính thức của Papers, Please, nhúng từ Steam"
       }
     },
     {
@@ -7348,17 +7613,23 @@
           "story-machines-vol-2",
           "thiet-ke-cach-game-ke-chuyen"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.600x338.jpg?t=1684962832",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.1920x1080.jpg?t=1684962832"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/368370/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/368370/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.600x338.jpg?t=1684962832",
-        "game": "Her Story",
-        "source_name": "Her Story trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/header.jpg?t=1684962832",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/368370/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.1920x1080.jpg?t=1684962832"
+        "credit": "Ảnh bìa chính thức của Her Story, nhúng từ Steam"
       }
     },
     {
@@ -7398,17 +7669,35 @@
           "how-jonathan-blow-designs-a-puzzle",
           "the-compass-puzzle-game-design"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_9c73ac83c8acfb69db6166f239fdba2ffa099b32.600x338.jpg?t=1720810823",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_9c73ac83c8acfb69db6166f239fdba2ffa099b32.1920x1080.jpg?t=1720810823"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_6a7964a4dede8ad7d8b4e413e8b291defbbaa55b.600x338.jpg?t=1720810823",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_6a7964a4dede8ad7d8b4e413e8b291defbbaa55b.1920x1080.jpg?t=1720810823"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_583fdbf6aa66a179d60a2261bab7b10c102e36e8.600x338.jpg?t=1720810823",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_583fdbf6aa66a179d60a2261bab7b10c102e36e8.1920x1080.jpg?t=1720810823"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_05033717114ac8a697fbf45c149d26bb1cfc6893.600x338.jpg?t=1720810823",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_05033717114ac8a697fbf45c149d26bb1cfc6893.1920x1080.jpg?t=1720810823"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/210970/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/210970/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_9c73ac83c8acfb69db6166f239fdba2ffa099b32.600x338.jpg?t=1720810823",
-        "game": "The Witness",
-        "source_name": "The Witness trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/header.jpg?t=1720810823",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/210970/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_9c73ac83c8acfb69db6166f239fdba2ffa099b32.1920x1080.jpg?t=1720810823"
+        "credit": "Ảnh bìa chính thức của The Witness, nhúng từ Steam"
       }
     },
     {
@@ -7447,17 +7736,35 @@
           "game-feel",
           "why-nathan-drake-doesnt-need-a-compass"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_d23769199f1e3d498f8293892f0456696458c717.600x338.jpg?t=1793958852",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_d23769199f1e3d498f8293892f0456696458c717.1920x1080.jpg?t=1793958852"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_b15d0a5c037198b5b9db6a82fedf5018f1b43de5.600x338.jpg?t=1793958852",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_b15d0a5c037198b5b9db6a82fedf5018f1b43de5.1920x1080.jpg?t=1793958852"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_ebeba62a8d2141b4fd36760500529fb2d9a29190.600x338.jpg?t=1793958852",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_ebeba62a8d2141b4fd36760500529fb2d9a29190.1920x1080.jpg?t=1793958852"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_8b67b9a40e620c7316df60cb5a783820f77b935c.600x338.jpg?t=1793958852",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_8b67b9a40e620c7316df60cb5a783820f77b935c.1920x1080.jpg?t=1793958852"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/304430/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/304430/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_b15d0a5c037198b5b9db6a82fedf5018f1b43de5.600x338.jpg?t=1793958852",
-        "game": "Inside",
-        "source_name": "Inside trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/header.jpg?t=1793958852",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/304430/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_b15d0a5c037198b5b9db6a82fedf5018f1b43de5.1920x1080.jpg?t=1793958852"
+        "credit": "Ảnh bìa chính thức của Inside, nhúng từ Steam"
       }
     },
     {
@@ -7497,10 +7804,36 @@
           "i-hate-fast-travel",
           "consumable-items"
         ],
-        "cta": "Tìm tại Nintendo"
+        "cta": "Tìm tại Nintendo",
+        "shots": [
+          {
+            "url": "https://assets.nintendo.com/image/upload/c_fill,w_800/q_auto/f_auto/store/software/switch/70010000000025/37559b8fa80cf0708c8dcef23ef4fea9af26d997a7c6f981565bc50eeaa3cc0f",
+            "full": "https://assets.nintendo.com/image/upload/c_fill,w_800/q_auto/f_auto/store/software/switch/70010000000025/37559b8fa80cf0708c8dcef23ef4fea9af26d997a7c6f981565bc50eeaa3cc0f"
+          },
+          {
+            "url": "https://assets.nintendo.com/image/upload/c_fill,w_800/q_auto/f_auto/store/software/switch/70010000000025/68f832d604ad2a85fa3dda00ae5345232fe271e01df40a48bb1fb2ed291f92f4",
+            "full": "https://assets.nintendo.com/image/upload/c_fill,w_800/q_auto/f_auto/store/software/switch/70010000000025/68f832d604ad2a85fa3dda00ae5345232fe271e01df40a48bb1fb2ed291f92f4"
+          },
+          {
+            "url": "https://assets.nintendo.com/image/upload/c_fill,w_800/q_auto/f_auto/store/software/switch/70010000000025/0375d13a121f32ff06ef96aac1919b138f3ebe13e40cc0b2de7d39237b87fb86",
+            "full": "https://assets.nintendo.com/image/upload/c_fill,w_800/q_auto/f_auto/store/software/switch/70010000000025/0375d13a121f32ff06ef96aac1919b138f3ebe13e40cc0b2de7d39237b87fb86"
+          },
+          {
+            "url": "https://assets.nintendo.com/image/upload/c_fill,w_800/q_auto/f_auto/store/software/switch/70010000000025/b478fce889ed0237b252978f046884121f6be959f5b4b62e4fc03970bd617647",
+            "full": "https://assets.nintendo.com/image/upload/c_fill,w_800/q_auto/f_auto/store/software/switch/70010000000025/b478fce889ed0237b252978f046884121f6be959f5b4b62e4fc03970bd617647"
+          }
+        ],
+        "shots_note": "Ảnh chính thức, nhúng từ trang của Nintendo; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/"
       },
       "source_name": "Nintendo",
-      "source_url": "https://www.nintendo.com/"
+      "source_url": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/",
+      "thumb": {
+        "url": "https://assets.nintendo.com/image/upload/c_fill,w_800/q_auto/f_auto/store/software/switch/70010000000025/7137262b5a64d921e193653f8aa0b722925abc5680380ca0e18a5cfd91697f58",
+        "source_name": "Nintendo",
+        "source_url": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/",
+        "credit": "Ảnh bìa chính thức, nhúng từ trang của Nintendo"
+      }
     },
     {
       "slug": "what-remains-of-edith-finch",
@@ -7538,17 +7871,35 @@
           "thiet-ke-cach-game-ke-chuyen",
           "ludonarrative-dissonance-folding-ideas"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_5e17b98cf2effabcb74aedc537ef3d68578b5c66.600x338.jpg?t=1785424558",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_5e17b98cf2effabcb74aedc537ef3d68578b5c66.1920x1080.jpg?t=1785424558"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_b33a742463deb8564a382e1744febceaa91a5bab.600x338.jpg?t=1785424558",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_b33a742463deb8564a382e1744febceaa91a5bab.1920x1080.jpg?t=1785424558"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_cc50bb10f1858d16a4df684f4dd264bda5d432ba.600x338.jpg?t=1785424558",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_cc50bb10f1858d16a4df684f4dd264bda5d432ba.1920x1080.jpg?t=1785424558"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_77ebb61562a25dbcd0c4cc1c5090b76a76a055b2.600x338.jpg?t=1785424558",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_77ebb61562a25dbcd0c4cc1c5090b76a76a055b2.1920x1080.jpg?t=1785424558"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/501300/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/501300/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_cc50bb10f1858d16a4df684f4dd264bda5d432ba.600x338.jpg?t=1785424558",
-        "game": "What Remains of Edith Finch",
-        "source_name": "What Remains of Edith Finch trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/header.jpg?t=1785424558",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/501300/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_cc50bb10f1858d16a4df684f4dd264bda5d432ba.1920x1080.jpg?t=1785424558"
+        "credit": "Ảnh bìa chính thức của What Remains of Edith Finch, nhúng từ Steam"
       }
     },
     {
@@ -7586,17 +7937,35 @@
           "the-compass-puzzle-game-design",
           "the-nature-of-code"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_e54f24ab7b2bebaee812be7e46e907ccc6323643.600x338.jpg?t=1774910584",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_e54f24ab7b2bebaee812be7e46e907ccc6323643.1920x1080.jpg?t=1774910584"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_e395f88a023ad623f64a622d343eee17e1e6ea9d.600x338.jpg?t=1774910584",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_e395f88a023ad623f64a622d343eee17e1e6ea9d.1920x1080.jpg?t=1774910584"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_0e35cab840c52b9d39b988d0b0c96b8fe9117264.600x338.jpg?t=1774910584",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_0e35cab840c52b9d39b988d0b0c96b8fe9117264.1920x1080.jpg?t=1774910584"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_92c30b0f0d8737cfe8c0b70364bbb3712e2bdd43.600x338.jpg?t=1774910584",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_92c30b0f0d8737cfe8c0b70364bbb3712e2bdd43.1920x1080.jpg?t=1774910584"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/558990/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/558990/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_0e35cab840c52b9d39b988d0b0c96b8fe9117264.600x338.jpg?t=1774910584",
-        "game": "Opus Magnum",
-        "source_name": "Opus Magnum trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/6d8aa1ce08dd0c0e711e0eb068d9d9af6fdb3317/header.jpg?t=1774910584",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/558990/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_0e35cab840c52b9d39b988d0b0c96b8fe9117264.1920x1080.jpg?t=1774910584"
+        "credit": "Ảnh bìa chính thức của Opus Magnum, nhúng từ Steam"
       }
     },
     {
@@ -7637,17 +8006,35 @@
           "a-different-approach-to-difficulty",
           "designing-for-disability-colourblindness"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1ad297c2044cdcf450ee83e56350cafb590da755.600x338.jpg?t=1714089525",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1ad297c2044cdcf450ee83e56350cafb590da755.1920x1080.jpg?t=1714089525"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_03bfe6bd5ddac7f747c8d2aa1a4f82cfd53c6dcb.600x338.jpg?t=1714089525",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_03bfe6bd5ddac7f747c8d2aa1a4f82cfd53c6dcb.1920x1080.jpg?t=1714089525"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_4b0f0222341b64a37114033aca9994551f27c161.600x338.jpg?t=1714089525",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_4b0f0222341b64a37114033aca9994551f27c161.1920x1080.jpg?t=1714089525"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1012b11ad364ad6c138a25a654108de28de56c5f.600x338.jpg?t=1714089525",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1012b11ad364ad6c138a25a654108de28de56c5f.1920x1080.jpg?t=1714089525"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/504230/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/504230/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_4b0f0222341b64a37114033aca9994551f27c161.600x338.jpg?t=1714089525",
-        "game": "Celeste",
-        "source_name": "Celeste trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg?t=1714089525",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/504230/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_4b0f0222341b64a37114033aca9994551f27c161.1920x1080.jpg?t=1714089525"
+        "credit": "Ảnh bìa chính thức của Celeste, nhúng từ Steam"
       }
     },
     {
@@ -7686,17 +8073,35 @@
           "the-design-of-ftl-and-into-the-breach",
           "interesting-decisions"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_6113590509c195f98fa64cd738df534762e0c358.600x338.jpg?t=1755610784",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_6113590509c195f98fa64cd738df534762e0c358.1920x1080.jpg?t=1755610784"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_edc919f964fd053441967b89592bc930a65f4171.600x338.jpg?t=1755610784",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_edc919f964fd053441967b89592bc930a65f4171.1920x1080.jpg?t=1755610784"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_82cfc5241c4a093091fbd7d2e124a52a57930527.600x338.jpg?t=1755610784",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_82cfc5241c4a093091fbd7d2e124a52a57930527.1920x1080.jpg?t=1755610784"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_4b985c7747c1ff0b7fbbf3eaf8ca5a1272f0dadb.600x338.jpg?t=1755610784",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_4b985c7747c1ff0b7fbbf3eaf8ca5a1272f0dadb.1920x1080.jpg?t=1755610784"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/590380/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/590380/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_6113590509c195f98fa64cd738df534762e0c358.600x338.jpg?t=1755610784",
-        "game": "Into the Breach",
-        "source_name": "Into the Breach trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/header.jpg?t=1755610784",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/590380/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_6113590509c195f98fa64cd738df534762e0c358.1920x1080.jpg?t=1755610784"
+        "credit": "Ảnh bìa chính thức của Into the Breach, nhúng từ Steam"
       }
     },
     {
@@ -7735,17 +8140,35 @@
           "the-compass-puzzle-game-design",
           "story-machines-vol-2"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_380dc35237fde7d3863a44270abafc37924d1db4.600x338.jpg?t=1686697594",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_380dc35237fde7d3863a44270abafc37924d1db4.1920x1080.jpg?t=1686697594"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_69b3c98eda3c3476a4dee6a1a220169ac70dcb6d.600x338.jpg?t=1686697594",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_69b3c98eda3c3476a4dee6a1a220169ac70dcb6d.1920x1080.jpg?t=1686697594"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_4f555f01fa82723c28fcce8f0909570caaee8e8f.600x338.jpg?t=1686697594",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_4f555f01fa82723c28fcce8f0909570caaee8e8f.1920x1080.jpg?t=1686697594"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_7a8824f581b399abc52f598966b339fada982349.600x338.jpg?t=1686697594",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_7a8824f581b399abc52f598966b339fada982349.1920x1080.jpg?t=1686697594"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/653530/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/653530/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_380dc35237fde7d3863a44270abafc37924d1db4.600x338.jpg?t=1686697594",
-        "game": "Return of the Obra Dinn",
-        "source_name": "Return of the Obra Dinn trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/header.jpg?t=1686697594",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/653530/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_380dc35237fde7d3863a44270abafc37924d1db4.1920x1080.jpg?t=1686697594"
+        "credit": "Ảnh bìa chính thức của Return of the Obra Dinn, nhúng từ Steam"
       }
     },
     {
@@ -7784,17 +8207,35 @@
           "the-compass-puzzle-game-design",
           "formal-abstract-design-tools"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_908c8a4fd0ffec9f29341eb50eb7f074c105342f.600x338.jpg?t=1760102539",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_908c8a4fd0ffec9f29341eb50eb7f074c105342f.1920x1080.jpg?t=1760102539"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_9eadb1cdc09f574d49d32a722d7bda5813c96a64.600x338.jpg?t=1760102539",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_9eadb1cdc09f574d49d32a722d7bda5813c96a64.1920x1080.jpg?t=1760102539"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_c535fc337bdb15bfe35a164cc13db7ec92fd1f44.600x338.jpg?t=1760102539",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_c535fc337bdb15bfe35a164cc13db7ec92fd1f44.1920x1080.jpg?t=1760102539"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_e421ba3fb93e902eb4af05564ebf3afcabaae951.600x338.jpg?t=1760102539",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_e421ba3fb93e902eb4af05564ebf3afcabaae951.1920x1080.jpg?t=1760102539"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/736260/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/736260/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_9eadb1cdc09f574d49d32a722d7bda5813c96a64.600x338.jpg?t=1760102539",
-        "game": "Baba Is You",
-        "source_name": "Baba Is You trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/header.jpg?t=1760102539",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/736260/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_9eadb1cdc09f574d49d32a722d7bda5813c96a64.1920x1080.jpg?t=1760102539"
+        "credit": "Ảnh bìa chính thức của Baba Is You, nhúng từ Steam"
       }
     },
     {
@@ -7833,17 +8274,35 @@
           "story-machines-vol-2",
           "how-to-keep-players-engaged"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.600x338.jpg?t=1785424341",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.1920x1080.jpg?t=1785424341"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_09f0fa8d9b8d7da1408cf4e03303d896cbd9be18.600x338.jpg?t=1785424341",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_09f0fa8d9b8d7da1408cf4e03303d896cbd9be18.1920x1080.jpg?t=1785424341"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_c624a6b8edca0d451605592edd927dbcc14917a8.600x338.jpg?t=1785424341",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_c624a6b8edca0d451605592edd927dbcc14917a8.1920x1080.jpg?t=1785424341"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_8683942f8d09eec32daeebe94867287424968f97.600x338.jpg?t=1785424341",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_8683942f8d09eec32daeebe94867287424968f97.1920x1080.jpg?t=1785424341"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/753640/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/753640/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.600x338.jpg?t=1785424341",
-        "game": "Outer Wilds",
-        "source_name": "Outer Wilds trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/753640/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.1920x1080.jpg?t=1785424341"
+        "credit": "Ảnh bìa chính thức của Outer Wilds, nhúng từ Steam"
       }
     },
     {
@@ -7882,17 +8341,35 @@
           "thiet-ke-cach-game-ke-chuyen",
           "story-machines-vol-1"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_b3694e99ffdb686d1bbbbe16a540d3d2ccd509c4.600x338.jpg?t=1780913406",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_b3694e99ffdb686d1bbbbe16a540d3d2ccd509c4.1920x1080.jpg?t=1780913406"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_9125a718ee9ba85386ae5d4eb820f3266073fc97.600x338.jpg?t=1780913406",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_9125a718ee9ba85386ae5d4eb820f3266073fc97.1920x1080.jpg?t=1780913406"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_4f5fdc3cf42feca8dafb1f7d2910ef96e62708a2.600x338.jpg?t=1780913406",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_4f5fdc3cf42feca8dafb1f7d2910ef96e62708a2.1920x1080.jpg?t=1780913406"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_fc6969799ebf19fd2a2c8a986c9419e053606a17.600x338.jpg?t=1780913406",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_fc6969799ebf19fd2a2c8a986c9419e053606a17.1920x1080.jpg?t=1780913406"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/632470/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/632470/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_b3694e99ffdb686d1bbbbe16a540d3d2ccd509c4.600x338.jpg?t=1780913406",
-        "game": "Disco Elysium",
-        "source_name": "Disco Elysium trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/816ea59d6d8ac525f79a07c3a7afa94eddb3437c/header.jpg?t=1780913406",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/632470/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_b3694e99ffdb686d1bbbbe16a540d3d2ccd509c4.1920x1080.jpg?t=1780913406"
+        "credit": "Ảnh bìa chính thức của Disco Elysium, nhúng từ Steam"
       }
     },
     {
@@ -7931,17 +8408,35 @@
           "how-to-keep-players-engaged",
           "design-for-theorycrafting"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_36e4d8e5540805f5ed492d24d784ed9ba661752b.600x338.jpg?t=1792752343",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_36e4d8e5540805f5ed492d24d784ed9ba661752b.1920x1080.jpg?t=1792752343"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_171f398a8e347fad650a9c1b6c3b77c612781510.600x338.jpg?t=1792752343",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_171f398a8e347fad650a9c1b6c3b77c612781510.1920x1080.jpg?t=1792752343"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_0bf814493f247b6baa093511b46c352cf9e98435.600x338.jpg?t=1792752343",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_0bf814493f247b6baa093511b46c352cf9e98435.1920x1080.jpg?t=1792752343"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.600x338.jpg?t=1792752343",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.1920x1080.jpg?t=1792752343"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/427520/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/427520/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.600x338.jpg?t=1792752343",
-        "game": "Factorio",
-        "source_name": "Factorio trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ab9a2df0a77caebde20dc45adc021de8cdcf7cc5/header.jpg?t=1792752343",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/427520/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.1920x1080.jpg?t=1792752343"
+        "credit": "Ảnh bìa chính thức của Factorio, nhúng từ Steam"
       }
     },
     {
@@ -7980,17 +8475,35 @@
           "what-makes-a-good-combat-system",
           "how-to-keep-players-engaged"
         ],
-        "cta": "Xem trên Steam"
+        "cta": "Xem trên Steam",
+        "shots": [
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.600x338.jpg?t=1758127023",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.1920x1080.jpg?t=1758127023"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_8a9f0953e8a014bd3df2789c2835cb787cd3764d.600x338.jpg?t=1758127023",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_8a9f0953e8a014bd3df2789c2835cb787cd3764d.1920x1080.jpg?t=1758127023"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_68300459a8c3daacb2ec687adcdbf4442fcc4f47.600x338.jpg?t=1758127023",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_68300459a8c3daacb2ec687adcdbf4442fcc4f47.1920x1080.jpg?t=1758127023"
+          },
+          {
+            "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_bcb499a0dd001f4101823f99ec5094d2872ba6ee.600x338.jpg?t=1758127023",
+            "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_bcb499a0dd001f4101823f99ec5094d2872ba6ee.1920x1080.jpg?t=1758127023"
+          }
+        ],
+        "shots_note": "Ảnh chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://store.steampowered.com/app/1145360/"
       },
       "source_name": "Steam",
       "source_url": "https://store.steampowered.com/app/1145360/",
       "thumb": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.600x338.jpg?t=1758127023",
-        "game": "Hades",
-        "source_name": "Hades trên Steam",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg?t=1758127023",
+        "source_name": "Steam",
         "source_url": "https://store.steampowered.com/app/1145360/",
-        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
-        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.1920x1080.jpg?t=1758127023"
+        "credit": "Ảnh bìa chính thức của Hades, nhúng từ Steam"
       }
     },
     {
@@ -8030,10 +8543,48 @@
           "homo-ludens",
           "characteristics-of-games"
         ],
-        "cta": "Chơi thử tại online-go.com"
+        "cta": "Chơi thử tại online-go.com",
+        "shots": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/China_go2.JPG",
+            "full": "https://commons.wikimedia.org/wiki/File:China_go2.JPG",
+            "credit": "User 冷玉 on zh.wikipedia, CC BY-SA 3.0",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:China_go2.JPG"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Go-Equipment-Narrow-Black.png/960px-Go-Equipment-Narrow-Black.png",
+            "full": "https://commons.wikimedia.org/wiki/File:Go-Equipment-Narrow-Black.png",
+            "credit": "HermanHiddema at English Wikipedia, CC BY-SA 3.0",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:Go-Equipment-Narrow-Black.png"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Go_%2813%C3%9713%29_--_2021_--_6728.jpg/960px-Go_%2813%C3%9713%29_--_2021_--_6728.jpg",
+            "full": "https://commons.wikimedia.org/wiki/File:Go_(13%C3%9713)_--_2021_--_6728.jpg",
+            "credit": "Dietmar Rabich, CC BY-SA 4.0",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:Go_(13%C3%9713)_--_2021_--_6728.jpg"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/GameOfGo.jpg",
+            "full": "https://commons.wikimedia.org/wiki/File:GameOfGo.jpg",
+            "credit": "Dnjkirk at English Wikiversity, CC BY-SA 3.0",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:GameOfGo.jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Floor_Goban_1.JPG/960px-Floor_Goban_1.JPG",
+            "full": "https://commons.wikimedia.org/wiki/File:Floor_Goban_1.JPG",
+            "credit": "By78, CC BY-SA 3.0",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:Floor_Goban_1.JPG"
+          }
+        ]
       },
       "source_name": "Online Go Server",
-      "source_url": "https://online-go.com/"
+      "source_url": "https://online-go.com/",
+      "thumb": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/13_by_13_game_finished.jpg/960px-13_by_13_game_finished.jpg",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:13_by_13_game_finished.jpg",
+        "credit": "Ảnh: Chad Miller from Orlando, Florida, US of A, CC BY-SA 2.0, qua Wikimedia Commons"
+      }
     },
     {
       "slug": "dungeons-and-dragons",
@@ -8073,10 +8624,36 @@
           "players-who-suit-muds",
           "man-play-and-games"
         ],
-        "cta": "Đọc luật cơ bản tại D&D Beyond"
+        "cta": "Đọc luật cơ bản tại D&D Beyond",
+        "shots": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Black_Polyhedral_Game_Dice.jpg/960px-Black_Polyhedral_Game_Dice.jpg",
+            "full": "https://commons.wikimedia.org/wiki/File:Black_Polyhedral_Game_Dice.jpg",
+            "credit": "Dark Elf Dice, CC BY-SA 4.0",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:Black_Polyhedral_Game_Dice.jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/D%26D_Game_1.jpg/960px-D%26D_Game_1.jpg",
+            "full": "https://commons.wikimedia.org/wiki/File:D%26D_Game_1.jpg",
+            "credit": "Philip Mitchell, CC BY-SA 3.0",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:D%26D_Game_1.jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/And_there_be_dragons_-_Flickr_-_Robert_Couse-Baker.jpg/960px-And_there_be_dragons_-_Flickr_-_Robert_Couse-Baker.jpg",
+            "full": "https://commons.wikimedia.org/wiki/File:And_there_be_dragons_-_Flickr_-_Robert_Couse-Baker.jpg",
+            "credit": "Robert Couse-Baker from Sacramento, California, CC BY 2.0",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:And_there_be_dragons_-_Flickr_-_Robert_Couse-Baker.jpg"
+          }
+        ]
       },
       "source_name": "D&D Beyond",
-      "source_url": "https://www.dndbeyond.com/"
+      "source_url": "https://www.dndbeyond.com/",
+      "thumb": {
+        "url": "https://www.dungeonsanddragons.com/cms/global/social-share.jpg",
+        "source_name": "Wizards of the Coast",
+        "source_url": "https://www.dungeonsanddragons.com/",
+        "credit": "Ảnh chính thức, nhúng từ trang Dungeons & Dragons"
+      }
     },
     {
       "slug": "magic-the-gathering",
@@ -8114,10 +8691,31 @@
           "characteristics-of-games",
           "design-for-theorycrafting"
         ],
-        "cta": "Xem tại trang Magic"
+        "cta": "Xem tại trang Magic",
+        "shots": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Clans%2C_Gilden_und_Scherbenbildung_in_Magic-_The_Gathering.jpg/960px-Clans%2C_Gilden_und_Scherbenbildung_in_Magic-_The_Gathering.jpg",
+            "full": "https://commons.wikimedia.org/wiki/File:Clans,_Gilden_und_Scherbenbildung_in_Magic-_The_Gathering.jpg",
+            "credit": "RubinGiraffe, CC BY-SA 4.0",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:Clans,_Gilden_und_Scherbenbildung_in_Magic-_The_Gathering.jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Glass_Beads_1.JPG/960px-Glass_Beads_1.JPG",
+            "full": "https://commons.wikimedia.org/wiki/File:Glass_Beads_1.JPG",
+            "credit": "Jbeyerl, Public domain",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:Glass_Beads_1.JPG"
+          }
+        ]
       },
       "source_name": "Wizards of the Coast",
-      "source_url": "https://magic.wizards.com/"
+      "source_url": "https://magic.wizards.com/",
+      "thumb": {
+        "url": "https://images.ctfassets.net/s5n2t79q9icq/3dB5uyWzUH95O1ZPBNNUX5/6cff7c65a809285755ea24b164b6ac65/magic-logo.png?fm=webp",
+        "source_name": "Wizards of the Coast",
+        "source_url": "https://magic.wizards.com/",
+        "credit": "Logo chính thức, nhúng từ trang Magic: The Gathering",
+        "fit": "contain"
+      }
     },
     {
       "slug": "pandemic",
@@ -8155,10 +8753,37 @@
           "game-design-concepts",
           "can-game-design-teach-us-how-the-world-works"
         ],
-        "cta": "Xem tại Z-Man Games"
+        "cta": "Xem tại Z-Man Games",
+        "shots": [
+          {
+            "url": "https://cdn.svc.asmodee.net/production-zman/uploads/image-converter/2024/08/Pandemic-Components-4.webp",
+            "full": "https://cdn.svc.asmodee.net/production-zman/uploads/image-converter/2024/08/Pandemic-Components-4.webp"
+          },
+          {
+            "url": "https://cdn.svc.asmodee.net/production-zman/uploads/image-converter/2024/08/Pandemic-Components-3.webp",
+            "full": "https://cdn.svc.asmodee.net/production-zman/uploads/image-converter/2024/08/Pandemic-Components-3.webp"
+          },
+          {
+            "url": "https://cdn.svc.asmodee.net/production-zman/uploads/image-converter/2024/08/Pandemic-Components-1.webp",
+            "full": "https://cdn.svc.asmodee.net/production-zman/uploads/image-converter/2024/08/Pandemic-Components-1.webp"
+          },
+          {
+            "url": "https://cdn.svc.asmodee.net/production-zman/uploads/image-converter/2024/08/Pandemic-Components-2.webp",
+            "full": "https://cdn.svc.asmodee.net/production-zman/uploads/image-converter/2024/08/Pandemic-Components-2.webp"
+          }
+        ],
+        "shots_note": "Ảnh chính thức, nhúng từ trang của Z-Man Games; Ludo Lab không lưu bản sao.",
+        "shots_src": "https://www.zmangames.com/game/pandemic/"
       },
       "source_name": "Z-Man Games",
-      "source_url": "https://www.zmangames.com/"
+      "source_url": "https://www.zmangames.com/",
+      "thumb": {
+        "url": "https://cdn.svc.asmodee.net/production-zman/uploads/image-converter/2024/08/ZM7101-1_720x.webp",
+        "source_name": "Z-Man Games",
+        "source_url": "https://www.zmangames.com/game/pandemic/",
+        "credit": "Ảnh hộp game chính thức, nhúng từ trang của Z-Man Games",
+        "fit": "contain"
+      }
     },
     {
       "slug": "o-an-quan",
@@ -8197,10 +8822,31 @@
           "viet-nam-phong-tuc",
           "tro-choi-va-thu-tieu-khien-cua-nguoi-hue"
         ],
-        "cta": "Xem luật chơi trên Wikipedia"
+        "cta": "Xem luật chơi trên Wikipedia",
+        "shots": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/vi/f/fa/Oanquan2n.jpg",
+            "full": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_tin:Oanquan2n.jpg",
+            "credit": "Wikimedia Commons, CC BY-SA 3.0",
+            "credit_url": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_tin:Oanquan2n.jpg"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/vi/2/28/Oanquan3n.jpg",
+            "full": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_tin:Oanquan3n.jpg",
+            "credit": "Wikimedia Commons, CC BY-SA 3.0",
+            "credit_url": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_tin:Oanquan3n.jpg"
+          }
+        ]
       },
       "source_name": "Wikipedia tiếng Việt",
-      "source_url": "https://vi.wikipedia.org/wiki/%C3%94_%C4%83n_quan"
+      "source_url": "https://vi.wikipedia.org/wiki/%C3%94_%C4%83n_quan",
+      "thumb": {
+        "url": "https://upload.wikimedia.org/wikipedia/vi/f/fa/Oanquan2n.jpg",
+        "source_name": "Wikimedia Commons",
+        "source_url": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_tin:Oanquan2n.jpg",
+        "credit": "Ảnh: Wikimedia Commons, CC BY-SA 3.0, qua Wikimedia Commons",
+        "fit": "contain"
+      }
     }
   ],
   "redirects": {
