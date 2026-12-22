@@ -58,4 +58,16 @@
       delete a.dataset.busy;
     }, 1500);
   });
+
+  /* Đọc tiếp: trình đọc lưu phần trăm đã đọc của từng cuốn trên máy; nút "Đọc ngay" đổi thành "Đọc tiếp" kèm vạch tiến độ */
+  Array.prototype.forEach.call(document.querySelectorAll('a[href*="doc?b="], a[href*="doc.html?b="]'), function (a) {
+    var m = /[?&]b=([^&#]+)/.exec(a.getAttribute('href')); if (!m) return;
+    var pct = 0; try { pct = parseInt(localStorage.getItem('ludo-books:pct:' + decodeURIComponent(m[1])) || '0', 10); } catch (e) {}
+    if (!(pct > 0 && pct < 100)) return;
+    if (!/Đọc ngay/.test(a.textContent)) return;
+    a.textContent = a.classList.contains('btn') ? 'Đọc tiếp từ ' + pct + '%' : 'Đọc tiếp · ' + pct + '%';
+    a.classList.add('resume');
+    var bar = document.createElement('i'); bar.className = 'rp'; bar.setAttribute('aria-hidden', 'true'); a.appendChild(bar);
+    requestAnimationFrame(function () { bar.style.transform = 'scaleX(' + pct / 100 + ')'; });
+  });
 })();

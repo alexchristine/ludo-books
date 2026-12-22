@@ -221,6 +221,12 @@ Thư viện chỉ hiện mục cha (thẻ có lớp giấy chồng và nhãn "3 
 - `"cc_vi": true`: video gốc trên YouTube có sẵn phụ đề tiếng Việt, trình phát bật sẵn. Thêm `"cc_note"` để ghi ai dịch (ví dụ "Phụ đề tiếng Việt có sẵn trên video gốc, do Kim Hưng dịch.").
 - `"vi_sub": {"url": "...", "by": "..."}`: bản có phụ đề tiếng Việt nằm ở nơi khác (ví dụ bài trên vutrihung.com). Trang hiện nút "Xem bản phụ đề tiếng Việt". Trình phát trên Ludo Lab vẫn là video gốc.
 
+### Trình đọc sách (doc.html)
+Mã nằm ở `assets/reader.js`, kiểu ở cuối `assets/style.css`, phần đọc khi mất mạng ở `sw.js` (gốc repo, build chép sang `docs/`).
+- Vị trí đọc, phần trăm, cỡ chữ, giãn dòng, độ rộng, phông, nền, các đoạn đánh dấu và ghi chú đều lưu trong trình duyệt của người đọc (localStorage, khoá bắt đầu bằng `ludo-books:`). Ludo Lab không lưu gì trên máy chủ.
+- Link dạng `doc?b=<slug>&cfi=<vị trí>` mở sách đúng đoạn được trích.
+- Sách đã mở một lần thì đọc lại được khi mất mạng. Khi file EPUB thay đổi, trình đọc tự tải bản mới.
+
 ### Nhãn (tag) trên thẻ
 - Mức A hiện "Public Domain"; mức B chỉ hiện tên giấy phép (ví dụ "CC BY-NC 4.0"); mức C "Miễn phí tại nguồn"; mức D "Giới thiệu"; mức E "Tác giả cho phép".
 - "Tiếng Việt" cho mọi mục đọc được bằng tiếng Việt; thêm "Bài dịch" nếu là bản dịch (có `vi_translation`). Trường `license` nên ngắn; điều kiện riêng ghi vào `exceptions`.

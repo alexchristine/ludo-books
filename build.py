@@ -661,18 +661,18 @@ def build_book(b):
 
 
 def build_reader():
-    data = {b["slug"]: {"title": b["title"], "files": b["files"], "page": url(b)[:-5]} for b in BOOKS if hosted(b)}
+    data = {b["slug"]: {"title": b["title"], "files": b["files"], "page": url(b)[:-5], "sz": (ROOT / b["files"][0]["path"]).stat().st_size} for b in BOOKS if hosted(b)}
     html_ = f"""<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Đọc sách · Ludo Lab</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/style.css?v={ver("assets/style.css")}"><script>try{{var t=localStorage.getItem('ludo-lab:theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script></head>
 <body class="reader">
-<div class="rbar"><a href="index.html" id="back">Thư viện</a><span class="rt" id="rt">Đang mở sách…</span>
+<div class="rbar" id="rbar"><a href="index.html" id="back">Thư viện</a><span class="rt" id="rt">Đang mở sách…</span>
 <select id="toc" aria-label="Mục lục" hidden></select>
-<button id="mode" aria-pressed="false" hidden>Cuộn dọc</button>
-<button id="smaller" aria-label="Chữ nhỏ hơn" hidden>A−</button><button id="bigger" aria-label="Chữ lớn hơn" hidden>A+</button>
-<select id="theme" aria-label="Nền" hidden><option value="">Nền sáng</option><option value="sepia">Nền giấy</option><option value="dark">Nền tối</option></select>
+<button id="findbtn" type="button" hidden>Tìm</button><button id="notesbtn" type="button" hidden>Ghi chú</button>
+<button id="aabtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Chỉnh chữ và nền" hidden>Aa</button>
 <a id="dl" download>Tải về</a></div>
 <div id="viewer" tabindex="0"></div>
+<div class="rprog" id="rprog" hidden><i></i></div>
 <div class="rnav" id="rnav" hidden><button id="prev">Trang trước</button><span id="pos"></span><button id="next">Trang sau</button></div>
 <script>window.LUDO_BOOKS={json.dumps(data, ensure_ascii=False)};</script>
 <script src="assets/vendor/jszip.min.js"></script><script src="assets/vendor/epub.min.js"></script><script src="assets/motion.js?v={ver("assets/motion.js")}"></script><script src="assets/reader.js?v={ver("assets/reader.js")}"></script>
@@ -781,6 +781,7 @@ def main():
     if COLLS:
         build_collections()
     build_authors()
+    shutil.copy(ROOT / "sw.js", OUT / "sw.js")
     (OUT / "CNAME").write_text("lab.ludo.school\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     for old, new in DATA.get("redirects", {}).items():  # đường dẫn cũ chuyển sang trang mới

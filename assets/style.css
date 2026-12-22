@@ -626,3 +626,69 @@ a:hover>.ext,a:focus-visible>.ext{transform:translate(2px,-2px)}
 .aico .i2{opacity:0;color:var(--s-thiet-ke)}
 .btn:hover .aico .i2{color:currentColor}
 @media (prefers-reduced-motion:reduce){.acts a::before,.btn::before,.ext{transition:none}}
+/* Trình đọc (22/12/2026): thanh công cụ gọn, chế độ tập trung, vạch tiến độ, bảng chỉnh chữ, chú thích bật tại chỗ, tìm trong sách, đánh dấu và ghi chú */
+body.reader .rbar{flex-wrap:nowrap;gap:8px;transition:opacity .25s var(--ease)}
+body.reader .rbar button,body.reader .rbar select,body.reader .rnav button{border-radius:8px;transition:background-color .15s var(--ease)}
+body.reader .rbar button:hover,body.reader .rnav button:hover{background:var(--sunken,rgba(128,128,128,.12))}
+body.reader .rbar #dl{white-space:nowrap}
+body.reader .rbar #aabtn{font-weight:600;min-width:40px}
+body.reader .rnav{transition:opacity .25s var(--ease);font-variant-numeric:tabular-nums}
+body.reader.quiet .rbar,body.reader.quiet .rnav{opacity:0;pointer-events:none}
+body.reader.quiet .rbar:focus-within,body.reader.quiet .rnav:focus-within{opacity:1;pointer-events:auto}
+.rprog{height:2px;background:var(--rule);flex:0 0 auto}
+.rprog i{display:block;height:100%;width:0;background:var(--orange,#ff751f);transition:width .4s var(--ease)}
+#viewer.epub{transition:max-width .2s var(--ease)}
+.rcard{position:fixed;z-index:60;max-width:min(360px,calc(100vw - 16px));background:var(--paper);color:var(--ink);border:1px solid var(--line-strong,var(--rule));border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.16);font:400 15px/1.55 var(--sans)}
+.rcard.fnpop{padding:12px 16px;max-height:50vh;overflow:auto;font-family:Literata,Georgia,serif}
+.fnbody .fnlab{display:block;font:600 12px/1.3 var(--sans);color:var(--muted);margin-bottom:4px}
+.fnbody p{margin:0 0 8px}.fnbody p:last-child{margin:0}
+.fnbody a{color:var(--accent)}
+.rcard.hlbar{padding:4px}
+.hlacts{display:flex;gap:4px}
+.hlacts button,.rside button,.rpop button{font:inherit;font-size:14px;padding:8px 12px;border:0;border-radius:8px;background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap}
+.hlacts button:hover,.rside button:hover,.rpop button:hover{background:var(--sunken,rgba(128,128,128,.14))}
+.hlacts button.pri{background:var(--ink);color:var(--paper)}
+.hlview p{margin:0;padding:8px 12px 4px;max-width:320px;white-space:pre-wrap}
+.hledit{padding:4px;display:flex;flex-direction:column;gap:4px;width:min(320px,calc(100vw - 32px))}
+.hledit textarea{font:inherit;padding:8px 12px;border:1px solid var(--rule);border-radius:8px;background:transparent;color:var(--ink);resize:vertical}
+.rpop{position:fixed;z-index:55;width:min(340px,calc(100vw - 16px));padding:8px 16px 12px;background:var(--paper);color:var(--ink);border:1px solid var(--line-strong,var(--rule));border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.16);transform-origin:100% 0;font:400 14px/1.4 var(--sans)}
+.aarow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.aarow:last-of-type{border-bottom:0}
+.aarow>span{color:var(--muted)}
+.aaseg{display:inline-flex;align-items:center;border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.rpop .aaseg button{border-radius:0;padding:8px 12px;border-left:1px solid var(--rule)}
+.rpop .aaseg button:first-child{border-left:0}
+.rpop .aaseg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.aaseg output{min-width:52px;text-align:center;font-variant-numeric:tabular-nums;border-left:1px solid var(--rule);padding:8px 4px}
+.aaseg .fserif{font-family:Literata,Georgia,serif}
+.aaseg .tl,.aaseg .ts,.aaseg .td{position:relative;padding-left:32px!important}
+.aaseg .tl::before,.aaseg .ts::before,.aaseg .td::before{content:"";position:absolute;left:10px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;border:1px solid rgba(128,128,128,.6);background:#fbfaf7}
+.aaseg .ts::before{background:#f1e7d3}.aaseg .td::before{background:#1c1f24}
+.aaoff{margin:8px 0 0;font-size:13px;color:var(--muted)}.aaoff:empty{display:none}
+.rside{position:fixed;z-index:50;top:0;right:0;bottom:0;width:min(380px,100vw);background:var(--paper);color:var(--ink);border-left:1px solid var(--line-strong,var(--rule));box-shadow:-8px 0 24px rgba(0,0,0,.1);display:flex;flex-direction:column;font:400 15px/1.5 var(--sans)}
+.rshead{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--rule)}
+.rshead h2{font:600 17px/1.3 var(--sans);margin:0}
+.rside .rsclose{border:1px solid var(--rule)}
+.rsbody{flex:1;min-height:0;overflow-y:auto;padding:16px}
+.rfform{display:flex;gap:8px}
+.rfform input{flex:1;min-width:0;font:inherit;padding:8px 12px;border:1px solid var(--line-strong,var(--rule));border-radius:8px;background:transparent;color:var(--ink)}
+.rside .rfform button,.rside .rnexp{border:1px solid var(--line-strong,var(--rule))}
+.rfstat{margin:12px 0 4px;font-size:13px;color:var(--muted)}
+.rflist,.rnlist{list-style:none;margin:0;padding:0}
+.rflist li,.rnlist li{border-bottom:1px solid var(--rule)}
+.rflist a,.rnlist a{display:block;padding:12px 0;color:var(--ink);text-decoration:none;font-size:14.5px;line-height:1.5}
+.rflist a:hover,.rnlist a:hover{color:var(--accent)}
+.rflist a span{display:block;font:600 12px/1.3 var(--sans);color:var(--muted);margin-bottom:2px}
+.rflist mark{background:rgba(253,177,0,.45);color:inherit;padding:0 1px}
+.rnlist li{display:grid;grid-template-columns:1fr auto;align-items:start;gap:8px}
+.rnlist q{quotes:none;display:block;border-left:3px solid var(--gold,#fdb100);padding-left:12px}
+.rnlist p{margin:8px 0 0 15px;color:var(--ink);font-weight:600}
+.rnlist .rndel{margin-top:8px;color:var(--muted);font-size:13px}
+.rnexp{margin-top:16px}
+@media (max-width:700px){body.reader .rbar .rt{flex-basis:auto;min-width:0}body.reader .rbar #dl{display:none}body.reader .rbar #back{white-space:nowrap}#tocbtn{white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){.rprog i,#viewer.epub,body.reader .rbar,body.reader .rnav{transition:none}}
+/* Đọc tiếp: vạch tiến độ trên nút và link "Đọc ngay" */
+.resume{position:relative}
+.btn.resume .rp{position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.acts a.resume .rp{position:absolute;left:0;right:0;bottom:-5px;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+body.reader .rbar button{white-space:nowrap}
