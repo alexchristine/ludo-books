@@ -1,0 +1,55 @@
+<<<LEVEL 10 (tiếp)>>>
+
+[202] Just like everything in game design, it’s all about understanding the design goals, what it is you want the player to experience. But if you want them to experience a fair game, which is at least true in *most* games, then that is the function of balance. In fact, the only games I can think of where you *don’t* want balance are those where the core gameplay is specifically built around playing with the concept of fairness and unfairness.
+
+[203] **If You’re Working on a Game Now…**
+
+[204] Well, you’re probably already using Excel in that case, so there’s not much I can have you do to exercise those skills that you’re not already doing.
+
+[205] If your game has a free-for-all multiplayer structure, ask yourself if any of the problems mentioned in this post (turtling, kill-the-leader, sandbagging, kingmaking, early elimination) might be present, and then decide what (if anything) to do about them.
+
+[206] If your game has an economic system, analyze it. Can players trade? Are there auctions? What effect would it have on the game if you added or removed these? Are there alternatives to the way your economic system works now that you hadn’t considered?
+
+[207] **Homework**
+
+[208] Since it’s the end of the course, there are two ways to approach this. One is to say, no “homework” at all, because hey, the course is over! But that would be lazy design on my part.
+
+[209] Instead, let me set you a longer challenge that brings together everything we’ve talked about here. Make a game, and then apply all the lessons of game balance that you can. Spend a month on it, maybe more if it ends up being interesting, and then you’ll have something you can add to your game design portfolio. It’s up to you whether you want to do this, of course.
+
+[210] Some suggestions:
+
+- [211] Design the base set for an original trading-card game. I usually tell students to stay away from projects like this, because TCGs have a huge amount of content, so let’s keep it limited here:
+  - [212] Design an expansion set to an existing TCG. First, use your knowledge of the existing game to derive a cost curve. Then, put that into Excel, and use it to create and balance a new set. Create one or two new mechanics that you need to figure out a cost for on the curve, and playtest on your own to figure out how much the new mechanic is actually worth. Make a small set, maybe 50 to 80 cards.
+- [213] Or, if you’ve got a bit more time and want to do a little bit of systems design work as well as balance:
+  - [214] Make the game self-contained, and 100 cards or less. Consider games like *Dominion* or *Roma* or *Ascension* which behave like TCGs but require no collecting, and have players build their deck or hand during play instead.
+  - [215] As soon as you’re done with the core mechanics, make a cost curve for the game. Put the curve into an Excel spreadsheet and use it to create and balance the individual cards.
+  - [216] Playtest the game with friends and challenge them to “break” the game by finding exploits and optimal strategies. Adjust your cost curve (and cards) accordingly, and repeat the process.
+- [217] Or, find a turn-based or real-time strategy game on computer that includes some kind of mod tools. Work on the balance:
+  - [218] First, play the game a bit and use your intuition to analyze the balance. Are certain units or strategies or objects too good or too weak? Look around for online message boards to see if other players feel the same, or if you were just using different strategies. Once you’ve identified one or more imbalances, analyze the game mathematically using every tool at your disposal, to figure out exactly what numbers need to change, and by how much. Mod the game, and playtest to see if the problem is fixed.
+  - [219] For a more intense project, use the mod tools to wipe out an entire part of the gameplay, and start over designing a new one from scratch. For example, maybe you can design a brand-new set of technology upgrades for *Civilization*, or a new set of units for *Starcraft*. Use the existing art if you want, but change the nature of the gameplay. Then, work on balancing your new system.
+- [220] If you like RTS games but prefer something on tabletop, instead design a miniatures game. Most miniatures games are expensive (you have to buy and paint a lot of miniatures, after all) so challenge yourself to keep it cheap. Use piles of cardboard squares that you assemble and cut out on your own. With such cheap components, you could even add economic and production elements of the RTS genre if you’d like.
+  - [221] First, look at the mechanics of some existing miniatures games, which tend to be fairly complicated. Where can you simplify the combat mechanics, just to keep your workload manageable? Try to reduce the game down to a simple set of movement and attack mechanics with perhaps a small handful of special abilities. (For a smaller challenge you can, of course, just create an expansion set to an existing miniatures game that you already play.)
+  - [222] As with other projects, create a cost curve for all attributes and abilities of the playing pieces, and use Excel to create and balance a set of unit types. Keep this small, maybe 5 to 10 different units; you’ll find it difficult enough to balance them even with just that few. Consider adding some intransitive relationships between the units, to make sure that no single strategy is strictly better than another. If you end up really liking the game, you can make another set of units of the same size for a new “faction” and try to balance the second set with the first set.
+  - [223] Print out a set of cheap components, and playtest and iterate on your design.
+- [224] Or, if you prefer tabletop RPGs, analyze the combat (or conflict resolution) system of your favorite game to find imbalances, and propose rules changes to fix it. For a longer project, design your own original combat system, either for an existing RPG as a replacement, or for an original RPG set in an original game world. As a challenge to yourself and to keep the scope of this under control, set a page limit: a maximum of ten pages of rules descriptions, and it should all fit on a one-page summary. Playtest the system with your regular tabletop RPG group if you have one (if you *don’t* have one, you might consider selecting a different project instead).
+
+[225] **References**
+
+[226] I found the following two blog posts useful to reference when writing about auctions and multiplayer mechanics, respectively:
+
+[227] <http://jergames.blogspot.com/2006/10/learn-to-love-board-games-again100.html#auctions>
+
+[228] and
+
+[229] <http://pulsiphergamedesign.blogspot.com/2007/11/design-problems-to-watch-for-in-multi.html>
+
+[230] **In Closing…**
+
+[231] I’d just like to say that putting this information together over this summer has been an amazing experience for me, and I hope you have enjoyed going on this journey with me.
+
+[232] You might be wondering if I’m going to do something like this again in the future. You can bet the answer to that will be yes, although of course I don’t know exactly what that will be. Expect to see an announcement here when I’m setting up the courses for Summer 2011, if you want to take part.
+
+[233] Enjoy,
+
+[234] – Ian Schreiber
+

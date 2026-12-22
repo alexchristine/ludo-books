@@ -13,7 +13,7 @@ DIR="$1"; PRE="$2"; N="$3"; PAR="${4:-1}"; FROM="${FROM:-1}"; TO="${TO:-$N}"
 RAW="https://raw.githubusercontent.com/alexchristine/ludo-books/main/translations/$DIR"
 command -v agy >/dev/null || { echo "Không thấy lệnh agy. Cài Antigravity CLI rồi chạy 'agy' một lần để đăng nhập."; exit 1; }
 mkdir -p "$DIR" && cd "$DIR" || exit 1
-curl -fsSL "$RAW/prompt.md" -o prompt.md || { echo "Không tải được prompt.md"; exit 1; }
+if curl -fsSL "$RAW/prompt.md" -o prompt.md.tmp 2>/dev/null; then mv prompt.md.tmp prompt.md; else rm -f prompt.md.tmp; [ -s prompt.md ] || { echo "Không tải được prompt.md"; exit 1; }; echo "Dùng prompt.md có sẵn trong thư mục."; fi
 for i in $(seq -f "%02g" 1 "$N"); do
   [ -s "$PRE-$i.txt" ] || curl -fsSL "$RAW/$PRE-$i.txt" -o "$PRE-$i.txt" || { echo "Không tải được $PRE-$i.txt"; exit 1; }
 done

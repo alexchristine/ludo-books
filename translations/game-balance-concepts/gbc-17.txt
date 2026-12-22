@@ -1,0 +1,97 @@
+<<<LEVEL 05 (tiếp)>>>
+
+[145] Suppose you have a game where the player can save anywhere, any time. Many games do this, because it is convenient for the player. However, nothing stops the player from saving just before they have to make a big random roll, maybe something where they’re highly unlikely to succeed but there’s a big payoff if they do, and keep reloading from save until they succeed. If you re-generate your random number seed each time they reload from save, they *will* eventually succeed, and they’re not really playing the game that you designed at that point… but on the other hand, they’re using the systems you designed, so they’re not really *cheating* either. Your carefully balanced probabilities suddenly become unbalanced when a player can keep rerolling until they win.
+
+[146] *Save Anywhere, Saved Seed*
+
+[147] Okay, so you say, let’s fix that: what if we save the random number seed in the saved game file? Then, if you try to save and reload, you’ll get the same result every time! First, that doesn’t eliminate the problem, it just makes it a little harder; the player just has to find one other random thing to do, like maybe drinking a potion that restores a random number of HP, or maybe choosing their combat actions in a different order or something, and keep trying until they find a combination of actions that works. Second, you’ve now created a new problem: after the player saves, they know *exactly* what the enemy AI will do *on every turn*, because once you start with the same random number seed the game now becomes fully deterministic! Sometimes this foreknowledge of exactly how an enemy will act in advance is even more powerful than being able to indefinitely reroll.
+
+[148] *Save Points*
+
+[149] So you say, okay, let’s limit where the player can save, so that they’ll have to go through some nontrivial amount of gameplay between saves. Now they can *theoretically* exploit the save system, but in reality they have to redo too much to be able to fully optimize every last action. And then we run into a problem with the opposite type of player: while this mechanism quells the cheating, the honest players now complain that your save system won’t let them walk away when they want, that the game holds them hostage between save points.
+
+[150] *Quicksave*
+
+[151] Maybe you think to try a save system where the player can save any time, but it *erases their save* when they start, so they can’t do the old save/reload trick. This seems to work… until the power goes out just as an honest player reaches the final boss, and now they have to start the entire game over from scratch. And they hire a hit man to kill you in your sleep because you deserve it, you evil, *evil* designer.
+
+[152] *Save Anywhere, Limited Times*
+
+[153] You give the player the ability to save anywhere, but limit the total *number* of saves. The original *Tomb Raider* did this, for example. This allows *some* exploits, but at least not on *every last die-roll*. Is this a good compromise?
+
+[154] Oh, by the way, I hope you gave the player a map and told them exactly how far apart they can save on average, and drew some BIG ARROWS on the map pointing to places where the big battles are going to happen, so a player doesn’t have to replay large sections of the map just because they didn’t know ahead of time where the best locations were to save. And then your players will complain that the game is too easy because it gives them all this information about where the challenge is.
+
+[155] *Pick Your Poison*
+
+[156] As I said, finding the perfect save system is one of those general unsolved problems in game design, just from the perspective of what kind of system is the most fun and enjoyable from the player, and that’s just for deterministic games! When you add pseudorandom numbers, you can see how the problem can get much thornier, so this is something you should be thinking about as a designer while designing the load/save system… because if you don’t, then it’ll be left to some *programmer* to figure out, God help you, and it’ll probably be based on whatever’s easiest to code and not what’s best for the game or the player.
+
+[157] **When Pseudorandom Numbers Fail**
+
+[158] Even if you choose a good random number seed, and even if you ignore player exploits and bugs, there are other ways that randomness can go wrong if you choose poor algorithms. For example, suppose you have a deck of cards and want to shuffle them. Here’s a naïve algorithm that most budding game programmers have envisioned at some point:
+
+1.  [159] Start with an unshuffled deck.
+2.  [160] Generate a pseudorandom number that corresponds to a card in the deck (so if the deck is 52 cards, generate a whole number between 1 and 52… or 0 and 51, depending on what language you’re using). Call this number A.
+3.  [161] Generate a second pseudorandom number, the same way. Call this number B.
+4.  [162] Swap the cards in positions A and B in the deck.
+5.  [163] Repeat steps 2-4 lots and lots of times.
+
+[164] The problem here is, first off, it takes an obnoxiously long time to get anything resembling a random shuffle. Second, because the card positions start out fixed, and you’re swapping random pairs one at a time, *no matter how many* times you repeat this there is always a *slightly* greater chance that you’ll find each card in its original position in the deck, than anywhere else. Think of it this way: if a card is ever swapped, it’ll swap to a random position, so all positions are equally likely for any card that has been swapped at all. Swapping multiple times makes no difference; you’re going from one random place to another, so you still end up equally likely to be in any position. So *any card that’s swapped* is equally likely to end up anywhere, with equal frequency, as a baseline (this is good). However, there is some *non-zero* chance that a card will *not* be swapped, in which case it will remain in its original position, so it is that much more likely to stay where it is. The more times you perform swaps, the lower the chance that a card will remain in its original position, but no matter how much you swap you can never get that probability all the way down to zero. Ironically, this means that the *most* likely shuffle from this algorithm is to see all cards in exactly the same position they started!
+
+[165] So you can see that even if the pseudorandom numbers generated for this shuffle are perfectly random (or close enough), the shuffle itself isn’t.
+
+[166] **Are Your Pseudorandom Numbers Pseudorandom Enough?**
+
+[167] There is also, of course, the question of whether your pseudorandom number generator function *itself* actually produces numbers that are pretty random, or if there are actually some numbers that are more or less likely than others, either due to rounding error or just a poor algorithm. A simple test for this is to use your generator to generate a few thousand pairs of random coordinates on a 2d graph, and plot that graph to see if there’s any noticeable patterns (like the numbers showing up in a lattice pattern, or with noticeable clusters of results or empty spaces). You can expect to see *some* clustering, of course, because as we learned that’s how random numbers work. But if you repeat the experiment a few times you should see clusters in different areas. This is a way of using Monte Carlo simulation to do a quick visual test for if your pseudorandom numbers are actually random. (There are other more mathematical ways to calculate the exact level of randomness from your generator, but that requires actual math; this is an easier, quick-and-dirty “good enough” test for game design purposes.)
+
+[168] Most of the time this won’t be an issue. Most programming languages and game libraries come with their own built-in pseudorandom number generation functions, and those all use established algorithms that are known to work, and that’s what most programmers use. But if your programmer, for some reason, feels the need to implement a *custom* pseudorandom number generation function, this is something you will want to test carefully!
+
+[169] **Homework**
+
+[170] In past weeks, I’ve given you something you can do *right now* to improve the balance of a game you’re working on, and also a task you can do later for practice. This week I’m going to reverse the order. Get some practice first, *then* apply it to your project once you’re comfortable with the idea.
+
+[171] For this week’s “homework” I’m going to go over two algorithms for shuffling cards. I have seen some variant of both of these used in actual working code in shipped games before (I won’t say which games, to protect the innocent). In both cases, we saw the perennial complaints from the player base that the deck shuffler was broken, and that there were certain “hotspots” where if you placed a card in that position in your deck, it was more likely to get shuffled to the top and show up in your opening hand. What I want you to do is think about both of these algorithms logically, and then figure out if they work. I’ll give you a hint: one works and one doesn’t. I’ll actually give you the source code, but I’ll also explain both for you in case you don’t know how to program. Keep in mind that this might *look* like a programming problem, but really it’s a *probability calculation*: how many ways can you count the different ways a shuffling algorithm shuffles, and do those ways line up evenly with the different permutations of cards in a deck?
+
+[172] *Algorithm \#1*
+
+[173] The first algorithm looks like this:
+
+1.  [174] Start with an unshuffled deck.
+2.  [175] Choose a random card from all available cards (so if the deck has 60 cards, choose a pseudorandom number between 1 and 60). Take the card in that position, and swap with card \#60. Essentially, this means choose one card randomly to put on the bottom of the “shuffled” deck, then lock it there in place.
+3.  [176] Now, take a random card from the *remaining* cards (between 1 and 59), and swap that card with position \#59, putting it on top of the previous one.
+4.  [177] Then take another random card from the remaining ones (between 1 and 58), swap that with position \#58, and so on.
+5.  [178] Keep repeating this until eventually you get down to position \#1, which swaps with itself (so it does nothing), and then we’re done.
+
+[179] This is clearly different from how humans normally shuffle a deck, but remember, the purpose here isn’t to emulate a human shuffle; it’s to get a *random* shuffle, that is, a random ordering of cards.
+
+[180] *Algorithm \#2*
+
+[181] The second algirhtm is similar, but with two minor changes.
+
+1.  [182] Start with an unshuffled deck.
+2.  [183] Choose a random card from all available cards (in a 60 card deck, that means a card from 1 to 60). Swap with position \#60, putting it on the bottom of the deck.
+3.  [184] Choose a random card from all available cards, *including* those that have been chosen already (so, choose another random card from 1 to 60). Swap with position \#59.
+4.  [185] Choose another random card from 1 to 60, and swap with position \#58.
+5.  [186] Keep repeating this until eventually you choose a random number from 1 to 60, swap that card with position \#1, and you’re done.
+6.  [187] Oh yeah – one last thing. Repeat this entire process (steps 2-5) fifty times. That’ll make it more random.
+
+[188] *Hints*
+
+[189] How do you approach this, when there are too many different shuffles in a 60-card deck to count? The answer is that you start much simpler. Assume a deck with only *three* cards in it (assume these cards are all different; call them A, B and C if you want).
+
+[190] First, figure out how many ways there are to order a 3-card deck. There are mathematical tricks for doing this that we haven’t discussed, but you should be able to do this just by trial and error.
+
+[191] Next, look at both algorithms and figure out how many different ways there are for each algorithm to produce a shuffle. So in the first case, you’re choosing from 3 cards, then choosing from 2, then choosing from 1. In the second case you’re choosing from 3, then choosing from 3, then choosing from 3. Compare the list of *actual* possible orderings of the deck, that is, all the different unique ways the deck can be shuffled… then compare to all the different ways a deck can be shuffled by these algorithms. You’ll find that one of them produces a random shuffle (well, as random as your pseudorandom number generator is, anyway) and one actually favors certain shuffles over others. And if it works that way for a 3-card deck, assume it’s similarly random (or not) for larger decks. If you want to go through the math with larger decks, be my guest, but you shouldn’t have to.
+
+[192] **If You’re Working on a Game Now…**
+
+[193] *Video Games*
+
+[194] Once you’ve done that, if you’re working on a game that involves computers, take a look at the pseudorandom numbers and how your program uses them. In particular, if you use a series of pseudorandom numbers to do something like deck shuffling, make sure you’re doing it in a way that’s actually random; and if you’re using a nonstandard way to generate pseudorandom numbers, check that by graphing a bunch of pairs of random coordinates to check for undesirable patterns. Lastly, examine how your random number seed is stored in the game state; if it’s a multiplayer game, is it stored separately in different clients or on a single server? If it’s a single-player game, does your save-game system work in such a way that a player can save, attempt a high-risk random roll, and keep reloading from save until it succeeds?
+
+[195] *All Games, Digital or Non-Digital*
+
+[196] Another thing to do, whether you’re designing a board game or video game, is to take a look at the random mechanics in your game (if there are any) and ask yourself some questions:
+
+- [197] Is the game dominated more by skill or luck, or is it an even mix?
+- [198] Is the level of skill and luck in the game appropriate to the game’s target audience, or should the game lean a bit more to one side or the other?
+- [199] What kinds of probability fallacies are your players likely to observe when they play? Can you design your game differently to change the player perception of how fair and how random your game is? Should you?
+

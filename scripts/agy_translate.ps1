@@ -13,7 +13,7 @@ if (-not (Get-Command agy -ErrorAction SilentlyContinue)) { Write-Host "Khong th
 $raw = "https://raw.githubusercontent.com/alexchristine/ludo-books/main/translations/$Dir"
 New-Item -ItemType Directory -Force -Path $Dir | Out-Null
 Set-Location $Dir
-Invoke-WebRequest -UseBasicParsing "$raw/prompt.md" -OutFile prompt.md
+try { Invoke-WebRequest -UseBasicParsing "$raw/prompt.md" -OutFile prompt.md } catch { if (-not (Test-Path prompt.md)) { Write-Host "Không tải được prompt.md"; exit 1 }; Write-Host "Dùng prompt.md có sẵn trong thư mục." }
 for ($i = 1; $i -le $N; $i++) {
   $k = "{0}-{1:D2}" -f $Pre, $i
   if (-not (Test-Path "$k.txt") -or (Get-Item "$k.txt").Length -eq 0) { Invoke-WebRequest -UseBasicParsing "$raw/$k.txt" -OutFile "$k.txt" }

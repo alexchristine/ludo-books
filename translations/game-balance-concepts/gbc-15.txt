@@ -1,0 +1,92 @@
+<<<LEVEL 05 (tiếp)>>>
+
+[52] As we saw last week, human intuition is generally terrible when it comes to odds estimation. You might have noticed this with *Dragon Die* or *Chuck-a-Luck*; intuitively, both games seem to give better odds of winning than they actually do. Many people also have a flawed understanding of how probability works, as we saw last week with the gambler’s fallacy (expecting that previous independent events like die-rolls have the power to influence future ones). Let’s dig into these errors of thought, and their implications to gamers and game designers.
+
+[53] *Selection Bias*
+
+[54] When asked to do an intuitive odds estimation, where does our intuition come from? The first heuristic most people use is to check their memory recall: how easy is it to recall different events? The easier it is to remember many examples, the more we assume that event is likely or probable. This usually gives pretty good results; if you’re rolling a weighted die a few hundred times and seem to remember the number 4 coming up more often, you’ll probably have a decent intuition for how often it actually comes up. As you might guess, this kind of intuition will fail whenever it’s easier to recall a rare event than a common one.
+
+[55] Why would it be easier to recall rare events than common events? For one thing, rare events that are sufficiently powerful tend to stick in our minds (I bet you can remember *exactly* where you were when the planes struck the towers). We sometimes see rare events happen more often than common ones due to media coverage. For example, many people are more afraid of dying in a plane crash than dying in an auto accident, even though an auto fatality is *far* more likely. There are a few reasons for this, but one is that any time a plane crashes anywhere, it’s international news; car crashes, by contrast, are so common that they’re not reported… so it is much easier to remember a lot of plane crashes than a lot of car crashes. Another example is the lottery; lotto winners are highly publicized while the millions of losers are not, leading us to assume that winning is more probable than it actually is.
+
+[56] What does any of this have to do with games? For one thing, we tend to remember our epic wins much more easily than we remember our humiliating losses (another trick our brains play on us just to make life more bearable). People tend to assume they’re above average at most things, so absent of actual hard statistics, players will tend to overestimate their own win percentage / skill. This is dangerous, in games where players can set their difficulty level or choose their opponents. In general, we want a player to succeed a certain percentage of the time, and tune the difficulty of our games accordingly; if a player chooses a difficulty that’s too hard for them, they’ll struggle a bit more and be more likely to give up in frustrations. By being aware of this tendency, we can try (for example) to force players into a good match for their *actual* skills – through automated matchmaking, dynamic difficulty adjustment, or other tricks.
+
+[57] *Self-Serving Bias*
+
+[58] There’s a certain point where an event is unlikely but still possible, where players will assume it is *much* more likely than it actually is. In Sid Meier’s GDC keynote this year, he placed this from experience at somewhere around 3:1 or 4:1… that is, if the player had a 75 to 80% chance of winning or greater, *and they did* win exactly that percentage of the time, it would feel wrong to them, like they were losing more than they should. His playtesters expected to win *nearly all* of the time, I’d guess around 95% of the time, if the screen displayed a 75% or 80% chance.
+
+[59] Players also have a self-serving bias, that probably ties into what I said before about how everyone thinks they’re above-average. So while players are *not* okay with losing a quarter of the time when they have a 75% win advantage, they are *perfectly* okay *winning* a quarter of the time if they are at a 1:3 *disadvantage*.
+
+[60] *Attribution Bias*
+
+[61] In general, players are much more likely to accept a random reward than a random setback or punishment. And interestingly, they interpret these random events very differently.
+
+[62] With a random reward, players have a tendency to internalize the event, to believe that they earned the reward through superior decision-making and strategy in play. Sure, maybe it was a lucky die roll, but they were the ones who *chose* to make the choices that led to the die roll, and their *calculated risk paid off*, so clearly this was a good decision on their part.
+
+[63] With a random setback, players tend to externalize the event; they blame the dice or cards, they say they were just unlucky. If it happens too much, they might go so far as to say that they don’t like the game because it’s *unfair*. If they’re emotionally invested enough in the game, such as a high-stakes gambling game, they might even accuse other players of cheating! With video games the logic and random-number generation is hidden, so we see some even stranger player behavior. Some players will actually believe that the AI is peeking at the game data or altering the numbers behind their back and cheating on purpose, because after all it’s the computer so it can theoretically do that.
+
+[64] Basically, people handle losing very differently from winning, in games and in life.
+
+[65] *Anchoring*
+
+[66] Another way people get odds wrong is this phenomenon called *anchoring*. The idea is, whatever the first number is that people see, they latch onto that and overvalue it. So for example, if you got to a casino and look at any random slot machine, probably the biggest, most attention-grabbing thing on there is the number of coins you can win with a jackpot. Because people look at that, and concentrate on it, and it gives them the idea that their chance of winning is much bigger than it actually is.
+
+[67] Sid Meier mentioned a curious aspect of that during his keynote. Playtesters – the same ones that were perfectly happy losing a third of the time when the had a 2:1 advantage just like they were supposed to – would feel the game was unfair if they lost a third of the time when they had a 20:10 advantage. Why? Because the first number they see is that 20, which seems like a big number so they feel like they’ve got a lot of power there… and it feels a lot bigger than 10, so they feel like they should have this overwhelming advantage. (Naturally, if they have a 10:20 disadvantage, they are perfectly happy to accept one win in three.)
+
+[68] It also means that a player who has, say, a small amount of base damage and then a bunch of bonuses may underestimate how much they do.
+
+[69] *The Gambler’s Fallacy*
+
+[70] Now we return to the gambler’s fallacy, which is that people expect random numbers to *look* random. Long streaks make people nervous and make them question whether the numbers are actually random.
+
+[71] One statistic I found from the literature is that if you ask a person to generate a “random” list of coin flips from their head, they tend to not be very random. Specifically, if a person’s previous item was Heads, they have a 60% chance of picking Tails for the next flip, and vice versa (this is assuming you’re simply asking them to *say* “Heads” or “Tails” from their head when they are instructed to come up with a “random” result, not when they’re actually flipping a real coin). In a string of merely 10 coin flips, it is actually pretty likely you’ll get 4 Heads or 4 Tails in a row (since the probability of 4 in a row is 1 in 8), but if you ask someone to give you ten “random” numbers that are either 0 or 1 from their head, they will probably not give you even 3 in a row.
+
+[72] This can lead players astray in less obvious ways. Here’s an example, also from Sid’s keynote. Remember how players feel like a 3:1 advantage means they’ll almost always win, but they’re okay with losing a 2:1 contest about a third of the time? It turns out that if they lose *two* 2:1 contests *in a row*, this will feel wrong to a lot of people; they don’t expect unlikely events to happen multiple times in a row, even though by the laws of probability they should.
+
+[73] Here’s another example, to show you why as game designers we need to be keenly aware of this. Suppose you design a video game that involves a series of fair coin flips as part of its core mechanics (maybe you use this to determine who goes first each turn, or something). Probability tells you that 1 out of every 32 plays, the *first six coin flips* will be *exactly* the same result. If a player sees this as their first introduction to your game, they may perceive this event as so unlikely that the “random” number generator in the game must be busted somehow. If the coins come up in their favor, they won’t complain… but when regression to the mean kicks in and they start losing half the time like they’re supposed to, they’ll start to feel like the game is cheating, and it will take them awhile to un-learn their (incorrect) first impression that they are more likely to win a flip. Worse, if the player sees six losses in a row, right from the beginning, you can bet that player is probably going to think your game is unfair. To see how much of a problem this can potentially become, suppose your game is a modest hit that sells 3.2 Million units. In that case, *one hundred thousand* players are going to experience a 6-long streak as their first experience on their first game. That’s a lot of players that are going to think your game is unfair!
+
+[74] The Gambler’s Fallacy is something we can exploit as gamers. People assume that long streaks do not appear random, so when trying to “play randomly” they will actually change values more often than not. Against a non-championship opponent, you can win more than half the time at *Rock-Paper-Scissors* by knowing this. Insist on playing to best 3 of 5, or 4 of 7, or something. Since you know your opponent is unlikely to repeat their last throw, on subsequent rounds you should throw whatever would have lost to your opponent’s *last throw*, because your opponent probably won’t do the same thing twice, so you probably won’t lose (the worst you can do is draw).
+
+[75] *The Hot-Hand Fallacy*
+
+[76] There’s a variant of the Gambler’s Fallacy that mostly applies to sports and other action games. The *Hot-Hand* fallacy is so called because in the sport of *Basketball* fans started getting this idea that if a player made two or three baskets in a row, they were “running hot” and more likely to score additional baskets and not miss. (We even see this in sports games like *NBA Jam*, where becoming “on fire” is actually a mechanic that gives the player a speed and accuracy advantage… and some cool effects like making the basket explode in a nuclear fireball.)
+
+[77] When probability theorists looked at this, their first reaction was that each shot is an independent event, like rolling dice, so there’s no reason why previous baskets should influence future ones at all. They expected that a player would be *exactly as likely* to make a basket, *regardless* of what happened in the players’ previous attempts.
+
+[78] Not so fast, said *Basketball* fans. Who says they’re completely independent events? Psychology plays a role in sports performance. Maybe the player has more confidence after making a few successful shots, and that causes them to play better. Maybe the fans cheering them on gives them a little extra mental energy. Maybe the previous baskets are a sign that the player is hyper-focused on the game and in a really solid flow state, making it more likely they’ll continue to perform well. Who knows?
+
+[79] Fair enough, said the probability theorists, so they looked at actual statistics from a bunch of games to see if previous baskets carried any predictive value for future performance.
+
+[80] As it turned out, both the theorists and sports fans were wrong. If a player made several baskets in a row, it slightly increased their chance of *missing* next time – the longer the streak, the greater the chance of a miss (relative to what would be expected by random chance). Why? I don’t think we know for sure, but presumably there is some kind of negative psychological effect. Maybe the player got tired. Maybe the other team felt that player was more of a threat, and played a more aggressive defense when that player had the ball. Maybe the crowd’s cheering broke the player’s flow state, or maybe the player gets overconfident and starts taking more unnecessary risks.
+
+[81] Whatever the case, this is something that works against us when players can build up a win streak in our games – especially if we tie that to social rewards, such as achievements, trophies, or leaderboards that give special attention to players with long streaks. Why is this dangerous? Because at best, *even if each game is truly an independent random event*, we know that a win streak is anomalous. If a player’s performance overall falls on some kind of probability curve (usually a bell curve) and they happen to achieve uncharacteristically high performance in a single game or play session or whatever, odds are their next game will fall lower on the curve. The player is probably erroneously thinking their skills have greatly improved; when they start losing again, they’ll feel frustrated, because they *know* they can do better. Thus, when the streak inevitably comes to an end, the whole thing is tainted in the player’s mind. It’s as if the designer has deliberately built a system that automatically punishes the player after every reward.
+
+[82] **Houston, We Have a Problem…**
+
+[83] To sum up, here are the problems we face as designers, when players encounter our random systems:
+
+- [84] Selection bias: improbable but memorable events are perceived as more likely than they actually are.
+- [85] Self-serving bias: an “unlikely loss” is interpreted as a “nearly impossible loss” when the odds are in the player’s favor. However, an “unlikely win” is still correctly interpreted as an “unlikely but possible win” when the odds are against the player.
+- [86] Attribution bias: a positive random result is assumed to be due to player skill; a negative random result is assumed to be bad luck (or worse, cheating).
+- [87] Anchoring: players overvalue the first or biggest number seen.
+- [88] Gambler’s fallacy: assuming that a string of identical results *reduces* the chance that the string will continue.
+- [89] Hot-hand fallacy: assuming that a string of identical results *increases* the chance that the string will continue.
+
+[90] The lesson here is that if you expose the *actual* probabilities of the game to your players, and your game produces fair, random numbers, *players will complain* because according to them and their flawed understanding of probability, *the game feels wrong*.
+
+[91] As designers, what do we do about this? We can complain to each other about how all our stupid players are bad at math. But is there anything we can do to take advantage of this knowledge, that will let us make better games?
+
+[92] **When Designers Turn Evil**
+
+[93] One way to react to this knowledge is to exploit it in order to extract large sums of money from people. Game designers who turn to the Dark Side of the Force tend to go into the gambling industry, marketing and advertising, or political strategy. (I say this with apologies to any honest designers who happen to work in these industries.)
+
+[94] *Gambling*
+
+[95] Lotteries and casinos regularly take advantage of selection bias by publicizing their winners, making it seem to people like winning is more likely than it really is. Another thing they can do if they’re more dishonest is to rig their machines to give a *close but not quite* result more often than would be predicted by random chance, such as having two Bars and then a blank come up on a slot machine, or having four out of five cards for a royal flush come up in a video poker game. These give the players a false impression that they’re closer to winning more often than they actually are, increasing their excitement and anticipation of hitting a jackpot and making it more likely they’ll continue to play.
+
+[96] *Marketing and Advertising*
+
+[97] Marketers use the principle of anchoring all the time to change our expectations of price. For example, your local grocery store probably puts big discount stickers all over the place to call your attention to the lower prices on select items, and our brains will assume that the other items around them are *also* less expensive by comparison… even if they’re actually not.
+
+[98] Another example of anchoring is a car dealership that might put two nearly identical models next to each other, one with a really big sticker price and one with a smaller (but still big) price. Shoppers see the first big price and anchor to that, then they see the smaller price and feel like *by comparison* they’re getting a really good deal… even though they’re actually getting ripped off.
+
+[99] *Political Strategy*

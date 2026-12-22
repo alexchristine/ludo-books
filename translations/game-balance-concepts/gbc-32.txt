@@ -1,0 +1,269 @@
+<<<LEVEL 09 (tiếp)>>>
+
+[81] Let’s take a simple RTS game where you have knights that beat archers, archers beat fliers, and fliers beat knights. Let’s say further that if you send one type of unit against the same type, they kill each other mutually so there is no net gain or loss on either side, but that it’s a little different with winners. Let’s say that when knights attack archers, they win, but they still lose 20% of their health to the initial arrow volley before they close the ranks. And let’s say against fliers, archers lose 40% of their health to counterattacks. But against knights, fliers take no damage at all, because the knights can’t do anything other than stand there and take it (their swords don’t work too well against enemies a hundred feet above them, dropping rocks down on them from above). Finally, let’s say that knights cost 50 gold, archers cost 75, and fliers cost 100. *Now* how does this work?
+
+[82] We start with the payoff table:
+
+[83] k                                              a                                              f
+
+[84] K         50-50=0                                  (-50\*0.2)+75=+65                  -50
+
+[85] A         -75+(0.2\*50)= -65                  75-75=0                                  (-75\*0.4)+100=+70
+
+[86] F          +50                                          -100+(75\*0.4)= -70                100-100=0
+
+[87] To explain: if we both take the same unit it ends up being zero, that’s just common sense, but really what’s going on is that we’re both paying the same amount and both lose the unit. So we both actually have a net *loss*, but *relative to each other* it’s still zero-sum (for example, with Knight vs Knight, we gain +50 Gold relative to the opponent by defeating their Knight, but also lose -50 Gold because our own Knight dies as well, and adding those results together we end up with a net gain of zero).
+
+[88] What about when our Knight meets an enemy Archer? We kill their Archer, which is worth a 75-gold advantage, but they also reduced our Knight’s HP by 20%, so you could say we lost 20% of our Knight cost of 50, which means we lost an equivalent of 10 gold in the process. So the actual outcome is we’re up by 65 gold.
+
+[89] When our Knight meets an enemy Flier, we lose the Knight so we’re down 50 gold. It didn’t hurt the opponent at all. Where does the Flier cost of 100 come in? In this case it doesn’t, really – the opponent still has a Flier after the exchange, so they still have 100 gold worth of Flier in play, they’ve lost nothing… at least, not yet!
+
+[90] So in the case of different costs or incomplete victories, the hard part is just altering your payoff table. From there, the process is the same:
+
+- [91] K = 0k + 65a + (-50)f = 65a-50f
+- [92] A = (-65)k + 0a + 70f = 70f-65k
+- [93] F = 50k + (-70)a + 0f = 50k-70a
+- [94] K = A = F = 0
+- [95] k+a+f = 1
+
+[96] Solving, we find:
+
+- [97] K = 0 = 65a-50f, therefore 65a = 50f
+- [98] A = 0 = 70f-65k, therefore 70f = 65k, therefore f = (13/14)k
+- [99] F = 0 = 50k-70a, therefore 50k = 70a, therefore a = (10/14)k
+- [100] k+a+f = k + (10/14)k + (13/14)k = (37/14)k = 1, therefore **k = 14/37**
+- [101] f = (13/14)k = (13/14)(14/37), therefore **f = 13/37**
+- [102] a = (10/14)k = (10/14)(14/37), therefore **a = 10/37**
+
+[103] In this case you’d actually see a pretty even mix of units, with knights being a little more common and archers a little less. If you wanted fliers to be more rare you could play around with their costs, or allow knights to do a little bit of damage to them, or something.
+
+[104] **Solving RPS with Asymmetric Scoring**
+
+[105] So far we’ve assumed a game that’s symmetric: we both have the exact same set of throws, and we both win or lose the same amount according to the same set of rules. But not all intransitive games are perfectly symmetric. For example, suppose I made a *Rock-Paper-Scissors* variant where each round, I flip up a new card that alters the win rewards. This round, my card says that *my opponent* gets two points for a win with Rock, but I don’t (I would just score normally). How does this change things?
+
+[106] It actually complicates the situation a great deal, because now *both* players must figure out the probabilities of their opponents’ throws, and those probabilities may not be the same anymore! Let’s say that Player A has the double-Rock-win bonus, and Player B does not. What’s the optimal strategy for both players? And how much of an advantage does this give to Player A, if any? Let’s find out by constructing two payoff tables.
+
+[107] Player A’s payoff table looks like this:
+
+[108] rB        pB        sB
+
+[109] RA       0          -1         +2
+
+[110] PA       +1        0          -1
+
+[111] SA       -1         +1        0
+
+[112] Player B’s payoff table looks like this:
+
+[113] rA        pA       sA
+
+[114] RB       0          -1         +1
+
+[115] PB       +1        0          -1
+
+[116] SB       -2         +1        0
+
+[117] Here we *can* assume that RA=PA=SA and RB=PB=SB, and also that rA+pA+sA = rB+pB+sB = 1. However, we cannot assume that RA=PA=SA=RB=PB=SB=0, because we don’t actually know that the payoffs for players A and B are equal; in fact, intuition tells us they probably aren’t! We now have this intimidating set of equations:
+
+- [118] RA = 2sB – pB
+- [119] PA = rB – sB
+- [120] SA = pB – rB
+- [121] RB = sA – pA
+- [122] PB = rA – sA
+- [123] SB = pA – 2rA
+- [124] RA = PA = SA
+- [125] RB = PB = SB
+- [126] rA + pA + sA = 1
+- [127] rB + pB + sB = 1
+
+[128] We could do this the hard way through substitution, but an easier way is to use matrices. Here’s how it works: we rewrite the payoff tables as matrices. Here’s the first one:
+
+[129] RA       0          -1         +2
+
+[130] \[           PA       +1        0          -1         \]
+
+[131] SA       -1         +1        0
+
+[132] Here, the left column represents the left side of the first three equations above, the second column is rA, the third column is pA, and the fourth column is sA. Two changes for clarity: first, let’s move the leftmost column to the right instead, which will make it easier to work with; and second, since RA=PA=SA, let’s just replace them all with a single variable X, which represents the net payoff for Player A:
+
+[133] 0          -1         +2        X
+
+[134] \[           +1        0          -1         X         \]
+
+[135] -1         +1        0          X
+
+[136] This is just a shorthand way of writing down these three equations, omitting the variable names but keeping them all lined up in the same order so that each column represents a different variable:
+
+[137] 0rB      -1pB    +2sB    = X
+
+[138] 1rB      +0pB   -1sB     = X
+
+[139] -1rB     +1pB   +0sB    = X
+
+[140] Algebra tells us we can multiply everything in an equation by a constant and it’s still true (which means we could multiply any row of the matrix by any value and it’s still valid, as long as we multiply all four entries in the row by the same amount). Algebra also tells us that we can add both sides of two equations together and the result is still true, meaning we could add each entry of two rows together and the resulting row is still a valid entry (which we could use to add to the rows already there, or even replace an existing row with the new result). And we can also rearrange the rows, because all of them are still true no matter what order we put them in. What we want to do here is put this matrix in what’s called *triangular form*, that is, of the form where everything under the diagonal is zeros, and the diagonals themselves (marked here with an asterisk) have to be non-zero:
+
+[141] \*          ?          ?          ?
+
+[142] \[           0          \*          ?          ?          \]
+
+[143] 0          0          \*          ?
+
+[144] So, first we reorder them by swapping the top and middle rows:
+
+[145] -1         +1        0          X
+
+[146] \[           0          -1         +2        X         \]
+
+[147] +1        0          -1         X
+
+[148] To eliminate the +1 in the bottom row, we add the top and bottom rows together and replace the bottom row with that:
+
+[149] -1         +1        0          X
+
+[150] +          +1        0          -1         X
+
+[151] 0          +1        -1         2\*X
+
+[152] Our matrix is now:
+
+[153] -1         +1        0          X
+
+[154] \[           0          -1         +2        X         \]
+
+[155] 0          +1        -1         2\*X
+
+[156] Now we want to eliminate the +1 on the bottom row, so we add the middle and bottom rows together and replace the bottom row with the result:
+
+[157] -1         +1        0          X
+
+[158] \[           0          -1         +2        X         \]
+
+[159] 0          0          +1        3\*X
+
+[160] Now we can write these in the standard equation forms and solve, going from the bottom up, using substitution:
+
+- [161] +1(sB) = 3\*X, therefore sB = 3\*X
+- [162] -1(pB) +2(sB) = X, therefore -1(pB)+2(3\*X) = X, therefore pB = 5\*X
+- [163] -1(rB) + 1(pB) = X, therefore rB = 4\*X
+
+[164] At this point we don’t really need to know what X is, but we *do* know that the ratio for Player B is 3 Scissors to 5 Paper to 4 Rock. Since sB+pB+rB = 1, this means:
+
+[165] **rB = 4/12         pB = 5/12        sB = 3/12**
+
+[166] We can use the same technique with the second set of equations to figure out the optional ratio for Player A. Again, the payoff table is:
+
+[167] rA        pA       sA
+
+[168] RB       0          -1         +1
+
+[169] PB       +1        0          -1
+
+[170] SB       -2         +1        0
+
+[171] This becomes the following matrix:
+
+[172] 0          -1         +1        RB
+
+[173] \[           +1        0          -1         PB       \]
+
+[174] -2         +1        0          SB
+
+[175] Again we reorganize, and since RB=PB=SB, let’s call these all a new variable Y (we don’t use X to avoid confusion with the previous X; remember that the payoff for one player may be different from the other here). Let’s swap the bottom and top this time, along with replacing the payoffs by Y:
+
+[176] -2         +1        0          Y
+
+[177] \[           +1        0          -1         Y         \]
+
+[178] 0          -1         +1        Y
+
+[179] To eliminate the +1 in the center row, we have to multiply the center row by 2 before adding it to the top row (or, multiply the top row by 1/2, but I find it easier to multiply by whole numbers than fractions).
+
+[180] -2         +1        0          Y
+
+[181] +          +1\*2    0\*2      -1\*2     Y\*2
+
+[182] 0          +1        -2         Y\*3
+
+[183] Our matrix is now:
+
+[184] -2         +1        0          Y
+
+[185] \[           0          +1        -2         Y\*3     \]
+
+[186] 0          -1         +1        Y
+
+[187] Adding second and third rows to eliminate the -1 in the bottom row we get:
+
+[188] -2         +1        0          Y
+
+[189] \[           0          +1        -2         Y\*3     \]
+
+[190] 0          0          -1         Y\*4
+
+[191] Again working backwards and substituting:
+
+- [192] sA = -Y\*4
+- [193] pA – 2sA = Y\*3, therefore pA = -Y\*5
+- [194] -2rA + pA = Y, therefore -2rA = 6Y, therefore rA = -Y\*3
+
+[195] Now, it might seem kind of strange that we get a bunch of negative numbers here when we got positive ones before. This is probably just a side effect of the fact that the average payoff for Player A is probably positive while Player B’s is probably negative, but in either case it all factors out because we just care about the relative ratio of Rock to Paper to Scissors. For Player A, this is 3 Rock to 4 Scissors to 5 Paper:
+
+[196] **rA = 3/12         pA = 5/12        sA = 4/12**
+
+[197] This is slightly different from Player B’s optimal mix:
+
+[198] **rB = 4/12         pB = 5/12        sB = 3/12**
+
+[199] Now, we can use this to figure out the actual advantage for Player A. We could do this through actually making a 12×12 chart and doing all 144 combinations and counting them up using probability, or we could do a Monte Carlo simulation, or we could just plug these values into our existing equations. For me that last one is the easiest, because we already have a couple of equations from earlier that directly relate these together:
+
+[200] sA = -Y\*4, therefore Y = -1/12
+
+[201] rB = X\*4, therefore X = +1/12
+
+[202] We know that RA=PA=SA and RB=PB=SB, so this means the payoff for Player A is +1/12 and for Player B it’s -1/12. This makes a lot of sense and acts as a sanity check: since this is still a zero-sum game, we know that the payoff for A must be equal to the *negative* payoff for B. In a symmetric game both would have to be zero, but this is *not* symmetric. That said, it turns out that if both players play optimally, the advantage is surprisingly small: only one extra win out of every 12 games if both play optimally!
+
+[203] **Solving Extended RPS**
+
+[204] So far all of the relationships we’ve analyzed have had only three choices. Can we use the same technique with more? Yes, it just means we do the same thing but more of it.
+
+[205] Let’s analyze the game *Rock-Paper-Scissors-Lizard-Spock*. In this game, Rock beats Scissors and Lizard; Paper beats Rock and Spock; Scissors beats Paper and Lizard; and Lizard beats Spock (and Lizard beats Paper, Spock beats Scissors and Rock). Our payoff table is (with ‘k’ for Spock since there’s already an ‘s’ for Scissors, and ‘z’ for Lizard so it doesn’t look like the number one):
+
+[206] r           p          s           z           k
+
+[207] R          0          -1         +1        +1        -1
+
+[208] P          +1        0          -1         -1         +1
+
+[209] S          -1         +1        0          +1        -1
+
+[210] Z          -1         +1        -1         0          +1
+
+[211] K         +1        -1         +1        -1         0
+
+[212] We also know r+p+s+z+k=1, and R=P=S=L=K=0. We could solve this by hand as well, but there’s another way to do this using Excel which makes things slightly easier sometimes.
+
+[213] First, you would enter in the above matrix in a 5×5 grid of cells somewhere. You’d also need to add another 1×5 column of all 1s (or any non-zero number, really) to represent the variable X (the payoff) to the right of your 5×5 grid. Then, select a new 1×5 column that’s blank (just click and drag), and then enter this formula in the formula bar:
+
+[214] =MMULT(MINVERSE(A1:E5),F1:F5)
+
+[215] For the MINVERSE parameter, put the top left and lower right cells of your 5×5 grid (I use A1:E5 if the grid is in the extreme top left corner of your worksheet). For the final parameter (I use F1:F5 here), give the 1×5 column of all 1s. Finally, and this is important, press Ctrl+Shift+Enter when you’re done typing in the formula (not just Enter). This propagates the formula to all five cells that you’ve highlighted and treats them as a unified array, which is necessary.
+
+[216] One warning is that this method does not always work; in particular, if there are no solutions or infinite solutions, it will give you \#NUM! as the result instead of an actual number. In fact, if you enter in the payoff table above, it will give you this error; by setting one of the entries to something very slightly different (say, changing one of the +1s to +0.999999), you will generate a unique solution that is only off by a tiny fraction, so round it to the nearest few decimal places for the “real” answer. Another warning is that anyone who actually knows a lot about math will wince when you do this, because it’s kind of cheating and you’re really not supposed to solve a matrix like that.
+
+[217] Excel gives us a solution of 0.2 for each of the five variables, meaning that it is equally likely that the opponent will choose any of the five throws. We can then verify that yes, in fact, R=P=S=L=K=0, so it doesn’t matter which throw we choose, any will do just as well as any other if the opponent plays randomly with equal chances of each throw.
+
+[218] **Solving Extended RPS with Unequal Relationships**
+
+[219] Not all intransitive mechanics are equally balanced. In some cases, even without weighted costs, some throws are just better than other throws. For example, let’s consider the unbalanced game of *Rock-Paper-Scissors-Dynamite*. The idea is that with this fourth throw, Dynamite beats Rock (by explosion), and Scissors beats Dynamite (by cutting the wick). People will argue which should win in a contest between Paper and Dynamite, but for our purposes let’s say Dynamite beats Paper. In theory this makes Dynamite and Scissors seem like really good choices, because they both beat two of the three other throws. It also makes Rock and Paper seem like poor choices, because they both lose to two of the other three throws. What does the actual math say?
+
+[220] Our payoff table looks like this:
+
+[221] r           p          s           d
+
+[222] R          0          -1         +1        -1
+
+[223] P          +1        0          -1         -1
+
+[224] S          -1         +1        0          +1
+
+[225] D         +1        +1        -1         0

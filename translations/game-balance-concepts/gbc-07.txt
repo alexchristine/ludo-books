@@ -1,0 +1,170 @@
+<<<LEVEL 03 (tiếp)>>>
+
+[47] Once you’ve figured out how much some of the basic costs and benefits are worth, start combining them. Maybe you know how much it costs to have a spell that grants a damage bonus, and also how much it costs to have a spell that grants a defense bonus. What about a spell that gives both bonuses at the same time? In some games, the cost for a combined effect is *more* than their separate costs, since you get multiple bonuses for a single action. In other games, the combined cost is *less* than the separate costs, since both bonuses are not always useful in combination or might be situational. In other games, the combined cost is exactly the sum of the separate costs. For your game, get a feel for how different effects combine and how that influences their relative costs. Once you know how to cost most of the basic effects in your game *and* how to combine them, this gives you a lot of power. From there, continue identifying how much new things cost, one at a time.
+
+[48] At some point you will start also identifying non-resource costs (drawbacks and limitations) to determine how much they cost. Approach these the same way: isolate one or more objects where you know the numeric costs and benefits of everything *except* one thing, and then use basic arithmetic (or algebra, if you prefer) to figure out the missing number.
+
+[49] Another thing you’ll eventually need to examine are benefits or costs that have limitations stacked on them. If a benefit only works half of the time because of a coin-flip whenever you try to use it, is that really half of the cost compared to if it worked all the time, or is it more or less than half? If a benefit requires you to meet conditions that have additional opportunity costs (“you can only use this ability if you have no Rogues in your party”), what is that tradeoff worth in terms of how much it offsets the benefit?
+
+[50] **An Example: Cost Curves in Action**
+
+[51] To see how this works in practice, I’m going to use some analysis to derive part of the cost curve for *Magic 2011*, the recent set that was just promoted recently for *Magic: the Gathering*. The reason I’m choosing this game is that CCGs are among the most complicated games to balance in these terms – a typical base or expansion set may have hundreds of cards that need to be individually balanced – so if we can analyze *Magic* then we can use this for just about anything else. Note that by necessity, we’re going into spoiler territory here, so if you haven’t seen the set and are waiting for the official release, consider this your spoiler warning.
+
+[52] For convenience, we’ll examine Creature cards specifically, because they are the type of card that is the most easily standardized and directly compared: all Creatures have a Mana cost (this is the game’s primary resource), Power and Toughness, and usually some kind of special ability. Other card types tend to only have special, unique effects that are not easily compared.
+
+[53] For those of you who have never played *Magic* before, that is fine for our purposes. As you’ll see, you won’t need to understand much of the rules in order to go through this analysis. For example, if I tell you that the Flying ability gives a benefit equivalent to 1 mana, you don’t need to know (or care) what Flying is or what it does; all you need to know is that if you add Flying to a creature, the mana cost should increase by 1. If you see any jargon that you don’t recognize, assume you don’t need to know it. For those few parts of the game you *do* need to know, I’ll explain as we go.
+
+[54] Let us start by figuring out the basic cost curve. To do this, we first examine the most basic creatures: those with no special abilities at all, just a Mana cost, Power and Toughness. Of the 116 creatures in the set, 11 of them fall into this category (I’ll ignore artifact creatures for now, since those have extra metagame considerations).
+
+[55] Before I go on, one thing you should understand about Mana costs is that there are five colors of Mana: White (W), Green (G), Red (R), Black (B), and Blue (U). There’s actually a sixth “type” called *colorless* which means any color you want. Thus, something with a cost of “G4” means five mana, one of which must be Green, and the other four can be anything (Green or otherwise). We would expect that colored Mana has a higher cost than colorless, since it is more restrictive.
+
+[56] Here are the creatures with no special abilities:
+
+- [57] W, 2/1 (that is, a cost of one White mana, power of 2, toughness of 1)
+- [58] W4, 3/5
+- [59] W1, 2/2
+- [60] U4, 2/5
+- [61] U1, 1/3
+- [62] B2, 3/2
+- [63] B3, 4/2
+- [64] R3, 3/3
+- [65] R1, 2/1
+- [66] G1, 2/2
+- [67] G4, 5/4
+
+[68] Looking at the smallest creatures, we immediately run into a problem with three creatures (I’m leaving the names off, since names aren’t relevant when it comes to balance):
+
+- [69] W, 2/1
+- [70] R1, 2/1
+- [71] G1, 2/2
+
+[72] Apparently, all colors are not created equal: you can get a 2/1 creature for either W (one mana) or R1 (two mana), so an equivalent creature is cheaper in White than Red. Likewise, R1 gets you a 2/1 creature, but the equivalent-cost G1 gets you a 2/2, so you get more creature for Green than Red. This complicates our analysis, since we can’t use different colors interchangeably. Or rather, we *could*, but only if we assume that the game designers made some balance mistakes. (Such is the difficulty of deriving the cost curve of an existing game: if the balance isn’t perfect, and it’s *never* perfect, your math may be slightly off unless you make some allowances.) Either way, it means we can’t assume every creature is balanced on the same curve.
+
+[73] In reality, I would guess the designers did this on purpose to give some colors an advantage with creatures, to compensate for them having fewer capabilities in other areas. Green, for example, is a color that’s notorious for having really big creatures and not much else, so it’s only fair to give it a price break since it’s so single-minded. Red and Blue have lots of cool spell toys, so their creatures might be reasonably made weaker as a result.
+
+[74] Still, we can see some patterns here just by staying within colors:
+
+- [75] W, 2/1
+- [76] W1, 2/2
+- [77] B2, 3/2
+- [78] B3, 4/2
+
+[79] Comparing the White creatures, adding 1 colorless is equivalent to adding +1 Toughness. Comparing the Black creatures, adding 1 colorless mana is equivalent to adding +1 Power. We might guess, then, that 1 colorless (cost) = 1 Power (benefit) = 1 Toughness (benefit).
+
+[80] We can also examine similar creatures across colors to take a guess:
+
+- [81] W, 2/1
+- [82] R1, 2/1
+- [83] W4, 3/5
+- [84] U4, 2/5
+
+[85] From these comparisons, we might guess that Red and Blue seem to have an inherent -1 Power or -1 Toughness “cost” compared to White, Black and Green.
+
+[86] Is the cost curve linear, +1 benefit for each additional colored mana? It seems to be up to a point, but there appears to be a jump around 4 or 5 mana:
+
+- [87] W, 2/1 (3 power/toughness for W)
+- [88] W4, 3/5 (5 additional power/toughness for 4 additional colorless mana)
+- [89] G1, 2/2 (4 power/toughness for G1)
+- [90] G4, 5/4 (5 additional power/toughness for 3 additional colorless mana)
+
+[91] As predicted earlier, there may be an additional cost bump at 5 mana, since getting your fifth mana on the table is harder than the first four. Green seems to get a larger bonus than White.
+
+[92] From all of this work, we can take our first guess at a cost curve. Since we have a definite linear relationship between colorless mana and increased power/toughness, we will choose colorless mana to be our primary resource, with each point of colorless representing a numeric cost of 1. We know that each point of power and toughness provides a corresponding benefit of 1.
+
+[93] Our most basic card, W for 2/1, shows a total of 3 benefits (2 power, 1 toughness). We might infer that W must have a cost of 3. Or, using some knowledge of the game, we might instead guess that W has a cost of 2, and that *all* cards have an automatic cost of 1 just for existing – the card takes up a slot in your hand and your deck, so it should at least do *something* useful, even if its mana cost is zero, to justify its existence.
+
+[94] Our cost curve, so far, looks like this:
+
+- [95] Cost of 0 provides a benefit of 1.
+- [96] Increased total mana cost provides a linear benefit, up to 4 mana.
+- [97] The fifth point of mana provides a double benefit (triple for Green), presumably to compensate for the difficulty in getting that fifth mana on the table.
+
+[98] Our costs are:
+
+- [99] Baseline cost = 1 (start with this, just for existing)
+- [100] Each colorless mana = 1
+- [101] Each colored mana = 2
+- [102] Total mana cost of 5 or more = +1 (or +2 for Green creatures)
+
+[103] Our benefits are:
+
+- [104] +1 Power or +1 Toughness = 1
+- [105] Being a Red or Blue creature = 1 (apparently this is some kind of metagame privilege).
+
+[106] We don’t have quite enough data to know if this is accurate. There may be other valid sets of cost and benefit numbers that would also fit our observations. But if these are accurate, we could already design some new cards.
+
+[107] How much would a 4/3 Blue creature cost? The benefit is 1 (Blue) + 4 (Power) + 3 (Toughness) = 8. Our baseline cost is 1, our first colored mana (U) is 2, and if we add four colorless mana that costs an extra 4… but that also makes for a total mana cost of 5, which would give an extra +1 to the cost for a total of 8. So we would expect the cost to be U4.
+
+[108] What would a 4/1 Green creature cost? The benefit is 5 (4 Power + 1 Toughness). A mana cost of G2 provides a cost of 5 (1 as a baseline, 2 for the colored G mana, and 2 for the colorless mana).
+
+[109] What if I proposed this card: W3 for a 1/4 creature. Is that balanced? We can add it up: the cost is 1 (baseline) + 2 (W) + 3 (colorless) = 6. The benefit is 1 (power) + 4 (toughness) = 5. So this creature is exactly 1 below the curve, and could be balanced by either dropping the cost to W2 or increasing it to 2/4 or 1/5.
+
+[110] So you can see how a small amount of information lets us do a lot, but also how we are limited: we don’t know what happens when we have several colored mana, we don’t know what happens when we go above 5 (or below 1) total mana, and we don’t know how to cost any special abilities. We could take a random guess based on our intuition of the game, but first let’s take a look at some more creatures. In particular, there are 18 creature cards in this set that only have standard special abilities on them:
+
+- [111] W3, 3/2, Flying
+- [112] WW3, 5/5, Flying, First Strike, Lifelink, Protection from Demons and Dragons
+- [113] WW2, 2/3, Flying, First Strike
+- [114] WW3, 4/4, Flying, Vigilance
+- [115] W1, 2/1, Flying
+- [116] WW, 2/2, First Strike, Protection from Black
+- [117] W2, 2/2, Flying
+- [118] U3, 2/4, Flying
+- [119] BB, 2/2, First Strike, Protection from White
+- [120] B2, 2/2, Swampwalk
+- [121] B1, 2/1, Lifelink
+- [122] R3, 3/2, Haste
+- [123] GG5, 7/7, Trample
+- [124] GG, 3/2, Trample
+- [125] G3, 2/4, Reach
+- [126] GG3, 3/5, Deathtouch
+- [127] G, 0/3, Defender, Reach
+- [128] GG4, 6/4, Trample
+
+[129] How do we proceed here? The easiest targets are those with only a single ability, like all the White cards with just Flying. It’s pretty clear from looking at all of those that Flying has the same benefit of +1 power or +1 toughness, which in our math has a benefit of 1.
+
+[130] We can also make some direct comparisons to the earlier list of creatures without abilities to derive benefits of several special abilities:
+
+- [131] B2, 3/2
+- [132] B2, 2/2, Swampwalk
+- [133] R3, 3/3
+- [134] R3, 3/2, Haste
+
+[135] Swampwalk and Haste (whatever *those* are) also have a benefit of 1. And we can guess from the B1, 2/1, Lifelink card and our existing math that Lifelink is also a benefit of 1.
+
+[136] We run into something curious when we examine some red and blue creatures at 4 mana. Compare the following:
+
+- [137] W3, 3/2, Flying
+- [138] W4, 3/5 (an extra +1 cost but +2 benefit, due to crossing the 5-mana threshold)
+- [139] U3, 2/4 Flying (identical total cost to the W3 but +1 benefit… in Blue?)
+- [140] R3, 3/3 (identical total cost and benefit to the W3, but Red?)
+
+[141] It appears that perhaps Red and Blue get their high-cost-mana bonus at a threshold of 4 mana rather than 5. Additionally, Flying may be cheaper for Blue than it is for White… but given that it would seem to have a cost of *zero* here, we might instead guess that the U3 creature is slightly above the curve.
+
+[142] We find another strange comparison in Green:
+
+- [143] G3, 2/4, Reach (cost of 6, benefit of 6+Reach?)
+- [144] G4, 5/4 (cost of 8, benefit of 9?)
+
+[145] At first glance, both of these would appear to be above the curve by 1. Alternatively, since the extra bonus seems to be consistent, this may have been intentional. We might guess that Green gets a high-cost bonus not just at 5 total mana, but *also* at 4 total mana, assuming that Reach (like the other abilities we’ve seen) has a benefit of 1. (In reality, if you know the game, Reach gives part of the bonus of Flying but not the other part, so it should probably give about half the benefit of Flying. Unfortunately, *Magic* does not offer half-mana costs in standard play, so the poor G3 is probably destined to be either slightly above or below the curve.)
+
+[146] Let’s assume, for the sake of argument, that the benefit of Reach is 1 (or that the original designers intended this to be the benefit and balanced the cards accordingly, at least). Then we can examine this card to learn about the Defender special ability:
+
+- [147] G, 0/3, Defender, Reach
+
+[148] The cost is 1 (baseline) + 2 (G mana) = 3. The benefit is 3 (toughness) + 1 (Reach) + ? (Defender). From this, it would appear Defender would have to have a benefit of *negative* 1 for the card to be balanced. What’s going on?
+
+[149] If you’ve played *Magic*, this makes sense. Defender may sound like a special ability, but it’s actually a limitation: it means the card is not allowed to attack. We could therefore consider it as an additional *cost* of 1 (rather than a benefit of -1) and the math works out.
+
+[150] We’ve learned a lot, but there are still some things out of our immediate grasp right now. We’d love to know what happens when you have a second colored mana (does it also have a +2 cost like the first one?), and we’d also like to know what happens when you get up to 6 or 7 total mana (are there additional “high cost” bonus adjustments?). While we have plenty of cards with two colored mana in their cost, and a couple of high-cost Green creatures, all of these *also* have at least one other special ability that we haven’t costed yet. We can’t derive the costs and benefits for something when there are multiple unknown values; even if we figured out the right *total* level of benefits for our GG4 creature, for example, we wouldn’t know how much of that benefit was due to the second Green mana cost, how much came from being 6 mana total, and how much came from its Trample ability. Does this mean we’re stuck? Thankfully, we have a few ways to proceed.
+
+[151] One trick is to find two cards that are the same, *except* for one thing. Those cards may have several things we don’t know, but if we can isolate just a single *difference* then we can learn something. For example, look at these two cards:
+
+- [152] GG4, 6/4, Trample
+- [153] GG5, 7/7, Trample
+
+[154] We don’t know the cost of GG4 or GG5, and we don’t know the benefit of Trample, but we *can* see that adding one colorless mana that takes us from 6 to 7 gives us a power+toughness benefit of 4. A total cost of 7 must be pretty hard to get to!
+
+[155] We can also examine these two cards that have the same mana cost:
+
+- [156] WW3, 5/5, Flying, First Strike, Lifelink, Protection from Demons and Dragons
+- [157] WW3, 4/4, Flying, Vigilance

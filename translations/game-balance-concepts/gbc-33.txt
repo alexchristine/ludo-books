@@ -1,0 +1,173 @@
+<<<LEVEL 09 (tiếp)>>>
+
+[226] Before we go any further, we run into a problem: if you look closely, you’ll see that Dynamite is better than or equal to Paper *in every situation*. That is, for every entry in the P row, it is either equal or less than the corresponding entry in the D row (and likewise, every entry in the p column is worse or equal to the d column). Both Paper and Dynamite lose to Scissors, both beat Rock, but against each other Dynamite wins. In other words, there is no logical reason to ever take Paper because whenever you’d think about it, you would take Dynamite instead! In game theory terms, we say that Paper is *dominated* by Dynamite. If we tried to solve this matrix mathematically like we did earlier, we would end up with some very strange answers and we’d quickly find it was unsolvable (or that the answers made no sense, like a probability for r, p, s or d that was less than zero or greater than one). The reason it wouldn’t work is that at some point we would make the assumption that R=P=S=D, but in this case that isn’t true – the payoff for Paper must be less than the payoff for Dynamite, so it is an invalid assumption. To fix this, before proceeding, we must systematically eliminate all choices that are dominated. In other words, remove Paper as a choice.
+
+[227] The new payoff table becomes:
+
+[228] R          s           d
+
+[229] R          0          +1        -1
+
+[230] S          -1         0          +1
+
+[231] D         +1        -1         0
+
+[232] We check again to see if, after the first set of eliminations, any other strategies are now dominated (sometimes a row or column isn’t *strictly* dominated by another, *until* you cross out some other dominated choices, so you do have to perform this procedure repeatedly until you eliminate everything). Again, to check for dominated strategies, you must compare *every pair of rows* to see if one dominates another, and then *every pair of columns* in the same way. Yes, this means a lot of comparisons if you give each player ten or twelve choices!
+
+[233] In this case eliminating Paper was all that was necessary, and in fact we’re back to the same exact payoff table as with the original *Rock-Paper-Scissors*, but with Paper being “renamed” to Dynamite. And now you know, mathematically, why it never made sense to add Dynamite as a fourth throw.
+
+[234] *Another Unequal Relationship*
+
+[235] What if instead we created a new throw that wasn’t weakly dominated, but that worked a little different than normal? For example, something that was equivalent to Scissors except it worked in reverse order, beating Rock but losing to Paper? Let’s say… Construction Vehicle (C), which bulldozes (wins against) Rock, is given a citation by (loses against) Paper, and draws with Scissors because neither of the two can really interact much. Now our payoff table looks like this:
+
+[236] r           p          s           c
+
+[237] R          0          -1         +1        -1
+
+[238] P          +1        0          -1         +1
+
+[239] S          -1         +1        0          0
+
+[240] C         +1        -1         0          0
+
+[241] Here, no single throw is strictly better than any other, so we start solving. We know r+p+s+c=1, and the payoffs R=P=S=D=0. Our matrix becomes:
+
+[242] 0          -1         +1        -1         0
+
+[243] +1        0          -1         +1        0
+
+[244] \[           -1         +1        0          0          0          \]
+
+[245] +1        -1         0          0          0
+
+[246] Rearranging the rows to get non-zeros along the diagonal, we get this by reversing the order from top to bottom:
+
+[247] +1        -1         0          0          0
+
+[248] -1         +1        0          0          0
+
+[249] \[           +1        0          -1         +1        0          \]
+
+[250] 0          -1         +1        -1         0
+
+[251] Zeroing the first column by adding the first two rows, and subtracting the third from the first, we get:
+
+[252] +1        -1         0          0          0
+
+[253] 0          0          0          0          0
+
+[254] \[           0          -1         +1        -1         0          \]
+
+[255] 0          -1         +1        -1         0
+
+[256] Curious! The second row is all zeros (which gives us absolutely no useful information, as it’s just telling us that zero equals zero), and the bottom two rows are exactly the same as one another (which means the last row is redundant and again tells us nothing extra). We are left with only two rows of useful information. In other words, we have two equations (three if you count r+p+s+c=1) and four unknowns.
+
+[257] What this means is that there is actually more than one valid solution here, potentially an infinite number of solutions. We figure out the solutions by hand:
+
+- [258] r-p=0, therefore r=p
+- [259] -p+s-c=0, therefore c=s-p
+
+[260] Substituting into r+p+s+c=1, we get:
+
+- [261] p+p+s+(s-p)=1, therefore p+2s=1, therefore p=1-2s (and therefore, r=1-2s).
+
+[262] Substituting back into c=s-p, we get c=s-1+2s, therefore c=3s-1.
+
+[263] We have thus managed to put all three other variables in terms of s:
+
+- [264] p=1-2s
+- [265] r=1-2s
+- [266] c=3s-1
+
+[267] So it would seem at first that there are in fact an infinite number of solutions: choose any value for s, then that will give you the corresponding values for p, r, and c. But we can narrow down the ranges even further.
+
+[268] How? By remembering that all of these variables are *probabilities*, meaning they must all be in the range of 0 (if they never happen) to 1 (if they always happen). Probabilities can never be less than zero or greater than 1. This lets us limit the range of s. For one thing, we know it must be between 0 and 1.
+
+[269] From the equation c=3s-1, we know that s must be at least 1/3 (otherwise c would be negative) and s can be at most 2/3 (otherwise c would be greater than 100%). Looking instead at p and r, we know s can range from 0 up to 1/2. Combining the two ranges, s must be between 1/3 and 1/2. This is interesting: it shows us that no matter what, Scissors is an indispensible part of all ideal strategies, being used somewhere between a third and half of the time.
+
+[270] At the lower boundary condition (s=1/3), we find that p=1/3, r=1/3, c=0, which is a valid strategy. At the upper boundary (s=1/2), we find p=0, r=0, c=1/2. And we could also opt for any strategy in between, say s=2/5, p=1/5, r=1/5, c=1/5.
+
+[271] Are any of these strategies “better” than the others, such that a single one would win more than the others? That unfortunately requires a bit more game theory than I wanted to get into today, but I can tell you the answer is “it depends” based on certain assumptions about how rational your opponents are, whether the players are capable of making occasional mistakes when implementing their strategy, and how much the players know about how their opponents play, among other things. For our purposes, we can say that any of these is as good as any other, although I’m sure professional game theorists could philosophically argue the case for certain values over others.
+
+[272] Also, for our purposes, we could say that *Construction Vehicle* is probably not a good addition to the core game of *Rock-Paper-Scissors*, as it allows one winning strategy where the throw of C can be completely ignored, and another winning strategy where both P and R are ignored, making us wonder why we’re wasting development resources on implementing two or three throws that may never even see play once the players are sufficiently skilled!
+
+[273] **Solving the Game of Malkav**
+
+[274] So far we’ve systematically done away with each of our basic assumptions: that a game has a symmetric payoff, that it’s zero-sum, that there are exactly three choices. There’s one other thing that we haven’t covered in the two-player case, and that’s what happens if the players have a different selection of choices – not just an asymmetric payoff, but an asymmetric *game*. If we rely on there being exactly as many throws for one player as the other, what happens when one player has, say, six different throws when their opponent has only five? It would seem such a problem would be unsolvable for a unique solution (there are six unknowns and only five equations, right?) but in fact it turns out we can use a more powerful technique to solve such a game uniquely, in some cases.
+
+[275] Let us consider a card called “Game of Malkav” from an obscure CCG that most of you have probably never heard of. It works like this: all players secretly and simultaneously choose a number. The player who played this card chooses between 1 and 6, while all other players choose between 1 and 5. Each player gains as much life as the number they choose… *unless* another player chose a number *exactly one less*, in which case they *lose* that much life instead. So for example if you choose 5, you gain 5 life, unless any other player chose 4. If anyone else chose 4, you *lose* 5 life… and they gain 4, unless someone else also chose 3, and so on. This can get pretty complicated with more players, so let’s simply consider the two-player case. Let’s also make the simplifying assumption that the game is zero-sum, and that you gaining 1 life is equivalent in value to your opponent losing 1 life (I realize this is not necessarily valid, and this will vary based on relative life totals, but at least it’s a starting point for understanding what this card is actually worth).
+
+[276] We might wonder, what is the expected payoff of playing this card, overall? Does the additional option of playing 6 when your opponent can only play up to 5? What is the best strategy, and what is the expected end result? In short, is the card worth playing… and if so, when you play it, how do you decide what to choose?
+
+[277] As usual, we start with a payoff table. Let’s call the choices P1-P6 (for the Player who played the card), and O1-O5 (for the Opponent):
+
+[278] O1       O2       O3       O4       O5
+
+[279] P1        0          +3        -2         -3         -4
+
+[280] P2        -3         0          +5        -2         -3
+
+[281] P3        +2        -5         0          +7        -2
+
+[282] P4        +3        +2        -7         0          +9
+
+[283] P5        +4        +3        +2        -9         0
+
+[284] P6        +5        +4        +3        +2        -11
+
+[285] We could try to solve this, and there do not *appear* to be any dominated picks for either player, but we will quickly find that the numbers get very hairy very fast… and also that it ends up being unsolvable for reasons that you will find if you try. Basically, with 6 equations and 5 unknowns, there is redundancy… except in this case, no rows cancel, and instead you end up with at least two equations that contradict each other. So there *must* actually be some dominated strategies here… it’s just that they aren’t immediately obvious, because there are a *set* of rows or columns that are *collectively* dominated by another set, which is much harder to just find by looking. How do we find them?
+
+[286] We start by finding the best move for each player, *if* they knew what the opponent was doing ahead of time. For example, if the opponent knows we will throw P1, their best move is O5 (giving them a net +4 and us a net -4). But then we continue by reacting to their reaction: if the player knows the opponent will choose O5, their best move is P4. But against P4, the best move is O3. Against O3, the best move is P2. Against P2, there are two equally good moves: O1 and O5, so we consider both options:
+
+- [287] Against O5, the best response is P4, as before (and we continue around in the intransitive sequence O5-\>P4-\>O3-\>P2-\>O5 indefinitely).
+- [288] Against O1, the best response is P6. Against P6, the best response is O5, which again brings us into the intransitive sequence O5-\>P4-\>O3-\>P2-\>O1-\>P6-\>O5.
+
+[289] What if we start at a different place, say by initially throwing P3? Then the opponent’s best counter is O2, our best answer to that is P6, which then leads us into the O5-\>P4-\>O3-\>P2-\>O1-\>P6-\>O5 loop. If we start with P5, best response is O4, which gets the response P3, which we just covered. What if we start with O1, O2, O3, O4, O5, P2, P4 or P6? All of them are already accounted for in earlier sequences, so there’s nothing more to analyze.
+
+[290] Thus, we see that no matter what we start with, eventually after repeated play only a small subset of moves actually end up being part of the intransitive nature of this game because they form two intransitive loops (O5/P4/O3/P2, and O5/P4/O3/P2/O1/P6). Looking at these sequences, the only choices ever used by either player are O1, O3, O5 and P2, P4, P6. Any other choice ends up being strictly inferior: for example, at any point where it is *advantageous* to play P6 (that is, you are expecting a positive payoff), there is no reason you would prefer P5 instead (even if you expect your opponent to play O5, your best response is not P5, but rather P4).
+
+[291] By using this technique to find intransitive loops, you can often reduce a larger number of choices to a smaller set of viable ones… or at worst, you can prove that *all* of the larger set are in fact viable. Occasionally you will find a game (*Prisoner’s Dilemma* being a famous example, if you’ve heard of that) where there are one or more locations in the table that are equally advantageous for *both* players, so that after repeated play we expect all players to be drawn to those locations; game theorists call these *Nash Equilibriums* after the mathematician who first wrote about them. Not that you need to care.
+
+[292] So in this case, we can reduce the table to the set of meaningful values:
+
+[293] O1       O3       O5
+
+[294] P2        -3         +5        -3
+
+[295] P4        +3        -7         +9
+
+[296] P6        +5        +3        -11
+
+[297] From there we solve, being aware that this is *not* symmetric. Therefore, we know that O1=O3=O5 and P2=P4=P6, but we do *not* know if they are all equal to zero or if one is the negative of the other. (Presumably, P2 is positive and O1 is negative, since we would expect the person playing this card to have an advantage, but we’ll see.)
+
+[298] We construct a matrix, using X to stand for the Payoff for P2, P4 and P6:
+
+[299] -3         +5        -3         X
+
+[300] \[           +3        -7         +9        X         \]
+
+[301] +5        +3        -11       X
+
+[302] This can be reduced to triangular form and then solved, the same as earlier problems. Feel free to try it yourself! I give the answer below.
+
+[303] Now, solving that matrix gets you the probabilities O1, O3 and O5, but in order to learn the probabilities of choosing P2, P4 and P6 you have to flip the matrix across the diagonal so that the Os are all on the left and the Ps are on the top (this is called a *transpose*). In this case we’d also need to make all the numbers negative, since such a matrix is from Player O’s perspective and therefore has the opposite payoffs:
+
+[304] +3        -3         -5         Y
+
+[305] \[           -5         +7        -3         Y         \]
+
+[306] +3        -9         +11      Y
+
+[307] This, too, can be solved normally. If you’re curious, the final answers are roughly:
+
+[308] P2:P4:P6 = 49% : 37% : 14%
+
+[309] O1:O3:O5 = 35% : 41% : 24%
+
+[310] Expected payoff to Player P (shown as “X” above): 0.31, and the payoff for Player O (shown as “Y”) is the negative of X: -0.31.
+
+[311] In other words, in the two-player case of this game, when both players play optimally, the player who initiated this card gets ahead by an average of less than one-third of a life point – so while we confirm that playing the card and having the extra option of choosing 6 is in fact an advantage, it turns out to be a pretty small one. On the other hand, the possibility of sudden large swings may make it worthwhile in actual play (or maybe not), depending on the deck you’re playing. And of course, the game gets much more complicated in multi-player situations that we haven’t considered here.
+
+[312] **Solving Three-Player RPS**
+
+[313] So far we’ve covered just about every possible case for a two-player game, and you can combine the different methods as needed for just about any application, for any kind of two-player game. Can we extend this kind of analysis to multiple players? After all, a lot of these games involve more than just a single head-to-head, they may involve teams or free-for-all environments.
