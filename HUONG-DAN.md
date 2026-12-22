@@ -227,6 +227,13 @@ Mã nằm ở `assets/reader.js`, kiểu ở cuối `assets/style.css`, phần �
 - Link dạng `doc?b=<slug>&cfi=<vị trí>` mở sách đúng đoạn được trích.
 - Sách đã mở một lần thì đọc lại được khi mất mạng. Khi file EPUB thay đổi, trình đọc tự tải bản mới.
 
+### Đánh dấu và bình luận của cộng đồng trong trình đọc
+- Người đọc bôi chọn một đoạn, bấm "Bình luận công khai", đăng nhập GitHub và viết bình luận. Mỗi đoạn thành một bài trong mục Discussions của repo (tiêu đề bắt đầu bằng "Ghi chú · "), do giscus tạo.
+- Mỗi khi có bài hoặc bình luận mới, GitHub Actions dựng lại site và chạy `scripts/fetch_notes.py` để ghi `notes/<slug>.json`. Vì vậy người khác thấy đoạn mới sau khoảng hai phút; bên trong một đoạn, các bình luận hiện ngay.
+- **Gỡ nội dung xấu:** vào Discussions trên GitHub, xoá bình luận hoặc xoá cả bài. Site tự cập nhật sau khoảng hai phút.
+- Người đọc bật tắt lớp cộng đồng bằng công tắc trong ngăn "Cộng đồng" của trình đọc.
+- `giscus.json` ở gốc repo chỉ cho phép khung bình luận chạy trên lab.ludo.school.
+
 ### Nhãn (tag) trên thẻ
 - Mức A hiện "Public Domain"; mức B chỉ hiện tên giấy phép (ví dụ "CC BY-NC 4.0"); mức C "Miễn phí tại nguồn"; mức D "Giới thiệu"; mức E "Tác giả cho phép".
 - "Tiếng Việt" cho mọi mục đọc được bằng tiếng Việt; thêm "Bài dịch" nếu là bản dịch (có `vi_translation`). Trường `license` nên ngắn; điều kiện riêng ghi vào `exceptions`.

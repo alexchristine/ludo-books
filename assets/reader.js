@@ -33,7 +33,7 @@
   }
 
   viewer.classList.add('epub');
-  ['toc', 'findbtn', 'notesbtn', 'aabtn'].forEach(function (id) { $(id).hidden = false; });
+  ['toc', 'findbtn', 'notesbtn', 'aabtn'].concat(window.LUDO_GISCUS ? ['combtn'] : []).forEach(function (id) { $(id).hidden = false; });
   $('rnav').hidden = false; $('rprog').hidden = false;
 
   var size = parseInt(store('size') || '100', 10);
@@ -190,11 +190,13 @@
       function done() { try { contents.window.getSelection().removeAllRanges(); } catch (e) {} }
       bar.appendChild(btn('Đánh dấu', function () { addHl({ cfi: cfiRange, text: text, note: '', t: Date.now() }); done(); closeCard(); }));
       bar.appendChild(btn('Ghi chú', function () { var h = addHl({ cfi: cfiRange, text: text, note: '', t: Date.now() }); done(); editNote(h, rect); }));
+      if (window.LUDO_GISCUS) bar.appendChild(btn('Bình luận công khai', function () { done(); closeCard(); openThread({ cfi: cfiRange, q: text.slice(0, 280) }); }));
       bar.appendChild(copyBtn(text, cfiRange));
       openCard(rect, bar, 'hlbar');
     });
     rendition.on('keyup', key);
     hls.forEach(drawHl);
+    drawCom();
     var target = cfi || store('pos:' + slug) || undefined;
     // Ở chế độ cuộn dọc, epub.js có khi chỉ mở đầu chương: nhảy lại đúng vị trí sau khi trang dựng xong
     return rendition.display(target).then(function () {
@@ -444,6 +446,111 @@
     listNotes();
   });
 
+  /* Cộng đồng: đánh dấu và bình luận công khai, lưu trong GitHub Discussions của kho Ludo Lab.
+     Mỗi đoạn được bình luận là một discussion (giscus tạo khi có bình luận đầu tiên). Danh sách cho mọi người đọc
+     nằm ở notes/<slug>.json, do GitHub Actions dựng lại mỗi khi có bình luận mới (chậm khoảng hai phút);
+     đoạn mình vừa bình luận được nhớ tạm trên máy để hiện ngay. Bật tắt bằng công tắc trong ngăn Cộng đồng. */
+  var GC = window.LUDO_GISCUS, com = [], showCom = store('com') !== 'off', curThread = null, drawn = [];
+  function pend() { try { return JSON.parse(store('compend:' + slug) || '[]').filter(function (x) { return Date.now() - x.at < 2 * 864e5; }); } catch (e) { return []; } }
+  function mergeCom(list) {
+    var seen = {}; list.forEach(function (x) { seen[x.cfi] = 1; });
+    var mine = pend().filter(function (x) { return !seen[x.cfi]; });
+    store('compend:' + slug, JSON.stringify(mine));
+    com = list.concat(mine);
+  }
+  function clearCom() { drawn.forEach(function (c) { try { rendition.annotations.remove(c, 'underline'); } catch (e) {} }); drawn = []; }
+  function drawCom() {
+    if (!rendition) return;
+    clearCom();
+    if (!GC || !showCom) return;
+    com.forEach(function (x) {
+      try {
+        rendition.annotations.underline(x.cfi, {}, function () { openThread(x); }, 'ludo-com', { stroke: '#2c4fa3', 'stroke-opacity': '0.9', 'stroke-width': '2', fill: '#2c4fa3', 'fill-opacity': '0.1' });
+        drawn.push(x.cfi);
+      } catch (e) {}
+    });
+  }
+  function loadCom() {
+    if (!GC) return;
+    fetch('notes/' + encodeURIComponent(slug) + '.json?t=' + Math.floor(Date.now() / 60000)).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+      .then(function (list) { mergeCom(Array.isArray(list) ? list : []); drawCom(); listCom(); $('combtn').textContent = com.length ? 'Cộng đồng · ' + com.length : 'Cộng đồng'; });
+  }
+  function hash(t) { var h = 2166136261; for (var i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(16); }
+  function comPanel() {
+    return openSide('rcom', 'Cộng đồng', function (body) {
+      body.innerHTML = '<div class="rclist"><label class="rcsw"><input type="checkbox" role="switch"> <span>Hiện đánh dấu của cộng đồng trong sách</span></label>' +
+        '<p class="rfstat"></p><ol class="rnlist"></ol>' +
+        '<p class="rchelp">Để bình luận một đoạn: bôi chọn đoạn đó trong sách rồi bấm “Bình luận công khai”. Bạn cần đăng nhập bằng tài khoản GitHub (<a href="https://github.com/signup" target="_blank" rel="noopener">đăng ký miễn phí</a>). Bình luận lưu công khai trong mục Discussions của kho mã Ludo Lab; nội dung lạc đề, quảng cáo hoặc thiếu tôn trọng sẽ bị gỡ.</p></div>' +
+        '<div class="rcthread" hidden><button type="button" class="rcback">Tất cả đánh dấu</button><blockquote></blockquote><p class="rcmeta"></p><div class="giscus"></div></div>';
+      var sw = body.querySelector('input'); sw.checked = showCom;
+      sw.addEventListener('change', function () { showCom = sw.checked; store('com', showCom ? 'on' : 'off'); drawCom(); });
+      body.querySelector('.rcback').addEventListener('click', function () { showThread(null); });
+    }, $('combtn'));
+  }
+  function listCom() {
+    var el = document.getElementById('rcom'); if (!el) return;
+    var list = el.querySelector('.rnlist'); list.innerHTML = '';
+    el.querySelector('.rfstat').textContent = com.length ? com.length + ' đoạn có bình luận trong cuốn này.' : 'Chưa ai bình luận trong cuốn này. Bạn có thể là người đầu tiên.';
+    com.forEach(function (x) {
+      var li = document.createElement('li'), a = document.createElement('a'); a.href = linkFor(x.cfi);
+      var q = document.createElement('q'); q.textContent = x.q || 'Đoạn được đánh dấu'; a.appendChild(q);
+      if (x.c) { var p = document.createElement('p'); p.textContent = x.c; a.appendChild(p); }
+      var m = document.createElement('span'); m.className = 'rcby'; m.textContent = (x.by ? x.by : 'bạn') + (x.r > 1 ? ' · ' + x.r + ' bình luận' : ''); a.appendChild(m);
+      a.addEventListener('click', function (e) { e.preventDefault(); openThread(x, true); });
+      li.appendChild(a); list.appendChild(li);
+    });
+  }
+  function showThread(x) {
+    var el = document.getElementById('rcom'); if (!el) return;
+    el.querySelector('.rclist').hidden = !!x; el.querySelector('.rcthread').hidden = !x;
+    if (!x) { curThread = null; try { sessionStorage.removeItem('ludo:thread'); } catch (e) {} }
+  }
+  function setMeta(name, content) {
+    var m = document.querySelector('meta[name="' + name + '"]'); if (!m) { m = document.createElement('meta'); m.name = name; document.head.appendChild(m); }
+    m.content = content;
+  }
+  function openThread(x, go) {
+    if (!GC) return;
+    var el = comPanel(); listCom(); showThread(x); curThread = x;
+    try { sessionStorage.setItem('ludo:thread', JSON.stringify({ slug: slug, cfi: x.cfi, q: x.q, n: x.n || 0 })); } catch (e) {}
+    if (go) rendition.display(x.cfi);
+    var th = el.querySelector('.rcthread');
+    th.querySelector('blockquote').textContent = x.q || '';
+    var meta = th.querySelector('.rcmeta'); meta.textContent = '';
+    if (x.n) { var g = document.createElement('a'); g.href = 'https://github.com/' + GC.repo + '/discussions/' + x.n; g.target = '_blank'; g.rel = 'noopener'; g.textContent = 'Mở trên GitHub (báo cáo nội dung xấu ở đó)'; meta.appendChild(g); }
+    else meta.textContent = 'Chưa có bình luận nào cho đoạn này. Viết bình luận đầu tiên ở dưới.';
+    // giscus đọc đoạn trích và link từ thẻ meta lúc nạp, nên mỗi lần mở một đoạn thì nạp lại
+    setMeta('giscus:backlink', linkFor(x.cfi) + '&q=' + encodeURIComponent((x.q || '').slice(0, 280)));
+    setMeta('description', x.q || '');
+    var box = th.querySelector('.giscus'); box.innerHTML = '';
+    var old = document.getElementById('giscus-js'); if (old) old.remove();
+    var sc = document.createElement('script'); sc.id = 'giscus-js'; sc.src = 'https://giscus.app/client.js'; sc.async = true; sc.crossOrigin = 'anonymous';
+    var d = { repo: GC.repo, 'repo-id': GC.repo_id, category: GC.category, 'category-id': GC.category_id,
+      mapping: x.n ? 'number' : 'specific', term: x.n ? String(x.n) : 'Ghi chú · ' + book.title + ' · “' + (x.q || '').slice(0, 48) + '” · ' + hash(slug + x.cfi),
+      strict: '1', 'reactions-enabled': '1', 'emit-metadata': '1', 'input-position': 'bottom', theme: theme === 'dark' ? 'dark' : 'light', lang: 'vi' };
+    Object.keys(d).forEach(function (k) { sc.setAttribute('data-' + k, d[k]); });
+    document.body.appendChild(sc);
+  }
+  // giscus báo về số bình luận của đoạn đang mở: đoạn mới có bình luận đầu tiên thì nhớ tạm và gạch chân ngay
+  window.addEventListener('message', function (e) {
+    if (e.origin !== 'https://giscus.app' || !curThread || !e.data || !e.data.giscus || !e.data.giscus.discussion) return;
+    var d = e.data.giscus.discussion, x = curThread;
+    if (!d.number || !(d.totalCommentCount > 0)) return;
+    x.r = d.totalCommentCount + (d.totalReplyCount || 0);
+    if (!x.n || com.indexOf(x) < 0) {
+      x.n = d.number;
+      if (!com.some(function (y) { return y.cfi === x.cfi; })) {
+        var rec = { n: x.n, cfi: x.cfi, q: x.q, by: '', c: '', r: x.r, at: Date.now() };
+        var p = pend(); p.push(rec); store('compend:' + slug, JSON.stringify(p)); com.push(rec);
+        drawCom(); $('combtn').textContent = 'Cộng đồng · ' + com.length;
+      }
+    }
+  });
+  if (GC) $('combtn').addEventListener('click', function () {
+    if (sideEl && sideEl.id === 'rcom') return closeSide();
+    comPanel(); showThread(null); listCom();
+  });
+
   /* Bảng chỉnh chữ: cỡ chữ, giãn dòng, độ rộng cột, phông, nền, cách lật */
   var pop = null;
   function seg(label, key, opts, get, set) {
@@ -592,7 +699,12 @@
     var lk = 'loc:' + slug + ':' + book.sz, saved = store(lk);
     if (saved) { try { epub.locations.load(saved); showPos(); } catch (e) { saved = null; } }
     if (!saved) epub.locations.generate(1200).then(function () { try { store(lk, epub.locations.save()); } catch (e) {} showPos(); });
-    keep();
+    keep(); loadCom();
+    // Quay về sau khi đăng nhập GitHub qua giscus: mở lại đúng đoạn đang bình luận dở
+    try {
+      var back = JSON.parse(sessionStorage.getItem('ludo:thread') || 'null');
+      if (GC && back && back.slug === slug && params.get('giscus')) setTimeout(function () { openThread({ cfi: back.cfi, q: back.q, n: back.n || undefined }, true); }, 800);
+    } catch (e) {}
   }).catch(function () {
     viewer.innerHTML = '<div class="rmsg"><p>Không mở được file EPUB này trên trình duyệt. Bạn có thể tải file về và đọc bằng ứng dụng đọc sách.</p></div>';
   });

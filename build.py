@@ -668,13 +668,13 @@ def build_reader():
 <body class="reader">
 <div class="rbar" id="rbar"><a href="index.html" id="back">Thư viện</a><span class="rt" id="rt">Đang mở sách…</span>
 <select id="toc" aria-label="Mục lục" hidden></select>
-<button id="findbtn" type="button" hidden>Tìm</button><button id="notesbtn" type="button" hidden>Ghi chú</button>
+<button id="findbtn" type="button" hidden>Tìm</button><button id="notesbtn" type="button" hidden>Ghi chú</button><button id="combtn" type="button" hidden>Cộng đồng</button>
 <button id="aabtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Chỉnh chữ và nền" hidden>Aa</button>
 <a id="dl" download>Tải về</a></div>
 <div id="viewer" tabindex="0"></div>
 <div class="rprog" id="rprog" hidden><i></i></div>
 <div class="rnav" id="rnav" hidden><button id="prev">Trang trước</button><span id="pos"></span><button id="next">Trang sau</button></div>
-<script>window.LUDO_BOOKS={json.dumps(data, ensure_ascii=False)};</script>
+<script>window.LUDO_BOOKS={json.dumps(data, ensure_ascii=False)};window.LUDO_GISCUS={json.dumps(GISCUS if GISCUS["category_id"] else None)};</script>
 <script src="assets/vendor/jszip.min.js"></script><script src="assets/vendor/epub.min.js"></script><script src="assets/motion.js?v={ver("assets/motion.js")}"></script><script src="assets/reader.js?v={ver("assets/reader.js")}"></script>
 {stats_tag()}</body></html>"""
     (OUT / "doc.html").write_text(html_, encoding="utf-8")

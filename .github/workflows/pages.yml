@@ -4,9 +4,15 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Ghi chú cộng đồng trong trình đọc lấy từ Discussions: có bài hoặc bình luận mới thì dựng lại để cập nhật
+  discussion:
+    types: [created, edited, deleted]
+  discussion_comment:
+    types: [created, edited, deleted]
 
 permissions:
   contents: read
+  discussions: read
   pages: write
   id-token: write
 
@@ -26,6 +32,10 @@ jobs:
         run: pip install pillow && python3 scripts/make_og.py
       - name: Kiểm tra dữ liệu và build
         run: python3 build.py
+      - name: Lấy đánh dấu và bình luận cộng đồng từ Discussions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/fetch_notes.py docs/notes
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
