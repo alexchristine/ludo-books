@@ -100,11 +100,7 @@ NEW = [
     "Trong Downwell gần như mọi cơ chế đều làm hai việc cùng lúc, như đôi giày súng vừa để bắn vừa để giảm tốc rơi. Thiết kế đa dụng cho chiều sâu với rất ít thành phần.",
     vi_title="Thiết kế mục tiêu kép trong Downwell", cc="Hùng Vũ"),
 ]
-# Bài nói livestream của Hùng (chỉ có trên Facebook)
-NEW.append(dict(C, slug="video-game-de-lam-gi", kind="bai-noi", title="Livestream Talk: Video Game để làm gì?", authors=["Vũ Trí Hùng (Hùng Vũ)"], year="2018",
-    lang="vi", shelf="nghien-cuu", source_name="Facebook (bài nói và ghi chú trên vutrihung.com)", source_url=VTH + "livestream-talk-video-game-de-lam-gi/",
-    venue="Livestream trên Facebook, tháng 1/2018",
-    note="Buổi nói chuyện trực tuyến của Hùng Vũ về câu hỏi game để làm gì: game có giá trị gì với người chơi, với người làm, và với xã hội. Bài nói bằng tiếng Việt."))
+# (Bài nói livestream "Video Game để làm gì?" bỏ ra vì video Facebook đã hỏng link.)
 
 # Loạt video: Thiết kế của Dead Space (Game Maker's Toolkit, 3 phần)
 DS = [("m5A0qttazXo", "The Design of Dead Space - Part 1", "Thiết kế của Dead Space, phần 1", 725, "Dead Space tạo nỗi sợ bằng hệ thống: chặt chân tay quái, tài nguyên khan hiếm, không trọng lực và âm thanh, trong thế giằng co giữa hành động và kinh dị sinh tồn."),
