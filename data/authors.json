@@ -1,885 +1,960 @@
 {
- "_ghi_chu": "Trang tác giả của Ludo Lab. Mỗi mục: tên hiển thị, các cách ghi tên trong books.json (names), tiểu sử ngắn (bio), link (links), và các mục có người này nhưng không đứng tên tác giả (also). Tên có đuôi ' (chủ biên)' được tự nhận ra; 'và cộng sự' bị bỏ qua.",
- "authors": [
-  {
-   "slug": "christopher-alexander",
-   "name": "Christopher Alexander",
-   "years": "1936–2022",
-   "bio": "Kiến trúc sư và nhà lý thuyết thiết kế người Anh gốc Áo, giáo sư tại Đại học California, Berkeley. Ông đề xuất \"ngôn ngữ mẫu\" (pattern language) như một cách để con người tự thiết kế nơi mình sống; ý tưởng này về sau truyền cảm hứng cho design pattern trong lập trình, wiki và cả thiết kế game.",
-   "links": [
+  "_ghi_chu": "Trang tác giả của Ludo Lab. Mỗi mục: tên hiển thị, các cách ghi tên trong books.json (names), tiểu sử ngắn (bio), link (links), và các mục có người này nhưng không đứng tên tác giả (also). Tên có đuôi ' (chủ biên)' được tự nhận ra; 'và cộng sự' bị bỏ qua.",
+  "authors": [
     {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Christopher_Alexander"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/christopher-alexander.jpg",
-    "credit": "Ảnh: Michaelmehaffy, Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:ChristopherAlexander2012_cropped.jpg"
-   }
-  },
-  {
-   "slug": "sara-ishikawa",
-   "name": "Sara Ishikawa",
-   "bio": "Kiến trúc sư, thành viên Center for Environmental Structure ở Berkeley, đồng tác giả A Pattern Language cùng Christopher Alexander."
-  },
-  {
-   "slug": "murray-silverstein",
-   "name": "Murray Silverstein",
-   "bio": "Kiến trúc sư, thành viên Center for Environmental Structure ở Berkeley, đồng tác giả A Pattern Language cùng Christopher Alexander."
-  },
-  {
-   "slug": "ian-schreiber",
-   "name": "Ian Schreiber",
-   "bio": "Nhà thiết kế game và giảng viên thiết kế game người Mỹ, đồng tác giả Challenges for Game Designers và Game Balance cùng Brenda Romero. Khoá học trực tuyến miễn phí Game Design Concepts (2009) của ông đã được nhiều trường dùng làm giáo trình nhập môn."
-  },
-  {
-   "slug": "cathie-leblanc",
-   "name": "Cathie LeBlanc",
-   "bio": "Giảng viên tại Đại học Plymouth State (Mỹ), dạy thiết kế game và tư duy sáng tạo. Bà phối lại Game Design Concepts của Ian Schreiber thành giáo trình mở Creating Games."
-  },
-  {
-   "slug": "jose-p-zagal",
-   "name": "José P. Zagal",
-   "bio": "Nhà nghiên cứu game, giảng dạy tại Đại học Utah, nổi tiếng với các nghiên cứu về đạo đức trong game và từ vựng mô tả game. Game Design Snacks là tập bài tập thiết kế ngắn ông soạn cho người học."
-  },
-  {
-   "slug": "carrie-lewis-miller",
-   "name": "Carrie Lewis Miller",
-   "bio": "Nhà nghiên cứu công nghệ giáo dục, đồng tác giả giáo trình mở Game-Based and Adaptive Learning Strategies."
-  },
-  {
-   "slug": "odbayar-batsaikhan",
-   "name": "Odbayar Batsaikhan",
-   "bio": "Đồng tác giả giáo trình mở Game-Based and Adaptive Learning Strategies."
-  },
-  {
-   "slug": "yilin-leon-chen",
-   "name": "Yilin (Leon) Chen",
-   "bio": "Đồng tác giả giáo trình mở Game-Based and Adaptive Learning Strategies."
-  },
-  {
-   "slug": "elizabeth-pluskwik",
-   "name": "Elizabeth Pluskwik",
-   "bio": "Đồng tác giả giáo trình mở Game-Based and Adaptive Learning Strategies."
-  },
-  {
-   "slug": "jeffrey-r-pribyl",
-   "name": "Jeffrey R. Pribyl",
-   "bio": "Đồng tác giả giáo trình mở Game-Based and Adaptive Learning Strategies."
-  },
-  {
-   "slug": "matthew-whitby",
-   "name": "Matthew Whitby",
-   "bio": "Nhà nghiên cứu thiết kế serious game, đồng tác giả Serious Games Cookbook của mạng lưới GamEngage."
-  },
-  {
-   "slug": "feng-mao",
-   "name": "Feng Mao",
-   "bio": "Nhà nghiên cứu về thích ứng với biến đổi khí hậu, đồng tác giả Serious Games Cookbook."
-  },
-  {
-   "slug": "katarzyna-stawarz",
-   "name": "Katarzyna Stawarz",
-   "bio": "Nhà nghiên cứu tương tác người – máy tại Đại học Cardiff, đồng tác giả Serious Games Cookbook."
-  },
-  {
-   "slug": "shasta-marrero",
-   "name": "Shasta Marrero",
-   "bio": "Đồng tác giả Serious Games Cookbook của mạng lưới GamEngage."
-  },
-  {
-   "slug": "jo-lindsay-walton",
-   "name": "Jo Lindsay Walton",
-   "bio": "Nhà nghiên cứu và nhà văn tại Đại học Sussex, làm về khí hậu, kinh tế và khoa học viễn tưởng, đồng tác giả Serious Games Cookbook."
-  },
-  {
-   "slug": "daniel-shiffman",
-   "name": "Daniel Shiffman",
-   "bio": "Lập trình viên và nhà giáo dục người Mỹ, giảng dạy tại ITP, Đại học New York, người làm kênh YouTube The Coding Train. Ông viết The Nature of Code để dạy mô phỏng tự nhiên bằng code cho người làm nghệ thuật và game.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Daniel_Shiffman"
-    }
-   ]
-  },
-  {
-   "slug": "robert-nystrom",
-   "name": "Robert Nystrom",
-   "bio": "Kỹ sư phần mềm, từng làm lập trình game nhiều năm tại Electronic Arts trước khi làm ngôn ngữ Dart ở Google. Tác giả Game Programming Patterns và Crafting Interpreters, cả hai đều cho đọc miễn phí trên mạng."
-  },
-  {
-   "slug": "georgios-n-yannakakis",
-   "name": "Georgios N. Yannakakis",
-   "bio": "Giáo sư tại Viện Trò chơi số, Đại học Malta, nghiên cứu AI cho game và mô hình hoá cảm xúc người chơi."
-  },
-  {
-   "slug": "julian-togelius",
-   "name": "Julian Togelius",
-   "bio": "Giáo sư tại Đại học New York, nghiên cứu AI cho game, sinh nội dung tự động (procedural generation) và AI chơi game."
-  },
-  {
-   "slug": "alisha-karabinus",
-   "name": "Alisha Karabinus",
-   "bio": "Nhà nghiên cứu game, đồng chủ biên tuyển tập Historiographies of Game Studies."
-  },
-  {
-   "slug": "carly-a-kocurek",
-   "name": "Carly A. Kocurek",
-   "bio": "Nhà sử học về game và văn hoá số, đồng chủ biên tuyển tập Historiographies of Game Studies."
-  },
-  {
-   "slug": "cody-mejeur",
-   "name": "Cody Mejeur",
-   "bio": "Nhà nghiên cứu game và tự sự, đồng chủ biên tuyển tập Historiographies of Game Studies."
-  },
-  {
-   "slug": "emma-vossen",
-   "name": "Emma Vossen",
-   "bio": "Nhà nghiên cứu game, đồng chủ biên tuyển tập Historiographies of Game Studies."
-  },
-  {
-   "slug": "benjamin-beil",
-   "name": "Benjamin Beil",
-   "bio": "Nhà nghiên cứu truyền thông và game người Đức, đồng chủ biên Paratextualizing Games."
-  },
-  {
-   "slug": "gundolf-s-freyermuth",
-   "name": "Gundolf S. Freyermuth",
-   "bio": "Nhà nghiên cứu truyền thông người Đức, giáo sư tại Cologne Game Lab, đồng chủ biên Paratextualizing Games."
-  },
-  {
-   "slug": "hanns-christian-schmidt",
-   "name": "Hanns Christian Schmidt",
-   "bio": "Nhà nghiên cứu truyền thông và game người Đức, đồng chủ biên Paratextualizing Games."
-  },
-  {
-   "slug": "marc-bonner",
-   "name": "Marc Bonner",
-   "bio": "Nhà nghiên cứu về kiến trúc và không gian trong game, chủ biên tuyển tập Game | World | Architectonics."
-  },
-  {
-   "slug": "espen-aarseth",
-   "name": "Espen Aarseth",
-   "bio": "Nhà nghiên cứu văn học và game người Na Uy, một trong những người đặt nền móng cho ngành nghiên cứu game, tác giả Cybertext (1997) và tổng biên tập tạp chí Game Studies.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Espen_Aarseth"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/espen-aarseth.jpg",
-    "credit": "Ảnh: Espen Aarseth, Wikimedia Commons",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Espen_Aarseth_(cropped).jpg"
-   }
-  },
-  {
-   "slug": "stephan-gunzel",
-   "name": "Stephan Günzel",
-   "bio": "Nhà triết học và nghiên cứu truyền thông người Đức, viết nhiều về không gian và hình ảnh trong game, đồng chủ biên Ludotopia."
-  },
-  {
-   "slug": "petri-lankoski",
-   "name": "Petri Lankoski",
-   "bio": "Nhà nghiên cứu thiết kế game người Phần Lan, giảng dạy ở Thuỵ Điển, chủ biên hai tuyển tập về phương pháp nghiên cứu game và nghiên cứu thiết kế game."
-  },
-  {
-   "slug": "staffan-bjork",
-   "name": "Staffan Björk",
-   "bio": "Nhà nghiên cứu thiết kế game người Thuỵ Điển, đồng tác giả Patterns in Game Design cùng Jussi Holopainen, đồng chủ biên Game Research Methods."
-  },
-  {
-   "slug": "jussi-holopainen",
-   "name": "Jussi Holopainen",
-   "bio": "Nhà nghiên cứu thiết kế game người Phần Lan, đồng tác giả Patterns in Game Design cùng Staffan Björk, đồng chủ biên Game Design Research."
-  },
-  {
-   "slug": "sonia-fizek",
-   "name": "Sonia Fizek",
-   "bio": "Nhà nghiên cứu game và truyền thông, tác giả Playing at a Distance, cuốn sách về những game tự chơi và người chơi đứng ngoài quan sát."
-  },
-  {
-   "slug": "frans-mayra",
-   "name": "Frans Mäyrä",
-   "bio": "Giáo sư nghiên cứu game tại Đại học Tampere (Phần Lan), tác giả An Introduction to Game Studies, đồng chủ biên Cultural Game Studies."
-  },
-  {
-   "slug": "raine-koskimaa",
-   "name": "Raine Koskimaa",
-   "bio": "Giáo sư nghiên cứu văn hoá số tại Đại học Jyväskylä (Phần Lan), đồng chủ biên Cultural Game Studies."
-  },
-  {
-   "slug": "h-g-wells",
-   "name": "H. G. Wells",
-   "years": "1866–1946",
-   "bio": "Nhà văn người Anh, tác giả Cỗ máy thời gian và Chiến tranh giữa các thế giới. Ông cũng viết hai cuốn sách nhỏ về chơi với con trên sàn nhà, Floor Games và Little Wars, nay được coi là tổ tiên của sandbox game và wargame.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/H._G._Wells"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/h-g-wells.jpg",
-    "credit": "Ảnh: George Charles Beresford, Wikimedia Commons",
-    "license": "Phạm vi công cộng",
-    "source": "https://commons.wikimedia.org/wiki/File:H.G._Wells_by_Beresford.jpg"
-   }
-  },
-  {
-   "slug": "lewis-carroll",
-   "name": "Lewis Carroll",
-   "years": "1832–1898",
-   "bio": "Bút danh của Charles Lutwidge Dodgson, nhà toán học và nhà văn người Anh, tác giả Alice ở xứ sở thần tiên. Ông say mê câu đố và trò chơi, và đã biến logic học thành một trò chơi trên bàn.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Lewis_Carroll"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/lewis-carroll.jpg",
-    "credit": "Ảnh: Lewis Carroll, Wikimedia Commons",
-    "license": "Phạm vi công cộng",
-    "source": "https://commons.wikimedia.org/wiki/File:LewisCarrollSelfPhoto.jpg"
-   }
-  },
-  {
-   "slug": "edwin-a-abbott",
-   "name": "Edwin A. Abbott",
-   "years": "1838–1926",
-   "bio": "Hiệu trưởng, nhà thần học và nhà văn người Anh, tác giả tiểu thuyết Flatland về một thế giới hai chiều.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Edwin_Abbott_Abbott"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/edwin-a-abbott.jpg",
-    "credit": "Ảnh: không rõ người chụp, Wikimedia Commons",
-    "license": "Phạm vi công cộng",
-    "source": "https://commons.wikimedia.org/wiki/File:Abbott_older-medium.gif"
-   }
-  },
-  {
-   "slug": "okakura-kakuzo",
-   "name": "Okakura Kakuzō",
-   "years": "1863–1913",
-   "bio": "Học giả và nhà phê bình nghệ thuật người Nhật, người góp phần giới thiệu mỹ học Nhật Bản ra thế giới. The Book of Tea viết bằng tiếng Anh, xuất bản ở New York năm 1906.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Okakura_Kakuz%C5%8D"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/okakura-kakuzo.jpg",
-    "credit": "Ảnh: không rõ người chụp, Wikimedia Commons",
-    "license": "Phạm vi công cộng",
-    "source": "https://commons.wikimedia.org/wiki/File:Okakura_Kakuzo_Portrait_c1905.png"
-   }
-  },
-  {
-   "slug": "william-morris",
-   "name": "William Morris",
-   "years": "1834–1896",
-   "bio": "Nhà thiết kế, nhà thơ và nhà hoạt động xã hội người Anh, người khởi xướng phong trào Thủ công Mỹ nghệ (Arts and Crafts). Ông bảo vệ giá trị của lao động thủ công và cái đẹp trong đồ dùng hằng ngày.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/William_Morris"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/william-morris.jpg",
-    "credit": "Ảnh: Frederick Hollyer, Wikimedia Commons",
-    "license": "Phạm vi công cộng",
-    "source": "https://commons.wikimedia.org/wiki/File:William_Morris_age_53.jpg"
-   }
-  },
-  {
-   "slug": "friedrich-schiller",
-   "name": "Friedrich Schiller",
-   "years": "1759–1805",
-   "bio": "Nhà thơ, nhà viết kịch và triết gia người Đức. Trong các thư về giáo dục thẩm mỹ, ông cho rằng con người chỉ thật sự là người trọn vẹn khi chơi, một ý tưởng được giới nghiên cứu game nhắc lại nhiều lần.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Friedrich_Schiller"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/friedrich-schiller.jpg",
-    "credit": "Ảnh: Ludovike Simanowiz, Wikimedia Commons",
-    "license": "Phạm vi công cộng",
-    "source": "https://commons.wikimedia.org/wiki/File:Friedrich_Schiller_by_Ludovike_Simanowiz.jpg"
-   }
-  },
-  {
-   "slug": "bas-van-abel",
-   "name": "Bas van Abel",
-   "bio": "Nhà thiết kế người Hà Lan, đồng chủ biên Open Design Now, sau này sáng lập Fairphone."
-  },
-  {
-   "slug": "lucas-evers",
-   "name": "Lucas Evers",
-   "bio": "Đồng chủ biên Open Design Now, làm việc tại Waag ở Amsterdam."
-  },
-  {
-   "slug": "roel-klaassen",
-   "name": "Roel Klaassen",
-   "bio": "Đồng chủ biên Open Design Now, từ Premsela, viện thiết kế và thời trang của Hà Lan."
-  },
-  {
-   "slug": "peter-troxler",
-   "name": "Peter Troxler",
-   "bio": "Nhà nghiên cứu về thiết kế mở và sản xuất phân tán, đồng chủ biên Open Design Now."
-  },
-  {
-   "slug": "phan-ke-binh",
-   "name": "Phan Kế Bính",
-   "years": "1875–1921",
-   "bio": "Nhà văn, nhà báo và nhà nghiên cứu văn hoá Việt Nam đầu thế kỷ 20. Việt Nam phong tục, đăng trên Đông Dương tạp chí, ghi lại phong tục trong gia đình, làng xóm và xã hội, trong đó có nhiều trò chơi dân gian.",
-   "links": [
-    {
-     "label": "Wikipedia tiếng Việt",
-     "url": "https://vi.wikipedia.org/wiki/Phan_K%E1%BA%BF_B%C3%ADnh"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/phan-ke-binh.jpg",
-    "credit": "Ảnh: không rõ người chụp, Wikimedia Commons",
-    "license": "Phạm vi công cộng",
-    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Phan_K%E1%BA%BF_B%C3%ADnh_(cropped).jpg"
-   }
-  },
-  {
-   "slug": "ngo-quy-son",
-   "name": "Ngô Quý Sơn",
-   "bio": "Nhà giáo và nhà nghiên cứu dân tộc học Việt Nam nửa đầu thế kỷ 20. Công trình về trò chơi trẻ em ở Bắc Kỳ được viết bằng tiếng Pháp và nay đã có bản dịch tiếng Việt."
-  },
-  {
-   "slug": "tran-duc-anh-son",
-   "name": "Trần Đức Anh Sơn",
-   "bio": "Nhà nghiên cứu văn hoá và lịch sử Huế, tác giả nhiều sách về mỹ thuật, cổ vật và đời sống cung đình Huế."
-  },
-  {
-   "slug": "katie-salen",
-   "name": "Katie Salen",
-   "bio": "Nhà thiết kế game và nhà giáo dục người Mỹ, giáo sư tại Đại học California, Irvine, đồng sáng lập trường Quest to Learn dạy học bằng game. Đồng tác giả Rules of Play cùng Eric Zimmerman.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Katie_Salen"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/katie-salen.jpg",
-    "credit": "Ảnh: USV, Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:KatieSalen.jpg"
-   }
-  },
-  {
-   "slug": "eric-zimmerman",
-   "name": "Eric Zimmerman",
-   "bio": "Nhà thiết kế game và giảng viên tại NYU Game Center, đồng sáng lập studio Gamelab. Đồng tác giả Rules of Play cùng Katie Salen.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Eric_Zimmerman"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/eric-zimmerman.jpg",
-    "credit": "Ảnh: Official GDC, Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Eric_Zimmerman_game_designer_(cropped).jpg"
-   }
-  },
-  {
-   "slug": "raph-koster",
-   "name": "Raph Koster",
-   "bio": "Nhà thiết kế game người Mỹ, thiết kế chính của Ultima Online và giám đốc sáng tạo của Star Wars Galaxies. A Theory of Fun lập luận rằng niềm vui trong game là niềm vui của việc học.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Raph_Koster"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/raph-koster.jpg",
-    "credit": "Ảnh: Official GDC, Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Raph_Koster_at_GDC_2017_(33298678235)_(cropped).jpg"
-   }
-  },
-  {
-   "slug": "jesse-schell",
-   "name": "Jesse Schell",
-   "bio": "Nhà thiết kế game người Mỹ, sáng lập Schell Games và giảng dạy tại Carnegie Mellon. The Art of Game Design gom kinh nghiệm thiết kế thành hơn một trăm \"thấu kính\" để soi một thiết kế.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Jesse_Schell"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/jesse-schell.jpg",
-    "credit": "Ảnh: Chris Cameron from Amsterdam, The Netherlands, Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Jesse_Schell_(4670646737).jpg"
-   }
-  },
-  {
-   "slug": "michael-sellers",
-   "name": "Michael Sellers",
-   "bio": "Nhà thiết kế game người Mỹ với nhiều năm làm game online và mô phỏng xã hội, sau giảng dạy thiết kế game tại Đại học Indiana. Advanced Game Design tiếp cận thiết kế game từ tư duy hệ thống."
-  },
-  {
-   "slug": "steve-swink",
-   "name": "Steve Swink",
-   "bio": "Nhà thiết kế game người Mỹ, đồng làm game Scale. Game Feel là cuốn sách đầu tiên phân tích kỹ cảm giác điều khiển trong game."
-  },
-  {
-   "slug": "johan-huizinga",
-   "name": "Johan Huizinga",
-   "years": "1872–1945",
-   "bio": "Nhà sử học văn hoá người Hà Lan. Homo Ludens lập luận rằng sự chơi có trước văn hoá và nằm ở gốc của luật pháp, chiến tranh, thơ ca và triết học; khái niệm \"vòng tròn ma thuật\" của ông vẫn được dùng trong nghiên cứu game.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Johan_Huizinga"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/johan-huizinga.jpg",
-    "credit": "Ảnh: không rõ người chụp, Wikimedia Commons",
-    "license": "Phạm vi công cộng",
-    "source": "https://commons.wikimedia.org/wiki/File:Johan-huizinga1.jpg"
-   }
-  },
-  {
-   "slug": "roger-caillois",
-   "name": "Roger Caillois",
-   "years": "1913–1978",
-   "bio": "Nhà xã hội học và nhà văn người Pháp. Man, Play and Games phân loại trò chơi theo bốn kiểu agôn, alea, mimicry, ilinx và trục paidia – ludus, một hệ phân loại người làm game vẫn dùng đến nay.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Roger_Caillois"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/roger-caillois.jpg",
-    "credit": "Ảnh: Dominique Roger, Wikimedia Commons",
-    "license": "CC BY-SA 3.0 igo",
-    "source": "https://commons.wikimedia.org/wiki/File:UNESCO_History,_Roger_Caillois_-_UNESCO_-_PHOTO0000002654_0001_(cropped).tiff"
-   }
-  },
-  {
-   "slug": "scott-mccloud",
-   "name": "Scott McCloud",
-   "bio": "Hoạ sĩ truyện tranh và nhà lý thuyết người Mỹ. Understanding Comics, chính nó là một cuốn truyện tranh, giải thích ngôn ngữ của truyện tranh và được người làm game đọc rất nhiều.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Scott_McCloud"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/scott-mccloud.jpg",
-    "credit": "Ảnh: Grendelkhan, Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Scott_McCloud.Making_Comics_Tour.RISD.gk.JPG"
-   }
-  },
-  {
-   "slug": "richard-sennett",
-   "name": "Richard Sennett",
-   "bio": "Nhà xã hội học người Mỹ, giảng dạy tại London School of Economics và Đại học New York. The Craftsman bàn về tay nghề và niềm tự hào khi làm một việc cho thật tốt.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Richard_Sennett"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/richard-sennett.jpg",
-    "credit": "Ảnh: Ot, Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Richard_Sennett,_re-publica_2016_(cropped).JPG"
-   }
-  },
-  {
-   "slug": "brian-upton",
-   "name": "Brian Upton",
-   "bio": "Nhà thiết kế game người Mỹ, từng tham gia các game Rainbow Six và làm việc tại Sony Santa Monica. Hai cuốn sách của ông xây một lý thuyết về sự chơi như hoạt động của tâm trí người chơi."
-  },
-  {
-   "slug": "tracy-fullerton",
-   "name": "Tracy Fullerton",
-   "bio": "Nhà thiết kế game và giáo sư tại USC Games, Đại học Nam California, tác giả giáo trình Game Design Workshop và đạo diễn game Walden, a game.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Tracy_Fullerton"
-    }
-   ]
-  },
-  {
-   "slug": "matthew-farber",
-   "name": "Matthew Farber",
-   "bio": "Nhà giáo dục và nhà nghiên cứu về học tập bằng game, đồng tác giả The Well-Read Game cùng Tracy Fullerton."
-  },
-  {
-   "slug": "c-thi-nguyen",
-   "name": "C. Thi Nguyen",
-   "bio": "Triết gia người Mỹ gốc Việt, giảng dạy tại Đại học Utah. Games: Agency as Art lập luận rằng game là một loại hình nghệ thuật dùng chính quyền chủ động (agency) làm chất liệu."
-  },
-  {
-   "slug": "george-skaff-elias",
-   "name": "George Skaff Elias",
-   "bio": "Nhà thiết kế game, từng làm tại Wizards of the Coast, đồng tác giả Characteristics of Games."
-  },
-  {
-   "slug": "richard-garfield",
-   "name": "Richard Garfield",
-   "bio": "Nhà toán học và nhà thiết kế game người Mỹ, người tạo ra Magic: The Gathering, đồng tác giả Characteristics of Games.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Richard_Garfield"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/richard-garfield.jpg",
-    "credit": "Ảnh: Sonja Pieper from Karlsruhe, Germany, Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Richard_Garfield_(Spiel_2014_cropped).jpg"
-   }
-  },
-  {
-   "slug": "k-robert-gutschera",
-   "name": "K. Robert Gutschera",
-   "bio": "Nhà thiết kế game, đồng tác giả Characteristics of Games."
-  },
-  {
-   "slug": "chris-solarski",
-   "name": "Chris Solarski",
-   "bio": "Hoạ sĩ và nhà thiết kế game, tác giả Drawing Basics and Video Game Art. Phương pháp Interactive Empathy and Embodiment của ông dùng ngôn ngữ hình khối để gợi cảm xúc trong game."
-  },
-  {
-   "slug": "bernard-suits",
-   "name": "Bernard Suits",
-   "years": "1925–2007",
-   "bio": "Triết gia người Canada. The Grasshopper đưa ra định nghĩa nổi tiếng: chơi game là tự nguyện vượt qua những chướng ngại không cần thiết.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Bernard_Suits"
-    }
-   ]
-  },
-  {
-   "slug": "miguel-sicart",
-   "name": "Miguel Sicart",
-   "bio": "Nhà nghiên cứu game tại Đại học IT Copenhagen, viết về đạo đức trong game và về sự chơi như một cách con người hiện diện trong thế giới."
-  },
-  {
-   "slug": "sid-meier",
-   "name": "Sid Meier",
-   "bio": "Nhà thiết kế game người Canada – Mỹ, đồng sáng lập MicroProse và Firaxis, người tạo ra loạt game Civilization. Ông có câu nổi tiếng: game là một chuỗi những quyết định thú vị.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Sid_Meier"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/sid-meier.jpg",
-    "credit": "Ảnh: Official GDC, Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sid_Meier_-_Game_Developers_Conference_2017_-_01_(cropped).jpg"
-   }
-  },
-  {
-   "slug": "martin-jonasson",
-   "name": "Martin Jonasson",
-   "bio": "Nhà làm game độc lập người Thuỵ Điển (grapefrukt), cùng Petri Purho làm bài nói Juice It or Lose It về cảm giác \"juicy\" trong game."
-  },
-  {
-   "slug": "petri-purho",
-   "name": "Petri Purho",
-   "bio": "Nhà làm game độc lập người Phần Lan, tác giả Crayon Physics Deluxe và đồng sáng lập Nolla Games (Noita)."
-  },
-  {
-   "slug": "jan-willem-nijman",
-   "name": "Jan Willem Nijman",
-   "bio": "Nhà thiết kế game người Hà Lan, đồng sáng lập Vlambeer (Ridiculous Fishing, Nuclear Throne). The Art of Screenshake là một trong những bài nói được dẫn nhiều nhất về game feel."
-  },
-  {
-   "slug": "bret-victor",
-   "name": "Bret Victor",
-   "bio": "Nhà thiết kế giao diện và nhà nghiên cứu người Mỹ, từng thiết kế giao diện tại Apple, sau lập Dynamicland. Inventing on Principle lập luận rằng người sáng tạo cần thấy ngay kết quả của điều mình làm.",
-   "links": [
-    {
-     "label": "worrydream.com",
-     "url": "https://worrydream.com/"
-    }
-   ]
-  },
-  {
-   "slug": "robin-hunicke",
-   "name": "Robin Hunicke",
-   "bio": "Nhà thiết kế game người Mỹ, nhà sản xuất của Journey, đồng sáng lập Funomena, giảng dạy tại Đại học California, Santa Cruz.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Robin_Hunicke"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/robin-hunicke.jpg",
-    "credit": "Ảnh: Official GDC, Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Robin_Hunicke_at_the_2018_GDC_Awards_(40916176642).jpg"
-   }
-  },
-  {
-   "slug": "marc-leblanc",
-   "name": "Marc LeBlanc",
-   "bio": "Nhà thiết kế game người Mỹ, từng làm tại Looking Glass Studios (Thief, System Shock 2), đồng tác giả khung MDA và người đề xuất tám loại niềm vui trong game."
-  },
-  {
-   "slug": "robert-zubek",
-   "name": "Robert Zubek",
-   "bio": "Nhà thiết kế và lập trình game, đồng tác giả khung MDA, sau này viết sách Elements of Game Design."
-  },
-  {
-   "slug": "richard-bartle",
-   "name": "Richard Bartle",
-   "bio": "Nhà nghiên cứu và nhà thiết kế game người Anh, cùng Roy Trubshaw tạo ra MUD1 (1978), một trong những thế giới ảo nhiều người chơi đầu tiên. Bài báo năm 1996 của ông đưa ra bốn kiểu người chơi Achievers, Explorers, Socializers và Killers.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Richard_Bartle"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/richard-bartle.jpg",
-    "credit": "Ảnh: J. G. Bartle, Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Richard_Bartle,_2011_(cropped).jpg"
-   }
-  },
-  {
-   "slug": "jenova-chen",
-   "name": "Jenova Chen",
-   "bio": "Nhà thiết kế game người Trung Quốc, đồng sáng lập thatgamecompany (flOw, Flower, Journey, Sky). Luận văn thạc sĩ Flow in Games của ông bàn cách giữ người chơi trong trạng thái dòng chảy.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Jenova_Chen"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/jenova-chen.jpg",
-    "credit": "Ảnh: Vincent Diamante, Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Jenova_Chen_-_2007_(cropped).jpg"
-   }
-  },
-  {
-   "slug": "samantha-keller",
-   "name": "Samantha Keller",
-   "bio": "Đồng tác giả luận văn về iyashikei (thể loại \"chữa lành\") trong thiết kế game."
-  },
-  {
-   "slug": "fleur-neerings",
-   "name": "Fleur Neerings",
-   "bio": "Đồng tác giả luận văn về iyashikei (thể loại \"chữa lành\") trong thiết kế game."
-  },
-  {
-   "slug": "erik-fagerholt",
-   "name": "Erik Fagerholt",
-   "bio": "Đồng tác giả luận văn Beyond the HUD tại Chalmers, nghiên cứu giao diện trong game bắn súng góc nhìn thứ nhất."
-  },
-  {
-   "slug": "magnus-lorentzon",
-   "name": "Magnus Lorentzon",
-   "bio": "Đồng tác giả luận văn Beyond the HUD tại Chalmers, nghiên cứu giao diện trong game bắn súng góc nhìn thứ nhất."
-  },
-  {
-   "slug": "doug-church",
-   "name": "Doug Church",
-   "bio": "Nhà thiết kế game người Mỹ ở Looking Glass Studios, làm Ultima Underworld, System Shock và Thief. Bài viết Formal Abstract Design Tools kêu gọi xây một bộ từ vựng chung cho thiết kế game.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Doug_Church"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/doug-church.jpg",
-    "credit": "Ảnh: Justin Hall, Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Doug_church.jpg"
-   }
-  },
-  {
-   "slug": "daniel-cook",
-   "name": "Daniel Cook",
-   "bio": "Nhà thiết kế game người Mỹ, đồng sáng lập Spry Fox (Triple Town, Road Not Taken), viết blog thiết kế Lost Garden."
-  },
-  {
-   "slug": "clint-hocking",
-   "name": "Clint Hocking",
-   "bio": "Nhà thiết kế game người Canada, giám đốc sáng tạo của Far Cry 2 và Watch Dogs: Legion. Ông đặt ra thuật ngữ ludonarrative dissonance (bất hoà cơ chế – tự sự).",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Clint_Hocking"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/clint-hocking.jpg",
-    "credit": "Ảnh: SIJM MIGS, Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Clint_Hocking_cropped.jpg"
-   }
-  },
-  {
-   "slug": "paul-graham",
-   "name": "Paul Graham",
-   "bio": "Lập trình viên, nhà đầu tư và người viết tiểu luận người Anh – Mỹ, đồng sáng lập Y Combinator.",
-   "links": [
-    {
-     "label": "paulgraham.com",
-     "url": "https://paulgraham.com/"
-    }
-   ]
-  },
-  {
-   "slug": "mark-brown",
-   "name": "Mark Brown",
-   "aka": "Game Maker's Toolkit",
-   "bio": "Nhà báo game người Anh, làm kênh YouTube Game Maker's Toolkit phân tích thiết kế game, và tổ chức game jam GMTK.",
-   "names": [
-    "Mark Brown (Game Maker's Toolkit)"
-   ]
-  },
-  {
-   "slug": "phung-ky",
-   "name": "Phùng Ký",
-   "aka": "Yocar",
-   "bio": "Nhà làm game người Trung Quốc, đồng sáng lập Game Science và nhà sản xuất của Black Myth: Wukong.",
-   "names": [
-    "Phùng Ký (Yocar)"
-   ]
-  },
-  {
-   "slug": "terence-lee",
-   "name": "Terence Lee",
-   "aka": "Hitbox Team",
-   "bio": "Nhà thiết kế game, đồng sáng lập Hitbox Team, studio làm game Dustforce.",
-   "names": [
-    "Terence Lee (Hitbox Team)"
-   ]
-  },
-  {
-   "slug": "chris-crawford",
-   "name": "Chris Crawford",
-   "bio": "Nhà thiết kế game người Mỹ, làm Balance of Power, tác giả The Art of Computer Game Design (1984) và người khởi xướng Hội nghị Nhà phát triển Game (nay là GDC). Ông dành phần lớn sự nghiệp về sau cho kể chuyện tương tác.",
-   "links": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Chris_Crawford_(game_designer)"
+      "slug": "christopher-alexander",
+      "name": "Christopher Alexander",
+      "years": "1936–2022",
+      "bio": "Kiến trúc sư và nhà lý thuyết thiết kế người Anh gốc Áo, giáo sư tại Đại học California, Berkeley. Ông đề xuất \"ngôn ngữ mẫu\" (pattern language) như một cách để con người tự thiết kế nơi mình sống; ý tưởng này về sau truyền cảm hứng cho design pattern trong lập trình, wiki và cả thiết kế game.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Christopher_Alexander"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/christopher-alexander.jpg",
+        "credit": "Ảnh: Michaelmehaffy, Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:ChristopherAlexander2012_cropped.jpg"
+      }
     },
     {
-     "label": "erasmatazz.com",
-     "url": "https://www.erasmatazz.com/"
-    }
-   ],
-   "also": [
-    "into-the-night-rohrer-crawford"
-   ],
-   "photo": {
-    "path": "assets/authors/chris-crawford.jpg",
-    "credit": "Ảnh: Avatar, Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Chris-Crawford.jpg"
-   }
-  },
-  {
-   "slug": "brian-moriarty",
-   "name": "Brian Moriarty",
-   "bio": "Nhà thiết kế game người Mỹ, làm Trinity ở Infocom và Loom ở Lucasfilm Games, sau giảng dạy thiết kế game tại Viện Bách khoa Worcester."
-  },
-  {
-   "slug": "jonathan-blow",
-   "name": "Jonathan Blow",
-   "bio": "Nhà làm game độc lập người Mỹ, tác giả Braid và The Witness, đang phát triển ngôn ngữ lập trình Jai.",
-   "links": [
+      "slug": "sara-ishikawa",
+      "name": "Sara Ishikawa",
+      "bio": "Kiến trúc sư, thành viên Center for Environmental Structure ở Berkeley, đồng tác giả A Pattern Language cùng Christopher Alexander."
+    },
     {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Jonathan_Blow"
-    }
-   ],
-   "photo": {
-    "path": "assets/authors/jonathan-blow.jpg",
-    "credit": "Ảnh: Gamelab Congreso Videojuegos, Wikimedia Commons",
-    "license": "Phạm vi công cộng",
-    "source": "https://commons.wikimedia.org/wiki/File:Jonathan_Blow_Gamelab_2018_crop_1_(cropped).jpg"
-   }
-  },
-  {
-   "slug": "hung-vu",
-   "name": "Hùng Vũ",
-   "aka": "Vũ Trí Hùng, Alex Vu",
-   "bio": "Nhà thiết kế game, người sáng lập Ludo School và thư viện Ludo Lab. Anh viết về thiết kế game, dịch tài liệu thiết kế game sang tiếng Việt và xây cộng đồng người làm game ở Việt Nam.",
-   "links": [
+      "slug": "murray-silverstein",
+      "name": "Murray Silverstein",
+      "bio": "Kiến trúc sư, thành viên Center for Environmental Structure ở Berkeley, đồng tác giả A Pattern Language cùng Christopher Alexander."
+    },
     {
-     "label": "vutrihung.com",
-     "url": "https://www.vutrihung.com/"
+      "slug": "ian-schreiber",
+      "name": "Ian Schreiber",
+      "bio": "Nhà thiết kế game và giảng viên thiết kế game người Mỹ, đồng tác giả Challenges for Game Designers và Game Balance cùng Brenda Romero. Khoá học trực tuyến miễn phí Game Design Concepts (2009) của ông đã được nhiều trường dùng làm giáo trình nhập môn."
+    },
+    {
+      "slug": "cathie-leblanc",
+      "name": "Cathie LeBlanc",
+      "bio": "Giảng viên tại Đại học Plymouth State (Mỹ), dạy thiết kế game và tư duy sáng tạo. Bà phối lại Game Design Concepts của Ian Schreiber thành giáo trình mở Creating Games."
+    },
+    {
+      "slug": "jose-p-zagal",
+      "name": "José P. Zagal",
+      "bio": "Nhà nghiên cứu game, giảng dạy tại Đại học Utah, nổi tiếng với các nghiên cứu về đạo đức trong game và từ vựng mô tả game. Game Design Snacks là tập bài tập thiết kế ngắn ông soạn cho người học."
+    },
+    {
+      "slug": "carrie-lewis-miller",
+      "name": "Carrie Lewis Miller",
+      "bio": "Nhà nghiên cứu công nghệ giáo dục, đồng tác giả giáo trình mở Game-Based and Adaptive Learning Strategies."
+    },
+    {
+      "slug": "odbayar-batsaikhan",
+      "name": "Odbayar Batsaikhan",
+      "bio": "Đồng tác giả giáo trình mở Game-Based and Adaptive Learning Strategies."
+    },
+    {
+      "slug": "yilin-leon-chen",
+      "name": "Yilin (Leon) Chen",
+      "bio": "Đồng tác giả giáo trình mở Game-Based and Adaptive Learning Strategies."
+    },
+    {
+      "slug": "elizabeth-pluskwik",
+      "name": "Elizabeth Pluskwik",
+      "bio": "Đồng tác giả giáo trình mở Game-Based and Adaptive Learning Strategies."
+    },
+    {
+      "slug": "jeffrey-r-pribyl",
+      "name": "Jeffrey R. Pribyl",
+      "bio": "Đồng tác giả giáo trình mở Game-Based and Adaptive Learning Strategies."
+    },
+    {
+      "slug": "matthew-whitby",
+      "name": "Matthew Whitby",
+      "bio": "Nhà nghiên cứu thiết kế serious game, đồng tác giả Serious Games Cookbook của mạng lưới GamEngage."
+    },
+    {
+      "slug": "feng-mao",
+      "name": "Feng Mao",
+      "bio": "Nhà nghiên cứu về thích ứng với biến đổi khí hậu, đồng tác giả Serious Games Cookbook."
+    },
+    {
+      "slug": "katarzyna-stawarz",
+      "name": "Katarzyna Stawarz",
+      "bio": "Nhà nghiên cứu tương tác người – máy tại Đại học Cardiff, đồng tác giả Serious Games Cookbook."
+    },
+    {
+      "slug": "shasta-marrero",
+      "name": "Shasta Marrero",
+      "bio": "Đồng tác giả Serious Games Cookbook của mạng lưới GamEngage."
+    },
+    {
+      "slug": "jo-lindsay-walton",
+      "name": "Jo Lindsay Walton",
+      "bio": "Nhà nghiên cứu và nhà văn tại Đại học Sussex, làm về khí hậu, kinh tế và khoa học viễn tưởng, đồng tác giả Serious Games Cookbook."
+    },
+    {
+      "slug": "daniel-shiffman",
+      "name": "Daniel Shiffman",
+      "bio": "Lập trình viên và nhà giáo dục người Mỹ, giảng dạy tại ITP, Đại học New York, người làm kênh YouTube The Coding Train. Ông viết The Nature of Code để dạy mô phỏng tự nhiên bằng code cho người làm nghệ thuật và game.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daniel_Shiffman"
+        }
+      ]
+    },
+    {
+      "slug": "robert-nystrom",
+      "name": "Robert Nystrom",
+      "bio": "Kỹ sư phần mềm, từng làm lập trình game nhiều năm tại Electronic Arts trước khi làm ngôn ngữ Dart ở Google. Tác giả Game Programming Patterns và Crafting Interpreters, cả hai đều cho đọc miễn phí trên mạng."
+    },
+    {
+      "slug": "georgios-n-yannakakis",
+      "name": "Georgios N. Yannakakis",
+      "bio": "Giáo sư tại Viện Trò chơi số, Đại học Malta, nghiên cứu AI cho game và mô hình hoá cảm xúc người chơi."
+    },
+    {
+      "slug": "julian-togelius",
+      "name": "Julian Togelius",
+      "bio": "Giáo sư tại Đại học New York, nghiên cứu AI cho game, sinh nội dung tự động (procedural generation) và AI chơi game."
+    },
+    {
+      "slug": "alisha-karabinus",
+      "name": "Alisha Karabinus",
+      "bio": "Nhà nghiên cứu game, đồng chủ biên tuyển tập Historiographies of Game Studies."
+    },
+    {
+      "slug": "carly-a-kocurek",
+      "name": "Carly A. Kocurek",
+      "bio": "Nhà sử học về game và văn hoá số, đồng chủ biên tuyển tập Historiographies of Game Studies."
+    },
+    {
+      "slug": "cody-mejeur",
+      "name": "Cody Mejeur",
+      "bio": "Nhà nghiên cứu game và tự sự, đồng chủ biên tuyển tập Historiographies of Game Studies."
+    },
+    {
+      "slug": "emma-vossen",
+      "name": "Emma Vossen",
+      "bio": "Nhà nghiên cứu game, đồng chủ biên tuyển tập Historiographies of Game Studies."
+    },
+    {
+      "slug": "benjamin-beil",
+      "name": "Benjamin Beil",
+      "bio": "Nhà nghiên cứu truyền thông và game người Đức, đồng chủ biên Paratextualizing Games."
+    },
+    {
+      "slug": "gundolf-s-freyermuth",
+      "name": "Gundolf S. Freyermuth",
+      "bio": "Nhà nghiên cứu truyền thông người Đức, giáo sư tại Cologne Game Lab, đồng chủ biên Paratextualizing Games."
+    },
+    {
+      "slug": "hanns-christian-schmidt",
+      "name": "Hanns Christian Schmidt",
+      "bio": "Nhà nghiên cứu truyền thông và game người Đức, đồng chủ biên Paratextualizing Games."
+    },
+    {
+      "slug": "marc-bonner",
+      "name": "Marc Bonner",
+      "bio": "Nhà nghiên cứu về kiến trúc và không gian trong game, chủ biên tuyển tập Game | World | Architectonics."
+    },
+    {
+      "slug": "espen-aarseth",
+      "name": "Espen Aarseth",
+      "bio": "Nhà nghiên cứu văn học và game người Na Uy, một trong những người đặt nền móng cho ngành nghiên cứu game, tác giả Cybertext (1997) và tổng biên tập tạp chí Game Studies.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Espen_Aarseth"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/espen-aarseth.jpg",
+        "credit": "Ảnh: Espen Aarseth, Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Espen_Aarseth_(cropped).jpg"
+      }
+    },
+    {
+      "slug": "stephan-gunzel",
+      "name": "Stephan Günzel",
+      "bio": "Nhà triết học và nghiên cứu truyền thông người Đức, viết nhiều về không gian và hình ảnh trong game, đồng chủ biên Ludotopia."
+    },
+    {
+      "slug": "petri-lankoski",
+      "name": "Petri Lankoski",
+      "bio": "Nhà nghiên cứu thiết kế game người Phần Lan, giảng dạy ở Thuỵ Điển, chủ biên hai tuyển tập về phương pháp nghiên cứu game và nghiên cứu thiết kế game."
+    },
+    {
+      "slug": "staffan-bjork",
+      "name": "Staffan Björk",
+      "bio": "Nhà nghiên cứu thiết kế game người Thuỵ Điển, đồng tác giả Patterns in Game Design cùng Jussi Holopainen, đồng chủ biên Game Research Methods."
+    },
+    {
+      "slug": "jussi-holopainen",
+      "name": "Jussi Holopainen",
+      "bio": "Nhà nghiên cứu thiết kế game người Phần Lan, đồng tác giả Patterns in Game Design cùng Staffan Björk, đồng chủ biên Game Design Research."
+    },
+    {
+      "slug": "sonia-fizek",
+      "name": "Sonia Fizek",
+      "bio": "Nhà nghiên cứu game và truyền thông, tác giả Playing at a Distance, cuốn sách về những game tự chơi và người chơi đứng ngoài quan sát."
+    },
+    {
+      "slug": "frans-mayra",
+      "name": "Frans Mäyrä",
+      "bio": "Giáo sư nghiên cứu game tại Đại học Tampere (Phần Lan), tác giả An Introduction to Game Studies, đồng chủ biên Cultural Game Studies."
+    },
+    {
+      "slug": "raine-koskimaa",
+      "name": "Raine Koskimaa",
+      "bio": "Giáo sư nghiên cứu văn hoá số tại Đại học Jyväskylä (Phần Lan), đồng chủ biên Cultural Game Studies."
+    },
+    {
+      "slug": "h-g-wells",
+      "name": "H. G. Wells",
+      "years": "1866–1946",
+      "bio": "Nhà văn người Anh, tác giả Cỗ máy thời gian và Chiến tranh giữa các thế giới. Ông cũng viết hai cuốn sách nhỏ về chơi với con trên sàn nhà, Floor Games và Little Wars, nay được coi là tổ tiên của sandbox game và wargame.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/H._G._Wells"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/h-g-wells.jpg",
+        "credit": "Ảnh: George Charles Beresford, Wikimedia Commons",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:H.G._Wells_by_Beresford.jpg"
+      }
+    },
+    {
+      "slug": "lewis-carroll",
+      "name": "Lewis Carroll",
+      "years": "1832–1898",
+      "bio": "Bút danh của Charles Lutwidge Dodgson, nhà toán học và nhà văn người Anh, tác giả Alice ở xứ sở thần tiên. Ông say mê câu đố và trò chơi, và đã biến logic học thành một trò chơi trên bàn.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lewis_Carroll"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/lewis-carroll.jpg",
+        "credit": "Ảnh: Lewis Carroll, Wikimedia Commons",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:LewisCarrollSelfPhoto.jpg"
+      }
+    },
+    {
+      "slug": "edwin-a-abbott",
+      "name": "Edwin A. Abbott",
+      "years": "1838–1926",
+      "bio": "Hiệu trưởng, nhà thần học và nhà văn người Anh, tác giả tiểu thuyết Flatland về một thế giới hai chiều.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Edwin_Abbott_Abbott"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/edwin-a-abbott.jpg",
+        "credit": "Ảnh: không rõ người chụp, Wikimedia Commons",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:Abbott_older-medium.gif"
+      }
+    },
+    {
+      "slug": "okakura-kakuzo",
+      "name": "Okakura Kakuzō",
+      "years": "1863–1913",
+      "bio": "Học giả và nhà phê bình nghệ thuật người Nhật, người góp phần giới thiệu mỹ học Nhật Bản ra thế giới. The Book of Tea viết bằng tiếng Anh, xuất bản ở New York năm 1906.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Okakura_Kakuz%C5%8D"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/okakura-kakuzo.jpg",
+        "credit": "Ảnh: không rõ người chụp, Wikimedia Commons",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:Okakura_Kakuzo_Portrait_c1905.png"
+      }
+    },
+    {
+      "slug": "william-morris",
+      "name": "William Morris",
+      "years": "1834–1896",
+      "bio": "Nhà thiết kế, nhà thơ và nhà hoạt động xã hội người Anh, người khởi xướng phong trào Thủ công Mỹ nghệ (Arts and Crafts). Ông bảo vệ giá trị của lao động thủ công và cái đẹp trong đồ dùng hằng ngày.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/William_Morris"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/william-morris.jpg",
+        "credit": "Ảnh: Frederick Hollyer, Wikimedia Commons",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:William_Morris_age_53.jpg"
+      }
+    },
+    {
+      "slug": "friedrich-schiller",
+      "name": "Friedrich Schiller",
+      "years": "1759–1805",
+      "bio": "Nhà thơ, nhà viết kịch và triết gia người Đức. Trong các thư về giáo dục thẩm mỹ, ông cho rằng con người chỉ thật sự là người trọn vẹn khi chơi, một ý tưởng được giới nghiên cứu game nhắc lại nhiều lần.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Friedrich_Schiller"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/friedrich-schiller.jpg",
+        "credit": "Ảnh: Ludovike Simanowiz, Wikimedia Commons",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:Friedrich_Schiller_by_Ludovike_Simanowiz.jpg"
+      }
+    },
+    {
+      "slug": "bas-van-abel",
+      "name": "Bas van Abel",
+      "bio": "Nhà thiết kế người Hà Lan, đồng chủ biên Open Design Now, sau này sáng lập Fairphone."
+    },
+    {
+      "slug": "lucas-evers",
+      "name": "Lucas Evers",
+      "bio": "Đồng chủ biên Open Design Now, làm việc tại Waag ở Amsterdam."
+    },
+    {
+      "slug": "roel-klaassen",
+      "name": "Roel Klaassen",
+      "bio": "Đồng chủ biên Open Design Now, từ Premsela, viện thiết kế và thời trang của Hà Lan."
+    },
+    {
+      "slug": "peter-troxler",
+      "name": "Peter Troxler",
+      "bio": "Nhà nghiên cứu về thiết kế mở và sản xuất phân tán, đồng chủ biên Open Design Now."
+    },
+    {
+      "slug": "phan-ke-binh",
+      "name": "Phan Kế Bính",
+      "years": "1875–1921",
+      "bio": "Nhà văn, nhà báo và nhà nghiên cứu văn hoá Việt Nam đầu thế kỷ 20. Việt Nam phong tục, đăng trên Đông Dương tạp chí, ghi lại phong tục trong gia đình, làng xóm và xã hội, trong đó có nhiều trò chơi dân gian.",
+      "links": [
+        {
+          "label": "Wikipedia tiếng Việt",
+          "url": "https://vi.wikipedia.org/wiki/Phan_K%E1%BA%BF_B%C3%ADnh"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/phan-ke-binh.jpg",
+        "credit": "Ảnh: không rõ người chụp, Wikimedia Commons",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Phan_K%E1%BA%BF_B%C3%ADnh_(cropped).jpg"
+      }
+    },
+    {
+      "slug": "ngo-quy-son",
+      "name": "Ngô Quý Sơn",
+      "bio": "Nhà giáo và nhà nghiên cứu dân tộc học Việt Nam nửa đầu thế kỷ 20. Công trình về trò chơi trẻ em ở Bắc Kỳ được viết bằng tiếng Pháp và nay đã có bản dịch tiếng Việt."
+    },
+    {
+      "slug": "tran-duc-anh-son",
+      "name": "Trần Đức Anh Sơn",
+      "bio": "Nhà nghiên cứu văn hoá và lịch sử Huế, tác giả nhiều sách về mỹ thuật, cổ vật và đời sống cung đình Huế."
+    },
+    {
+      "slug": "katie-salen",
+      "name": "Katie Salen",
+      "bio": "Nhà thiết kế game và nhà giáo dục người Mỹ, giáo sư tại Đại học California, Irvine, đồng sáng lập trường Quest to Learn dạy học bằng game. Đồng tác giả Rules of Play cùng Eric Zimmerman.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Katie_Salen"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/katie-salen.jpg",
+        "credit": "Ảnh: USV, Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:KatieSalen.jpg"
+      }
+    },
+    {
+      "slug": "eric-zimmerman",
+      "name": "Eric Zimmerman",
+      "bio": "Nhà thiết kế game và giảng viên tại NYU Game Center, đồng sáng lập studio Gamelab. Đồng tác giả Rules of Play cùng Katie Salen.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eric_Zimmerman"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/eric-zimmerman.jpg",
+        "credit": "Ảnh: Official GDC, Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eric_Zimmerman_game_designer_(cropped).jpg"
+      }
+    },
+    {
+      "slug": "raph-koster",
+      "name": "Raph Koster",
+      "bio": "Nhà thiết kế game người Mỹ, thiết kế chính của Ultima Online và giám đốc sáng tạo của Star Wars Galaxies. A Theory of Fun lập luận rằng niềm vui trong game là niềm vui của việc học.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raph_Koster"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/raph-koster.jpg",
+        "credit": "Ảnh: Official GDC, Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Raph_Koster_at_GDC_2017_(33298678235)_(cropped).jpg"
+      }
+    },
+    {
+      "slug": "jesse-schell",
+      "name": "Jesse Schell",
+      "bio": "Nhà thiết kế game người Mỹ, sáng lập Schell Games và giảng dạy tại Carnegie Mellon. The Art of Game Design gom kinh nghiệm thiết kế thành hơn một trăm \"thấu kính\" để soi một thiết kế.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jesse_Schell"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/jesse-schell.jpg",
+        "credit": "Ảnh: Chris Cameron from Amsterdam, The Netherlands, Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jesse_Schell_(4670646737).jpg"
+      }
+    },
+    {
+      "slug": "michael-sellers",
+      "name": "Michael Sellers",
+      "bio": "Nhà thiết kế game người Mỹ với nhiều năm làm game online và mô phỏng xã hội, sau giảng dạy thiết kế game tại Đại học Indiana. Advanced Game Design tiếp cận thiết kế game từ tư duy hệ thống."
+    },
+    {
+      "slug": "steve-swink",
+      "name": "Steve Swink",
+      "bio": "Nhà thiết kế game người Mỹ, đồng làm game Scale. Game Feel là cuốn sách đầu tiên phân tích kỹ cảm giác điều khiển trong game."
+    },
+    {
+      "slug": "johan-huizinga",
+      "name": "Johan Huizinga",
+      "years": "1872–1945",
+      "bio": "Nhà sử học văn hoá người Hà Lan. Homo Ludens lập luận rằng sự chơi có trước văn hoá và nằm ở gốc của luật pháp, chiến tranh, thơ ca và triết học; khái niệm \"vòng tròn ma thuật\" của ông vẫn được dùng trong nghiên cứu game.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Johan_Huizinga"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/johan-huizinga.jpg",
+        "credit": "Ảnh: không rõ người chụp, Wikimedia Commons",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:Johan-huizinga1.jpg"
+      }
+    },
+    {
+      "slug": "roger-caillois",
+      "name": "Roger Caillois",
+      "years": "1913–1978",
+      "bio": "Nhà xã hội học và nhà văn người Pháp. Man, Play and Games phân loại trò chơi theo bốn kiểu agôn, alea, mimicry, ilinx và trục paidia – ludus, một hệ phân loại người làm game vẫn dùng đến nay.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roger_Caillois"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/roger-caillois.jpg",
+        "credit": "Ảnh: Dominique Roger, Wikimedia Commons",
+        "license": "CC BY-SA 3.0 igo",
+        "source": "https://commons.wikimedia.org/wiki/File:UNESCO_History,_Roger_Caillois_-_UNESCO_-_PHOTO0000002654_0001_(cropped).tiff"
+      }
+    },
+    {
+      "slug": "scott-mccloud",
+      "name": "Scott McCloud",
+      "bio": "Hoạ sĩ truyện tranh và nhà lý thuyết người Mỹ. Understanding Comics, chính nó là một cuốn truyện tranh, giải thích ngôn ngữ của truyện tranh và được người làm game đọc rất nhiều.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Scott_McCloud"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/scott-mccloud.jpg",
+        "credit": "Ảnh: Grendelkhan, Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Scott_McCloud.Making_Comics_Tour.RISD.gk.JPG"
+      }
+    },
+    {
+      "slug": "richard-sennett",
+      "name": "Richard Sennett",
+      "bio": "Nhà xã hội học người Mỹ, giảng dạy tại London School of Economics và Đại học New York. The Craftsman bàn về tay nghề và niềm tự hào khi làm một việc cho thật tốt.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Richard_Sennett"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/richard-sennett.jpg",
+        "credit": "Ảnh: Ot, Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Richard_Sennett,_re-publica_2016_(cropped).JPG"
+      }
+    },
+    {
+      "slug": "brian-upton",
+      "name": "Brian Upton",
+      "bio": "Nhà thiết kế game người Mỹ, từng tham gia các game Rainbow Six và làm việc tại Sony Santa Monica. Hai cuốn sách của ông xây một lý thuyết về sự chơi như hoạt động của tâm trí người chơi."
+    },
+    {
+      "slug": "tracy-fullerton",
+      "name": "Tracy Fullerton",
+      "bio": "Nhà thiết kế game và giáo sư tại USC Games, Đại học Nam California, tác giả giáo trình Game Design Workshop và đạo diễn game Walden, a game.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tracy_Fullerton"
+        }
+      ]
+    },
+    {
+      "slug": "matthew-farber",
+      "name": "Matthew Farber",
+      "bio": "Nhà giáo dục và nhà nghiên cứu về học tập bằng game, đồng tác giả The Well-Read Game cùng Tracy Fullerton."
+    },
+    {
+      "slug": "c-thi-nguyen",
+      "name": "C. Thi Nguyen",
+      "bio": "Triết gia người Mỹ gốc Việt, giảng dạy tại Đại học Utah. Games: Agency as Art lập luận rằng game là một loại hình nghệ thuật dùng chính quyền chủ động (agency) làm chất liệu."
+    },
+    {
+      "slug": "george-skaff-elias",
+      "name": "George Skaff Elias",
+      "bio": "Nhà thiết kế game, từng làm tại Wizards of the Coast, đồng tác giả Characteristics of Games."
+    },
+    {
+      "slug": "richard-garfield",
+      "name": "Richard Garfield",
+      "bio": "Nhà toán học và nhà thiết kế game người Mỹ, người tạo ra Magic: The Gathering, đồng tác giả Characteristics of Games.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Richard_Garfield"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/richard-garfield.jpg",
+        "credit": "Ảnh: Sonja Pieper from Karlsruhe, Germany, Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Richard_Garfield_(Spiel_2014_cropped).jpg"
+      }
+    },
+    {
+      "slug": "k-robert-gutschera",
+      "name": "K. Robert Gutschera",
+      "bio": "Nhà thiết kế game, đồng tác giả Characteristics of Games."
+    },
+    {
+      "slug": "chris-solarski",
+      "name": "Chris Solarski",
+      "bio": "Hoạ sĩ và nhà thiết kế game, tác giả Drawing Basics and Video Game Art. Phương pháp Interactive Empathy and Embodiment của ông dùng ngôn ngữ hình khối để gợi cảm xúc trong game."
+    },
+    {
+      "slug": "bernard-suits",
+      "name": "Bernard Suits",
+      "years": "1925–2007",
+      "bio": "Triết gia người Canada. The Grasshopper đưa ra định nghĩa nổi tiếng: chơi game là tự nguyện vượt qua những chướng ngại không cần thiết.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bernard_Suits"
+        }
+      ]
+    },
+    {
+      "slug": "miguel-sicart",
+      "name": "Miguel Sicart",
+      "bio": "Nhà nghiên cứu game tại Đại học IT Copenhagen, viết về đạo đức trong game và về sự chơi như một cách con người hiện diện trong thế giới."
+    },
+    {
+      "slug": "sid-meier",
+      "name": "Sid Meier",
+      "bio": "Nhà thiết kế game người Canada – Mỹ, đồng sáng lập MicroProse và Firaxis, người tạo ra loạt game Civilization. Ông có câu nổi tiếng: game là một chuỗi những quyết định thú vị.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sid_Meier"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/sid-meier.jpg",
+        "credit": "Ảnh: Official GDC, Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sid_Meier_-_Game_Developers_Conference_2017_-_01_(cropped).jpg"
+      }
+    },
+    {
+      "slug": "martin-jonasson",
+      "name": "Martin Jonasson",
+      "bio": "Nhà làm game độc lập người Thuỵ Điển (grapefrukt), cùng Petri Purho làm bài nói Juice It or Lose It về cảm giác \"juicy\" trong game."
+    },
+    {
+      "slug": "petri-purho",
+      "name": "Petri Purho",
+      "bio": "Nhà làm game độc lập người Phần Lan, tác giả Crayon Physics Deluxe và đồng sáng lập Nolla Games (Noita)."
+    },
+    {
+      "slug": "jan-willem-nijman",
+      "name": "Jan Willem Nijman",
+      "bio": "Nhà thiết kế game người Hà Lan, đồng sáng lập Vlambeer (Ridiculous Fishing, Nuclear Throne). The Art of Screenshake là một trong những bài nói được dẫn nhiều nhất về game feel."
+    },
+    {
+      "slug": "bret-victor",
+      "name": "Bret Victor",
+      "bio": "Nhà thiết kế giao diện và nhà nghiên cứu người Mỹ, từng thiết kế giao diện tại Apple, sau lập Dynamicland. Inventing on Principle lập luận rằng người sáng tạo cần thấy ngay kết quả của điều mình làm.",
+      "links": [
+        {
+          "label": "worrydream.com",
+          "url": "https://worrydream.com/"
+        }
+      ]
+    },
+    {
+      "slug": "robin-hunicke",
+      "name": "Robin Hunicke",
+      "bio": "Nhà thiết kế game người Mỹ, nhà sản xuất của Journey, đồng sáng lập Funomena, giảng dạy tại Đại học California, Santa Cruz.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robin_Hunicke"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/robin-hunicke.jpg",
+        "credit": "Ảnh: Official GDC, Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Robin_Hunicke_at_the_2018_GDC_Awards_(40916176642).jpg"
+      }
+    },
+    {
+      "slug": "marc-leblanc",
+      "name": "Marc LeBlanc",
+      "bio": "Nhà thiết kế game người Mỹ, từng làm tại Looking Glass Studios (Thief, System Shock 2), đồng tác giả khung MDA và người đề xuất tám loại niềm vui trong game."
+    },
+    {
+      "slug": "robert-zubek",
+      "name": "Robert Zubek",
+      "bio": "Nhà thiết kế và lập trình game, đồng tác giả khung MDA, sau này viết sách Elements of Game Design."
+    },
+    {
+      "slug": "richard-bartle",
+      "name": "Richard Bartle",
+      "bio": "Nhà nghiên cứu và nhà thiết kế game người Anh, cùng Roy Trubshaw tạo ra MUD1 (1978), một trong những thế giới ảo nhiều người chơi đầu tiên. Bài báo năm 1996 của ông đưa ra bốn kiểu người chơi Achievers, Explorers, Socializers và Killers.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Richard_Bartle"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/richard-bartle.jpg",
+        "credit": "Ảnh: J. G. Bartle, Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Richard_Bartle,_2011_(cropped).jpg"
+      }
+    },
+    {
+      "slug": "jenova-chen",
+      "name": "Jenova Chen",
+      "bio": "Nhà thiết kế game người Trung Quốc, đồng sáng lập thatgamecompany (flOw, Flower, Journey, Sky). Luận văn thạc sĩ Flow in Games của ông bàn cách giữ người chơi trong trạng thái dòng chảy.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jenova_Chen"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/jenova-chen.jpg",
+        "credit": "Ảnh: Vincent Diamante, Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jenova_Chen_-_2007_(cropped).jpg"
+      }
+    },
+    {
+      "slug": "samantha-keller",
+      "name": "Samantha Keller",
+      "bio": "Đồng tác giả luận văn về iyashikei (thể loại \"chữa lành\") trong thiết kế game."
+    },
+    {
+      "slug": "fleur-neerings",
+      "name": "Fleur Neerings",
+      "bio": "Đồng tác giả luận văn về iyashikei (thể loại \"chữa lành\") trong thiết kế game."
+    },
+    {
+      "slug": "erik-fagerholt",
+      "name": "Erik Fagerholt",
+      "bio": "Đồng tác giả luận văn Beyond the HUD tại Chalmers, nghiên cứu giao diện trong game bắn súng góc nhìn thứ nhất."
+    },
+    {
+      "slug": "magnus-lorentzon",
+      "name": "Magnus Lorentzon",
+      "bio": "Đồng tác giả luận văn Beyond the HUD tại Chalmers, nghiên cứu giao diện trong game bắn súng góc nhìn thứ nhất."
+    },
+    {
+      "slug": "doug-church",
+      "name": "Doug Church",
+      "bio": "Nhà thiết kế game người Mỹ ở Looking Glass Studios, làm Ultima Underworld, System Shock và Thief. Bài viết Formal Abstract Design Tools kêu gọi xây một bộ từ vựng chung cho thiết kế game.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Doug_Church"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/doug-church.jpg",
+        "credit": "Ảnh: Justin Hall, Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Doug_church.jpg"
+      }
+    },
+    {
+      "slug": "daniel-cook",
+      "name": "Daniel Cook",
+      "bio": "Nhà thiết kế game người Mỹ, đồng sáng lập Spry Fox (Triple Town, Road Not Taken), viết blog thiết kế Lost Garden."
+    },
+    {
+      "slug": "clint-hocking",
+      "name": "Clint Hocking",
+      "bio": "Nhà thiết kế game người Canada, giám đốc sáng tạo của Far Cry 2 và Watch Dogs: Legion. Ông đặt ra thuật ngữ ludonarrative dissonance (bất hoà cơ chế – tự sự).",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Clint_Hocking"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/clint-hocking.jpg",
+        "credit": "Ảnh: SIJM MIGS, Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Clint_Hocking_cropped.jpg"
+      }
+    },
+    {
+      "slug": "paul-graham",
+      "name": "Paul Graham",
+      "bio": "Lập trình viên, nhà đầu tư và người viết tiểu luận người Anh – Mỹ, đồng sáng lập Y Combinator.",
+      "links": [
+        {
+          "label": "paulgraham.com",
+          "url": "https://paulgraham.com/"
+        }
+      ]
+    },
+    {
+      "slug": "mark-brown",
+      "name": "Mark Brown",
+      "aka": "Game Maker's Toolkit",
+      "bio": "Nhà báo game người Anh, làm kênh YouTube Game Maker's Toolkit phân tích thiết kế game, và tổ chức game jam GMTK.",
+      "names": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ]
+    },
+    {
+      "slug": "phung-ky",
+      "name": "Phùng Ký",
+      "aka": "Yocar",
+      "bio": "Nhà làm game người Trung Quốc, đồng sáng lập Game Science và nhà sản xuất của Black Myth: Wukong.",
+      "names": [
+        "Phùng Ký (Yocar)"
+      ]
+    },
+    {
+      "slug": "terence-lee",
+      "name": "Terence Lee",
+      "aka": "Hitbox Team",
+      "bio": "Nhà thiết kế game, đồng sáng lập Hitbox Team, studio làm game Dustforce.",
+      "names": [
+        "Terence Lee (Hitbox Team)"
+      ]
+    },
+    {
+      "slug": "chris-crawford",
+      "name": "Chris Crawford",
+      "bio": "Nhà thiết kế game người Mỹ, làm Balance of Power, tác giả The Art of Computer Game Design (1984) và người khởi xướng Hội nghị Nhà phát triển Game (nay là GDC). Ông dành phần lớn sự nghiệp về sau cho kể chuyện tương tác.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chris_Crawford_(game_designer)"
+        },
+        {
+          "label": "erasmatazz.com",
+          "url": "https://www.erasmatazz.com/"
+        }
+      ],
+      "also": [
+        "into-the-night-rohrer-crawford"
+      ],
+      "photo": {
+        "path": "assets/authors/chris-crawford.jpg",
+        "credit": "Ảnh: Avatar, Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chris-Crawford.jpg"
+      }
+    },
+    {
+      "slug": "brian-moriarty",
+      "name": "Brian Moriarty",
+      "bio": "Nhà thiết kế game người Mỹ, làm Trinity ở Infocom và Loom ở Lucasfilm Games, sau giảng dạy thiết kế game tại Viện Bách khoa Worcester."
+    },
+    {
+      "slug": "jonathan-blow",
+      "name": "Jonathan Blow",
+      "bio": "Nhà làm game độc lập người Mỹ, tác giả Braid và The Witness, đang phát triển ngôn ngữ lập trình Jai.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jonathan_Blow"
+        }
+      ],
+      "photo": {
+        "path": "assets/authors/jonathan-blow.jpg",
+        "credit": "Ảnh: Gamelab Congreso Videojuegos, Wikimedia Commons",
+        "license": "Phạm vi công cộng",
+        "source": "https://commons.wikimedia.org/wiki/File:Jonathan_Blow_Gamelab_2018_crop_1_(cropped).jpg"
+      }
+    },
+    {
+      "slug": "hung-vu",
+      "name": "Hùng Vũ",
+      "aka": "Vũ Trí Hùng, Alex Vu",
+      "bio": "Nhà thiết kế game, người sáng lập Ludo School và thư viện Ludo Lab. Anh viết về thiết kế game, dịch tài liệu thiết kế game sang tiếng Việt và xây cộng đồng người làm game ở Việt Nam.",
+      "links": [
+        {
+          "label": "vutrihung.com",
+          "url": "https://www.vutrihung.com/"
+        }
+      ],
+      "names": [
+        "Alex Vu (Hùng Vũ)",
+        "Vũ Trí Hùng (Hùng Vũ)"
+      ]
+    },
+    {
+      "slug": "arte",
+      "name": "ARTE",
+      "aka": "Durch die Nacht mit…",
+      "bio": "Kênh truyền hình văn hoá Pháp – Đức. Loạt phim tài liệu Durch die Nacht mit… để hai người sáng tạo cùng nhau đi qua một đêm và trò chuyện.",
+      "names": [
+        "ARTE (Durch die Nacht mit…)"
+      ]
+    },
+    {
+      "slug": "matthew-vandevander",
+      "name": "Matthew VanDevander",
+      "bio": "Nhà làm game giải đố độc lập người Mỹ, tác giả Recursed, làm khoá học miễn phí The Compass về thiết kế game giải đố."
+    },
+    {
+      "slug": "games-and-culture",
+      "name": "Games & Culture",
+      "bio": "Kênh YouTube làm các bài giảng dạng video về thiết kế game, tự sự và văn hoá game."
+    },
+    {
+      "slug": "robert-yang",
+      "name": "Robert Yang",
+      "names": [
+        "Robert Yang và cộng sự"
+      ],
+      "bio": "Nhà làm game độc lập, nổi tiếng với loạt game Radiator về tình dục và sự thân mật. Anh từng làm level cho Black Mesa Source, phỏng vấn các level designer cho Rock Paper Shotgun, và khởi xướng The Level Design Book, cuốn sách mở về level design do các tình nguyện viên cùng viết."
+    },
+    {
+      "slug": "noclip",
+      "name": "Noclip",
+      "aka": "Danny O'Dwyer",
+      "bio": "Kênh phim tài liệu về game do nhà báo người Ireland Danny O'Dwyer lập năm 2016, sống nhờ khán giả ủng hộ. Noclip làm phim về quá trình làm game, phỏng vấn trực tiếp đội ngũ phát triển.",
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@NoclipDocs"
+        }
+      ]
+    },
+    {
+      "slug": "razbuten",
+      "name": "Razbuten",
+      "bio": "Kênh YouTube phân tích thiết kế game từ góc nhìn trải nghiệm của người chơi, nổi tiếng với các video về dịch chuyển nhanh, vật phẩm tiêu hao và loạt video quan sát người mới chơi game.",
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@Razbuten"
+        }
+      ]
+    },
+    {
+      "slug": "dan-olson",
+      "name": "Dan Olson",
+      "aka": "Folding Ideas",
+      "names": [
+        "Dan Olson (Folding Ideas)"
+      ],
+      "bio": "Nhà làm phim và nhà phê bình người Canada, làm kênh video essay Folding Ideas về điện ảnh, game và văn hoá mạng.",
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@FoldingIdeas"
+        }
+      ]
+    },
+    {
+      "slug": "tom-scott",
+      "name": "Tom Scott",
+      "bio": "Người làm video giáo dục người Anh, nổi tiếng với các video ngắn về địa danh, ngôn ngữ, khoa học và công nghệ trên YouTube.",
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@TomScottGo"
+        }
+      ]
+    },
+    {
+      "slug": "design-doc",
+      "name": "Design Doc",
+      "bio": "Kênh YouTube phân tích thiết kế game, tập trung vào cách các cơ chế, nhân vật và màn chơi truyền đạt ý đồ thiết kế tới người chơi."
+    },
+    {
+      "slug": "colleen-macklin",
+      "name": "Colleen Macklin",
+      "bio": "Nhà thiết kế game và giáo sư thiết kế truyền thông tại Trường Thiết kế Parsons (The New School), đồng sáng lập PETLab; làm game về các vấn đề xã hội.",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Colleen_Macklin"
+        }
+      ]
+    },
+    {
+      "slug": "game-score-fanfare",
+      "name": "Game Score Fanfare",
+      "bio": "Kênh YouTube phân tích âm nhạc trong game: cách nhạc nền, chủ đề nhân vật và âm nhạc động phục vụ lối chơi và câu chuyện."
+    },
+    {
+      "slug": "morphcat-games",
+      "name": "Morphcat Games",
+      "bio": "Studio nhỏ ở Đức làm game mới cho máy NES, tác giả Micro Mages, phát hành cả trên băng NES thật lẫn các nền tảng hiện đại."
     }
-   ],
-   "names": [
-    "Alex Vu (Hùng Vũ)",
-    "Vũ Trí Hùng (Hùng Vũ)"
-   ]
-  },
-  {
-   "slug": "arte",
-   "name": "ARTE",
-   "aka": "Durch die Nacht mit…",
-   "bio": "Kênh truyền hình văn hoá Pháp – Đức. Loạt phim tài liệu Durch die Nacht mit… để hai người sáng tạo cùng nhau đi qua một đêm và trò chuyện.",
-   "names": [
-    "ARTE (Durch die Nacht mit…)"
-   ]
-  },
-  {
-   "slug": "matthew-vandevander",
-   "name": "Matthew VanDevander",
-   "bio": "Nhà làm game giải đố độc lập người Mỹ, tác giả Recursed, làm khoá học miễn phí The Compass về thiết kế game giải đố."
-  },
-  {
-   "slug": "games-and-culture",
-   "name": "Games & Culture",
-   "bio": "Kênh YouTube làm các bài giảng dạng video về thiết kế game, tự sự và văn hoá game."
-  },
-  {
-   "slug": "robert-yang",
-   "name": "Robert Yang",
-   "names": [
-    "Robert Yang và cộng sự"
-   ],
-   "bio": "Nhà làm game độc lập, nổi tiếng với loạt game Radiator về tình dục và sự thân mật. Anh từng làm level cho Black Mesa Source, phỏng vấn các level designer cho Rock Paper Shotgun, và khởi xướng The Level Design Book, cuốn sách mở về level design do các tình nguyện viên cùng viết."
-  }
- ]
+  ]
 }

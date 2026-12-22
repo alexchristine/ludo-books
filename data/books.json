@@ -5271,7 +5271,7 @@
       "authors": [
         "Matthew VanDevander"
       ],
-      "year": "2025",
+      "year": "2026",
       "venue": "Khoá học miễn phí trên YouTube, 3 phần kèm 3 buổi hỏi đáp",
       "duration": "khoảng 8 giờ (6 video)",
       "shelf": "thiet-ke",
@@ -5282,11 +5282,6 @@
         "path": "assets/thumbs/the-compass-puzzle-game-design.jpg"
       },
       "note": "Khoá học về thiết kế game giải đố của tác giả Taiji, đi qua ba phần: thiết kế tổng thể, thiết kế câu đố, và cách sắp xếp, trình bày câu đố cho người chơi. Mỗi phần có một buổi hỏi đáp riêng.",
-      "summary": {
-        "youtube": "85mAmP4k1Co",
-        "text": "Phần đầu của khoá The Compass, nối tiếp tinh thần bài giảng năm 2015 của Matthew VanDevander, tổng hợp những gì anh rút ra khi làm game Taiji (0:00).\n- **Triết lý thiết kế:** dựa trên bài nói năm 2011 của Jonathan Blow và Marc Ten Bosch, \"Designing to Reveal the Nature of the Universe\", đề cao sự phong phú, trọn vẹn, bất ngờ và tối thiểu gượng ép (1:37).\n- **Tạo chiều sâu:** chiều sâu đến từ sự bùng nổ tổ hợp giữa các luật. Trước khi thêm cơ chế mới dễ xung đột, hãy ưu tiên biến đổi cơ chế sẵn có bằng luật phụ (hành vi riêng trong ngữ cảnh cụ thể), biến thể (cơ chế hoạt động khác đi ở mọi tình huống) và siêu cơ chế (12:49).\n- **Xử lý bản mẫu:** khi bản mẫu chưa ổn, có ba hướng: đẩy tiếp (làm tốt hơn cách hiện thực ý tưởng), xoay hướng (điều chỉnh chính ý tưởng) hoặc bỏ. Cần tách bạch ý tưởng với cách hiện thực nó (24:10).\n- **Playtest:** mỗi vòng ít nhất ba đến năm người, có ghi hình. Đừng chiều theo cách giải riêng của người thử; người thử giỏi chỉ ra vấn đề hơn là đưa giải pháp (41:44).\n- **Thiết kế tổng thể:** tránh những yếu tố xung đột với toàn cục dù đứng riêng thì hay, từ cơ chế, câu chuyện đến hình ảnh, âm thanh (52:15).\n- **Nhịp độ:** đừng \"chôn mất điểm nhấn\"; đưa người chơi đến phần độc đáo nhất của game thật nhanh thay vì để họ loanh quanh ở \"chỗ nước nông\" (1:03:09).",
-        "label": "Tóm tắt phần 1: Thiết kế tổng thể"
-      },
       "about": {
         "tom_tat": [],
         "vi_sao": [
@@ -5301,7 +5296,18 @@
         ]
       },
       "cc_vi": true,
-      "vi_title": "The Compass: Khoá học thiết kế game giải đố"
+      "vi_title": "The Compass: Khoá học thiết kế game giải đố",
+      "series": {
+        "label": "Khoá học",
+        "parts": [
+          "the-compass-1",
+          "the-compass-2",
+          "the-compass-3",
+          "the-compass-4",
+          "the-compass-5",
+          "the-compass-6"
+        ]
+      }
     },
     {
       "license": "Bản quyền thuộc tác giả",
@@ -5390,6 +5396,1346 @@
           }
         ]
       }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "designing-for-disability-colourblindness",
+      "kind": "video",
+      "title": "Making Games Better for Gamers with Colourblindness & Low Vision",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2018",
+      "duration": "khoảng 14 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=xrqdU4cZaLw",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=xrqdU4cZaLw",
+        "path": "assets/thumbs/designing-for-disability-colourblindness.jpg"
+      },
+      "note": "Một tập trong loạt Designing for Disability: cách làm game dễ chơi hơn với người mù màu và người thị lực kém, từ bảng màu, ký hiệu tới cỡ chữ, độ tương phản và âm thanh.",
+      "vi_title": "Thiết kế phục vụ khiếm khuyết: mù màu và thị lực kém",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Hùng Vũ dịch.",
+      "summary": {
+        "youtube": "xrqdU4cZaLw",
+        "text": "Video của Game Maker's Toolkit bàn về cách người làm game giúp người chơi mù màu và thị lực kém tiếp cận game dễ hơn (0:00).\n- **Các dạng mù màu và cách mô phỏng:** giải thích các dạng thiếu hụt sắc giác (deuteranopia, protanopia, tritanopia, achromatopsia) và khuyên kiểm tra bằng công cụ như Color Oracle, Sim Daltonism hay bộ lọc trong engine (1:01).\n- **Đừng chỉ dựa vào màu:** nên kết hợp màu với hình dạng, ký hiệu hoặc độ đậm nhạt, với ví dụ từ ReCore, Hue và ChromaGun (3:30).\n- **Tuỳ chỉnh màu và bộ lọc:** khen bảng màu tuỳ chỉnh trong Battlefield 1 và màu đội cố định trong Splatoon, đồng thời cảnh báo kiểu đổi màu toàn màn hình gây rối hay bộ lọc mô phỏng như của DOOM (4:38).\n- **Cỡ chữ và độ tương phản:** chữ đủ lớn, tương phản cao, phông rõ ràng và nền sau phụ đề, với ví dụ God of War, Monster Hunter: World, Assassin's Creed Origins và The Awesome Adventures of Captain Spirit (7:35).\n- **Tương phản cao và tín hiệu âm thanh:** làm tối nền hoặc dùng nền đặc giúp ích trong Street Fighter IV và Shoot 1UP; âm thanh rõ, âm thanh định hướng trong Injustice và Killer Instinct, và hỗ trợ trình đọc màn hình trong Skullgirls (9:42).\n- **Lợi ích cho mọi người:** thử game trên TV đặt xa và thêm tuỳ chọn hỗ trợ tiếp cận giúp tất cả người chơi, không chỉ người khiếm thị (12:27)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "i-drove-my-childhood-racing-game",
+      "kind": "video",
+      "title": "I Drove My Childhood Favorite Racing Game In Real Life",
+      "authors": [
+        "Tom Scott"
+      ],
+      "year": "2019",
+      "duration": "khoảng 4 phút",
+      "shelf": "nghien-cuu",
+      "source_url": "https://www.youtube.com/watch?v=juRkaqkDfCM",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=juRkaqkDfCM",
+        "path": "assets/thumbs/i-drove-my-childhood-racing-game.jpg"
+      },
+      "note": "Tom Scott tới Vancouver để lái lại đường đua trong bản demo Need for Speed II mà anh chơi thuộc lòng thời nhỏ, và ngẫm về sức sống của những thế giới game ít đa giác trong ký ức người chơi.",
+      "links": [
+        {
+          "label": "Bài giới thiệu tiếng Việt trên vutrihung.com",
+          "url": "https://www.vutrihung.com/blog/toi-da-tro-ve-tuoi-tho-voi-tua-game-dua-xe-ua-thich-cua-minh/"
+        }
+      ],
+      "summary": {
+        "youtube": "juRkaqkDfCM",
+        "text": "Tom Scott nhớ lại việc chơi bản demo Need for Speed II hồi nhỏ, rồi tới Vancouver (British Columbia), nơi đội làm game làm việc và nơi những địa danh có thật đã truyền cảm hứng cho đường đua (0:00).\n- **Hoài niệm tuổi thơ:** anh chơi bản demo một xe, một đường đua trên đĩa CD kèm tạp chí nhiều đến mức thuộc từng khúc cua, lối tắt và đoạn đổ dốc không nhả ga, và từng ước được dừng xe để khám phá thế giới ấy (0:00).\n- **Lái trên đường thật:** bằng một chiếc SUV thuê thay vì Ford GT, anh đi qua những điểm dễ nhận ra như cột totem ở Stanley Park, cầu Lions Gate với khúc cua gắt và đường cao tốc Sea to Sky (1:31).\n- **Địa danh thành phố và bờ biển:** anh nhớ đã thấy Terminal Avenue, tàu SkyTrain và Science World trong game từ nhiều năm trước khi đi tàu thật, rồi ghé một đoạn kè biển có ngọn hải đăng (2:03).\n- **Điều gửi người sáng tạo:** những môi trường game ít đa giác vẫn có thể để lại ký ức hàng chục năm sau; anh khuyến khích mọi người làm ra những thứ gợi được nỗi hoài niệm đẹp (2:36)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "mechanics-and-character-design",
+      "kind": "video",
+      "title": "Mechanics & Character Design: How Mario & Dark Souls Communicate Characters",
+      "authors": [
+        "Design Doc"
+      ],
+      "year": "2016",
+      "duration": "khoảng 7 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=Vopm0YjjQcE",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=Vopm0YjjQcE",
+        "path": "assets/thumbs/mechanics-and-character-design.jpg"
+      },
+      "note": "Qua kẻ địch trong Super Mario Bros. và Dark Souls, video cho thấy hình dáng, trang bị và hoạt ảnh của nhân vật dạy người chơi cơ chế mà không cần một dòng chữ.",
+      "vi_title": "Thiết kế nhân vật và cơ chế game",
+      "vi_sub": {
+        "url": "https://www.vutrihung.com/blog/thiet-ke-nhan-vat-co-che-game/",
+        "by": "Hieu Pham Trung"
+      },
+      "summary": {
+        "youtube": "Vopm0YjjQcE",
+        "text": "Video bàn về cách thiết kế nhân vật truyền đạt cơ chế chơi, dạy người chơi một cách trực giác và tạo chiều sâu mà không cần chữ (0:08).\n- **Kẻ địch trong Super Mario Bros.:** Goomba báo hiệu sự thù địch bằng đôi lông mày cau và việc tiến về phía người chơi, đồng thời dạy người chơi nhảy lên dẫm kẻ địch (0:32). Koopa giới thiệu cơ chế rụt vào mai và đá mai, còn Spiny dùng mai đỏ và gai để chặn việc nhảy lên đầu (1:39).\n- **Phần cứng và sự phát triển:** dù phần cứng hiện đại cho đồ hoạ chi tiết hơn, các nguyên tắc thiết kế hình ảnh cốt lõi vẫn thiết yếu khi công cụ thay đổi (3:37).\n- **Dark Souls và hoạt ảnh:** kẻ địch cho biết cách hành xử qua vũ khí, giáp và hình dáng (giáo, cung, giáp nặng, lợn rừng lao tới), còn hoạt ảnh báo trước giúp người chơi đọc đòn và phản ứng (4:00).\n- **Điều rút ra:** thiết kế nhân vật tốt gợi ra nhân vật làm được gì, khiến cơ chế phức tạp trở nên đơn giản (6:29)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-design-of-ftl-and-into-the-breach",
+      "kind": "video",
+      "title": "The Design of FTL & Into The Breach",
+      "authors": [
+        "Noclip"
+      ],
+      "year": "2019",
+      "duration": "khoảng 15 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=BT-qkoaeGrw",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=BT-qkoaeGrw",
+        "path": "assets/thumbs/the-design-of-ftl-and-into-the-breach.jpg"
+      },
+      "note": "Hai nhà sáng lập Subset Games kể cách họ làm FTL và Into the Breach: lược bỏ quy ước để lối chơi xoay quanh quyết định, và lật game chiến thuật thành bài toán phòng thủ với đòn địch báo trước.",
+      "vi_title": "Thiết kế của FTL và Into the Breach",
+      "vi_sub": {
+        "url": "https://www.vutrihung.com/blog/thiet-ke-cua-ftl-into-the-breach/"
+      },
+      "summary": {
+        "youtube": "BT-qkoaeGrw",
+        "text": "Trong cuộc phỏng vấn của Noclip, hai nhà đồng sáng lập Subset Games là Justin Ma và Matthew Davis kể về quan hệ cộng tác từ khi gặp nhau ở 2K Games Thượng Hải, và cách họ thiết kế FTL: Faster Than Light và Into the Breach (0:03).\n- **Khởi đầu và FTL:** rời Trung Quốc, họ làm bản mẫu FTL trong sáu tháng cho IGF China (1:20). Thay vì tập trung vào hình ảnh vũ trụ, họ lược bỏ quy ước để lối chơi xoay quanh quản lý thuỷ thủ đoàn và giữ con tàu sống sót (2:11), rồi bất ngờ thành công trên Kickstarter và với người chơi (13:45).\n- **Thiết kế Into the Breach:** mất khoảng hai năm rưỡi để định hình, Into the Breach lật ngược game chiến thuật sang phòng thủ: đòn của địch được báo trước, đẩy địch đi, bảo vệ toà nhà trong giới hạn lượt thay vì tiêu diệt mọi kẻ địch (3:42).\n- **Dễ dùng, khám phá và hợp tác:** vì Into the Breach trừu tượng hơn FTL, việc dạy cơ chế và khuyến khích thử nghiệm qua các đội mech khác nhau là trọng tâm lớn (7:04). Họ cũng kể về làm việc với hai nhà viết Tom Jubert và Chris Avellone trong khi vẫn đặt thiết kế game lên đầu, và bất ngờ trước sự đón nhận, giải thưởng (11:13)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "consumable-items",
+      "kind": "video",
+      "title": "Consumable Items (and why I barely use them)",
+      "authors": [
+        "Razbuten"
+      ],
+      "year": "2019",
+      "duration": "khoảng 10 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=OEzx_wtcHAo",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=OEzx_wtcHAo",
+        "path": "assets/thumbs/consumable-items.jpg"
+      },
+      "note": "Vì sao người chơi tích trữ vật phẩm tiêu hao đến hết game mà không dùng, và thiết kế độ khó, cốt truyện, độ khan hiếm có thể thay đổi thói quen đó ra sao.",
+      "vi_title": "Vì sao người chơi lại không dùng vật phẩm tiêu hao?",
+      "vi_sub": {
+        "url": "https://www.vutrihung.com/blog/vi-sao-nguoi-choi-lai-khong-dung-vat-pham-tieu-hao/"
+      },
+      "summary": {
+        "youtube": "OEzx_wtcHAo",
+        "text": "Razbuten tìm hiểu vì sao người chơi hay tích trữ vật phẩm tiêu hao mà không dùng, và thiết kế game cùng thói quen người chơi định hình hành vi đó ra sao (0:03).\n- **Vật phẩm phản ứng và chủ động:** vật phẩm phản ứng (thuốc giải độc, bình máu) xử lý trạng thái xấu để tiếp tục tiến lên; vật phẩm chủ động (tăng sức mạnh, làm yếu địch) mở thêm lựa chọn, nhưng người chơi thường bỏ qua nếu thấy game đủ dễ để thắng mà không cần (0:44).\n- **Độ khó và tuỳ chỉnh:** những đoạn khó đột ngột đẩy người chơi dùng chế tạo và vật phẩm chủ động, như khi Razbuten chơi lại The Witcher 3 ở độ khó cao hơn, cùng với các tuỳ chọn thử thách như Dragon Quest XI (2:20).\n- **Gắn với cốt truyện và cơ chế:** game có thể gắn vật phẩm tiêu hao vào cốt truyện và vòng rủi ro, phần thưởng (như Joy trong LISA gây nghiện và cơn vật thuốc), hoặc cho vật tư dồi dào, dùng tạm như trong Zelda: Breath of the Wild (5:09).\n- **Cân bằng và lối chơi:** khó quá thì người chơi tích trữ vì sợ, dễ quá thì vật phẩm thành thừa; game nên có những thử thách sáng tạo, nhiều cách giải, còn người chơi nên ưu tiên niềm vui hơn hiệu quả (7:56)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "ludonarrative-dissonance-folding-ideas",
+      "kind": "video",
+      "title": "Ludonarrative Dissonance",
+      "authors": [
+        "Dan Olson (Folding Ideas)"
+      ],
+      "year": "2017",
+      "duration": "khoảng 7 phút",
+      "shelf": "nghien-cuu",
+      "source_url": "https://www.youtube.com/watch?v=04zaTjuV60A",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=04zaTjuV60A",
+        "path": "assets/thumbs/ludonarrative-dissonance-folding-ideas.jpg"
+      },
+      "note": "Dan Olson bảo vệ khái niệm \"mâu thuẫn giữa kể chuyện và gameplay\" như một công cụ phê bình, từ bài viết gốc của Clint Hocking về BioShock đến phép so sánh với điện ảnh.",
+      "vi_title": "Ludonarrative Dissonance: mâu thuẫn giữa kể chuyện và gameplay",
+      "vi_sub": {
+        "url": "https://www.vutrihung.com/blog/ludonarrative-dissonance-mau-thuan-giua-ke-chuyen-va-gameplay/"
+      },
+      "summary": {
+        "youtube": "04zaTjuV60A",
+        "text": "Dan Olson (kênh Folding Ideas) bảo vệ khái niệm ludonarrative dissonance như một công cụ phê bình mô tả để phân tích game (0:11).\n- **Nguồn gốc từ BioShock:** Clint Hocking đặt ra thuật ngữ trong một bài blog năm 2007, cho rằng BioShock cho lựa chọn ở cơ chế (thu hoạch hay giải cứu Little Sister) nhưng không cho lựa chọn ở cốt truyện (với Atlas và Ryan) (0:22).\n- **Ý kiến phản bác về cái nhìn tổng thể:** Olson dẫn Chris Franklin (Errant Signal) về việc đánh giá game như một tổng thể thay vì tách lối chơi khỏi câu chuyện, nhưng cho rằng người phê bình không nên bỏ một khái niệm hữu ích khi cơ chế và câu chuyện mâu thuẫn (1:40).\n- **So sánh với điện ảnh:** Olson áp một ý tương tự (cinemanarrative dissonance) vào phim Transformers: nhân vật Mikaela Banes trong kịch bản là người có năng lực, nhưng máy quay lại khung hình cô theo kiểu khác hẳn (3:37).\n- **Vì sao game hay gặp:** thiết kế game non trẻ hơn điện ảnh và thường tách người viết với người thiết kế thành hai nhánh riêng, nên cơ chế và câu chuyện dễ nói hai điều trái ngược (5:13)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "i-hate-fast-travel",
+      "kind": "video",
+      "title": "I Hate Fast Travel",
+      "authors": [
+        "Razbuten"
+      ],
+      "year": "2016",
+      "duration": "khoảng 7 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=ySLXfC7XAdU",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=ySLXfC7XAdU",
+        "path": "assets/thumbs/i-hate-fast-travel.jpg"
+      },
+      "note": "Dịch chuyển nhanh biến thế giới mở thành menu lối tắt. Razbuten phân tích vì sao việc tự đi lại hay nhàm, và đề xuất cách thiết kế hành trình cùng những luật dịch chuyển chặt hơn.",
+      "vi_title": "Vì sao tôi ghét dịch chuyển nhanh",
+      "vi_sub": {
+        "url": "https://www.vutrihung.com/blog/vi-sao-toi-ghet-dich-chuyen-nhanh/"
+      },
+      "summary": {
+        "youtube": "ySLXfC7XAdU",
+        "text": "Razbuten cho rằng dịch chuyển nhanh trong game thế giới mở thường thu nhỏ thế giới rộng lớn thành những lối tắt trong menu, khiến việc tự đi lại trở nên nhàm chán và bất đắc dĩ (0:03).\n- **Di chuyển nhạt nhẽo:** đi lại thường chỉ là giữ nút tiến lên hoặc nhìn thanh thể lực cạn dần, trong khi Prototype, inFAMOUS, Batman: Arkham City hay Sunset Overdrive tạo đà di chuyển hấp dẫn hơn, và Oblivion thưởng kỹ năng cho việc chạy nhảy (1:06).\n- **Thiếu hoạt động trên đường đi:** nhiệm vụ đẩy người chơi từ điểm đánh dấu này sang điểm khác mà thiếu chạm trán đa dạng hay trung tâm tập trung, như những lần lên High Hrothgar trong Skyrim hay quay về căn cứ trong Fallout 4 (2:24).\n- **Hành trình có bối cảnh:** nhiệm vụ và thế giới có thể nhấn vào việc đi tới đích bằng cách nào, như giác quan Witcher trong The Witcher 3, hay nhiều lối đi (chuyến phà có lính gác, hang đầy quái) thay đổi theo thời gian (4:15).\n- **Luật dịch chuyển chặt hơn:** thay vì bỏ hẳn, Razbuten đề xuất dịch chuyển nhanh cần có lý do trong thế giới game, có cái giá hoặc hệ quả, và chỉ đi giữa những điểm xuất phát, điểm đến định sẵn (5:46)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "how-we-fit-an-nes-game-into-40-kilobytes",
+      "kind": "video",
+      "title": "How we fit an NES game into 40 Kilobytes",
+      "authors": [
+        "Morphcat Games"
+      ],
+      "year": "2018",
+      "duration": "khoảng 12 phút",
+      "shelf": "lap-trinh",
+      "source_url": "https://www.youtube.com/watch?v=ZWQ0591PAxM",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=ZWQ0591PAxM",
+        "path": "assets/thumbs/how-we-fit-an-nes-game-into-40-kilobytes.jpg"
+      },
+      "note": "Đội làm Micro Mages kể cách nhét cả một game platformer bốn người chơi vào băng NES 40 KB: chia bộ nhớ, tối ưu sprite, nén màn chơi bằng meta tile và lật gương.",
+      "vi_title": "Cách Morphcat Games cho vừa Micro Mages vào băng NES 40 KB",
+      "vi_sub": {
+        "url": "https://www.vutrihung.com/blog/cach-morphcat-games-cho-vua-micro-mages-vao-bang-nes-voi-40kb/",
+        "by": "Lê Hồng Phúc"
+      },
+      "summary": {
+        "youtube": "ZWQ0591PAxM",
+        "text": "Morphcat Games kể cách họ làm Micro Mages vừa trong giới hạn 40 kilobyte của băng NES, bằng hợp ngữ 6502 và tối ưu bộ nhớ triệt để (0:32).\n- **Phạm vi dự án và chia bộ nhớ:** một game platformer leo dọc, chơi một mình hoặc tối đa bốn người, dành 8 KB cho đồ hoạ và 32 KB cho mã và dữ liệu (1:57).\n- **Tối ưu sprite và trùm:** sprite nhân vật nhỏ để tránh giới hạn tám sprite trên một dòng quét; trùm được chia thành nhiều phần có hoạt ảnh riêng, tile được dùng lại hoặc lật để tiết kiệm chỗ (3:27).\n- **Nén màn chơi:** dùng meta tile và \"meta meta tile\" để thu một màn hình 960 byte còn 60 byte; lật gương nửa màn hình với các hàng dịch bit giảm tiếp còn 30 byte mà vẫn giữ lối chơi đa dạng (6:30).\n- **Chế độ khó:** đổi bảng màu màn chơi và cập nhật vài tile then chốt để thêm chế độ Hard Mode, trung bình khoảng 7 byte mỗi màn hình (10:27)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "can-game-design-teach-us-how-the-world-works",
+      "kind": "video",
+      "title": "Can game design teach us how the world works?",
+      "authors": [
+        "Colleen Macklin"
+      ],
+      "year": "2016",
+      "duration": "khoảng 2 phút",
+      "shelf": "nghien-cuu",
+      "source_url": "https://www.youtube.com/watch?v=QjMaL_XitXs",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=QjMaL_XitXs",
+        "path": "assets/thumbs/can-game-design-teach-us-how-the-world-works.jpg"
+      },
+      "note": "Colleen Macklin (Trường Thiết kế Parsons) nói ngắn gọn về game như những hệ thống thu nhỏ giúp ta hiểu các vấn đề lớn của thế giới, và về thất bại như một cách học.",
+      "venue": "The New School",
+      "vi_title": "Thiết kế game có giúp ta hiểu thế giới?",
+      "vi_sub": {
+        "url": "https://www.vutrihung.com/blog/thiet-ke-game-co-giup-ta-hieu-the-gioi/"
+      },
+      "summary": {
+        "youtube": "QjMaL_XitXs",
+        "text": "Colleen Macklin, giáo sư thiết kế truyền thông ở Trường Thiết kế Parsons (0:09), giải thích thiết kế game giúp con người hiểu và hình dung lại những hệ thống phức tạp ngoài đời thực ra sao.\n- **Game là hệ thống thu nhỏ:** tư duy thiết kế tập trung vào làm, thử và quan sát cách người ta tương tác với thứ mình tạo ra (0:11). Vì những thách thức lớn của thế giới đều mang tính hệ thống, mô hình hoá chúng thành game giúp người chơi khám phá chúng vận hành ra sao (0:20).\n- **Đề tài ngoài đời thực:** Macklin làm game về những vấn đề như Đại cử tri đoàn Mỹ, thâm hụt ngân sách liên bang hay cách ứng phó lũ lụt (0:48).\n- **Học từ thất bại:** nhà thiết kế game biến thất bại thành khoảnh khắc học hỏi để người chơi thử chiến lược mới (1:03); coi thất bại như ngọn đèn soi ra khả năng mới cũng là nguồn sáng tạo ngoài đời (1:25)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "how-pyre-sings-your-story",
+      "kind": "video",
+      "title": "How Pyre Sings Your Story",
+      "authors": [
+        "Game Score Fanfare"
+      ],
+      "year": "2017",
+      "duration": "khoảng 12 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=dYkWpMzKhHM",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=dYkWpMzKhHM",
+        "path": "assets/thumbs/how-pyre-sings-your-story.jpg"
+      },
+      "note": "Âm nhạc của Darren Korb trong Pyre thay đổi theo từng nhân vật, từng trận đấu và từng lựa chọn, đến mức bài hát cuối game kể lại chính hành trình của người chơi.",
+      "vi_title": "Cách Pyre kể câu chuyện của bạn bằng âm nhạc",
+      "vi_sub": {
+        "url": "https://www.vutrihung.com/blog/cach-pyre-ke-cau-chuyen-cua-ban-bang-am-nhac/"
+      },
+      "summary": {
+        "youtube": "dYkWpMzKhHM",
+        "text": "Tập đầu của kênh Game Score Fanfare phân tích cách nhà soạn nhạc Darren Korb dùng âm nhạc trong Pyre của Supergiant Games để định hình câu chuyện và thế giới (0:03).\n- **Chủ đề nhân vật và tách lớp động:** ba thành viên Hedwyn, Jodariel và Rukey dùng chung một giai điệu, nhạc cụ riêng của từng người (mandolin, trống tom, sáo) hiện lên khi họ nói (1:47), kỹ thuật tách lớp theo thời gian thực từng dùng trong Transistor (2:26).\n- **Chủ đề của các đội đối thủ và không khí nghi lễ:** mỗi đội đối thủ có thể loại nhạc riêng (2:43), còn harpsichord và organ điện tạo không khí luyện ngục, nghi lễ (3:34).\n- **Nhạc trận và bài hát của hai nghệ sĩ hát rong:** nhạc trong các trận Rite thêm lớp bộ gõ và tiếng đám đông theo diễn biến (4:33). Hai nhân vật Tarik và Celeste (Darren Korb và Ashley Barrett hát) trình bày \"Never to Return\" với biến thể riêng cho từng trận (6:14).\n- **Kết thúc riêng cho từng người:** bài hát cuối \"Bound Together\" đổi lời theo lựa chọn của người chơi và giới tính của nhân vật Reader (9:36), biến hành trình của người chơi thành huyền thoại (10:45)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "finding-the-fun-in-fps-campaigns",
+      "kind": "video",
+      "title": "Finding the Fun in FPS Campaigns",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2017",
+      "duration": "khoảng 12 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=-Bx5t0baXhc",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=-Bx5t0baXhc",
+        "path": "assets/thumbs/finding-the-fun-in-fps-campaigns.jpg"
+      },
+      "note": "Doom (2016) và Titanfall 2 làm mới phần chơi đơn của game bắn súng ra sao: bỏ những cơ chế làm chậm nhịp, luân phiên các kiểu lối chơi và liên tục đưa ra cái mới.",
+      "vi_title": "Tìm kiếm niềm vui trong phần chơi đơn của game FPS",
+      "vi_sub": {
+        "url": "https://www.vutrihung.com/blog/tim-kiem-niem-vui-trong-phan-choi-don-cua-game-fps/"
+      },
+      "summary": {
+        "youtube": "-Bx5t0baXhc",
+        "text": "Mark Brown (Game Maker's Toolkit) phân tích cách Doom (2016) và Titanfall 2 làm mới phần chơi đơn của game bắn súng góc nhìn thứ nhất, bằng cách ưu tiên lối chơi nhanh, đa dạng thay vì những khuôn sáo quen thuộc (0:00).\n- **Doom (2016):** bỏ các cơ chế làm chậm như ngắm qua ống ngắm, máu tự hồi và kẻ địch bắn trúng tức thì, buộc người chơi lao lên để lấy máu, đạn qua glory kill và cưa máy (1:36). Kẻ địch đa dạng, đủ vũ khí và di chuyển theo chiều dọc tạo nên những trận đánh chiến thuật tốc độ cao, dù khám phá, vật phẩm sưu tầm và nâng cấp đôi khi làm đứt nhịp (3:00).\n- **Titanfall 2:** cái mới liên tục và sự luân phiên giữa đấu súng, nhảy leo, đánh Titan và cốt truyện giữ nhịp tươi mới, nổi bật là cơ chế dịch chuyển thời gian ở màn Effect and Cause (5:58). Chạy tường, trượt rất đã, nhưng kẻ địch bắn trúng tức thì, máu tự hồi và đấu trường hình hộp đôi khi đẩy người chơi vào chỗ nấp thay vì xông lên (8:23).\nĐiều rút ra: thiết kế màn chơi khéo, nhịp độ tốt và cơ chế khuyến khích chơi chủ động mới làm phần chơi đơn FPS hay, hơn là các phân đoạn hoành tráng hay công thức quen (10:01)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "how-games-do-health",
+      "kind": "video",
+      "title": "How Games Do Health",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2016",
+      "duration": "khoảng 8 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=4AEKbBF3URE",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=4AEKbBF3URE",
+        "path": "assets/thumbs/how-games-do-health.jpg"
+      },
+      "note": "Từ thanh máu cổ điển, máu tự hồi đến hộp cứu thương và các hệ thống lai: mỗi cách cho người chơi hồi máu thay đổi lối chơi và nhịp độ ra sao.",
+      "vi_title": "Hồi phục trong game hoạt động như thế nào?",
+      "vi_sub": {
+        "url": "https://www.vutrihung.com/blog/hoi-phuc-trong-game-hoat-dong-nhu-the-nao/",
+        "by": "Kim Hưng"
+      },
+      "summary": {
+        "youtube": "4AEKbBF3URE",
+        "text": "Mark Brown tìm hiểu cách hệ thống máu định hình hành vi người chơi trong game hành động, và đặt câu hỏi vì sao máu tự hồi thành mặc định ngày nay (0:00).\n- **Lịch sử:** game cổ điển dựa vào đòn đánh báo trước và thanh máu giữ nguyên để cho phép sai sót; game bắn súng thập niên 1990 đưa vào vũ khí bắn trúng tức thì không né được, dẫn đến The Getaway, Halo và Call of Duty dùng máu tự hồi đầu những năm 2000 (1:19).\n- **Được và mất của máu tự hồi:** tự hồi máu giữ đà cao và tránh những đoạn khó đột ngột, nhưng xoá bỏ hệ quả lâu dài giữa các trận (3:07).\n- **Hộp cứu thương:** các hệ thống như Dark Souls hay Resident Evil 4 tăng căng thẳng, thưởng cho quản lý tài nguyên và khám phá, và cho phép những mối nguy gây sát thương nhỏ (3:39).\n- **Hệ thống lai và sáng tạo:** Far Cry 2 chia thanh máu thành từng đoạn, F.E.A.R. chỉ hồi 25% cuối, Mirror's Edge Catalyst sạc khiên bằng cách chạy; DOOM (2016), Bloodborne và Mario coi máu là phần thưởng chiến đấu, tiền tệ hay yếu tố thay đổi lối chơi (4:50).\n- **Kết luận:** nhà phát triển nên chọn hoặc sáng tạo cơ chế máu hợp với mục tiêu của game, thay vì mặc định dùng máu tự hồi (6:45)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "how-to-keep-players-engaged",
+      "kind": "video",
+      "title": "How to Keep Players Engaged (Without Being Evil)",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2018",
+      "duration": "khoảng 11 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=hbzGO_Qonu0",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=hbzGO_Qonu0",
+        "path": "assets/thumbs/how-to-keep-players-engaged.jpg"
+      },
+      "note": "Giữ chân người chơi mà không cần chiêu gây nghiện: nhịp độ, cái mới, bí ẩn, mục tiêu và thử thách vừa sức.",
+      "vi_title": "Làm thế nào để hấp dẫn người chơi (mà không làm điều xấu)",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Kim Hưng dịch.",
+      "summary": {
+        "youtube": "hbzGO_Qonu0",
+        "text": "Mark Brown phân tích cách giữ người chơi gắn bó mà không cần chiêu gây nghiện thao túng như hộp Skinner hay đánh vào nỗi sợ mất mát (0:24).\n- **Nhịp độ:** Uncharted 2 giữ hứng thú bằng cách luân phiên các trụ lối chơi (chiến đấu, leo trèo, giải đố, phân đoạn hoành tráng) và đổi cường độ giữa lúc yên ả và lúc dồn dập để tránh nhàm chán hay mệt mỏi (1:07).\n- **Cái mới:** đưa vào cơ chế, kẻ địch hay ý tưởng màn chơi mới như game Mario giữ cho người chơi tò mò về điều tiếp theo (3:11).\n- **Bí ẩn và chờ đợi:** hé lộ những cánh cửa chưa mở được, sức mạnh chưa có hay những đoạn kết lửng trong The Witness, Dark Souls, Hollow Knight và Firewatch thôi thúc người chơi đi tiếp (3:44).\n- **Mục tiêu và tiến trình:** tham vọng dài hạn đi kèm cột mốc ngắn hạn, vòng phản hồi tích cực, tự động hoá hệ thống và cây kỹ năng, như Stardew Valley, Monster Hunter và Factorio, cho người chơi mục đích rõ ràng (5:36).\n- **Thử thách hấp dẫn:** đường cong độ khó cân bằng, những lượt chơi ngắn có thể chơi lại và tiến bộ dần như Spelunky và Tetris, cùng thử thách trí óc, không gian đa dạng giữ người chơi trong trạng thái flow (8:18).\nCuối cùng, Brown nhận xét nhịp độ và cái mới giải thích vì sao anh không chơi hết DOOM, và lựa chọn thiết kế hấp dẫn nhất tuỳ vào điều gì thúc đẩy từng người chơi (9:36)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-year-stealth-games-got-serious",
+      "kind": "video",
+      "title": "The Year Stealth Games Got Serious",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2019",
+      "duration": "khoảng 12 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=Iz-XTR3pwrE",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=Iz-XTR3pwrE",
+        "path": "assets/thumbs/the-year-stealth-games-got-serious.jpg"
+      },
+      "note": "Năm 1998, Tenchu, Metal Gear Solid và Thief ra mắt trong vòng ba tháng và đặt nền cho game hành động lén lút hiện đại. Video mổ xẻ vòng lặp lén lút chung và đóng góp riêng của từng game.",
+      "vi_title": "Năm thăng hoa của thể loại hành động lén lút",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Kim Hưng dịch.",
+      "summary": {
+        "youtube": "Iz-XTR3pwrE",
+        "text": "Video giải thích vì sao năm 1998 là bước ngoặt của game hành động lén lút, đưa nó từ những thử nghiệm hiếm hoi thành một thể loại lớn (0:04).\n- **Gốc rễ trước 1998:** 005, Castle Wolfenstein và hai game Metal Gear đầu đã có cơ chế lén lút, nhưng sau Metal Gear 2: Solid Snake năm 1990 thể loại vẫn hiếm (0:13).\n- **Ba game năm 1998:** Tenchu: Stealth Assassins (tháng 8), Metal Gear Solid (tháng 10) và Thief: The Dark Project (tháng 11) đặt chuẩn cho game lén lút hiện đại (1:28).\n- **Vòng lặp lén lút cốt lõi:** nhiệm vụ thường bắt đầu ở trạng thái bình thường, người chơi kiểm soát tầm nhìn và tiếng động, dựa vào tín hiệu cảnh giác (đồng hồ, radar, viên ngọc ánh sáng), lợi dụng trạng thái nghi ngờ để thao túng lính gác, và có thể đưa báo động về lại bình thường (2:45).\n- **Đóng góp riêng:** Tenchu nhấn chiều dọc, móc leo và ám sát lén; Metal Gear Solid phổ biến phản hồi rõ ràng về tầm nhìn của địch qua radar; Thief mang tới màn chơi mở liên thông, thao túng ánh sáng và âm thanh bằng mũi tên, và khuyến khích không giết người (5:22).\n- **Vì sao là 1998:** đồ hoạ đa giác 3D, âm thanh CD cuối thập niên 1990 và ảnh hưởng như game mô phỏng tàu ngầm Silent Service giúp hiện thực hoá thiết kế lén lút, dù Metal Gear 2 đã đi trước nhiều ý tưởng trên máy MSX2 chỉ bán ở Nhật (7:19).\n- **Di sản:** Metal Gear Solid và Thief đến được với đông đảo người chơi và trực tiếp định hình Splinter Cell, Dishonored, Mark of the Ninja và Sekiro: Shadows Die Twice (10:16)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "what-makes-a-good-combat-system",
+      "kind": "video",
+      "title": "What Makes a Good Combat System?",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2018",
+      "duration": "khoảng 17 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=8X4fx-YncqA",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=8X4fx-YncqA",
+        "path": "assets/thumbs/what-makes-a-good-combat-system.jpg"
+      },
+      "note": "Những lựa chọn cốt lõi của một hệ thống cận chiến: các pha của đòn đánh, huỷ hoạt ảnh, tầm đánh, phòng thủ, thiết kế kẻ địch và cảm giác lực đánh.",
+      "vi_title": "Điều gì tạo nên một hệ thống chiến đấu tốt?",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Kim Hưng dịch.",
+      "summary": {
+        "youtube": "8X4fx-YncqA",
+        "text": "Video mổ xẻ những lựa chọn thiết kế cốt lõi của một hệ thống cận chiến, nhấn mạnh rằng mỗi game cần nhịp độ và dòng chảy riêng chứ không có một công thức chung (0:22).\n- **Đòn đánh và các pha hoạt ảnh:** đòn đánh cân bằng mạnh yếu qua ba pha chuẩn bị, chạm và hồi; pha chuẩn bị quyết định phần lớn tốc độ và độ hở (1:34).\n- **Huỷ hoạt ảnh và tầm đánh:** cho phép ngắt đòn để né như Bayonetta, trái với sự cam kết có chủ đích của Dark Souls, làm thay đổi dòng chảy trận đánh; độ \"dính\" của nhân vật và tầm đánh quyết định vị trí quan trọng đến đâu (3:43).\n- **Lựa chọn chiến thuật và cách bấm:** chiêu riêng biệt, bấm theo hướng hoặc giữ để tụ lực, hành động theo ngữ cảnh và combo thưởng cho canh thời điểm, trí nhớ hay đọc hoạt ảnh mà không làm người chơi ngợp (5:30).\n- **Phòng thủ, đỡ đòn và khoá choáng:** đỡ, né và parry cần được cân bằng bằng rủi ro, giới hạn hoặc phần thưởng không gây chết để không lấn át cả trận; các cơ chế như poise hay thể lực ngăn việc khoá choáng vô hạn (7:36).\n- **Thiết kế kẻ địch:** hình dáng khác nhau, báo hiệu đòn rõ, thứ tự ưu tiên và khả năng kháng buộc người chơi thoát khỏi lối đánh lặp lại, đi kèm phần thưởng như hồi máu, đòn kết liễu hay hệ thống tính điểm (11:21).\n- **Tạo lực đánh:** động tác lấy đà cường điệu, khựng hình khi trúng đòn, rung màn hình, hiệu ứng hình ảnh và âm thanh chắc nịch cho đòn đánh sức nặng (14:02)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-magic-of-the-first-legend-of-zelda",
+      "kind": "video",
+      "title": "The Magic of the First Legend of Zelda",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2017",
+      "duration": "khoảng 13 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=KHbQ6ti5BQ0",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=KHbQ6ti5BQ0",
+        "path": "assets/thumbs/the-magic-of-the-first-legend-of-zelda.jpg"
+      },
+      "note": "The Legend of Zelda (1986) tạo cảm giác tự do và bí ẩn bằng cách dẫn dắt nhẹ tay: thả người chơi vào thế giới gần như không chỉ dẫn, rồi để manh mối, bí mật và bạn bè làm phần còn lại.",
+      "vi_title": "Phép màu của Zelda đầu tiên",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Kim Hưng dịch.",
+      "summary": {
+        "youtube": "KHbQ6ti5BQ0",
+        "text": "Tập này của Game Maker's Toolkit phân tích cách The Legend of Zelda bản gốc năm 1986 tạo cảm giác tự do, bí ẩn và phiêu lưu, và so sánh với Breath of the Wild (0:04).\n- **Phiêu lưu và tự do:** lấy cảm hứng từ những chuyến đi bộ không bản đồ thời nhỏ của Shigeru Miyamoto ở Nhật, game thả người chơi vào Hyrule với rất ít chỉ dẫn, cho khám phá và vào các hầm ngục theo thứ tự tuỳ ý (1:18).\n- **Dẫn dắt nhẹ tay và bí mật:** thay vì cầm tay chỉ việc, Nintendo định hướng việc khám phá bằng mê cung 16x8 màn hình nhỏ gọn, kẻ địch mạnh, vật phẩm hay hiểu biết cần có, lời gợi ý bí ẩn của NPC và các bí mật ẩn giấu (3:18).\n- **Trợ giúp bên ngoài và so sánh hiện đại:** người chơi dựa vào sách hướng dẫn hoặc trò chuyện với bạn bè để ghép manh mối, tinh thần còn thấy trong Hyper Light Drifter, Fez, Dark Souls và dẫn tới Breath of the Wild (9:14)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "secrets-of-game-feel-and-juice",
+      "kind": "video",
+      "title": "Secrets of Game Feel and Juice",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2015",
+      "duration": "khoảng 5 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=216_5nu4aVQ",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=216_5nu4aVQ",
+        "path": "assets/thumbs/secrets-of-game-feel-and-juice.jpg"
+      },
+      "note": "Vì sao cùng là nhảy, là bắn mà game này đã tay, game kia lại nhạt: game feel và những thủ thuật \"juice\" như rung màn hình, khựng hình, phản hồi hình ảnh và âm thanh.",
+      "vi_title": "Bí mật của cảm giác game",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Hùng Vũ dịch.",
+      "summary": {
+        "youtube": "216_5nu4aVQ",
+        "text": "Mark Brown tìm hiểu game feel và \"juice\", những cơ chế và chi tiết trau chuốt thường vô hình làm game hành động, platformer có cảm giác sống động, nhạy và vui trong từng giây (0:00).\n- **Bỏ hết phần thêm:** tương tác cốt lõi của game vẫn phải vui khi không có điểm, cốt truyện, đồ hoạ, âm nhạc hay thiết kế màn chơi (1:02).\n- **Di chuyển và hành động của nhân vật:** Super Mario 64 và Super Meat Boy thành công vì độ nặng, quán tính và ma sát khi di chuyển tự nó đã sướng, còn màn chơi tồn tại để thể hiện và thử thách bộ kỹ năng ấy (1:15).\n- **Rung màn hình và khựng hình:** rung camera và dừng hình một tích tắc khi trúng đòn hay hạ địch, như trong game của Vlambeer, Street Fighter II, God of War và Zelda, cho cú đánh sức nặng (2:40).\n- **Phản hồi hình ảnh và âm thanh:** địch loé trắng, bị đẩy lùi, bụi, súng giật, âm thanh to và trầm, âm thanh ngẫu nhiên hoá và combo lên cao độ dần làm game nhạy hơn (3:10).\n- **Camera thông minh và cường điệu:** khung hình camera động trong Luftrausers và camera nhìn trước trong Hotline Miami giúp định hướng; đạn to quá cỡ, vụ nổ lớn, xác và vết máu ở lại thêm năng lượng (3:54).\nRốt cuộc, juice là nhân đôi những gì game thật sự hướng tới, để mọi chi tiết đều củng cố trải nghiệm cốt lõi (4:35)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "how-jonathan-blow-designs-a-puzzle",
+      "kind": "video",
+      "title": "How Jonathan Blow Designs a Puzzle",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2016",
+      "duration": "khoảng 9 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=2zK8ItePe3Y",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=2zK8ItePe3Y",
+        "path": "assets/thumbs/how-jonathan-blow-designs-a-puzzle.jpg"
+      },
+      "note": "Triết lý thiết kế câu đố của tác giả Braid và The Witness: khám phá hơn là phát minh, và câu đố là cách hé lộ sự thật về vũ trụ của game.",
+      "vi_title": "Cách Jonathan Blow thiết kế câu đố",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Hùng Vũ dịch.",
+      "summary": {
+        "youtube": "2zK8ItePe3Y",
+        "text": "Video của Game Maker's Toolkit tìm hiểu triết lý thiết kế câu đố của Jonathan Blow, tác giả Braid và The Witness (0:31). Thay vì tạo thử thách tuỳ tiện, Blow coi câu đố là cách truyền đạt ý tưởng và hé lộ sự thật về vũ trụ của game (0:12).\n- **Khám phá hơn là phát minh:** Blow mô tả việc thiết kế lối chơi là khám phá những khả năng có sẵn thay vì tuỳ tiện chế ra cơ chế; ý tưởng thường nảy ra từ chính quá trình làm game (0:01).\n- **Cơ chế, luật và hệ quả:** video phân tích cách cơ chế giải đố (điều khiển thời gian trong Braid, câu đố vẽ đường trong The Witness) đặt ra luật và hệ quả mà người chơi học qua thử nghiệm (0:50).\n- **Những khoảnh khắc vỡ lẽ có ý nghĩa:** Blow nhấn mạnh việc gắn câu đố với điều gì đó thật, có ý nghĩa trong game, để giải được là một khoảnh khắc vỡ lẽ thật sự chứ không chỉ là vượt chướng ngại (5:58)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-story-of-cd-projekt",
+      "kind": "video",
+      "title": "The Story of CD Projekt",
+      "authors": [
+        "Noclip"
+      ],
+      "year": "2017",
+      "duration": "khoảng 30 phút",
+      "shelf": "nghien-cuu",
+      "source_url": "https://www.youtube.com/watch?v=uNZkTk5gLuo",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=uNZkTk5gLuo",
+        "path": "assets/thumbs/the-story-of-cd-projekt.jpg"
+      },
+      "note": "Tập mở đầu loạt phim tài liệu về The Witcher: CD Projekt đi từ những phiên chợ trao đổi băng game ở Ba Lan sau Bức màn Sắt, qua việc bản địa hoá game, tới studio làm The Witcher.",
+      "vi_title": "Câu chuyện của CD Projekt",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc.",
+      "summary": {
+        "youtube": "uNZkTk5gLuo",
+        "text": "Tập phim tài liệu kể hành trình CD Projekt từ một Ba Lan xã hội chủ nghĩa xám xịt thời hậu chiến trở thành studio làm The Witcher (0:21).\n- **Cuộc sống sau Bức màn Sắt:** đồng sáng lập Marcin Iwiński kể về luật hộ chiếu ngặt nghèo, việc đi phương Tây bị hạn chế, và sự tương phản giữa hàng hoá khan hiếm ở Ba Lan với sự dư dả ở nước ngoài thời ông lớn lên ở Warsaw (2:03).\n- **Chơi game và trao đổi game thời đầu:** máy tính gia đình như Atari, Commodore 64, ZX Spectrum, Amiga làm nảy sinh chợ cuối tuần, sao chép băng cassette, phát game qua sóng radio và trao đổi qua thư (6:19).\n- **Đĩa CD-ROM và bản địa hoá:** Marcin và Michał Kiciński nhập game CD-ROM và đi đầu làm bản dịch tiếng Ba Lan trọn vẹn, từ Ace Ventura đến Baldur's Gate, để cạnh tranh với đĩa lậu (11:17).\n- **Bước sang làm game:** sau khi thương vụ chuyển thể game console với Interplay đổ vỡ, CD Projekt mua bản quyền loạt tiểu thuyết The Witcher của Andrzej Sapkowski và lập CD Projekt Red ở Warsaw (19:20).\n- **BioWare và The Witcher:** mua bản quyền engine Neverwinter Nights và được BioWare ủng hộ tại E3 giúp đội ngũ tiến tới làm game quy mô lớn (24:14)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "how-cupheads-bosses-try-to-kill-you",
+      "kind": "video",
+      "title": "How Cuphead's Bosses (Try to) Kill You",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2017",
+      "duration": "khoảng 10 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=F8T6Ul4aHTI",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=F8T6Ul4aHTI",
+        "path": "assets/thumbs/how-cupheads-bosses-try-to-kill-you.jpg"
+      },
+      "note": "Các con trùm trong Cuphead ra đòn ra sao, và vì sao chúng khó mà vẫn công bằng: đường đạn đa dạng, đòn đánh báo trước, chồng lớp mối nguy và nhiều giai đoạn.",
+      "vi_title": "Các con trùm Cuphead tấn công bạn thế nào?",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Kim Hưng dịch.",
+      "summary": {
+        "youtube": "F8T6Ul4aHTI",
+        "text": "Video của Game Maker's Toolkit phân tích cách Cuphead thiết kế đòn của trùm để thử thách người chơi qua di chuyển, nhận dạng quy luật, phản xạ và leo thang qua nhiều giai đoạn (0:00).\n- **Ảnh hưởng và di chuyển:** Cuphead kết hợp phong cách hoạt hình thập niên 1930 với kiểu thiết kế trùm của game chạy và bắn thập niên 1990 như Contra III, Gunstar Heroes; đường đạn đa dạng (thẳng, vòng cung, boomerang, tách đôi, zíc zắc, hình sin, đuổi theo) buộc người chơi chạy, nhảy và parry (0:00).\n- **Đoán trước được và báo hiệu:** đòn đánh theo luật nhất quán, như cầu lửa của con rồng hay mèo tách thành bốn con chuột; hoạt ảnh, âm thanh và chữ báo trước đòn sắp tới, dù đòn chưa học và máu ít khiến chết sớm là một phần của việc học (2:27).\n- **Chồng lớp và các giai đoạn:** các trận sau chồng thêm mối nguy như gió, vòi nước, tàu lượn lên đòn đánh, và chia trận thành nhiều giai đoạn khác hẳn nhau (như Ribby and Croaks hoá thành máy đánh bạc); thua là quay về giai đoạn một nên cái giá cao hơn (4:23).\n- **Phân tích một trận và điều rút ra:** Baroness Von Bon Bon kết hợp trùm con ngẫu nhiên, mối nguy thêm dần qua các giai đoạn và một lâu đài biết đi ở cuối, cân bằng trí nhớ, phản xạ và kỹ năng, khác với những trận nặng về học thuộc như Little Horn trong Super Meat Boy (5:48). Né và sống sót là trung tâm của Cuphead; chuyện hạ trùm để dành cho một video khác (8:41)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "why-nathan-drake-doesnt-need-a-compass",
+      "kind": "video",
+      "title": "Why Nathan Drake Doesn't Need a Compass",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2015",
+      "duration": "khoảng 8 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=k70_jvVOcG0",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=k70_jvVOcG0",
+        "path": "assets/thumbs/why-nathan-drake-doesnt-need-a-compass.jpg"
+      },
+      "note": "Uncharted, The Last of Us và Mirror's Edge dẫn đường người chơi bằng bố cục, ánh sáng, màu sắc và cột mốc, không cần la bàn hay điểm đánh dấu.",
+      "vi_title": "Vì sao Nathan Drake không cần la bàn?",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Kim Hưng dịch.",
+      "summary": {
+        "youtube": "k70_jvVOcG0",
+        "text": "Video tìm hiểu cách Uncharted 3, The Last of Us và Mirror's Edge dẫn người chơi qua môi trường mà không cần la bàn hay điểm đánh dấu vụng về.\n- **Bố cục và khung hình:** dùng khung kiến trúc, đường dẫn hướng và tương phản thị giác (minh hoạ bằng tranh vẽ và cảnh mái nhà) để hướng sự chú ý của người chơi (0:23).\n- **Ánh sáng và chuyển động:** nguồn sáng và vật chuyển động trong cảnh kéo mắt về mục tiêu hoặc con đường phía trước (2:00).\n- **Gợi ý tương tác và camera:** gờ leo được, dấu hiệu đường đi và góc máy làm rõ người chơi có thể đi đâu tiếp (3:51).\n- **Màu sắc và cột mốc:** điểm nhấn màu (như sắc đỏ trong Mirror's Edge) và những cột mốc nổi bật ở xa, khái niệm \"weenie\" mượn từ thiết kế công viên giải trí, giúp người chơi định hướng (4:19)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "shovel-knight-and-nailing-nostalgia",
+      "kind": "video",
+      "title": "Shovel Knight and Nailing Nostalgia",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2016",
+      "duration": "khoảng 9 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=rHhX5GtWNr8",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=rHhX5GtWNr8",
+        "path": "assets/thumbs/shovel-knight-and-nailing-nostalgia.jpg"
+      },
+      "note": "Shovel Knight gợi lại game NES 8-bit mà không lặp lại những điểm khó chịu của chúng: pha trộn nhiều nguồn, hiện đại hoá thiết kế và vẽ lại ký ức hơn là phần cứng.",
+      "vi_title": "Shovel Knight và thiết kế game hoài cổ",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Hùng Vũ dịch.",
+      "summary": {
+        "youtube": "rHhX5GtWNr8",
+        "text": "Video tìm hiểu cách Shovel Knight gợi lại nỗi hoài niệm game NES 8-bit mà tránh được cái bẫy của các game hồi sinh phong cách cổ (0:04). Mark Brown chỉ ra game pha trộn cơ chế và phong cách từ nhiều game NES như Mega Man, Ninja Gaiden, DuckTales, Castlevania, Super Mario Bros. 3 và Zelda II thay vì sao chép một game kinh điển duy nhất (0:59).\n- **Giữ điểm mạnh, bỏ điểm yếu:** giữ thiết kế cổ điển tốt như cơ chế tập trung, màn chơi dạy qua việc chơi, vào game nhanh; bỏ giới hạn mạng kiểu arcade khắc nghiệt, chết oan vì bị đẩy lùi và lỗi băng game (2:41).\n- **Hiện đại hoá thiết kế:** mượn ý tưởng như quay lại chỗ chết để nhặt tiền kiểu Dark Souls, đập điểm lưu để đổi rủi ro lấy phần thưởng, và cho Shield Knight vai trò lớn hơn (3:42).\n- **Hình ảnh và âm thanh qua lăng kính hoài niệm:** thay vì bám giới hạn phần cứng NES, game dùng màn hình rộng, cuộn nhiều lớp, nhiều sprite và màu hơn, thêm kênh âm thanh lấy cảm hứng từ chip VRC6 của Famicom, để giống ký ức lý tưởng hoá của ta về game cổ (4:49).\n- **So với các game hoài cổ khác:** so sánh với Mighty Gunvolt, Hyper Light Drifter và Mighty No. 9 để cho thấy lấy từ nhiều nguồn và sửa những điểm khó chịu giúp nỗi hoài niệm thành công (6:46)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-witness-documentary",
+      "kind": "video",
+      "title": "The Witness Documentary",
+      "authors": [
+        "Noclip"
+      ],
+      "year": "2017",
+      "duration": "khoảng 48 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=YdSdvIRkkDY",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=YdSdvIRkkDY",
+        "path": "assets/thumbs/the-witness-documentary.jpg"
+      },
+      "note": "Phim tài liệu theo chân Jonathan Blow từ thời học lập trình trên máy tính gia đình đến sáu năm rưỡi làm The Witness, hòn đảo của những câu đố không lời.",
+      "vi_title": "Phim tài liệu The Witness",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc.",
+      "summary": {
+        "youtube": "YdSdvIRkkDY",
+        "text": "Phim tài liệu của Noclip theo chân nhà thiết kế Jonathan Blow từ những ngày đầu chơi game, lập trình đến khi làm The Witness (2:12).\n- **Thời thơ ấu và đại học:** Blow kể về game arcade, máy Atari 2600, học BASIC và hợp ngữ trên máy tính gia đình như VIC-20 và TRS-80 Color Computer (3:02), học song ngành khoa học máy tính và sáng tác văn chương ở UC Berkeley rồi bỏ học (6:41).\n- **Sự nghiệp và những ý tưởng thiết kế đầu tiên:** sau khi chuyển Doom và Doom 2 sang một thiết bị set-top box và điều hành một công ty game trực tuyến ngắn ngủi, Blow làm hợp đồng cho nhiều studio và tổ chức Experimental Gameplay Workshop (8:43). Ông kể một ý tưởng game vẽ phép thuật bị bỏ dở đã biến thành, sau Braid, một ý tưởng tối giản: vẽ một đường thẳng và trải nghiệm khoảnh khắc vỡ lẽ (17:59).\n- **Thiết kế The Witness:** Blow và studio Thekla mất sáu năm rưỡi để xây một hòn đảo đầy câu đố không lời, gắn với môi trường, không có hướng dẫn (24:13). Ông nói về việc thiết kế không gian yên tĩnh, thoáng, khám phá phi tuyến và các lớp bí mật (28:19).\n- **Thành công, triết lý và dự án tương lai:** dù rủi ro tài chính và phải vay nợ để làm xong The Witness, thành công của game giúp Thekla tiếp tục làm game (41:42). Blow nói về việc theo đuổi hiểu biết sâu hơn qua thiết kế game và hé lộ dự án sắp tới (42:48)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "downwells-dual-purpose-design",
+      "kind": "video",
+      "title": "Downwell's Dual Purpose Design",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2016",
+      "duration": "khoảng 6 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=i5C1Uj7jJCg",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=i5C1Uj7jJCg",
+        "path": "assets/thumbs/downwells-dual-purpose-design.jpg"
+      },
+      "note": "Trong Downwell gần như mọi cơ chế đều làm hai việc cùng lúc, như đôi giày súng vừa để bắn vừa để giảm tốc rơi. Thiết kế đa dụng cho chiều sâu với rất ít thành phần.",
+      "vi_title": "Thiết kế mục tiêu kép trong Downwell",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Hùng Vũ dịch.",
+      "summary": {
+        "youtube": "i5C1Uj7jJCg",
+        "text": "Mark Brown giải thích vì sao Downwell, game roguelike của Ojiro Fumoto (0:18), được thiết kế tinh gọn: gần như mọi cơ chế đều phục vụ nhiều mục đích cùng lúc (0:31).\n- **Điều khiển và giày súng:** một nút nhảy duy nhất cũng bắn giày súng khi đang trên không (1:04), vừa giết địch, phá khối, làm chậm tốc độ rơi vừa giúp điều chỉnh vị trí giữa không trung (1:12).\n- **Kẻ địch và tiếp đất:** dẫm lên địch nạp lại giày súng và tích chuỗi combo để nhận thưởng (1:30); tiếp đất cũng nạp đạn nhưng kết thúc combo (1:44).\n- **Ngọc và phòng phụ:** ngọc dùng để mua hàng, mở chế độ và phong cách hình ảnh, nhặt nhanh thì vào trạng thái Gem High cho đạn mạnh hơn (1:52); phòng phụ cho chỗ nghỉ, ngọc hoặc súng (2:14).\n- **Vật phẩm, phong cách chơi và thẩm mỹ:** nhặt súng tăng sức chứa đạn hoặc máu, khi đầy thì tăng máu tối đa (2:26); các phong cách như Boulder Style hay Arm Spin Style tạo đánh đổi (2:43); bảng màu đỏ đen giúp đọc nhanh (2:58).\n- **Chiều sâu với ít thành phần:** gộp chức năng giúp điều khiển và hệ thống gọn gàng, không cần nút hay vật phẩm riêng cho từng hành động (3:17).\n- **Nhịp độ, độ khó và đánh đổi:** cơ chế thúc đẩy lối chơi nhanh, mạo hiểm; combo vừa là độ khó tự đặt vừa là cách luyện tập như Spelunky (3:47); người chơi phải chọn những đánh đổi khó, như lấy súng rủi ro để có máu (4:53)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "vi",
+      "source_name": "vutrihung.com (video Facebook kèm ghi chú)",
+      "slug": "video-game-de-lam-gi",
+      "kind": "bai-noi",
+      "title": "Livestream Talk: Video Game để làm gì?",
+      "authors": [
+        "Vũ Trí Hùng (Hùng Vũ)"
+      ],
+      "year": "2018",
+      "shelf": "nghien-cuu",
+      "source_url": "https://www.vutrihung.com/blog/livestream-talk-video-game-de-lam-gi/",
+      "venue": "Livestream trên Facebook, tháng 1/2018",
+      "note": "Buổi nói chuyện trực tuyến của Hùng Vũ về câu hỏi game để làm gì: game có giá trị gì với người chơi, với người làm, và với xã hội. Bài nói bằng tiếng Việt."
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-design-of-dead-space-1",
+      "kind": "video",
+      "title": "The Design of Dead Space - Part 1",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2017",
+      "duration": "khoảng 12 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=m5A0qttazXo",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=m5A0qttazXo",
+        "path": "assets/thumbs/the-design-of-dead-space-1.jpg"
+      },
+      "note": "Dead Space tạo nỗi sợ bằng hệ thống: chặt chân tay quái, tài nguyên khan hiếm, không trọng lực và âm thanh, trong thế giằng co giữa hành động và kinh dị sinh tồn.",
+      "vi_title": "Thiết kế của Dead Space, phần 1",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Kim Hưng dịch.",
+      "summary": {
+        "youtube": "m5A0qttazXo",
+        "text": "Cuối những năm 2000, Electronic Arts chuyển hướng khỏi game phần tiếp theo, game thể thao và game chuyển thể phim để ra mắt các thương hiệu mới, trong đó có Dead Space (2008) của EA Redwood Shores (0:00). Video xem Dead Space mượn sự căng thẳng của Resident Evil 4 ra sao, và cân bằng giữa hành động với kinh dị sinh tồn thế nào (1:03).\n- **Ảnh hưởng và những thay đổi cốt lõi:** trên con tàu Ishimura đầy Necromorph, Isaac Clarke vừa di chuyển vừa ngắm được, khác Leon trong Resident Evil 4, nhưng không có cú quay người nhanh; game đề cao việc chặt chân tay quái thay vì bắn vào thân hay đầu (1:47).\n- **Kẻ địch, chiến đấu và môi trường:** nhiều loại Necromorph khác nhau buộc người chơi chọn mục tiêu ưu tiên, khống chế đám đông bằng stasis và bộ bốn vũ khí, thích nghi với phòng tối, vùng không trọng lực và vùng thiếu dưỡng khí (3:17).\n- **Hù doạ, âm thanh và nhịp độ:** tài nguyên khan hiếm, quay lại khu cũ, những pha doạ hụt, lỗ thông gió và âm thanh rợn người tạo cảm giác bất an; dù vậy các nhiệm vụ đi lấy đồ lặp lại và những khu vực trông giống nhau làm nhịp game chậm lại (5:03).\n- **Hành động hay kinh dị sinh tồn:** các phân đoạn như đi bộ ngoài thân tàu, bắn thiên thạch hay con Hunter tự hồi sinh đẩy căng thẳng lên cao, còn nút chức năng riêng và điểm lưu làm dịu bớt những giới hạn khắc nghiệt của thể loại; cuộc giằng co này tiếp tục ở Dead Space 2 (9:23)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-design-of-dead-space-2",
+      "kind": "video",
+      "title": "The Design of Dead Space - Part 2",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2017",
+      "duration": "khoảng 12 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=A1x6Jy2CYNo",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=A1x6Jy2CYNo",
+        "path": "assets/thumbs/the-design-of-dead-space-2.jpg"
+      },
+      "note": "Dead Space 2 chuyển nhịp sang tàu lượn hành động: nhanh hơn, nhiều kẻ địch hơn, Isaac có giọng nói, đổi nỗi sợ âm ỉ lấy những pha giật mình.",
+      "vi_title": "Thiết kế của Dead Space, phần 2",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Kim Hưng dịch.",
+      "summary": {
+        "youtube": "A1x6Jy2CYNo",
+        "text": "Video phân tích cách Visceral Games kéo Dead Space 2 từ kinh dị sinh tồn sang hành động, sau khi Dead Space và Mirror's Edge không đạt kỳ vọng doanh số của EA (0:08).\n- **Nhịp độ như tàu lượn:** Dead Space 2 đi nhanh qua các phân đoạn tuyến tính, chiến đấu, trò chơi phụ và khu không trọng lực, gần như không có lúc nghỉ, đổi nỗi sợ âm ỉ lấy những pha giật mình (0:53).\n- **Chiến đấu thiên về hành động:** Isaac di chuyển nhanh hơn, camera nhạy hơn, đánh nhau với nhiều kẻ địch hung hãn hơn như bầy Pack hay Stalker, và hiếm khi thiếu đạn hay power node (2:37).\n- **Cốt truyện, giọng nói và bối cảnh:** phần hai mở rộng bối cảnh (có cả một trường học và con tàu Ishimura), cho Isaac lên tiếng, và nghiêng về kể lore lộ liễu, máu me nhiều hơn là căng thẳng ngầm (6:51).\n- **Thương hiệu thay đổi:** video so sánh bước chuyển này với phim Aliens và đặt câu hỏi một series đổi được đến đâu trước khi mất bản sắc ban đầu (9:39)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-design-of-dead-space-3",
+      "kind": "video",
+      "title": "The Design of Dead Space - Part 3",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2017",
+      "duration": "khoảng 14 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=edcBLDNR2Ig",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=edcBLDNR2Ig",
+        "path": "assets/thumbs/the-design-of-dead-space-3.jpg"
+      },
+      "note": "Dead Space 3 chạy theo số đông với cơ chế nấp, chế tạo vũ khí và chơi đôi, và cái giá của việc đánh mất bản sắc kinh dị.",
+      "vi_title": "Thiết kế của Dead Space, phần 3",
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Kim Hưng dịch.",
+      "summary": {
+        "youtube": "edcBLDNR2Ig",
+        "text": "Phần cuối của loạt video: Mark Brown phân tích cách Dead Space 3 rời xa kinh dị sinh tồn để thành game bắn súng nặng hành động, nhằm hướng tới lượng người chơi rộng hơn (0:07).\n- **Lối chơi chuyển sang hành động:** Dead Space 3 thêm kẻ địch là người, cơ chế nấp, lộn tránh, tâm ngắm giữa màn hình, đạn dùng chung và chế tạo vũ khí tuỳ biến, khiến việc quản lý tài nguyên và sự căng thẳng mờ nhạt đi nhiều (1:01).\n- **Kinh dị và chơi đôi:** những kẻ địch như feeder hay regenerator bớt đáng sợ khi người chơi được vũ trang tận răng; chế độ chơi hai người với John Carver càng làm giảm độ đáng sợ, lại sinh ra những điểm vụng về ở cảnh cắt và môi trường (3:20).\n- **Nhịp độ, cốt truyện và chút kinh dị còn sót:** quay lại khu cũ và nhiệm vụ phụ gợi nhớ phần một, nhưng phòng ốc lặp lại và cốt truyện rối làm hỏng nhịp game; riêng đoạn bão tuyết trên hành tinh băng cho thấy thoáng qua chất kinh dị sinh tồn cổ điển (5:44).\n- **Sức ép kinh doanh và hậu quả:** vì chạy theo chỉ tiêu doanh số của EA hơn là lựa chọn sáng tạo, nỗ lực phục vụ số đông phản tác dụng: đánh giá trái chiều, doanh số thấp, series ngủ yên khi Visceral Games chuyển sang dự án khác (10:10)."
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-design-of-dead-space",
+      "kind": "video",
+      "title": "The Design of Dead Space",
+      "vi_title": "Thiết kế của Dead Space",
+      "authors": [
+        "Mark Brown (Game Maker's Toolkit)"
+      ],
+      "year": "2017",
+      "duration": "khoảng 38 phút (3 video)",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=m5A0qttazXo",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=m5A0qttazXo",
+        "path": "assets/thumbs/the-design-of-dead-space.jpg"
+      },
+      "cc_vi": true,
+      "cc_note": "Phụ đề tiếng Việt có sẵn trên video gốc, do Kim Hưng dịch.",
+      "note": "Loạt ba video của Game Maker's Toolkit theo dấu series Dead Space từ kinh dị sinh tồn sang game bắn súng hành động, và những gì mất đi trên đường.",
+      "series": {
+        "label": "Loạt video",
+        "parts": [
+          "the-design-of-dead-space-1",
+          "the-design-of-dead-space-2",
+          "the-design-of-dead-space-3"
+        ]
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "vi",
+      "source_name": "vutrihung.com",
+      "slug": "tong-quan-ve-pixel-art",
+      "kind": "bai-viet",
+      "title": "Tổng quan về Pixel Art",
+      "authors": [
+        "Vũ Trí Hùng (Hùng Vũ)"
+      ],
+      "year": "2019",
+      "shelf": "lien-nganh",
+      "source_url": "https://www.vutrihung.com/blog/tong-quan-ve-pixel-art/",
+      "note": "Mở đầu loạt bài: pixel art đến từ đâu, vì sao nó vẫn sống trong thời đại đồ hoạ hiện đại, và tương lai của nó.",
+      "thumb": {
+        "url": "https://www.vutrihung.com/og/tong-quan-ve-pixel-art.jpg",
+        "source_name": "vutrihung.com",
+        "source_url": "https://www.vutrihung.com/blog/tong-quan-ve-pixel-art/"
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "vi",
+      "source_name": "vutrihung.com",
+      "slug": "dinh-hinh-pixel-art",
+      "kind": "bai-viet",
+      "title": "Định hình Pixel Art",
+      "authors": [
+        "Vũ Trí Hùng (Hùng Vũ)"
+      ],
+      "year": "2019",
+      "shelf": "lien-nganh",
+      "source_url": "https://www.vutrihung.com/blog/dinh-hinh-pixel-art/",
+      "note": "Không phải thứ gì làm từ pixel cũng là pixel art: định nghĩa, cách phân biệt và những lỗi thường gặp của hoạ sĩ mới.",
+      "thumb": {
+        "url": "https://www.vutrihung.com/og/dinh-hinh-pixel-art.jpg",
+        "source_name": "vutrihung.com",
+        "source_url": "https://www.vutrihung.com/blog/dinh-hinh-pixel-art/"
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "vi",
+      "source_name": "vutrihung.com",
+      "slug": "cac-ky-thuat-pixel-art-co-ban",
+      "kind": "bai-viet",
+      "title": "Các kỹ thuật Pixel Art cơ bản",
+      "authors": [
+        "Vũ Trí Hùng (Hùng Vũ)"
+      ],
+      "year": "2023",
+      "shelf": "lien-nganh",
+      "source_url": "https://www.vutrihung.com/blog/cac-ky-thuat-pixel-art-co-ban/",
+      "note": "Các kỹ thuật nền tảng mà hoạ sĩ pixel art tập sự cần nắm: nét, khối, khử răng cưa và những thói quen nên tránh.",
+      "thumb": {
+        "url": "https://www.vutrihung.com/og/cac-ky-thuat-pixel-art-co-ban.jpg",
+        "source_name": "vutrihung.com",
+        "source_url": "https://www.vutrihung.com/blog/cac-ky-thuat-pixel-art-co-ban/"
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "vi",
+      "source_name": "vutrihung.com",
+      "slug": "cac-ky-thuat-pixel-art-co-ban-mau-sac",
+      "kind": "bai-viet",
+      "title": "Các kỹ thuật Pixel Art cơ bản: màu sắc",
+      "authors": [
+        "Vũ Trí Hùng (Hùng Vũ)"
+      ],
+      "year": "2023",
+      "shelf": "lien-nganh",
+      "source_url": "https://www.vutrihung.com/blog/cac-ky-thuat-pixel-art-co-ban-mau-sac/",
+      "note": "Màu sắc quan trọng hơn nét trong pixel art: cách dựng bảng màu, thang màu và dùng màu để tạo khối, không gian.",
+      "thumb": {
+        "url": "https://www.vutrihung.com/og/cac-ky-thuat-pixel-art-co-ban-mau-sac.jpg",
+        "source_name": "vutrihung.com",
+        "source_url": "https://www.vutrihung.com/blog/cac-ky-thuat-pixel-art-co-ban-mau-sac/"
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "vi",
+      "source_name": "vutrihung.com",
+      "slug": "cac-ky-thuat-pixel-art-bo-sung-graphics-gale",
+      "kind": "bai-viet",
+      "title": "Các kỹ thuật Pixel Art bổ sung: Graphics Gale",
+      "authors": [
+        "Vũ Trí Hùng (Hùng Vũ)"
+      ],
+      "year": "2023",
+      "shelf": "lien-nganh",
+      "source_url": "https://www.vutrihung.com/blog/cac-ky-thuat-pixel-art-bo-sung-graphics-gale/",
+      "note": "Vì sao Graphics Gale hợp với quy trình làm pixel art, và những thiết lập, mẹo dùng nên biết.",
+      "thumb": {
+        "url": "https://www.vutrihung.com/og/cac-ky-thuat-pixel-art-bo-sung-graphics-gale.jpg",
+        "source_name": "vutrihung.com",
+        "source_url": "https://www.vutrihung.com/blog/cac-ky-thuat-pixel-art-bo-sung-graphics-gale/"
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "vi",
+      "source_name": "vutrihung.com",
+      "slug": "mot-cuoc-tranh-luan-ve-pixel-art",
+      "kind": "bai-viet",
+      "title": "Một cuộc tranh luận về Pixel Art",
+      "authors": [
+        "Vũ Trí Hùng (Hùng Vũ)"
+      ],
+      "year": "2026",
+      "shelf": "lien-nganh",
+      "source_url": "https://www.vutrihung.com/blog/mot-cuoc-tranh-luan-ve-pixel-art/",
+      "note": "Bài đọc thêm: khi giới hạn phần cứng không còn, giới pixel art tranh luận sự thuần tuý nằm ở quá trình hay ở kết quả.",
+      "thumb": {
+        "url": "https://www.vutrihung.com/og/mot-cuoc-tranh-luan-ve-pixel-art.jpg",
+        "source_name": "vutrihung.com",
+        "source_url": "https://www.vutrihung.com/blog/mot-cuoc-tranh-luan-ve-pixel-art/"
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "vi",
+      "source_name": "vutrihung.com",
+      "slug": "loat-bai-pixel-art",
+      "kind": "bai-viet",
+      "title": "Loạt bài Pixel Art",
+      "authors": [
+        "Vũ Trí Hùng (Hùng Vũ)"
+      ],
+      "year": "2019–2026",
+      "shelf": "lien-nganh",
+      "source_url": "https://www.vutrihung.com/blog/?topic=Pixel+Art",
+      "thumb": {
+        "url": "https://www.vutrihung.com/og/tong-quan-ve-pixel-art.jpg",
+        "source_name": "vutrihung.com",
+        "source_url": "https://www.vutrihung.com/blog/tong-quan-ve-pixel-art/"
+      },
+      "note": "Loạt bài viết tiếng Việt về pixel art, từ lịch sử, định nghĩa đến kỹ thuật nét, màu và công cụ, viết bởi một người từng làm hoạ sĩ pixel art chuyên nghiệp.",
+      "series": {
+        "label": "Loạt bài",
+        "parts": [
+          "tong-quan-ve-pixel-art",
+          "dinh-hinh-pixel-art",
+          "cac-ky-thuat-pixel-art-co-ban",
+          "cac-ky-thuat-pixel-art-co-ban-mau-sac",
+          "cac-ky-thuat-pixel-art-bo-sung-graphics-gale",
+          "mot-cuoc-tranh-luan-ve-pixel-art"
+        ]
+      }
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-compass-1",
+      "kind": "video",
+      "title": "The Compass: 1. Overall Game Design",
+      "authors": [
+        "Matthew VanDevander"
+      ],
+      "year": "2026",
+      "duration": "khoảng 1 giờ 12 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=85mAmP4k1Co",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=85mAmP4k1Co",
+        "path": "assets/thumbs/the-compass-1.jpg"
+      },
+      "note": "Triết lý thiết kế, cách tạo chiều sâu từ ít luật, xử lý bản mẫu, playtest và nhịp độ của cả game.",
+      "vi_title": "The Compass, phần 1: Thiết kế tổng thể",
+      "cc_vi": true
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-compass-2",
+      "kind": "video",
+      "title": "The Compass: Part 1 Q&A",
+      "authors": [
+        "Matthew VanDevander"
+      ],
+      "year": "2026",
+      "duration": "khoảng 1 giờ 02 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=2x8PicJ_atk",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=2x8PicJ_atk",
+        "path": "assets/thumbs/the-compass-2.jpg"
+      },
+      "note": "Matthew VanDevander cùng Jonathan Blow trả lời câu hỏi về demake, phạm vi, playtest, sinh thủ tục và câu chuyện ra đời của The Witness.",
+      "vi_title": "The Compass, hỏi đáp phần 1",
+      "summary": {
+        "youtube": "2x8PicJ_atk",
+        "text": "Buổi hỏi đáp cho phần 1 của The Compass, Matthew VanDevander trò chuyện cùng Jonathan Blow về làm bản mẫu, playtest và thiết kế câu đố (0:00).\n- **Demake và phạm vi:** hai người bàn về việc làm demake và giữ phạm vi nhỏ như nguồn ý tưởng và bài luyện tập, đồng thời cảnh báo việc sao chép cả những điểm nặng nề hay thiếu tia sáng sáng tạo (0:58).\n- **Thiết kế tốn công và playtest:** khuyên người mới tránh cơ chế quá tốn công sức ở giai đoạn đầu, và nhấn mạnh việc quan sát những nhóm playtest nhỏ, có ghi hình, thay vì dựa nặng vào số liệu đo đạc hay bỏ qua những lúc người chơi lặng lẽ loay hoay (6:48).\n- **Phát triển Taiji:** Matthew chia sẻ bài học từ Taiji: bỏ sự vướng víu của giao diện nhiều chế độ (điều Casey Muratori chỉ ra), tình cờ tìm ra ý tưởng câu đố như cây espalier, và để cơ chế tự sinh ra tương tác (13:25).\n- **Câu đố, sinh thủ tục và \"Metroid hoá\":** bàn về manh mối và khả năng tiếp cận trong game, vì sao câu đố làm tay thường hơn sinh thủ tục khi cần tiến trình thiết kế chặt, xử lý cơ chế ẩn, và tránh kiểu \"Metroid hoá\" vụng về hay khởi đầu chậm (39:40).\n- **Bàn về The Witness:** sau cảnh báo tiết lộ nội dung, Matthew giải thích The Witness lớn lên từ ý tưởng câu đố gắn với môi trường trong một bản mẫu về pháp sư, và vì sao cách làm đó rủi ro, đòi hỏi cao (44:59)."
+      },
+      "cc_vi": true
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-compass-3",
+      "kind": "video",
+      "title": "The Compass: 2. Puzzle Design",
+      "authors": [
+        "Matthew VanDevander"
+      ],
+      "year": "2026",
+      "duration": "khoảng 1 giờ 30 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=hrMHzERcmXE",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=hrMHzERcmXE",
+        "path": "assets/thumbs/the-compass-3.jpg"
+      },
+      "note": "Quy trình tạo và chắt lọc câu đố, mỗi câu một vỡ lẽ, những điều nên làm và những cái bẫy nên tránh.",
+      "vi_title": "The Compass, phần 2: Thiết kế câu đố",
+      "summary": {
+        "youtube": "hrMHzERcmXE",
+        "text": "Phần hai của The Compass: Matthew VanDevander trình bày các nguyên tắc, quy trình làm việc và những cái bẫy trong thiết kế game giải đố (0:00).\n- **Quy trình thiết kế:** tạo ý tưởng câu đố đi qua ba giai đoạn chồng lấn: thử nghiệm cơ chế, khám phá tương tác tự sinh, và chắt lọc câu đố bằng cách cắt bỏ thiết kế yếu, tinh chỉnh trình tự (0:34).\n- **Trọn vẹn hay bất ngờ:** nhà thiết kế nên vẽ ra toàn bộ không gian khả năng của cơ chế nhưng làm nổi bật những kết quả bất ngờ, thay vì đưa ra những bộ câu đố vét cạn, lặp lại (8:36).\n- **Nên làm, tập trung và một vỡ lẽ mỗi câu:** giữ mỗi câu đố xoay quanh một chủ đề và chỉ đưa vào một hiểu biết mới, trong vùng phát triển gần của người chơi (N+1) (10:26).\n- **Sự thật tự nhiên và thiết kế xuôi:** xây câu đố quanh những hệ quả tự nhiên của hệ thống thay vì luật tuỳ tiện, và dùng cách thiết kế xuôi để chồng ràng buộc nhằm diễn đạt một ý (17:10).\n- **Phản hồi, lời giải và Gestalt:** dùng các yếu tố xác nhận và bác bỏ để dẫn lối suy luận, cho phép nhiều lời giải khi chúng phục vụ ý chính, cố ý đánh lạc hướng, và áp dụng nguyên lý Gestalt để hình ảnh rõ ràng (58:42).\n- **Không nên, rối mắt và độ khó lạc đề:** cắt bỏ nhiễu hình ảnh và cơ chế, độ khó lạc đề (bắt nhớ hay thao tác khó) và những mê cung vụn vặt (22:08).\n- **Không nên, ràng buộc quá tay hay tối giản quá đà:** tránh tôn sùng sự tối giản, màn chơi dễ đến mức đi như mộng du, ép một lời giải duy nhất mà mất sự rõ ràng, hay tạo tín hiệu xác nhận, bác bỏ giả làm mất lòng tin của người chơi (37:59)."
+      },
+      "cc_vi": true
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-compass-4",
+      "kind": "video",
+      "title": "The Compass: Part 2 Q&A",
+      "authors": [
+        "Matthew VanDevander"
+      ],
+      "year": "2026",
+      "duration": "khoảng 49 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=b_gUunGZw6I",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=b_gUunGZw6I",
+        "path": "assets/thumbs/the-compass-4.jpg"
+      },
+      "note": "Mười lăm câu hỏi về lời khuyên cho người mới, độ phức tạp, nhiễu, đánh lạc hướng, playtest và cơ chế di chuyển.",
+      "vi_title": "The Compass, hỏi đáp phần 2",
+      "summary": {
+        "youtube": "b_gUunGZw6I",
+        "text": "Buổi hỏi đáp cho phần 2 của The Compass: Matthew VanDevander, tác giả Taiji, trả lời 15 câu hỏi về lời khuyên cho người mới, độ phức tạp của câu đố, nhiễu, đánh lạc hướng, playtest và cơ chế di chuyển.\n- **Bắt đầu và phương pháp ma trận:** khuyên lao ngay vào làm bản mẫu và chấp nhận sai lầm ban đầu (0:09); cách tìm ý tưởng mới khi phương pháp ma trận cạn, như xác định trường hợp biên hay thêm cơ chế, với ví dụ Stephen's Sausage Roll (2:12).\n- **Bất ngờ, gu và sự gượng ép:** cảnh báo làm câu đố quá đơn giản đến mức bất ngờ xảy ra tình cờ, và gu cá nhân ảnh hưởng cách người chơi nhìn những thiết kế khác thường như Bunnies (4:39); cân bằng giữa khéo léo và gượng ép để phần thưởng lớn xứng với độ phức tạp (13:54).\n- **Nhiễu, tập trung và thiết kế màn:** bỏ độ khó lạc đề và nhiễu hình ảnh, như đơn giản hoá câu đố cây phản chiếu mặt nước trong Taiji, bàn về Can of Wormholes và Polarization (10:13); câu đố luyện tập so với câu đố vỡ lẽ, và câu đố con (23:13).\n- **Đánh lạc hướng, playtest và di chuyển:** dùng playtest để phát hiện mệt mỏi hay ngõ cụt, kể về một bản mẫu phần cuối của Taiji làm sáu tháng rồi bị lật ngược, phân biệt tín hiệu xác nhận, bác bỏ giả với thật (27:42); cuối cùng bàn về cách di chuyển theo hướng của Stephen's Sausage Roll và nhịp độ các câu đố đầu game (43:52)."
+      },
+      "cc_vi": true
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-compass-5",
+      "kind": "video",
+      "title": "The Compass: 3. Structuring and Presentation",
+      "authors": [
+        "Matthew VanDevander"
+      ],
+      "year": "2026",
+      "duration": "khoảng 1 giờ 21 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=ba8VduXpYgY",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=ba8VduXpYgY",
+        "path": "assets/thumbs/the-compass-5.jpg"
+      },
+      "note": "Tổ chức, gắn chủ đề, tạo nhịp và đóng khung để người chơi xây được mô hình tư duy rõ ràng.",
+      "vi_title": "The Compass, phần 3: Cấu trúc và cách trình bày",
+      "summary": {
+        "youtube": "ba8VduXpYgY",
+        "text": "Phần ba của The Compass: Matthew VanDevander bàn về cách tổ chức, gắn chủ đề, tạo nhịp và trình bày game giải đố để người chơi xây được mô hình tư duy rõ ràng và giữ hứng thú (0:00).\n- **Cấu trúc phân cấp và câu đố con:** game giải đố có thể chia từ từng câu đố thành chuỗi, tiểu khu và khu vực, và cả những câu đố con bên trong một thử thách (1:26).\n- **Tuyến tính và tổ chức không gian:** những ý phụ thuộc nhau hợp với chuỗi tuyến tính hoặc công cụ bán tuyến tính như trình tự gợi ý và cổng kiến thức; gom nhóm theo không gian giúp phản ánh cấu trúc bên dưới (9:26).\n- **Chủ đề và tránh nhiễu:** gắn chủ đề hình ảnh, âm thanh với cơ chế làm rõ quan hệ giữa chúng, còn nhiễu chủ đề (giao thoa không có chủ đề, những \"đảo keo dán\") làm chúng mờ đi (21:18).\n- **Nhịp độ và sự mệt mỏi:** tránh làm người chơi mệt vì danh sách câu đố choáng ngợp, thiếu đa dạng, âm thanh chói hay thử nghiệm bị phạt nặng; thay vào đó dùng đà, bất ngờ và những quãng nghỉ ngoài vùng flow (29:43).\n- **Đóng khung, mô-típ và thiết kế lặp:** mỗi câu đố đều định hình mô hình tư duy của người chơi qua cách đóng khung, nhãn chủ đề, mô-típ và sự lặp lại, được xây dần qua nhiều vòng chứ không thiết kế sẵn từ trên xuống (59:08)."
+      },
+      "cc_vi": true
+    },
+    {
+      "license": "Bản quyền thuộc tác giả",
+      "license_url": "",
+      "level": "C",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "lang": "en",
+      "source_name": "YouTube",
+      "slug": "the-compass-6",
+      "kind": "video",
+      "title": "The Compass: Part 3 Q&A",
+      "authors": [
+        "Matthew VanDevander"
+      ],
+      "year": "2026",
+      "duration": "khoảng 1 giờ 27 phút",
+      "shelf": "thiet-ke",
+      "source_url": "https://www.youtube.com/watch?v=toowvpIyJeE",
+      "thumb": {
+        "source_name": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=toowvpIyJeE",
+        "path": "assets/thumbs/the-compass-6.jpg"
+      },
+      "note": "Màn nhiều câu đố, cổng kiến thức, gợi ý, chủ đề, độ dài và những game \"tảng băng chìm\" như Tunic, Taiji.",
+      "vi_title": "The Compass, hỏi đáp phần 3",
+      "summary": {
+        "youtube": "toowvpIyJeE",
+        "text": "Matthew VanDevander mở đầu buổi hỏi đáp cho phần 3 của The Compass bằng một đính chính nhỏ về cách dùng từ \"bài tập\" và \"dạy\" khi bàn về The Witness (0:00), rồi trả lời câu hỏi của cộng đồng.\n- **Màn nhiều câu đố:** gom các câu đố liên quan vào màn lớn giúp tăng liên kết và tạo dòng chảy, miễn là có tách biệt không gian hoặc tiến trình một chiều để tránh rối, như Braid và Order of the Sinking Star (2:18).\n- **Cổng kiến thức và gợi ý:** không báo lỗi ở câu đố bị chặn bởi kiến thức để khỏi làm lộ phần hướng dẫn về sau (5:06); hệ thống gợi ý tích hợp có những đánh đổi về nhịp độ và độ rõ ràng (11:08).\n- **Tổ chức và ghi chú câu đố:** gom nhóm theo không gian trong bản mẫu và hệ thống chú thích giúp theo dõi ý đồ và sự lặp lại của câu đố trong quá trình làm hoặc giữa các thành viên (21:03).\n- **Chủ đề và câu chuyện:** chủ đề hình ảnh nên khớp đúng mức chi tiết của cơ chế và củng cố ý cốt lõi, như sự cân bằng trong Taiji; câu chuyện hợp nhất khi minh hoạ chủ đề chứ không làm phân tâm (29:29).\n- **Độ dài và phạm vi:** phạm vi và nhịp độ tuỳ vào tầm nhìn thiết kế, giữ cơ chế tập trung thay vì nới rộng quá mức (35:41).\n- **Âm thanh, hoàn tác và câu đố sinh thủ tục:** lựa chọn âm thanh có chủ đích, hoàn tác đáng tin cậy và sinh thủ tục đều phải tôn trọng trải nghiệm cốt lõi của game (42:59).\n- **Kỳ vọng và game \"tảng băng chìm\":** Tunic và Taiji có chiều sâu dựa trên bí mật, nhưng lối chơi cốt lõi phải đứng vững riêng và khớp kỳ vọng của người chơi (1:03:21); playtest nội dung ẩn khó vì mẫu nhỏ, và điều nhà thiết kế thấy hiển nhiên thường là tinh tế với người chơi (1:16:27)."
+      },
+      "cc_vi": true
     }
   ],
   "redirects": {

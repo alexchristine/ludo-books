@@ -210,6 +210,17 @@ Mọi mục video, bài nói đều có phần "Tóm tắt nội dung". Cách l�
 ```
 Dòng bắt đầu bằng `- ` thành gạch đầu dòng, `**chữ**` thành chữ đậm, mốc thời gian dạng `(m:ss)` hoặc `(h:mm:ss)` tự thành link nhảy tới đúng đoạn trong video. Thêm `"label"` nếu muốn đổi tiêu đề (ví dụ khoá học nhiều video chỉ tóm tắt phần 1).
 
+### Loạt bài, loạt video, khoá học nhiều phần
+Mỗi phần là một mục bình thường trong `data/books.json` (có trang riêng, tóm tắt riêng). Thêm một mục cha có trường `series`:
+```json
+"series": {"label": "Loạt video", "parts": ["slug-phan-1", "slug-phan-2", "slug-phan-3"]}
+```
+Thư viện chỉ hiện mục cha (thẻ có lớp giấy chồng và nhãn "3 phần"). Trang mục cha có mục lục các phần; trang từng phần có dòng "Phần i/N" và nút phần trước, phần sau. `label` có thể là "Loạt video", "Loạt bài", "Khoá học". Một phần chỉ được thuộc một loạt.
+
+### Video có phụ đề tiếng Việt
+- `"cc_vi": true`: video gốc trên YouTube có sẵn phụ đề tiếng Việt, trình phát bật sẵn. Thêm `"cc_note"` để ghi ai dịch (ví dụ "Phụ đề tiếng Việt có sẵn trên video gốc, do Kim Hưng dịch.").
+- `"vi_sub": {"url": "...", "by": "..."}`: bản có phụ đề tiếng Việt nằm ở nơi khác (ví dụ bài trên vutrihung.com). Trang hiện nút "Xem bản phụ đề tiếng Việt". Trình phát trên Ludo Lab vẫn là video gốc.
+
 ### Nhãn (tag) trên thẻ
 - Mức A hiện "Public Domain"; mức B chỉ hiện tên giấy phép (ví dụ "CC BY-NC 4.0"); mức C "Miễn phí tại nguồn"; mức D "Giới thiệu"; mức E "Tác giả cho phép".
 - "Tiếng Việt" cho mọi mục đọc được bằng tiếng Việt; thêm "Bài dịch" nếu là bản dịch (có `vi_translation`). Trường `license` nên ngắn; điều kiện riêng ghi vào `exceptions`.

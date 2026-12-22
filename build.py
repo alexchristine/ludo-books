@@ -37,7 +37,7 @@ def author_of(name):
 def works_of(a):
     """Các mục có tác giả này, kèm vai trò; thêm các mục trong 'also'."""
     out = []
-    for b in BOOKS:
+    for b in LISTED:
         for n in b["authors"]:
             x, role = author_of(n)
             if x is a:
@@ -53,6 +53,17 @@ KINDS = {"sach": ("Sách", "cuốn sách", "Đọc", "sach"), "bai-viet": ("Bài
 for _b in BOOKS:
     _b.setdefault("kind", "sach")
 kind = lambda b: KINDS[b["kind"]]
+# Loạt (series, khoá học nhiều video, chuỗi bài): mục cha có "series": {"label", "parts": [slug...]}.
+# Thư viện chỉ hiện mục cha; từng phần vẫn có trang riêng, nối với nhau bằng mục lục loạt và nút phần trước, phần sau.
+PARENT = {}
+for _b in BOOKS:
+    for _i, _sl in enumerate(_b.get("series", {}).get("parts", []), 1):
+        PARENT[_sl] = (_b, _i)
+LISTED = [b for b in BOOKS if b["slug"] not in PARENT]
+def parts_of(b):
+    return [by_slug(x) for x in b.get("series", {}).get("parts", [])]
+def vi_any(b):
+    return b["lang"] == "vi" or bool(b.get("vi_translation")) or bool(b.get("cc_vi")) or bool(b.get("vi_sub"))
 url = lambda b: f'{kind(b)[3]}/{b["slug"]}.html'
 noun = lambda b: "cuốn sách" if b["kind"] == "sach" else "tư liệu"
 LEVEL_NAME = {"A": "Phạm vi công cộng", "B1": "Giấy phép mở, dịch được", "B2": "Giấy phép mở, giữ nguyên bản", "C": "Miễn phí tại nguồn", "D": "Giới thiệu", "E": "Tác giả cho phép"}
@@ -87,6 +98,7 @@ def discord_line(b):
 
 
 def yt_embed(b):
+    if b.get("series"): return ""
     """Nhúng trình phát YouTube (youtube-nocookie) cho video và bài nói có bản trên YouTube."""
     if b.get("kind") not in ("video", "bai-noi"): return ""
     blob = json.dumps(b, ensure_ascii=False)
@@ -105,7 +117,8 @@ def yt_embed(b):
     return (f'<div class="ytwrap"><iframe id="yt" data-cc="{cc}" src="{src}" title="{e(b["title"])}" loading="lazy" '
             'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
             'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
-            + ('<p class="ytnote">Phụ đề tiếng Việt do Ludo School dịch, đăng trên kênh của tác giả với sự cho phép. ' if b.get("cc_vi") and b.get("lang") != "vi" else
+            + (f'<p class="ytnote">{e(b["cc_note"])} ' if b.get("cc_note") and b.get("lang") != "vi" else
+               '<p class="ytnote">Phụ đề tiếng Việt do Ludo School dịch, đăng trên kênh của tác giả với sự cho phép. ' if b.get("cc_vi") and b.get("lang") != "vi" else
                '<p class="ytnote">Phụ đề bật sẵn theo ngôn ngữ của video, phần lớn do YouTube tạo tự động nên có thể sai ở tên riêng và thuật ngữ. ') +
             'Tắt hoặc đổi phụ đề ở nút CC và biểu tượng bánh răng của trình phát.</p>'
             """<script>(function(){var f=document.getElementById('yt'),p=null;
@@ -215,6 +228,12 @@ def validate():
                 errs.append(f"«{name}»: không thấy file {f.get('path')} trong repo")
             elif (ROOT / f["path"]).stat().st_size > 95 * 1024 * 1024:
                 errs.append(f"«{name}»: file {f['path']} lớn hơn 95 MB, GitHub không nhận")
+    slugs = {b.get("slug") for b in BOOKS}
+    for b in BOOKS:
+        for x in b.get("series", {}).get("parts", []):
+            if x not in slugs: errs.append(f'{b["slug"]}: phần "{x}" của loạt không có trong books.json')
+    if len(PARENT) != sum(len(b.get("series", {}).get("parts", [])) for b in BOOKS):
+        errs.append("có phần thuộc hai loạt cùng lúc")
     if errs:
         print("Dữ liệu có lỗi, chưa build:")
         for x in errs:
@@ -333,8 +352,10 @@ def media_tile(b, prefix="", big=False):
     big = " big" if big else ""
     if thumb_src(b):
         play = '<span class="play" aria-hidden="true"></span>' if b["kind"] in ("video", "bai-noi") else ""
-        return (f'<div class="tile{big}"><div class="ti"><img src="{e(thumb_src(b, prefix))}" alt="" loading="lazy">{play}</div>'
-                f'<div class="tt"><span class="sk">{e(kind(b)[0])}</span><b>{e(b["title"])}</b><span class="sm">{e(meta_line(b))}</span></div></div>')
+        if b.get("series"): play += f'<span class="np">{len(b["series"]["parts"])} phần</span>'
+        stack = " stack" if b.get("series") else ""
+        return (f'<div class="tile{big}{stack}"><div class="ti"><img src="{e(thumb_src(b, prefix))}" alt="" loading="lazy">{play}</div>'
+                f'<div class="tt"><span class="sk">{e(b["series"]["label"] if b.get("series") else kind(b)[0])}</span><b>{e(b["title"])}</b><span class="sm">{e(meta_line(b))}</span></div></div>')
     if b["kind"] in ("video", "bai-noi"):
         return (f'<div class="screen{big}" style="--c:var(--s-{b["shelf"]})"><span class="play" aria-hidden="true"></span>'
                 f'<span class="sk">{e(kind(b)[0])}</span><b>{e(b["title"])}</b><span class="sm">{e(meta_line(b))}</span></div>')
@@ -360,8 +381,9 @@ def card(b, prefix=""):
 
 def row(b, prefix=""):
     meta = authors_html(b, prefix) + (f", {e(b['year'])}" if b["year"] else "")
-    vi = b["lang"] == "vi" or bool(b.get("vi_translation")) or bool(b.get("cc_vi"))   # cc_vi: video tiếng nước ngoài có phụ đề tiếng Việt
+    vi = vi_any(b)   # cc_vi: phụ đề tiếng Việt trên video gốc; vi_sub: bản có phụ đề tiếng Việt ở nơi khác
     tags = [] if b["kind"] == "sach" else [f'<span class="tag kd">{e(kind(b)[0])}</span>']
+    if b.get("series"): tags.append(f'<span class="tag sr">{e(b["series"]["label"])} · {len(b["series"]["parts"])} phần</span>')
     if b["level"] in TAG_NAME:
         tags.append(f'<span class="tag lv lv-{b["level"]}">{TAG_NAME[b["level"]]}</span>')
     else:   # mức B: chỉ tên giấy phép
@@ -369,11 +391,13 @@ def row(b, prefix=""):
     tags.append(f'<span class="tag">{"Tiếng Việt" if vi else "Tiếng Anh"}</span>')
     if b.get("vi_translation"):
         tags.append('<span class="tag">Bài dịch</span>')
-    elif b.get("cc_vi") and b["lang"] != "vi":
+    elif (b.get("cc_vi") or b.get("vi_sub")) and b["lang"] != "vi":
         tags.append('<span class="tag">Phụ đề Việt</span>')
     elif b["translatable"] and not vi:
         tags.append('<span class="tag">Dịch được</span>')
-    if hosted(b):
+    if b.get("series"):
+        acts = f'<a href="{prefix}{url(b)}">{kind(b)[2]} cả loạt</a>'
+    elif hosted(b):
         f = b["files"][0]
         acts = f'<a href="{prefix}doc.html?b={b["slug"]}">Đọc ngay</a><a href="{prefix}{f["path"]}" download>Tải {f["type"].upper()}</a>'
     elif b["level"] == "D":
@@ -381,26 +405,26 @@ def row(b, prefix=""):
     else:
         acts = f'<a href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại nguồn</a>'
         if gt_url(b): acts += f'<a href="{e(gt_url(b))}" rel="noopener" title="Bản dịch máy của Kagi Translate">Đọc bản dịch máy</a>'
-    return (f'<div class="row" data-slug="{b["slug"]}" data-kind="{b["kind"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if b.get("vi_translation") or b.get("cc_vi") else b["lang"]}" '
-            f'data-q="{e((b["title"] + " " + b.get("orig_title", "") + " " + authors(b) + " " + b["note"]).lower())}">'
+    return (f'<div class="row" data-slug="{b["slug"]}" data-kind="{b["kind"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if vi else b["lang"]}" '
+            f'data-q="{e((b["title"] + " " + b.get("orig_title", "") + " " + authors(b) + " " + b["note"] + " " + " ".join(p["title"] + " " + p.get("orig_title", "") for p in parts_of(b))).lower())}">'
             f'<a class="thumb" href="{prefix}{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, prefix, "fc sm") if b["kind"] == "sach" else ('<img class="mt im" src="' + e(thumb_src(b, prefix)) + '" alt="" loading="lazy">' if thumb_src(b, prefix) else '<span class="mt k-' + b["kind"] + '" style="--c:var(--s-' + b["shelf"] + ')"></span>')}</a>'
             f'<div><h3><a href="{prefix}{url(b)}">{e(b["title"])}</a></h3><div class="meta">{meta}</div></div>'
             f'<div class="acts">{acts}</div><div class="tags">{"".join(tags)}</div></div>')
 
 
 def build_index():
-    spines = "".join(spine(b) for b in sorted((b for b in BOOKS if b["kind"] == "sach"), key=lambda b: list(SHELVES).index(b["shelf"])))
-    listens = "".join(card(b) for b in BOOKS if b["kind"] in ("bai-noi", "video"))
-    reads = "".join(card(b) for b in BOOKS if b["kind"] in ("bai-viet", "bai-bao"))
+    spines = "".join(spine(b) for b in sorted((b for b in LISTED if b["kind"] == "sach"), key=lambda b: list(SHELVES).index(b["shelf"])))
+    listens = "".join(card(b) for b in LISTED if b["kind"] in ("bai-noi", "video"))
+    reads = "".join(card(b) for b in LISTED if b["kind"] in ("bai-viet", "bai-bao"))
     colls = "".join(coll_card(c) for c in COLLS)
     legend = "".join(f'<li style="--c:var(--s-{s})">{e(v["name"])}</li>' for s, v in SHELVES.items())
     sections = ""
     for sid, s in SHELVES.items():
-        rows = "".join(row(b) for b in BOOKS if b["shelf"] == sid)
+        rows = "".join(row(b) for b in LISTED if b["shelf"] == sid)
         sections += f'<section class="section" style="--c:var(--s-{sid})" data-shelf="{sid}"><h2 id="{sid}">{e(s["name"])}</h2><p>{e(s["blurb"])}</p>{rows}</section>'
-    n_host = sum(hosted(b) for b in BOOKS)
-    n_cur = sum(b["level"] == "D" for b in BOOKS)
-    cnt = {k: sum(b["kind"] == k for b in BOOKS) for k in KINDS}
+    n_host = sum(hosted(b) for b in LISTED)
+    n_cur = sum(b["level"] == "D" for b in LISTED)
+    cnt = {k: sum(b["kind"] == k for b in LISTED) for k in KINDS}
     parts = [f"{cnt[k]} {KINDS[k][1]}" for k in KINDS if cnt[k]]
     mix = ", ".join(parts[:-1]) + (" và " + parts[-1] if len(parts) > 1 else parts[0])
     body = f"""
@@ -517,7 +541,11 @@ def build_book(b):
     s = SHELVES[b["shelf"]]
     light = " light" if b["shelf"] in LIGHT_SHELVES else ""
     cta = ""
-    if hosted(b):
+    if b.get("series"):
+        p1 = parts_of(b)[0]
+        cta += f'<a class="btn primary" href="../{url(p1)}">{"Bắt đầu từ phần 1" if b["kind"] in ("video", "bai-noi") else "Đọc từ phần 1"}</a>'
+        cta += f'<a class="btn" href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại {e(b["source_name"])}</a>'
+    elif hosted(b):
         f = b["files"][0]
         cta += f'<a class="btn primary" href="../doc.html?b={b["slug"]}">Đọc ngay</a>'
         for f in b["files"]:
@@ -527,6 +555,7 @@ def build_book(b):
         cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">{"Tìm ở thư viện gần bạn" if "WorldCat" in b["source_name"] else "Mua tại " + e(b["source_name"])}</a>'
     else:
         cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại {e(b["source_name"])}</a>'
+        if b.get("vi_sub"): cta += f'<a class="btn" href="{e(b["vi_sub"]["url"])}" rel="noopener">Xem bản phụ đề tiếng Việt</a>'
         if b.get("doc_kem"): cta += '<a class="btn" href="#doc-kem">Đọc kèm bằng tiếng Việt</a>'
         if gt_url(b): cta += f'<a class="btn" href="{e(gt_url(b))}" rel="noopener">Đọc bản dịch máy (Kagi Translate)</a>'
     if b.get("cover"):
@@ -553,6 +582,27 @@ def build_book(b):
                    + (f'<ul class="rat">{rat}</ul>' if rat else "")
                    + f'<p class="small">Tổng hợp và diễn đạt lại từ nhận xét của độc giả trên các trang trên, cập nhật {e(r.get("checked", ""))}. Điểm số có thể đã thay đổi; bấm vào từng trang để đọc nhận xét gốc.</p></section>')
     vi = f'<p class="small">Bản tiếng Việt: {e(b["vi_translation"])}.</p>' if b.get("vi_translation") else ""
+    if b.get("vi_sub"):
+        vs = b["vi_sub"]
+        vi += f'<p class="small">Bản có phụ đề tiếng Việt{(" do " + e(vs["by"]) + " dịch") if vs.get("by") else ""}, đăng trên <a href="{e(vs["url"])}" rel="noopener">vutrihung.com</a>.</p>'
+    # Loạt: mục lục các phần. Một phần: dòng "Phần i/N" và nút phần trước, phần sau.
+    series = snav = ""
+    if b.get("series"):
+        ps = parts_of(b)
+        li = ""
+        for i, x in enumerate(ps, 1):
+            im = thumb_src(x, "../")
+            th = f'<img src="{e(im)}" alt="" loading="lazy">' if im else f'<span class="mt k-{x["kind"]}" style="--c:var(--s-{x["shelf"]})"></span>'
+            meta = " · ".join(y for y in [x.get("duration", "").replace("khoảng ", ""), x["year"] if x["year"] != b["year"] else ""] if y)
+            li += (f'<li><a class="sth" href="../{url(x)}" tabindex="-1" aria-hidden="true">{th}</a><div><span class="snum">Phần {i}</span>'
+                   f'<h3><a href="../{url(x)}">{e(x["title"])}</a></h3>{f"<p class=\"sm\">{e(meta)}</p>" if meta else ""}<p>{e(x["note"])}</p></div></li>')
+        series = f'<section class="series" id="cac-phan"><h2>{e(b["series"]["label"])} gồm {len(ps)} phần</h2><ol class="slist">{li}</ol></section>'
+    elif b["slug"] in PARENT:
+        par, i = PARENT[b["slug"]]; ps = parts_of(par); n = len(ps)
+        prv = f'<a class="sprev" href="../{url(ps[i - 2])}"><span>Phần trước</span>{e(ps[i - 2]["title"])}</a>' if i > 1 else '<span></span>'
+        nxt = f'<a class="snext" href="../{url(ps[i])}"><span>Phần tiếp theo</span>{e(ps[i]["title"])}</a>' if i < n else '<span></span>'
+        vi = f'<p class="spart">Phần {i}/{n} của <a href="../{url(par)}#cac-phan">{e(par["title"])}</a></p>' + vi
+        snav = f'<nav class="snav" aria-label="Các phần trong loạt">{prv}{nxt}</nav>'
     review = ""
     if b.get("review"):
         review = '<section class="review"><h2>Giới thiệu</h2>' + "".join(f"<p>{e(x)}</p>" for x in b["review"]) + "</section>"
@@ -589,10 +639,11 @@ def build_book(b):
                 '<svg class="i1" viewBox="0 0 16 16"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 10.5h-1v-8h8v1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>'
                 '<svg class="i2" viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>'
                 '</span><span class="ctxt">Sao chép trích dẫn</span><span class="tip" role="status"></span></button>')
-    body = f"""<p class="crumb"><a href="../index.html#{b['shelf']}">{e(s['name'])}</a>{"" if b["kind"] == "sach" else " · " + e(kind(b)[0]) + (f" · {e(b['venue'])}" if b.get("venue") else "") + (f" · {e(b['duration'])}" if b.get("duration") else "")}</p>
+    crumb_par = f' · <a href="../{url(PARENT[b["slug"]][0])}">{e(PARENT[b["slug"]][0]["title"])}</a>' if b["slug"] in PARENT else ""
+    body = f"""<p class="crumb"><a href="../index.html#{b['shelf']}">{e(s['name'])}</a>{crumb_par}{"" if b["kind"] == "sach" else " · " + e(kind(b)[0]) + (f" · {e(b['venue'])}" if b.get("venue") else "") + (f" · {e(b['duration'])}" if b.get("duration") else "")}</p>
 {yt_embed(b)}<article class="book{' hasyt' if yt_embed(b) else ''}">{'' if yt_embed(b) else cover_html}
 <div><h1>{e(b['title'])}</h1>{f'<p class="orig">Tên gốc: <i>{e(b["orig_title"])}</i></p>' if b.get("orig_title") else ""}<p class="by">{authors_html(b, "../")}{e(year)}</p>{vi}
-<p class="why">{e(b['note'])}</p>{incl}<div class="cta">{cta}{cite_btn}</div>{about}{review}{vsum(b)}
+<p class="why">{e(b['note'])}</p>{incl}<div class="cta">{cta}{cite_btn}</div>{series}{about}{review}{vsum(b)}{snav}
 <h2 class="skip">Bạn được làm gì với {noun(b)} này</h2>
 <table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>{links}
 <p class="small">{"Sách còn bản quyền, có mặt trên Ludo Lab dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Lab kiểm tra giấy phép</a>.</p>{readers}{discuss(b)}</div></article>"""
