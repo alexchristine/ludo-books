@@ -872,6 +872,14 @@
    "slug": "games-and-culture",
    "name": "Games & Culture",
    "bio": "Kênh YouTube làm các bài giảng dạng video về thiết kế game, tự sự và văn hoá game."
+  },
+  {
+   "slug": "robert-yang",
+   "name": "Robert Yang",
+   "names": [
+    "Robert Yang và cộng sự"
+   ],
+   "bio": "Nhà làm game độc lập, nổi tiếng với loạt game Radiator về tình dục và sự thân mật. Anh từng làm level cho Black Mesa Source, phỏng vấn các level designer cho Rock Paper Shotgun, và khởi xướng The Level Design Book, cuốn sách mở về level design do các tình nguyện viên cùng viết."
   }
  ]
 }

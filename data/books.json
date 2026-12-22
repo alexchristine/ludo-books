@@ -340,6 +340,60 @@
       "vi_translation": "Ludo School dịch, 2026"
     },
     {
+      "slug": "level-design-book",
+      "title": "The Level Design Book",
+      "authors": [
+        "Robert Yang và cộng sự"
+      ],
+      "year": "2019–nay",
+      "lang": "en",
+      "shelf": "thiet-ke",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "level": "B1",
+      "translatable": true,
+      "source_name": "book.leveldesignbook.com",
+      "source_url": "https://book.leveldesignbook.com/",
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/level-design-book-vi/sach-level-design.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/level-design-book-vi/sach-level-design.pdf"
+        }
+      ],
+      "note": "Sách mở về level design cho game 3D: từ lên ý tưởng, vẽ bố cục, dựng blockout, chơi thử tới ánh sáng và mỹ thuật môi trường, kèm phân tích các level kinh điển.",
+      "exceptions": "Bản dịch chia sẻ theo CC BY-NC-SA 4.0, không bán. Có đầy đủ ảnh của bản gốc kèm ghi nguồn; ảnh chụp game và tư liệu thuộc chủ sở hữu tương ứng, không thuộc giấy phép này. Bỏ các trang còn trống và phụ lục kỹ thuật về định dạng file Quake.",
+      "links": [],
+      "cover": {
+        "path": "assets/covers/level-design-book-vi.jpg",
+        "source_name": "Bìa do Ludo School thiết kế",
+        "source_url": "https://book.leveldesignbook.com/",
+        "art": "Sơ đồ mặt bằng và đường đi",
+        "license": "CC BY-NC-SA 4.0"
+      },
+      "about": {
+        "tom_tat": [
+          "Cuốn sách mở, viết chung và cập nhật liên tục, gom kiến thức level design cho game 3D theo cách dễ tiếp cận và có tinh thần phê phán. Quyển 1 đi qua quy trình làm một level: tiền sản xuất, nhịp độ, bố cục, blockout, kích thước chuẩn, định hướng, chơi thử, scripting, ánh sáng, mỹ thuật môi trường và phát hành.",
+          "Quyển 2 kể lịch sử nghề level designer, Quyển 3 phân tích các level như Undead Burg (Dark Souls), Assassins (Thief) và Chill Out (Halo), cùng Disneyland như một level ngoài đời thật. Quyển 4 dành cho người dạy và học, kèm phụ lục công cụ, cộng đồng và tài liệu."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người muốn làm level designer",
+            "ly_do": "Quy trình đầy đủ, từng bước, có hình minh hoạ từ các game thật, và lời khuyên thẳng thắn về những lý thuyết nên bỏ qua."
+          },
+          {
+            "doi_tuong": "Người dạy thiết kế game",
+            "ly_do": "Có phần ghi chú cho người dạy và các đề bài thực hành dùng được ngay trong lớp."
+          }
+        ]
+      },
+      "vi_title": "Sách Level Design",
+      "vi_translation": "Ludo School dịch, 2026"
+    },
+    {
       "slug": "the-nature-of-code",
       "title": "The Nature of Code",
       "authors": [
