@@ -292,7 +292,7 @@ var moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-widt
 function sync(){{var d=dark();b.innerHTML=(d?sun:moon)+'<span>'+(d?'Sáng':'Tối')+'</span>';b.setAttribute('aria-pressed',d);b.title=d?'Chuyển sang giao diện sáng':'Chuyển sang giao diện tối'}}
 b.addEventListener('click',function(){{h.dataset.theme=dark()?'light':'dark';try{{localStorage.setItem('ludo-lab:theme',h.dataset.theme)}}catch(e){{}}sync()}});
 if(m.addEventListener)m.addEventListener('change',sync);sync()}})();</script>
-{stats_tag(prefix)}</body></html>"""
+<script src="{prefix}assets/motion.js?v={ver("assets/motion.js")}"></script><script src="{prefix}assets/ui.js?v={ver("assets/ui.js")}"></script>{stats_tag(prefix)}</body></html>"""
 
 
 def mini_cover(b, prefix="", cls="fc"):
@@ -419,7 +419,7 @@ def build_index():
 <div class="filters" role="group" aria-label="Lọc"><button class="chip" data-f="hosted" aria-pressed="false">Đọc ngay trên trang</button><button class="chip" data-f="tr" aria-pressed="false">Dịch được sang tiếng Việt</button><button class="chip" data-f="vi" aria-pressed="false">Tiếng Việt</button><button class="chip" data-f="cur" aria-pressed="false">Giới thiệu</button><span class="count" id="count" aria-live="polite"></span></div>
 {sections}
 <p class="empty" id="empty" hidden>Không có mục nào khớp. Thử bỏ bớt bộ lọc hoặc tìm từ khác.</p>
-<script src="assets/app.js"></script>"""
+<script src="assets/motion.js?v={ver("assets/motion.js")}"></script><script src="assets/app.js?v={ver("assets/app.js")}"></script>"""
     (OUT / "index.html").write_text(page("Ludo Lab · Thư viện mở của Ludo School", body, current="index.html"), encoding="utf-8")
 
 
@@ -580,10 +580,19 @@ def build_book(b):
     inc = [c for c in COLLS if any(x["slug"] == b["slug"] for x in c["items"])]
     incl = "".join(f'<p class="incoll">Có trong tuyển tập <a href="../tuyen-tap/{c["id"]}.html">{e(c["title"])}</a> của {e(c["curator"])}: {e(next(x["why"] for x in c["items"] if x["slug"] == b["slug"]))}</p>' for c in inc)
     year = f", {b['year']}" if b["year"] else ""
+    # trích dẫn kiểu APA rút gọn, để người đọc chép vào bài nghiên cứu
+    orig = b.get("orig_title") or b["title"]
+    cite = f'{", ".join(b["authors"])}. ({b["year"] or "không rõ năm"}). {orig}. {b.get("source_name") or ""}. {b.get("source_url") or ""}'.replace(". .", ".").strip()
+    if b.get("vi_translation"):
+        cite += f' Bản tiếng Việt: {b["title"]}, {b["vi_translation"]}. https://lab.ludo.school/{url(b)[:-5]}'
+    cite_btn = (f'<button type="button" class="cite" data-cite="{e(cite)}"><span class="cico" aria-hidden="true">'
+                '<svg class="i1" viewBox="0 0 16 16"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 10.5h-1v-8h8v1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>'
+                '<svg class="i2" viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+                '</span><span class="ctxt">Sao chép trích dẫn</span><span class="tip" role="status"></span></button>')
     body = f"""<p class="crumb"><a href="../index.html#{b['shelf']}">{e(s['name'])}</a>{"" if b["kind"] == "sach" else " · " + e(kind(b)[0]) + (f" · {e(b['venue'])}" if b.get("venue") else "") + (f" · {e(b['duration'])}" if b.get("duration") else "")}</p>
 {yt_embed(b)}<article class="book{' hasyt' if yt_embed(b) else ''}">{'' if yt_embed(b) else cover_html}
 <div><h1>{e(b['title'])}</h1>{f'<p class="orig">Tên gốc: <i>{e(b["orig_title"])}</i></p>' if b.get("orig_title") else ""}<p class="by">{authors_html(b, "../")}{e(year)}</p>{vi}
-<p class="why">{e(b['note'])}</p>{incl}<div class="cta">{cta}</div>{about}{review}{vsum(b)}
+<p class="why">{e(b['note'])}</p>{incl}<div class="cta">{cta}{cite_btn}</div>{about}{review}{vsum(b)}
 <h2 class="skip">Bạn được làm gì với {noun(b)} này</h2>
 <table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>{links}
 <p class="small">{"Sách còn bản quyền, có mặt trên Ludo Lab dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Lab kiểm tra giấy phép</a>.</p>{readers}{discuss(b)}</div></article>"""
@@ -605,7 +614,7 @@ def build_reader():
 <div id="viewer" tabindex="0"></div>
 <div class="rnav" id="rnav" hidden><button id="prev">Trang trước</button><span id="pos"></span><button id="next">Trang sau</button></div>
 <script>window.LUDO_BOOKS={json.dumps(data, ensure_ascii=False)};</script>
-<script src="assets/vendor/jszip.min.js"></script><script src="assets/vendor/epub.min.js"></script><script src="assets/reader.js?v={ver("assets/reader.js")}"></script>
+<script src="assets/vendor/jszip.min.js"></script><script src="assets/vendor/epub.min.js"></script><script src="assets/motion.js?v={ver("assets/motion.js")}"></script><script src="assets/reader.js?v={ver("assets/reader.js")}"></script>
 {stats_tag()}</body></html>"""
     (OUT / "doc.html").write_text(html_, encoding="utf-8")
 

@@ -536,3 +536,47 @@ a.au:hover{color:var(--accent);text-decoration-color:currentColor}
 .alist li>*{grid-column:2}
 .alist .av{grid-column:1;grid-row:1/span 3;width:48px;height:60px;object-fit:cover;display:block}
 .alist .av.mono{display:flex;align-items:flex-end;padding:4px 6px;background:var(--sunken);border-top:3px solid var(--deep);font:700 15px/1 var(--display);color:var(--ink)}
+
+/* Chuyển động (22/12/2026, theo UI Motion Kit): nền trượt cho hàng loại tư liệu, ô tìm có nút xoá và gợi ý xoay vòng, màn không có kết quả */
+.filters.kinds.has-pill{position:relative;isolation:isolate;border-radius:8px}
+.filters.kinds.has-pill .chip{position:relative;z-index:1;transition:color .2s var(--ease),border-color .2s var(--ease)}
+.filters.kinds.has-pill .chip[aria-pressed="true"]{background:transparent}
+.kpill{position:absolute;left:0;width:100px;transform-origin:0 0;background:var(--ink);border-radius:0;z-index:0;pointer-events:none}
+.filters.kinds.has-pill{overflow:hidden}
+@media (max-width:600px){.filters.kinds.has-pill{overflow-x:auto}}
+.search{position:relative}
+.search input::-webkit-search-cancel-button{display:none}
+.search input{padding-right:44px}
+.qclear{position:absolute;right:8px;top:50%;margin-top:-16px;width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:8px;background:transparent;color:var(--muted);cursor:pointer}
+.qclear:hover{background:var(--sunken);color:var(--ink)}
+.qclear svg{width:16px;height:16px}
+.qph{position:absolute;left:17px;right:48px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:17px;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qph .qw{position:relative;display:inline-grid;overflow:hidden;vertical-align:bottom;color:var(--ink)}
+.qph .qw>span{grid-area:1/1}
+.empty{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:32px 0}
+.empty b{font:600 18px/1.35 var(--sans);color:var(--ink)}
+.empty span{color:var(--muted)}
+.ereset{margin-top:12px;font:inherit;font-size:14px;padding:8px 12px;border:1px solid var(--line-strong);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+.ereset:hover{background:var(--sunken)}
+@media (max-width:600px){.qph{font-size:15px}}
+/* Sao chép trích dẫn */
+.cite{position:relative;display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:15px;padding:12px 16px;border:1px solid var(--line-strong);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer;transition:background-color .15s var(--ease)}
+.cite:hover{background:var(--sunken)}
+.cite .cico{position:relative;width:16px;height:16px;display:inline-block}
+.cite .cico svg{position:absolute;inset:0;width:16px;height:16px}
+.cite .i2{opacity:0;color:var(--s-thiet-ke)}
+.cite .tip{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translate(-50%,0);padding:4px 10px;border-radius:6px;background:var(--ink);color:var(--bg,#f8f5ef);font-size:13px;white-space:nowrap;pointer-events:none}
+.cite .tip:empty{display:none}
+/* Mục lục dạng tấm kéo trong trình đọc, chỉ trên màn hẹp */
+#tocbtn{display:none}
+@media (max-width:700px){body.reader #toc{display:none}#tocbtn{display:inline-block}}
+.tsheet{position:fixed;inset:0;z-index:50}
+.tsback{position:absolute;inset:0;background:rgba(0,0,0,.35)}
+.tspanel{position:absolute;left:0;right:0;top:0;height:100vh;background:var(--paper);color:var(--ink);border-radius:16px 16px 0 0;box-shadow:0 -1px 0 var(--rule);display:flex;flex-direction:column;touch-action:none}
+.tsgrab{width:40px;height:4px;border-radius:2px;background:var(--line-strong);margin:8px auto 0;flex:0 0 auto}
+.tshead{display:flex;align-items:center;justify-content:space-between;padding:8px 16px 12px;flex:0 0 auto;cursor:grab}
+.tshead h2{font:600 17px/1.3 var(--sans);margin:0}
+.tsclose{font:inherit;font-size:14px;border:1px solid var(--rule);border-radius:8px;background:transparent;color:var(--ink);padding:6px 12px}
+.tslist{list-style:none;margin:0;padding:0 0 calc(55vh + 24px);overflow-y:auto;flex:1;touch-action:pan-y;border-top:1px solid var(--rule)}
+.tslist a{display:block;padding:12px 16px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.35}
+.tslist a:active{background:var(--sunken)}

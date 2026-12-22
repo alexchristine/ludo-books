@@ -1,0 +1,35 @@
+/* Hiệu ứng dùng trên mọi trang. Cần assets/motion.js nạp trước. */
+(function () {
+  /* CopyFeedback: nút "Sao chép trích dẫn" đổi biểu tượng thành dấu tích và hiện "Đã chép" trong khoảng 1,5 giây */
+  Array.prototype.forEach.call(document.querySelectorAll('.cite'), function (b) {
+    var i1 = b.querySelector('.i1'), i2 = b.querySelector('.i2'), tip = b.querySelector('.tip'), busy = 0;
+    function copy(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(text);
+      return new Promise(function (ok, no) {
+        var t = document.createElement('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+        document.body.appendChild(t); t.select();
+        try { document.execCommand('copy') ? ok() : no(); } catch (e) { no(e); } finally { t.remove(); }
+      });
+    }
+    b.addEventListener('click', function () {
+      copy(b.dataset.cite).then(function () {
+        clearTimeout(busy);
+        tip.textContent = 'Đã chép';
+        var sp = LM.spring(18, 0.6);
+        LM.play(b, [{ transform: 'scale(.96)' }, { transform: 'scale(1)' }], { duration: sp.duration, easing: sp.easing });
+        LM.play(i1, [{ opacity: 1, transform: 'scale(1)' }, { opacity: 0, transform: 'scale(.6)' }], { duration: 150, easing: LM.easeIn });
+        LM.play(i2, [{ opacity: 0, transform: 'scale(.3)' }, { opacity: 1, transform: 'scale(1)' }], { duration: 260, delay: 40, easing: LM.easeBack });
+        tip.hidden = false;
+        LM.play(tip, [{ opacity: 0, transform: 'translate(-50%, 4px) scale(.9)' }, { opacity: 1, transform: 'translate(-50%, 0) scale(1)' }], { duration: 280, delay: 60, easing: LM.easeBack });
+        busy = setTimeout(function () {
+          LM.play(tip, [{ opacity: 1 }, { opacity: 0 }], { duration: 200, easing: LM.easeOut });
+          LM.play(i2, [{ opacity: 1 }, { opacity: 0 }], { duration: 150 });
+          LM.play(i1, [{ opacity: 0, transform: 'scale(.6)' }, { opacity: 1, transform: 'scale(1)' }], { duration: 220, easing: LM.easeOut });
+          setTimeout(function () { tip.textContent = ''; }, 220);
+        }, 1500);
+      }, function () {
+        tip.textContent = 'Không chép được, hãy chọn chữ để chép';
+      });
+    });
+  });
+})();

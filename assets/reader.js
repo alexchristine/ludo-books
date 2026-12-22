@@ -183,12 +183,82 @@
         if (it.subitems && it.subitems.length) add(it.subitems, depth + 1);
       });
     })(nav.toc, 0);
+    buildSheet(nav.toc);
     epub.locations.generate(1200);
   }).catch(function () {
     viewer.innerHTML = '<div class="rmsg"><p>Không mở được file EPUB này trên trình duyệt. Bạn có thể tải file về và đọc bằng ứng dụng đọc sách.</p></div>';
   });
 
   $('toc').addEventListener('change', function () { if (this.value) rendition.display(this.value); });
+
+  /* SnapSheet: mục lục dạng tấm kéo từ đáy màn hình trên điện thoại. Hai mức dừng (55% và 90% chiều cao),
+     kéo xuống thấp hoặc vuốt nhanh xuống thì đóng. Lò xo ω₀ 15, ζ 0,6 như UI Motion Kit. */
+  var sheet, panel, list, snapY = 0;
+  function buildSheet(toc) {
+    if (sheet) return;
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.id = 'tocbtn'; btn.textContent = 'Mục lục';
+    $('toc').parentNode.insertBefore(btn, $('toc'));
+    sheet = document.createElement('div'); sheet.className = 'tsheet'; sheet.hidden = true;
+    sheet.innerHTML = '<div class="tsback"></div><div class="tspanel" role="dialog" aria-modal="true" aria-label="Mục lục"><div class="tsgrab" aria-hidden="true"></div><div class="tshead"><h2>Mục lục</h2><button type="button" class="tsclose" aria-label="Đóng mục lục">Đóng</button></div><ol class="tslist"></ol></div>';
+    document.body.appendChild(sheet);
+    panel = sheet.querySelector('.tspanel'); list = sheet.querySelector('.tslist');
+    (function add(items, depth) {
+      items.forEach(function (it) {
+        var li = document.createElement('li'), a = document.createElement('a');
+        a.href = '#'; a.textContent = it.label.trim(); a.style.paddingLeft = (16 + depth * 16) + 'px';
+        a.addEventListener('click', function (e) { e.preventDefault(); rendition.display(it.href); closeSheet(); });
+        li.appendChild(a); list.appendChild(li);
+        if (it.subitems && it.subitems.length) add(it.subitems, depth + 1);
+      });
+    })(toc, 0);
+    btn.addEventListener('click', openSheet);
+    sheet.querySelector('.tsback').addEventListener('click', closeSheet);
+    sheet.querySelector('.tsclose').addEventListener('click', closeSheet);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !sheet.hidden) closeSheet(); });
+    drag();
+  }
+  function H() { return window.innerHeight; }
+  function moveTo(y, done) {
+    var from = panel.style.transform || 'translateY(' + H() + 'px)', sp = LM.spring(15, 0.6);
+    snapY = y;
+    var a = LM.play(panel, [{ transform: from }, { transform: 'translateY(' + y + 'px)' }], { duration: sp.duration, easing: sp.easing });
+    if (done) { if (a) a.addEventListener('finish', done); else done(); }
+  }
+  function openSheet() {
+    sheet.hidden = false;
+    panel.style.transform = 'translateY(' + H() + 'px)';
+    LM.play(sheet.querySelector('.tsback'), [{ opacity: 0 }, { opacity: 1 }], { duration: 200, easing: LM.easeOut });
+    moveTo(Math.round(H() * 0.45));
+    sheet.querySelector('.tsclose').focus();
+  }
+  function closeSheet() {
+    LM.play(sheet.querySelector('.tsback'), [{ opacity: 1 }, { opacity: 0 }], { duration: 200, easing: LM.easeOut });
+    moveTo(H(), function () { sheet.hidden = true; $('tocbtn').focus(); });
+  }
+  function drag() {
+    var startY = 0, base = 0, last = 0, lastT = 0, vel = 0, on = false;
+    var grip = [panel.querySelector('.tsgrab'), panel.querySelector('.tshead')];
+    grip.forEach(function (g) {
+      g.addEventListener('pointerdown', function (e) {
+        on = true; startY = e.clientY; base = snapY; last = e.clientY; lastT = e.timeStamp; vel = 0;
+        g.setPointerCapture(e.pointerId);
+      });
+      g.addEventListener('pointermove', function (e) {
+        if (!on) return;
+        var y = Math.max(H() * 0.1 - 40, base + e.clientY - startY);
+        if (y < H() * 0.1) y = H() * 0.1 - Math.pow(H() * 0.1 - y, 0.7);   // co giãn nhẹ khi kéo quá mức cao nhất
+        panel.style.transform = 'translateY(' + y + 'px)'; snapY = y;
+        if (e.timeStamp > lastT) { vel = (e.clientY - last) / (e.timeStamp - lastT); last = e.clientY; lastT = e.timeStamp; }
+      });
+      g.addEventListener('pointerup', function () {
+        if (!on) return; on = false;
+        var y = snapY + vel * 180, hi = Math.round(H() * 0.1), mid = Math.round(H() * 0.45);
+        if (y > H() * 0.7) closeSheet();
+        else moveTo(Math.abs(y - hi) < Math.abs(y - mid) ? hi : mid);
+      });
+    });
+  }
   $('prev').addEventListener('click', function () { rendition.prev(); });
   $('next').addEventListener('click', function () { rendition.next(); });
   $('bigger').addEventListener('click', function () { size = Math.min(size + 10, 180); store('size', size); rendition.themes.fontSize(size + '%'); });
@@ -198,7 +268,7 @@
     scrolled = !scrolled; store('mode', scrolled ? 'scroll' : 'page'); setMode(); render(cfi);
   });
   $('theme').addEventListener('change', function () { theme = this.value; store('theme', theme); applyTheme(); });
-  var rz; window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { if (rendition) rendition.resize(); }, 250); });
+  var rz; window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { if (rendition) try { rendition.resize(); } catch (e) {} }, 250); });
 
   setMode();
   applyTheme();
