@@ -234,6 +234,15 @@ Mã nằm ở `assets/reader.js`, kiểu ở cuối `assets/style.css`, phần �
 - Người đọc bật tắt lớp cộng đồng bằng công tắc trong ngăn "Cộng đồng" của trình đọc.
 - `giscus.json` ở gốc repo chỉ cho phép khung bình luận chạy trên lab.ludo.school.
 
+### Game tuyển chọn
+Mỗi game là một mục `"kind": "game"`, `"shelf": "game"`, `"level": "D"` trong `data/books.json`, có thêm:
+```json
+"review": ["Vì sao được chọn (một hai đoạn)"],
+"game": {"form": "Game điện tử", "platforms": "PC và nhiều hệ máy", "criteria": [1, 2], "learn": ["Chơi để học gì 1", "..."],
+         "related": ["slug-bai-doc-lien-quan"], "cta": "Xem trên Steam"}
+```
+`criteria` là các số 1 đến 4 theo bốn tiêu chí: 1 mở rộng giới hạn của game, 2 điển hình cho một triết lý thiết kế, 3 tay nghề, 4 giàu tính giáo dục. `form` có thể là "Game điện tử", "Board game", "Nhập vai trên bàn", "Game thẻ bài sưu tập", "Trò chơi dân gian". Tác giả của game không cần có trang trong `authors.json`. Ảnh: nhúng ảnh chụp màn hình chính thức từ Steam (trường `thumb` như các bài đọc ngắn); game không có trên Steam thì để trống, trang tự dùng thẻ chữ. Danh sách ban đầu nằm trong `scripts/add_games_2026-12-22.py`.
+
 ### Nhãn (tag) trên thẻ
 - Mức A hiện "Public Domain"; mức B chỉ hiện tên giấy phép (ví dụ "CC BY-NC 4.0"); mức C "Miễn phí tại nguồn"; mức D "Giới thiệu"; mức E "Tác giả cho phép".
 - "Tiếng Việt" cho mọi mục đọc được bằng tiếng Việt; thêm "Bài dịch" nếu là bản dịch (có `vi_translation`). Trường `license` nên ngắn; điều kiện riêng ghi vào `exceptions`.

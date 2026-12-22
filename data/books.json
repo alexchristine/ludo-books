@@ -35,6 +35,11 @@
       "id": "viet-nam",
       "name": "Văn hoá và trò chơi Việt",
       "blurb": "Trò chơi dân gian và đời sống giải trí của người Việt, từ tư liệu xưa đến nghiên cứu ngày nay."
+    },
+    {
+      "id": "game",
+      "name": "Game tuyển chọn",
+      "blurb": "Không phải danh sách game hay nhất hay bán chạy nhất. Mỗi game ở đây được chọn vì nó mở rộng giới hạn của game như một loại hình, là điển hình cho một triết lý thiết kế, đưa một khía cạnh làm game lên tầm tay nghề, hoặc dạy được nhiều điều. Gồm cả game điện tử, trò chơi trên bàn và trò chơi dân gian."
     }
   ],
   "books": [
@@ -6715,6 +6720,1487 @@
         "text": "Matthew VanDevander mở đầu buổi hỏi đáp cho phần 3 của The Compass bằng một đính chính nhỏ về cách dùng từ \"bài tập\" và \"dạy\" khi bàn về The Witness (0:00), rồi trả lời câu hỏi của cộng đồng.\n- **Màn nhiều câu đố:** gom các câu đố liên quan vào màn lớn giúp tăng liên kết và tạo dòng chảy, miễn là có tách biệt không gian hoặc tiến trình một chiều để tránh rối, như Braid và Order of the Sinking Star (2:18).\n- **Cổng kiến thức và gợi ý:** không báo lỗi ở câu đố bị chặn bởi kiến thức để khỏi làm lộ phần hướng dẫn về sau (5:06); hệ thống gợi ý tích hợp có những đánh đổi về nhịp độ và độ rõ ràng (11:08).\n- **Tổ chức và ghi chú câu đố:** gom nhóm theo không gian trong bản mẫu và hệ thống chú thích giúp theo dõi ý đồ và sự lặp lại của câu đố trong quá trình làm hoặc giữa các thành viên (21:03).\n- **Chủ đề và câu chuyện:** chủ đề hình ảnh nên khớp đúng mức chi tiết của cơ chế và củng cố ý cốt lõi, như sự cân bằng trong Taiji; câu chuyện hợp nhất khi minh hoạ chủ đề chứ không làm phân tâm (29:29).\n- **Độ dài và phạm vi:** phạm vi và nhịp độ tuỳ vào tầm nhìn thiết kế, giữ cơ chế tập trung thay vì nới rộng quá mức (35:41).\n- **Âm thanh, hoàn tác và câu đố sinh thủ tục:** lựa chọn âm thanh có chủ đích, hoàn tác đáng tin cậy và sinh thủ tục đều phải tôn trọng trải nghiệm cốt lõi của game (42:59).\n- **Kỳ vọng và game \"tảng băng chìm\":** Tunic và Taiji có chiều sâu dựa trên bí mật, nhưng lối chơi cốt lõi phải đứng vững riêng và khớp kỳ vọng của người chơi (1:03:21); playtest nội dung ẩn khó vì mẫu nhỏ, và điều nhà thiết kế thấy hiển nhiên thường là tinh tế với người chơi (1:16:27)."
       },
       "cc_vi": true
+    },
+    {
+      "slug": "tetris",
+      "kind": "game",
+      "title": "Tetris",
+      "authors": [
+        "Alexey Pajitnov"
+      ],
+      "year": "1984",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Bảy khối hình rơi xuống và một luật duy nhất: xếp kín hàng thì hàng biến mất. Bốn mươi năm sau, người ta vẫn chơi.",
+      "review": [
+        "Tetris là ví dụ gọn nhất cho quan điểm rằng game trước hết là cơ chế. Không nhân vật, không cốt truyện, không phần thưởng ngoài chính việc chơi; toàn bộ sức hút nằm ở một quyết định lặp lại dưới áp lực thời gian: đặt khối này vào đâu. Alexey Pajitnov viết bản đầu tiên năm 1984 tại Moskva, và gần như không cần sửa luật kể từ đó."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "Hầu hết mọi hệ máy",
+        "criteria": [
+          2,
+          4
+        ],
+        "learn": [
+          "Một luật đơn giản tạo ra không gian quyết định rất lớn như thế nào.",
+          "Nhịp tăng tốc dần là một đường cong độ khó không cần thiết kế màn chơi.",
+          "Vì sao sai lầm của người chơi (những ô trống bị lấp) phải luôn hiện rõ trên màn hình."
+        ],
+        "related": [
+          "a-theory-of-fun-for-game-design",
+          "rules-of-play"
+        ],
+        "cta": "Chơi tại tetris.com"
+      },
+      "source_name": "tetris.com",
+      "source_url": "https://tetris.com/"
+    },
+    {
+      "slug": "super-mario-bros",
+      "kind": "game",
+      "title": "Super Mario Bros.",
+      "authors": [
+        "Nintendo (Shigeru Miyamoto, Takashi Tezuka)"
+      ],
+      "year": "1985",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Game đi cảnh định hình cả một thể loại, với màn mở đầu World 1-1 dạy toàn bộ luật chơi mà không cần một dòng hướng dẫn.",
+      "review": [
+        "World 1-1 là bài học thiết kế màn chơi được trích dẫn nhiều nhất: con Goomba đầu tiên buộc người chơi nhảy, khối gạch có dấu hỏi mời họ thử, cây nấm trượt về phía họ để họ biết nó có lợi. Cảm giác điều khiển Mario, với quán tính và độ cao cú nhảy theo thời gian giữ nút, đặt chuẩn cho game feel của cả thể loại."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "NES; hiện có trên Nintendo Switch Online",
+        "criteria": [
+          3,
+          4
+        ],
+        "learn": [
+          "Dạy luật chơi bằng cách sắp đặt màn chơi thay vì bằng chữ.",
+          "Quán tính, gia tốc và cú nhảy thay đổi theo thời gian giữ nút tạo nên cảm giác điều khiển.",
+          "Giới thiệu một ý tưởng ở chỗ an toàn rồi mới thử thách người chơi bằng ý tưởng đó."
+        ],
+        "related": [
+          "super-mario-3d-world-4-step-level-design",
+          "mechanics-and-character-design",
+          "game-feel"
+        ],
+        "cta": "Tìm tại Nintendo"
+      },
+      "source_name": "Nintendo",
+      "source_url": "https://www.nintendo.com/"
+    },
+    {
+      "slug": "civilization",
+      "kind": "game",
+      "title": "Sid Meier's Civilization",
+      "authors": [
+        "Sid Meier",
+        "Bruce Shelley"
+      ],
+      "year": "1991",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Dẫn một nền văn minh từ thời đồ đá tới thời du hành vũ trụ, theo lượt. Nơi câu \"thêm một lượt nữa thôi\" ra đời.",
+      "review": [
+        "Civilization là hiện thân của định nghĩa nổi tiếng của Sid Meier: game là một chuỗi những quyết định thú vị. Mỗi lượt người chơi đối mặt vài lựa chọn không có đáp án hiển nhiên, mỗi lựa chọn mở ra lựa chọn mới, và các mục tiêu ngắn, trung, dài hạn luôn gối lên nhau. Cấu trúc ấy thành khuôn mẫu cho cả dòng game chiến lược 4X."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC (bản gốc); series vẫn tiếp tục",
+        "criteria": [
+          2,
+          4
+        ],
+        "learn": [
+          "Thế nào là một quyết định thú vị: có đánh đổi, có hệ quả, không có đáp án luôn đúng.",
+          "Gối các mục tiêu ngắn và dài hạn lên nhau để người chơi luôn có việc sắp xong.",
+          "Mô phỏng lịch sử bằng hệ thống, và những giả định mà hệ thống đó mang theo."
+        ],
+        "related": [
+          "interesting-decisions",
+          "can-game-design-teach-us-how-the-world-works"
+        ],
+        "cta": "Xem series Civilization"
+      },
+      "source_name": "trang của series Civilization",
+      "source_url": "https://civilization.2k.com/"
+    },
+    {
+      "slug": "shadow-of-the-colossus",
+      "kind": "game",
+      "title": "Shadow of the Colossus",
+      "authors": [
+        "Team Ico (Fumito Ueda)"
+      ],
+      "year": "2005",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Một vùng đất trống trải, mười sáu người khổng lồ, và không gì khác. Game hành động bỏ đi gần hết những gì thể loại này thường có.",
+      "review": [
+        "Fumito Ueda gọi cách làm của mình là thiết kế bằng phép trừ: bỏ mọi thứ không phục vụ trải nghiệm cốt lõi. Không có quái thường, không có hầm ngục, không có lên cấp; chỉ còn hành trình cô độc và mười sáu trận đấu mà mỗi con trùm chính là một màn chơi. Cảm giác tội lỗi lớn dần sau mỗi chiến thắng cho thấy cơ chế có thể mang cảm xúc mà cốt truyện không cần nói ra."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PlayStation 2; bản làm lại trên PlayStation 4",
+        "criteria": [
+          1,
+          2
+        ],
+        "learn": [
+          "Bớt đi có thể làm trải nghiệm mạnh lên như thế nào.",
+          "Khoảng trống và sự im lặng là công cụ tạo nhịp và tâm trạng.",
+          "Để hành động của người chơi, chứ không phải lời thoại, mang ý nghĩa của câu chuyện."
+        ],
+        "related": [
+          "video-games-and-the-human-condition",
+          "games-agency-as-art"
+        ],
+        "cta": "Tìm tại PlayStation"
+      },
+      "source_name": "PlayStation",
+      "source_url": "https://www.playstation.com/"
+    },
+    {
+      "slug": "dwarf-fortress",
+      "kind": "game",
+      "title": "Dwarf Fortress",
+      "authors": [
+        "Tarn Adams",
+        "Zach Adams"
+      ],
+      "year": "2006",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Mô phỏng một pháo đài người lùn chi tiết đến từng ngón tay, từng nỗi buồn. Thua là chuyện chắc chắn, và thua mới là lúc có chuyện để kể.",
+      "review": [
+        "Hai anh em Adams phát triển Dwarf Fortress liên tục từ năm 2002 theo một triết lý nhất quán: đừng viết câu chuyện, hãy mô phỏng thế giới đủ sâu để câu chuyện tự sinh ra. Địa chất, lịch sử, tính cách, ký ức của từng nhân vật đều được hệ thống tạo ra và tương tác với nhau. Game ảnh hưởng trực tiếp tới RimWorld, Minecraft và cả dòng game mô phỏng sinh truyện."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC",
+        "criteria": [
+          2
+        ],
+        "learn": [
+          "Câu chuyện nảy sinh từ hệ thống (emergent narrative) hoạt động ra sao.",
+          "Vì sao thất bại có thể là phần hay nhất của một game.",
+          "Cái giá của độ sâu mô phỏng: giao diện và khả năng tiếp cận."
+        ],
+        "related": [
+          "story-machines-vol-1",
+          "story-machines-vol-2"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/975370/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/539fd25e713be0c3f995b71256971d774934c41c/ss_539fd25e713be0c3f995b71256971d774934c41c.600x338.jpg?t=1794843644",
+        "game": "Dwarf Fortress",
+        "source_name": "Dwarf Fortress trên Steam",
+        "source_url": "https://store.steampowered.com/app/975370/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/539fd25e713be0c3f995b71256971d774934c41c/ss_539fd25e713be0c3f995b71256971d774934c41c.1920x1080.jpg?t=1794843644"
+      }
+    },
+    {
+      "slug": "passage",
+      "kind": "game",
+      "title": "Passage",
+      "authors": [
+        "Jason Rohrer"
+      ],
+      "year": "2007",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Phạm vi công cộng (tác giả tự nguyện)",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Năm phút, một dải màn hình hẹp, và cả một đời người đi từ trái sang phải.",
+      "review": [
+        "Passage là một trong những tác phẩm mở đường cho art game: nó dùng chính luật chơi làm ẩn dụ. Đi cùng người bạn đời thì không len được vào những lối hẹp có kho báu; càng về cuối, phía trước càng ngắn lại và phía sau càng dài ra. Jason Rohrer phát hành game miễn phí và đặt nó vào phạm vi công cộng."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC, Mac, Linux (miễn phí)",
+        "criteria": [
+          1
+        ],
+        "learn": [
+          "Luật chơi có thể mang nghĩa ẩn dụ mà không cần một chữ nào.",
+          "Một game rất ngắn vẫn có thể trọn vẹn.",
+          "Giới hạn kỹ thuật (màn hình 100×16 điểm ảnh) trở thành ngôn ngữ biểu đạt."
+        ],
+        "related": [
+          "into-the-night-rohrer-crawford"
+        ],
+        "cta": "Tải miễn phí tại trang tác giả"
+      },
+      "source_name": "trang của Jason Rohrer",
+      "source_url": "https://hcsoftware.sourceforge.net/passage/"
+    },
+    {
+      "slug": "portal",
+      "kind": "game",
+      "title": "Portal",
+      "authors": [
+        "Valve"
+      ],
+      "year": "2007",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Một khẩu súng bắn ra hai cánh cổng nối với nhau, và mười chín phòng thử nghiệm dạy người chơi nghĩ bằng cổng.",
+      "review": [
+        "Portal là giáo trình mẫu về cách dạy một cơ chế lạ: mỗi phòng thêm đúng một ý, cho người chơi thử ở chỗ an toàn, rồi kết hợp với những gì đã học. Valve playtest liên tục và sửa màn chơi theo quan sát, một quy trình họ kể lại trong phần bình luận của nhà phát triển ngay trong game. Game ngắn, không thừa một phòng nào."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC và nhiều hệ máy",
+        "criteria": [
+          3,
+          4
+        ],
+        "learn": [
+          "Trình tự giới thiệu, luyện tập, kết hợp và biến tấu một cơ chế.",
+          "Dùng playtest để tìm chỗ người chơi hiểu sai, rồi sửa bằng màn chơi.",
+          "Lồng câu chuyện vào không gian và giọng nói mà không ngắt lối chơi."
+        ],
+        "related": [
+          "level-design-book",
+          "why-nathan-drake-doesnt-need-a-compass",
+          "the-compass-puzzle-game-design"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/400/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002584.600x338.jpg?t=1745368554",
+        "game": "Portal",
+        "source_name": "Portal trên Steam",
+        "source_url": "https://store.steampowered.com/app/400/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002584.1920x1080.jpg?t=1745368554"
+      }
+    },
+    {
+      "slug": "braid",
+      "kind": "game",
+      "title": "Braid",
+      "authors": [
+        "Jonathan Blow"
+      ],
+      "year": "2008",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Game đi cảnh giải đố nơi người chơi tua ngược được thời gian, và mỗi thế giới bẻ luật thời gian theo một cách khác.",
+      "review": [
+        "Braid cho thấy cơ chế có thể chính là thông điệp: mỗi thế giới lấy một ý về thời gian và hối tiếc rồi khai thác hết hệ quả của nó, không câu đố nào lặp lại ý của câu trước. Thành công của game năm 2008 cũng góp phần mở ra làn sóng game độc lập. Jonathan Blow gọi cách làm này là khám phá những gì hệ luật vốn chứa sẵn, thay vì bịa ra thử thách."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC và nhiều hệ máy",
+        "criteria": [
+          1,
+          2
+        ],
+        "learn": [
+          "Lấy một cơ chế và khai thác hết các hệ quả của nó trước khi thêm cơ chế mới.",
+          "Mỗi câu đố nên dạy một điều mới.",
+          "Gắn chủ đề của câu chuyện với chính điều người chơi làm."
+        ],
+        "related": [
+          "how-jonathan-blow-designs-a-puzzle",
+          "video-games-and-the-human-condition",
+          "preventing-the-collapse-of-civilization"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/26800/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007890.600x338.jpg?t=1734027955",
+        "game": "Braid",
+        "source_name": "Braid trên Steam",
+        "source_url": "https://store.steampowered.com/app/26800/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007890.1920x1080.jpg?t=1734027955"
+      }
+    },
+    {
+      "slug": "spelunky",
+      "kind": "game",
+      "title": "Spelunky",
+      "authors": [
+        "Derek Yu"
+      ],
+      "year": "2008",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Game đi cảnh trong những hang động được sinh ngẫu nhiên mỗi lần chơi, nơi mọi thứ đều tác động lên nhau và chết là bắt đầu lại.",
+      "review": [
+        "Spelunky ghép tinh thần roguelike vào game đi cảnh và chứng minh rằng màn chơi sinh tự động vẫn có thể cho cảm giác được thiết kế. Bí quyết nằm ở một số ít luật áp dụng cho mọi vật thể: thứ gì cũng nhặt được, ném được, bị bẫy bắn trúng được. Người chơi tiến bộ nhờ hiểu hệ thống chứ không nhờ nhân vật mạnh lên."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC và nhiều hệ máy (bản HD 2012)",
+        "criteria": [
+          2,
+          3
+        ],
+        "learn": [
+          "Sinh màn chơi tự động bằng cách ghép các phòng mẫu, sao cho luôn có lối đi.",
+          "Luật áp dụng nhất quán cho mọi vật thể tạo ra tình huống bất ngờ.",
+          "Tiến bộ bằng hiểu biết của người chơi thay vì chỉ số của nhân vật."
+        ],
+        "related": [
+          "downwells-dual-purpose-design",
+          "the-chemistry-of-game-design"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/239350/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_8fb56a4fb17d6c777c12952d6642652b063b5528.600x338.jpg?t=1632912566",
+        "game": "Spelunky",
+        "source_name": "Spelunky trên Steam",
+        "source_url": "https://store.steampowered.com/app/239350/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_8fb56a4fb17d6c777c12952d6642652b063b5528.1920x1080.jpg?t=1632912566"
+      }
+    },
+    {
+      "slug": "minecraft",
+      "kind": "game",
+      "title": "Minecraft",
+      "authors": [
+        "Mojang (Markus Persson)"
+      ],
+      "year": "2011",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Một thế giới làm từ các khối, nơi người chơi đào, ghép và tự quyết định mình chơi để làm gì.",
+      "review": [
+        "Minecraft đưa lối chơi sandbox tới hàng trăm triệu người: game cho công cụ và một thế giới phản hồi nhất quán, còn mục tiêu do người chơi tự đặt. Nó cũng là ví dụ lớn nhất về việc phát triển game công khai cùng cộng đồng, và về một game trở thành nền tảng cho sáng tạo, giáo dục và những game khác bên trong nó."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "Hầu hết mọi hệ máy",
+        "criteria": [
+          1,
+          2
+        ],
+        "learn": [
+          "Thiết kế cho mục tiêu do người chơi tự đặt.",
+          "Một bộ luật nhỏ, nhất quán (khối, chế tạo, ngày và đêm) nuôi được sự sáng tạo rất lâu.",
+          "Game như một nền tảng: người chơi là người sáng tạo."
+        ],
+        "related": [
+          "play-matters",
+          "floor-games"
+        ],
+        "cta": "Tìm tại minecraft.net"
+      },
+      "source_name": "minecraft.net",
+      "source_url": "https://www.minecraft.net/"
+    },
+    {
+      "slug": "dark-souls",
+      "kind": "game",
+      "title": "Dark Souls",
+      "authors": [
+        "FromSoftware (Hidetaka Miyazaki)"
+      ],
+      "year": "2011",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Game nhập vai hành động trong một thế giới đan vào nhau như một nút thắt, nơi mỗi lần chết là một bài học.",
+      "review": [
+        "Dark Souls theo đuổi một triết lý rõ ràng: độ khó là công cụ để chiến thắng có ý nghĩa, miễn là game công bằng và người chơi luôn hiểu vì sao mình thua. Thế giới Lordran nối liền bằng những lối tắt mở từ bên trong, khiến bản đồ nằm trong đầu người chơi. Cốt truyện được giấu trong mô tả vật phẩm và kiến trúc, để ai muốn thì tự ghép lại."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC và nhiều hệ máy (bản Remastered 2018)",
+        "criteria": [
+          2,
+          3
+        ],
+        "learn": [
+          "Độ khó công bằng: đòn đánh báo trước, hình phạt rõ ràng, luôn có cách học.",
+          "Thiết kế thế giới liên thông và giá trị của lối tắt.",
+          "Kể chuyện gián tiếp qua môi trường và vật phẩm."
+        ],
+        "related": [
+          "what-makes-a-good-combat-system",
+          "a-different-approach-to-difficulty",
+          "how-games-do-health"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/570940/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_f1617a419eb3b0cd877ec71230c59aa2672b62dc.600x338.jpg?t=1778518110",
+        "game": "Dark Souls",
+        "source_name": "Dark Souls trên Steam",
+        "source_url": "https://store.steampowered.com/app/570940/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_f1617a419eb3b0cd877ec71230c59aa2672b62dc.1920x1080.jpg?t=1778518110"
+      }
+    },
+    {
+      "slug": "journey",
+      "kind": "game",
+      "title": "Journey",
+      "authors": [
+        "thatgamecompany (Jenova Chen)"
+      ],
+      "year": "2012",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Một chuyến đi qua sa mạc tới ngọn núi phía xa, cùng một người lạ mà bạn không biết tên và không thể nói chuyện.",
+      "review": [
+        "Journey thiết kế lại cách người lạ gặp nhau trên mạng: không tên, không chat, không thể làm hại nhau, chỉ có một tiếng gọi và khả năng tiếp sức cho nhau. Kết quả là người chơi tự nhiên giúp đỡ bạn đồng hành. Hình ảnh, âm nhạc và nhịp độ được trau chuốt theo một đường cong cảm xúc có chủ đích, dựa trên lý thuyết flow mà Jenova Chen viết trong luận văn của mình."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PlayStation, PC, iOS",
+        "criteria": [
+          1,
+          3
+        ],
+        "learn": [
+          "Bỏ bớt kênh giao tiếp có thể làm tương tác giữa người chơi tử tế hơn.",
+          "Thiết kế theo đường cong cảm xúc của cả game.",
+          "Âm nhạc phản ứng theo hành động của người chơi."
+        ],
+        "related": [
+          "flow-in-games",
+          "iyashikei-in-game-design",
+          "how-pyre-sings-your-story"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/638230/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.600x338.jpg?t=1729099361",
+        "game": "Journey",
+        "source_name": "Journey trên Steam",
+        "source_url": "https://store.steampowered.com/app/638230/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.1920x1080.jpg?t=1729099361"
+      }
+    },
+    {
+      "slug": "papers-please",
+      "kind": "game",
+      "title": "Papers, Please",
+      "authors": [
+        "Lucas Pope"
+      ],
+      "year": "2013",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Bạn là nhân viên kiểm tra giấy tờ ở cửa khẩu một nước toàn trị. Mỗi con dấu là một quyết định về số phận một người, và về bữa tối của gia đình bạn.",
+      "review": [
+        "Papers, Please đặt người chơi vào vai một mắt xích hành chính và để chính công việc lặp lại làm nên thông điệp. Luật lệ ngày một rắc rối, tiền lương tính theo số hồ sơ, và lòng trắc ẩn luôn có giá. Game cho thấy cơ chế có thể khiến người chơi hiểu một hoàn cảnh đạo đức từ bên trong, điều mà phim hay sách chỉ có thể tả lại."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC, Mac, iOS, Android",
+        "criteria": [
+          1
+        ],
+        "learn": [
+          "Thủ tục và sự lặp lại có thể tạo ra đồng cảm.",
+          "Lựa chọn đạo đức chỉ có sức nặng khi gắn với cái giá trong hệ thống.",
+          "Giao diện chật chội, lỉnh kỉnh là một phần của trải nghiệm."
+        ],
+        "related": [
+          "thiet-ke-cach-game-ke-chuyen",
+          "ludonarrative-dissonance"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/239030/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4b50458fbc4afe2917803b59a35afb3e5d61c960.600x338.jpg?t=1678266428",
+        "game": "Papers, Please",
+        "source_name": "Papers, Please trên Steam",
+        "source_url": "https://store.steampowered.com/app/239030/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4b50458fbc4afe2917803b59a35afb3e5d61c960.1920x1080.jpg?t=1678266428"
+      }
+    },
+    {
+      "slug": "her-story",
+      "kind": "game",
+      "title": "Her Story",
+      "authors": [
+        "Sam Barlow"
+      ],
+      "year": "2015",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Một cơ sở dữ liệu băng ghi hình thẩm vấn cũ, một ô tìm kiếm, và một vụ án bạn phải tự ghép lại.",
+      "review": [
+        "Her Story kể chuyện phi tuyến theo cách chỉ game làm được: người chơi gõ từ khoá để tìm các đoạn băng, và thứ tự họ tìm thấy quyết định câu chuyện hiện ra thế nào trong đầu họ. Không có điểm số hay thông báo phá án; game kết thúc khi người chơi tin rằng mình đã hiểu."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC, Mac, iOS, Android",
+        "criteria": [
+          1
+        ],
+        "learn": [
+          "Kể chuyện bằng cách để người chơi tự tìm và sắp xếp các mảnh.",
+          "Một giao diện quen thuộc (ô tìm kiếm) có thể là cả một cơ chế.",
+          "Để người chơi tự quyết định khi nào họ đã hiểu đủ."
+        ],
+        "related": [
+          "story-machines-vol-2",
+          "thiet-ke-cach-game-ke-chuyen"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/368370/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.600x338.jpg?t=1684962832",
+        "game": "Her Story",
+        "source_name": "Her Story trên Steam",
+        "source_url": "https://store.steampowered.com/app/368370/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.1920x1080.jpg?t=1684962832"
+      }
+    },
+    {
+      "slug": "the-witness",
+      "kind": "game",
+      "title": "The Witness",
+      "authors": [
+        "Jonathan Blow"
+      ],
+      "year": "2016",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Một hòn đảo vắng với hàng trăm bảng câu đố vẽ đường. Không một lời hướng dẫn, mọi luật đều do người chơi tự nhận ra.",
+      "review": [
+        "The Witness là thí nghiệm kéo dài về việc dạy không lời: mỗi loạt bảng giới thiệu một ký hiệu bằng những câu đố dễ đến mức người chơi tự suy ra luật, rồi kết hợp dần với các luật khác. Game tin rằng niềm vui lớn nhất là khoảnh khắc tự mình vỡ lẽ, và sắp xếp cả hòn đảo để phục vụ những khoảnh khắc ấy."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC, Mac, PlayStation, Xbox, iOS",
+        "criteria": [
+          2,
+          4
+        ],
+        "learn": [
+          "Dạy luật bằng chuỗi câu đố thay cho lời giải thích.",
+          "Mỗi câu đố chỉ nên mang một hiểu biết mới.",
+          "Khi môi trường và câu đố nói cùng một điều."
+        ],
+        "related": [
+          "the-witness-documentary",
+          "how-jonathan-blow-designs-a-puzzle",
+          "the-compass-puzzle-game-design"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/210970/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_9c73ac83c8acfb69db6166f239fdba2ffa099b32.600x338.jpg?t=1720810823",
+        "game": "The Witness",
+        "source_name": "The Witness trên Steam",
+        "source_url": "https://store.steampowered.com/app/210970/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_9c73ac83c8acfb69db6166f239fdba2ffa099b32.1920x1080.jpg?t=1720810823"
+      }
+    },
+    {
+      "slug": "inside",
+      "kind": "game",
+      "title": "Inside",
+      "authors": [
+        "Playdead"
+      ],
+      "year": "2016",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Một cậu bé chạy trốn qua một thế giới u ám. Không chữ, không giao diện, không một giây thừa.",
+      "review": [
+        "Inside là chuẩn mực về độ hoàn thiện: hoạt hình của nhân vật phản ứng với mọi bề mặt và tình huống, máy quay tự dẫn mắt người chơi, câu đố và những đoạn rượt đuổi nối nhau không vấp. Playdead mất sáu năm để mài từng khoảnh khắc, và kết quả là một game mà người chơi hầu như không bao giờ phải tự hỏi mình cần làm gì."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC và nhiều hệ máy",
+        "criteria": [
+          3
+        ],
+        "learn": [
+          "Hoạt hình và âm thanh thay cho giao diện để truyền thông tin.",
+          "Nhịp độ: xen kẽ căng thẳng, giải đố và những quãng lặng.",
+          "Bố cục khung hình và ánh sáng dẫn đường cho người chơi."
+        ],
+        "related": [
+          "beyond-the-hud",
+          "game-feel",
+          "why-nathan-drake-doesnt-need-a-compass"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/304430/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_b15d0a5c037198b5b9db6a82fedf5018f1b43de5.600x338.jpg?t=1793958852",
+        "game": "Inside",
+        "source_name": "Inside trên Steam",
+        "source_url": "https://store.steampowered.com/app/304430/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_b15d0a5c037198b5b9db6a82fedf5018f1b43de5.1920x1080.jpg?t=1793958852"
+      }
+    },
+    {
+      "slug": "breath-of-the-wild",
+      "kind": "game",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "authors": [
+        "Nintendo (Hidemaro Fujibayashi, Eiji Aonuma)"
+      ],
+      "year": "2017",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Một thế giới mở nơi thấy ngọn núi nào cũng leo được, và lửa, gió, điện, nước tuân theo những luật mà người chơi có thể lợi dụng.",
+      "review": [
+        "Nhóm phát triển gọi cách làm của họ là lối chơi nhân bội: thay vì viết kịch bản cho từng tình huống, họ xây một bộ luật \"hoá học\" để các yếu tố tác động lên nhau và lên mọi vật thể. Nhờ đó một vấn đề có nhiều cách giải mà nhà thiết kế không cần lường trước. Thế giới được bố trí để điểm đến tiếp theo luôn nằm trong tầm mắt."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "Nintendo Switch, Wii U",
+        "criteria": [
+          2,
+          3
+        ],
+        "learn": [
+          "Luật hệ thống nhất quán sinh ra lời giải mà nhà thiết kế không viết sẵn.",
+          "Dẫn đường trong thế giới mở bằng địa hình và cột mốc thay cho điểm đánh dấu.",
+          "Để người chơi tự chọn thứ tự và cách tiếp cận."
+        ],
+        "related": [
+          "the-magic-of-the-first-legend-of-zelda",
+          "i-hate-fast-travel",
+          "consumable-items"
+        ],
+        "cta": "Tìm tại Nintendo"
+      },
+      "source_name": "Nintendo",
+      "source_url": "https://www.nintendo.com/"
+    },
+    {
+      "slug": "what-remains-of-edith-finch",
+      "kind": "game",
+      "title": "What Remains of Edith Finch",
+      "authors": [
+        "Giant Sparrow"
+      ],
+      "year": "2017",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Trở về ngôi nhà của một gia đình mà mỗi thành viên đều có một câu chuyện cuối đời, mỗi câu chuyện chơi theo một cách khác.",
+      "review": [
+        "Mỗi chương của Edith Finch phát minh một cơ chế riêng để người chơi sống trong đầu một nhân vật: nổi tiếng nhất là cảnh nhà máy đồ hộp, nơi một tay làm việc lặp lại còn tay kia đi lạc trong mộng tưởng. Game cho thấy kể chuyện bằng môi trường và kể chuyện bằng điều khiển có thể bổ sung cho nhau đến đâu."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC và nhiều hệ máy",
+        "criteria": [
+          1,
+          3
+        ],
+        "learn": [
+          "Dùng cách điều khiển để diễn tả trạng thái tâm lý của nhân vật.",
+          "Mỗi cảnh một cơ chế: khi nào nên làm, và cái giá sản xuất của nó.",
+          "Căn nhà như một văn bản: kể chuyện bằng đồ vật và không gian."
+        ],
+        "related": [
+          "thiet-ke-cach-game-ke-chuyen",
+          "ludonarrative-dissonance-folding-ideas"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/501300/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_cc50bb10f1858d16a4df684f4dd264bda5d432ba.600x338.jpg?t=1785424558",
+        "game": "What Remains of Edith Finch",
+        "source_name": "What Remains of Edith Finch trên Steam",
+        "source_url": "https://store.steampowered.com/app/501300/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_cc50bb10f1858d16a4df684f4dd264bda5d432ba.1920x1080.jpg?t=1785424558"
+      }
+    },
+    {
+      "slug": "opus-magnum",
+      "kind": "game",
+      "title": "Opus Magnum",
+      "authors": [
+        "Zachtronics"
+      ],
+      "year": "2017",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Lắp và lập trình những cỗ máy giả kim để biến nguyên tố này thành hợp chất kia. Lời giải nào chạy được cũng đúng; câu hỏi là nó gọn tới đâu.",
+      "review": [
+        "Game của Zachtronics dạy tư duy lập trình mà không gọi tên nó: người chơi chia bài toán thành bước, viết chuỗi lệnh cho từng cánh tay máy, chạy thử, gỡ lỗi rồi tối ưu. Vì không có lời giải duy nhất, game thay điểm số bằng biểu đồ so sánh lời giải của bạn với mọi người theo chi phí, tốc độ và diện tích."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC, Mac, Linux",
+        "criteria": [
+          4
+        ],
+        "learn": [
+          "Câu đố mở: nhiều lời giải, và động lực đến từ việc tối ưu.",
+          "Vòng lặp viết, chạy thử, gỡ lỗi như một lối chơi.",
+          "Biểu đồ so sánh thay cho bảng xếp hạng để khuyến khích mà không gây nản."
+        ],
+        "related": [
+          "the-compass-puzzle-game-design",
+          "the-nature-of-code"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/558990/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_0e35cab840c52b9d39b988d0b0c96b8fe9117264.600x338.jpg?t=1774910584",
+        "game": "Opus Magnum",
+        "source_name": "Opus Magnum trên Steam",
+        "source_url": "https://store.steampowered.com/app/558990/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_0e35cab840c52b9d39b988d0b0c96b8fe9117264.1920x1080.jpg?t=1774910584"
+      }
+    },
+    {
+      "slug": "celeste",
+      "kind": "game",
+      "title": "Celeste",
+      "authors": [
+        "Maddy Thorson",
+        "Noel Berry"
+      ],
+      "year": "2018",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Leo một ngọn núi bằng ba động tác: nhảy, lướt, bám tường. Rất khó, và rất kiên nhẫn với người chơi.",
+      "review": [
+        "Celeste nổi tiếng vì cảm giác điều khiển chính xác mà rộng lượng: nhóm phát triển cài hàng loạt trợ giúp vô hình như cho nhảy muộn vài khung hình sau khi rời mép vực. Màn chơi chia thành những phòng ngắn, chết thì thử lại ngay. Chế độ Assist Mode cho người chơi tự chỉnh độ khó, và trở thành ví dụ quen thuộc khi bàn về khả năng tiếp cận."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC và nhiều hệ máy",
+        "criteria": [
+          3
+        ],
+        "learn": [
+          "Những trợ giúp vô hình làm điều khiển \"đúng ý\" người chơi.",
+          "Khó mà không gây nản: phòng ngắn, thử lại tức thì, không phạt.",
+          "Assist Mode và cách nói với người chơi về độ khó."
+        ],
+        "related": [
+          "secrets-of-game-feel-and-juice",
+          "game-feel",
+          "a-different-approach-to-difficulty",
+          "designing-for-disability-colourblindness"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/504230/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_4b0f0222341b64a37114033aca9994551f27c161.600x338.jpg?t=1714089525",
+        "game": "Celeste",
+        "source_name": "Celeste trên Steam",
+        "source_url": "https://store.steampowered.com/app/504230/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_4b0f0222341b64a37114033aca9994551f27c161.1920x1080.jpg?t=1714089525"
+      }
+    },
+    {
+      "slug": "into-the-breach",
+      "kind": "game",
+      "title": "Into the Breach",
+      "authors": [
+        "Subset Games"
+      ],
+      "year": "2018",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Ba cỗ máy trên bàn cờ 8×8 chống lại lũ quái khổng lồ. Bạn biết trước chính xác kẻ địch sẽ làm gì, và vẫn toát mồ hôi.",
+      "review": [
+        "Into the Breach bỏ gần hết yếu tố may rủi và thông tin ẩn của game chiến thuật: đòn của địch được báo trước, kết quả mỗi nước đi tính được. Mỗi lượt vì thế thành một câu đố nhỏ về vị trí, nơi đẩy kẻ địch sang một ô thường tốt hơn là tiêu diệt nó. Subset Games mất hơn hai năm cắt gọt để tới được thiết kế tối giản ấy."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC, Mac, Nintendo Switch, iOS, Android",
+        "criteria": [
+          2,
+          4
+        ],
+        "learn": [
+          "Thông tin hoàn hảo biến chiến thuật thành câu đố.",
+          "Bàn chơi nhỏ, ít quân làm mỗi quyết định nặng hơn.",
+          "Giao diện phải cho thấy trước hệ quả của mọi hành động."
+        ],
+        "related": [
+          "the-design-of-ftl-and-into-the-breach",
+          "interesting-decisions"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/590380/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_6113590509c195f98fa64cd738df534762e0c358.600x338.jpg?t=1755610784",
+        "game": "Into the Breach",
+        "source_name": "Into the Breach trên Steam",
+        "source_url": "https://store.steampowered.com/app/590380/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_6113590509c195f98fa64cd738df534762e0c358.1920x1080.jpg?t=1755610784"
+      }
+    },
+    {
+      "slug": "return-of-the-obra-dinn",
+      "kind": "game",
+      "title": "Return of the Obra Dinn",
+      "authors": [
+        "Lucas Pope"
+      ],
+      "year": "2018",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Một con tàu buôn trôi về cảng không còn ai sống. Bạn có danh sách sáu mươi người và một chiếc đồng hồ cho xem khoảnh khắc mỗi người chết.",
+      "review": [
+        "Obra Dinn là game suy luận gần như thuần tuý: không ai nói cho bạn biết ai là ai, bạn phải lập luận từ giọng nói, trang phục, vị trí đứng. Game xác nhận đáp án theo từng bộ ba, đủ để chặn đoán mò mà vẫn giữ sự không chắc chắn. Lucas Pope làm gần như một mình, với phong cách hình ảnh 1-bit gợi máy Macintosh đời đầu."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC và nhiều hệ máy",
+        "criteria": [
+          2,
+          3
+        ],
+        "learn": [
+          "Thiết kế câu đố suy luận mà người chơi phải tự đặt giả thuyết.",
+          "Cơ chế xác nhận theo cụm để cân bằng giữa đoán mò và bế tắc.",
+          "Một phong cách hình ảnh nhất quán che được giới hạn của đội ngũ nhỏ."
+        ],
+        "related": [
+          "the-compass-puzzle-game-design",
+          "story-machines-vol-2"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/653530/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_380dc35237fde7d3863a44270abafc37924d1db4.600x338.jpg?t=1686697594",
+        "game": "Return of the Obra Dinn",
+        "source_name": "Return of the Obra Dinn trên Steam",
+        "source_url": "https://store.steampowered.com/app/653530/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_380dc35237fde7d3863a44270abafc37924d1db4.1920x1080.jpg?t=1686697594"
+      }
+    },
+    {
+      "slug": "baba-is-you",
+      "kind": "game",
+      "title": "Baba Is You",
+      "authors": [
+        "Arvi Teikari (Hempuli)"
+      ],
+      "year": "2019",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Game đẩy khối nơi luật chơi là những chữ nằm ngay trong màn chơi. Đẩy chữ đi là đổi luật.",
+      "review": [
+        "Baba Is You biến chính bộ luật thành vật thể: câu \"WALL IS STOP\" đang chặn bạn có thể bị đẩy vỡ, và \"BABA IS YOU\" có thể thành \"ROCK IS YOU\". Mỗi màn buộc người chơi bỏ một giả định mà họ không biết mình đang giữ. Đây là ví dụ hiếm về một ý tưởng mà chỉ game mới thể hiện được trọn vẹn."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC, Mac, Nintendo Switch, iOS, Android",
+        "criteria": [
+          1,
+          4
+        ],
+        "learn": [
+          "Phân biệt luật chơi với vật thể, và điều gì xảy ra khi xoá ranh giới đó.",
+          "Thiết kế câu đố quanh việc phá vỡ giả định của người chơi.",
+          "Khai thác một ý tưởng tới tận cùng qua hàng trăm màn."
+        ],
+        "related": [
+          "the-compass-puzzle-game-design",
+          "formal-abstract-design-tools"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/736260/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_9eadb1cdc09f574d49d32a722d7bda5813c96a64.600x338.jpg?t=1760102539",
+        "game": "Baba Is You",
+        "source_name": "Baba Is You trên Steam",
+        "source_url": "https://store.steampowered.com/app/736260/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_9eadb1cdc09f574d49d32a722d7bda5813c96a64.1920x1080.jpg?t=1760102539"
+      }
+    },
+    {
+      "slug": "outer-wilds",
+      "kind": "game",
+      "title": "Outer Wilds",
+      "authors": [
+        "Mobius Digital"
+      ],
+      "year": "2019",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Một hệ mặt trời nhỏ sẽ nổ tung sau hai mươi hai phút, rồi bạn tỉnh dậy và thử lại, chỉ mang theo những gì mình đã hiểu.",
+      "review": [
+        "Trong Outer Wilds không có vật phẩm, kỹ năng hay cánh cửa khoá: thứ duy nhất ngăn người chơi phá đảo ngay từ phút đầu là họ chưa biết cách. Mọi tiến triển nằm trong đầu người chơi, được nhắc lại bằng một sổ ghi chép trên tàu. Các hành tinh là những cỗ máy vật lý vận hành theo thời gian, và sự tò mò là động lực duy nhất."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC và nhiều hệ máy",
+        "criteria": [
+          1,
+          2
+        ],
+        "learn": [
+          "Tiến trình bằng hiểu biết thay cho vật phẩm và chỉ số.",
+          "Thiết kế để sự tò mò tự dẫn đường.",
+          "Vòng lặp thời gian như một cách cho người chơi thử mà không sợ mất."
+        ],
+        "related": [
+          "story-machines-vol-2",
+          "how-to-keep-players-engaged"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/753640/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.600x338.jpg?t=1785424341",
+        "game": "Outer Wilds",
+        "source_name": "Outer Wilds trên Steam",
+        "source_url": "https://store.steampowered.com/app/753640/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.1920x1080.jpg?t=1785424341"
+      }
+    },
+    {
+      "slug": "disco-elysium",
+      "kind": "game",
+      "title": "Disco Elysium",
+      "authors": [
+        "ZA/UM"
+      ],
+      "year": "2019",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Game nhập vai không có chiến đấu: một thám tử mất trí nhớ, một vụ án, và hai mươi bốn giọng nói trong đầu cãi nhau.",
+      "review": [
+        "Disco Elysium lấy hệ thống kỹ năng của nhập vai trên bàn và biến mỗi kỹ năng thành một nhân vật: Logic, Đồng cảm hay Điện hoá chen vào hội thoại, khuyên bảo, và đôi khi nói dối. Thất bại khi đổ xúc xắc thường thú vị ngang thành công. Lượng chữ viết và chất văn của game đặt một chuẩn mới cho kể chuyện tương tác."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC và nhiều hệ máy",
+        "criteria": [
+          1,
+          3
+        ],
+        "learn": [
+          "Biến chỉ số nhân vật thành giọng kể.",
+          "Thiết kế để thất bại vẫn đẩy câu chuyện đi tiếp.",
+          "Xây thế giới qua hội thoại và lựa chọn chính kiến."
+        ],
+        "related": [
+          "thiet-ke-cach-game-ke-chuyen",
+          "story-machines-vol-1"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/632470/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_b3694e99ffdb686d1bbbbe16a540d3d2ccd509c4.600x338.jpg?t=1780913406",
+        "game": "Disco Elysium",
+        "source_name": "Disco Elysium trên Steam",
+        "source_url": "https://store.steampowered.com/app/632470/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_b3694e99ffdb686d1bbbbe16a540d3d2ccd509c4.1920x1080.jpg?t=1780913406"
+      }
+    },
+    {
+      "slug": "factorio",
+      "kind": "game",
+      "title": "Factorio",
+      "authors": [
+        "Wube Software"
+      ],
+      "year": "2020",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Rơi xuống một hành tinh lạ và xây một nhà máy tự động, bắt đầu bằng cái cuốc và kết thúc bằng tên lửa.",
+      "review": [
+        "Factorio là một bài học dài về tư duy hệ thống: mỗi thứ bạn làm bằng tay rồi sẽ được tự động hoá, và mỗi lần tự động hoá lại lộ ra một nút thắt mới. Game luôn cho người chơi thấy vấn đề tiếp theo ngay trước mắt, nên rất khó dừng. Wube phát triển game công khai trong nhiều năm với loạt nhật ký kỹ thuật hằng tuần."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC, Mac, Linux, Nintendo Switch",
+        "criteria": [
+          2,
+          4
+        ],
+        "learn": [
+          "Vòng lặp tự động hoá: làm tay, tự động, mở rộng, gặp nút thắt mới.",
+          "Dòng chảy, thông lượng và nút thắt cổ chai, học qua thực hành.",
+          "Giữ chân người chơi bằng vấn đề tự thân, không cần phần thưởng bên ngoài."
+        ],
+        "related": [
+          "how-to-keep-players-engaged",
+          "design-for-theorycrafting"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/427520/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.600x338.jpg?t=1792752343",
+        "game": "Factorio",
+        "source_name": "Factorio trên Steam",
+        "source_url": "https://store.steampowered.com/app/427520/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.1920x1080.jpg?t=1792752343"
+      }
+    },
+    {
+      "slug": "hades",
+      "kind": "game",
+      "title": "Hades",
+      "authors": [
+        "Supergiant Games"
+      ],
+      "year": "2020",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Con trai của Hades tìm cách thoát khỏi địa ngục. Mỗi lần chết, anh về nhà, và câu chuyện đi tiếp.",
+      "review": [
+        "Hades giải bài toán khó của roguelike: làm sao để chết không phải là mất trắng về mặt câu chuyện. Mỗi lần trở về, các nhân vật có lời thoại mới phản ứng với đúng điều vừa xảy ra, nên thất bại cũng là tiến triển. Supergiant phát triển game qua giai đoạn truy cập sớm, với chiến đấu, hình ảnh, âm nhạc và lồng tiếng đều ở mức trau chuốt hiếm có."
+      ],
+      "game": {
+        "form": "Game điện tử",
+        "platforms": "PC và nhiều hệ máy",
+        "criteria": [
+          3
+        ],
+        "learn": [
+          "Gắn cấu trúc chơi lại nhiều lần với tiến triển của câu chuyện.",
+          "Hệ thống lời thoại phản ứng theo trạng thái của người chơi.",
+          "Dùng truy cập sớm để mài game cùng cộng đồng."
+        ],
+        "related": [
+          "how-pyre-sings-your-story",
+          "what-makes-a-good-combat-system",
+          "how-to-keep-players-engaged"
+        ],
+        "cta": "Xem trên Steam"
+      },
+      "source_name": "Steam",
+      "source_url": "https://store.steampowered.com/app/1145360/",
+      "thumb": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.600x338.jpg?t=1758127023",
+        "game": "Hades",
+        "source_name": "Hades trên Steam",
+        "source_url": "https://store.steampowered.com/app/1145360/",
+        "note": "Ảnh chụp màn hình chính thức của nhà phát hành, nhúng từ Steam; Ludo Lab không lưu bản sao.",
+        "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.1920x1080.jpg?t=1758127023"
+      }
+    },
+    {
+      "slug": "co-vay",
+      "kind": "game",
+      "title": "Cờ vây",
+      "authors": [
+        "Trò chơi cổ, khuyết danh"
+      ],
+      "year": "hơn 2.500 năm trước",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Trò chơi dân gian, không ai giữ bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Hai người lần lượt đặt quân đen, trắng lên bàn để vây đất. Luật học trong mười phút, chơi cả đời chưa hết.",
+      "review": [
+        "Cờ vây ra đời ở Trung Quốc hơn hai nghìn năm trăm năm trước và là ví dụ kinh điển cho chiều sâu sinh ra từ sự tối giản: chỉ vài luật về đặt quân và bắt quân mà số thế cờ có thể có lớn hơn số nguyên tử trong vũ trụ quan sát được. Với người thiết kế game, đó là chuẩn mực cho tỉ lệ giữa độ phức tạp của luật và chiều sâu của cuộc chơi."
+      ],
+      "game": {
+        "form": "Trò chơi cổ trên bàn",
+        "platforms": "Bàn cờ 19×19 và quân đen trắng; chơi trực tuyến miễn phí",
+        "criteria": [
+          2,
+          4
+        ],
+        "learn": [
+          "Chiều sâu chiến lược có thể đến từ rất ít luật.",
+          "Hệ thống chấp quân cho người chơi chênh trình độ vẫn chơi được với nhau.",
+          "Cân bằng giữa lợi ích cục bộ và toàn cục trong mỗi nước đi."
+        ],
+        "related": [
+          "ai-da-giet-chet-game-cua-chung-ta",
+          "homo-ludens",
+          "characteristics-of-games"
+        ],
+        "cta": "Chơi thử tại online-go.com"
+      },
+      "source_name": "Online Go Server",
+      "source_url": "https://online-go.com/"
+    },
+    {
+      "slug": "dungeons-and-dragons",
+      "kind": "game",
+      "title": "Dungeons & Dragons",
+      "authors": [
+        "Gary Gygax",
+        "Dave Arneson"
+      ],
+      "year": "1974",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Một người dẫn truyện, vài người chơi, mỗi người một nhân vật, và một câu chuyện không ai biết trước kết cục.",
+      "review": [
+        "Dungeons & Dragons tách khỏi dòng game mô phỏng chiến tranh bằng một ý: mỗi người chỉ điều khiển một nhân vật và nhân vật ấy lớn lên qua từng buổi chơi. Gần như mọi khái niệm của game nhập vai ngày nay, từ điểm kinh nghiệm, cấp độ, lớp nhân vật tới hầm ngục, đều bắt đầu từ đây. Nó cũng định nghĩa vai trò người dẫn truyện: một nhà thiết kế làm việc ngay trong lúc chơi."
+      ],
+      "game": {
+        "form": "Nhập vai trên bàn",
+        "platforms": "Sách luật, xúc xắc, giấy bút; luật cơ bản đọc miễn phí",
+        "criteria": [
+          1,
+          2
+        ],
+        "learn": [
+          "Nguồn gốc của các hệ thống nhập vai: chỉ số, cấp độ, lớp nhân vật.",
+          "Kể chuyện cùng nhau: luật là khung, câu chuyện do cả bàn tạo ra.",
+          "Người dẫn truyện ứng biến như một nhà thiết kế theo thời gian thực."
+        ],
+        "related": [
+          "little-wars",
+          "players-who-suit-muds",
+          "man-play-and-games"
+        ],
+        "cta": "Đọc luật cơ bản tại D&D Beyond"
+      },
+      "source_name": "D&D Beyond",
+      "source_url": "https://www.dndbeyond.com/"
+    },
+    {
+      "slug": "magic-the-gathering",
+      "kind": "game",
+      "title": "Magic: The Gathering",
+      "authors": [
+        "Richard Garfield"
+      ],
+      "year": "1993",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Game thẻ bài nơi mỗi người chơi tự xây bộ bài của mình từ hàng chục nghìn lá, và mỗi lá có thể bẻ một luật.",
+      "review": [
+        "Richard Garfield tạo ra một thể loại khi cho rằng người chơi không cần sở hữu cùng một bộ quân: việc sưu tầm và xây bộ bài trở thành một nửa cuộc chơi, diễn ra trước cả ván đấu. Bộ luật lõi gọn, còn mỗi lá bài là một ngoại lệ có kiểm soát. Hơn ba mươi năm liên tục ra bài mới khiến Magic thành phòng thí nghiệm lớn nhất về cân bằng game và metagame."
+      ],
+      "game": {
+        "form": "Game thẻ bài sưu tập",
+        "platforms": "Thẻ bài giấy; bản điện tử MTG Arena",
+        "criteria": [
+          1,
+          2
+        ],
+        "learn": [
+          "Luật lõi cộng ngoại lệ trên từng lá bài: cách mở rộng game gần như vô hạn.",
+          "Metagame: cuộc chơi diễn ra trước và giữa các ván đấu.",
+          "Đường cong chi phí và vòng màu như công cụ cân bằng."
+        ],
+        "related": [
+          "characteristics-of-games",
+          "design-for-theorycrafting"
+        ],
+        "cta": "Xem tại trang Magic"
+      },
+      "source_name": "Wizards of the Coast",
+      "source_url": "https://magic.wizards.com/"
+    },
+    {
+      "slug": "pandemic",
+      "kind": "game",
+      "title": "Pandemic",
+      "authors": [
+        "Matt Leacock"
+      ],
+      "year": "2008",
+      "lang": "en",
+      "shelf": "game",
+      "license": "Bản quyền thuộc nhà phát hành",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Cả bàn là một đội chuyên gia y tế chạy đua chặn bốn dịch bệnh. Hoặc cùng thắng, hoặc cùng thua trước bộ bài.",
+      "review": [
+        "Pandemic đưa board game hợp tác thành một dòng chính: đối thủ là chính hệ thống, vận hành bằng một cơ chế bài đơn giản mà khéo. Những thành phố vừa nhiễm bệnh được xào lại và đặt lên đầu chồng bài, nên dịch bùng phát ở đúng nơi đang nguy cấp. Căng thẳng leo thang đều mà không cần ai đóng vai kẻ xấu."
+      ],
+      "game": {
+        "form": "Board game",
+        "platforms": "Board game 2 đến 4 người",
+        "criteria": [
+          2
+        ],
+        "learn": [
+          "Thiết kế đối thủ bằng hệ thống thay cho một người chơi.",
+          "Dùng bộ bài để tạo leo thang có thể đoán trước một phần.",
+          "Vai trò bất đối xứng buộc cả đội bàn bạc; và vấn đề một người chỉ huy cả bàn."
+        ],
+        "related": [
+          "rules-of-play",
+          "game-design-concepts",
+          "can-game-design-teach-us-how-the-world-works"
+        ],
+        "cta": "Xem tại Z-Man Games"
+      },
+      "source_name": "Z-Man Games",
+      "source_url": "https://www.zmangames.com/"
+    },
+    {
+      "slug": "o-an-quan",
+      "kind": "game",
+      "title": "Ô ăn quan",
+      "authors": [
+        "Trò chơi dân gian Việt Nam"
+      ],
+      "year": "không rõ",
+      "lang": "vi",
+      "shelf": "game",
+      "license": "Trò chơi dân gian, không ai giữ bản quyền",
+      "license_url": "",
+      "level": "D",
+      "translatable": false,
+      "files": [],
+      "exceptions": "",
+      "note": "Mười ô dân, hai ô quan, một nắm sỏi. Trò chơi rải quân của trẻ em Việt Nam, vẽ bàn ở đâu cũng chơi được.",
+      "review": [
+        "Ô ăn quan thuộc họ trò chơi rải quân (mancala) có mặt khắp châu Phi và châu Á, và là một bài học thiết kế nằm ngay trong sân nhà: không cần xúc xắc, không cần chữ, mọi thông tin đều nằm trên bàn. Mỗi nước đi là một phép tính nhẩm về nơi viên sỏi cuối cùng rơi xuống. Trò chơi dạy trẻ đếm, tính trước và cân nhắc được mất."
+      ],
+      "game": {
+        "form": "Trò chơi dân gian",
+        "platforms": "Hai người, một bàn vẽ trên đất và năm mươi viên sỏi",
+        "criteria": [
+          2,
+          4
+        ],
+        "learn": [
+          "Cơ chế rải quân: một hành động kéo theo cả chuỗi hệ quả tính được.",
+          "Thiết kế với vật liệu tối thiểu, ai cũng tự làm được.",
+          "Luật \"vay quân\" khi hết sỏi giữ cho ván chơi tiếp diễn."
+        ],
+        "related": [
+          "tro-choi-cua-tre-em-o-bac-ky",
+          "viet-nam-phong-tuc",
+          "tro-choi-va-thu-tieu-khien-cua-nguoi-hue"
+        ],
+        "cta": "Xem luật chơi trên Wikipedia"
+      },
+      "source_name": "Wikipedia tiếng Việt",
+      "source_url": "https://vi.wikipedia.org/wiki/%C3%94_%C4%83n_quan"
     }
   ],
   "redirects": {

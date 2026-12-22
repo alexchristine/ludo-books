@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import sys as _sys; _sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # cửa sổ lệnh Windows
 R = pathlib.Path(__file__).resolve().parents[1]; F = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else R / "scripts/fonts"
 d = json.loads((R / "data/books.json").read_text(encoding="utf-8"))
-SH = {"thiet-ke": "#c84e00", "lap-trinh": "#1614f4", "nghien-cuu": "#983a34", "kinh-dien": "#ca0013", "lien-nganh": "#57514a", "viet-nam": "#000072", "tieng-viet": "#a64200"}
+SH = {"thiet-ke": "#c84e00", "lap-trinh": "#1614f4", "nghien-cuu": "#983a34", "kinh-dien": "#ca0013", "lien-nganh": "#57514a", "viet-nam": "#000072", "tieng-viet": "#a64200", "game": "#3d5a3a"}
 BG, INK, MUTED, ACC = "#efe9dd", "#1a1a1a", "#57514a", "#c84e00"
 def lit(sz, w=700):
     f = ImageFont.truetype(str(F / "Montserrat.ttf"), sz)
@@ -72,7 +72,7 @@ for b in d["books"]:
     au = ", ".join(b["authors"]) + (f", {b['year']}" if b["year"] else "")
     for ln in wrap(dr, au, bvp(26, False), tw)[:2]:
         dr.text((tx, y + 14), ln, font=bvp(26, False), fill=MUTED); y += 38
-    tag = {"A": "Đọc và tải miễn phí", "B1": "Sách mở, đọc miễn phí", "B2": "Sách mở, đọc miễn phí", "C": ("Xem miễn phí tại nguồn" if b.get("kind") in ("video", "bai-noi") else "Đọc miễn phí tại nguồn"), "D": "Ludo giới thiệu", "E": "Đọc miễn phí, tác giả cho phép đăng"}[b["level"]]
+    tag = {"A": "Đọc và tải miễn phí", "B1": "Sách mở, đọc miễn phí", "B2": "Sách mở, đọc miễn phí", "C": ("Xem miễn phí tại nguồn" if b.get("kind") in ("video", "bai-noi") else "Đọc miễn phí tại nguồn"), "D": ("Game tuyển chọn" if b.get("kind") == "game" else "Ludo giới thiệu"), "E": "Đọc miễn phí, tác giả cho phép đăng"}[b["level"]]
     if b["files"]: tag = "Đọc ngay và tải về miễn phí"
     f = bvp(22); tw2 = dr.textlength(tag, font=f)
     dr.rounded_rectangle((tx, y + 40, tx + tw2 + 36, y + 84), 8, fill="#ff751f"); dr.text((tx + 18, y + 49), tag, font=f, fill=INK)

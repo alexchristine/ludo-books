@@ -1,0 +1,604 @@
+{
+ "portal": {
+  "id": 400,
+  "name": "Portal",
+  "dev": [
+   "Valve"
+  ],
+  "date": "Oct 10, 2007",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002582.600x338.jpg?t=1745368554",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002582.1920x1080.jpg?t=1745368554"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002583.600x338.jpg?t=1745368554",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002583.1920x1080.jpg?t=1745368554"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002584.600x338.jpg?t=1745368554",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002584.1920x1080.jpg?t=1745368554"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002585.600x338.jpg?t=1745368554",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002585.1920x1080.jpg?t=1745368554"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002586.600x338.jpg?t=1745368554",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002586.1920x1080.jpg?t=1745368554"
+   ]
+  ]
+ },
+ "braid": {
+  "id": 26800,
+  "name": "Braid",
+  "dev": [
+   "Number None"
+  ],
+  "date": "Apr 10, 2009",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007887.600x338.jpg?t=1734027955",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007887.1920x1080.jpg?t=1734027955"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007889.600x338.jpg?t=1734027955",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007889.1920x1080.jpg?t=1734027955"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007885.600x338.jpg?t=1734027955",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007885.1920x1080.jpg?t=1734027955"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007890.600x338.jpg?t=1734027955",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007890.1920x1080.jpg?t=1734027955"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007892.600x338.jpg?t=1734027955",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/0000007892.1920x1080.jpg?t=1734027955"
+   ]
+  ]
+ },
+ "spelunky": {
+  "id": 239350,
+  "name": "Spelunky",
+  "dev": [
+   "Mossmouth"
+  ],
+  "date": "Aug 8, 2013",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_8fb56a4fb17d6c777c12952d6642652b063b5528.600x338.jpg?t=1632912566",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_8fb56a4fb17d6c777c12952d6642652b063b5528.1920x1080.jpg?t=1632912566"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_1fa00992272eea478c750d925c9eda920fa760a8.600x338.jpg?t=1632912566",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_1fa00992272eea478c750d925c9eda920fa760a8.1920x1080.jpg?t=1632912566"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_b2d531be63261ac6627511b8a0ea7fe1c2ddb8b6.600x338.jpg?t=1632912566",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_b2d531be63261ac6627511b8a0ea7fe1c2ddb8b6.1920x1080.jpg?t=1632912566"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_e23190283d54bd6a5765976bb52938cb997195d4.600x338.jpg?t=1632912566",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_e23190283d54bd6a5765976bb52938cb997195d4.1920x1080.jpg?t=1632912566"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_d9ed1da2c639aad60ad5cb6715be2f0a4f8f2f63.600x338.jpg?t=1632912566",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/ss_d9ed1da2c639aad60ad5cb6715be2f0a4f8f2f63.1920x1080.jpg?t=1632912566"
+   ]
+  ]
+ },
+ "dwarf-fortress": {
+  "id": 975370,
+  "name": "Dwarf Fortress",
+  "dev": [
+   "Bay 12 Games"
+  ],
+  "date": "Dec 6, 2022",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/72780d67585fda02ff95373c9cfc0a7b35193341/ss_72780d67585fda02ff95373c9cfc0a7b35193341.600x338.jpg?t=1794843644",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/72780d67585fda02ff95373c9cfc0a7b35193341/ss_72780d67585fda02ff95373c9cfc0a7b35193341.1920x1080.jpg?t=1794843644"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/539fd25e713be0c3f995b71256971d774934c41c/ss_539fd25e713be0c3f995b71256971d774934c41c.600x338.jpg?t=1794843644",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/539fd25e713be0c3f995b71256971d774934c41c/ss_539fd25e713be0c3f995b71256971d774934c41c.1920x1080.jpg?t=1794843644"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_a1478493de292f1c57a9522d00ee5b692ce0e4c7.600x338.jpg?t=1794843644",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_a1478493de292f1c57a9522d00ee5b692ce0e4c7.1920x1080.jpg?t=1794843644"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_f8aa4e5f896a8ecb7abf3a8c7c4ae176ba40f3ae.600x338.jpg?t=1794843644",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_f8aa4e5f896a8ecb7abf3a8c7c4ae176ba40f3ae.1920x1080.jpg?t=1794843644"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_98914e3d8d8cc28ddd94052fedef226ed1bba172.600x338.jpg?t=1794843644",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_98914e3d8d8cc28ddd94052fedef226ed1bba172.1920x1080.jpg?t=1794843644"
+   ]
+  ]
+ },
+ "dark-souls": {
+  "id": 570940,
+  "name": "DARK SOULS\u2122: REMASTERED",
+  "dev": [
+   "QLOC",
+   "FromSoftware, Inc."
+  ],
+  "date": "May 23, 2018",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_3a71463e4ccaf28c5c27f6cf8d32a3a125f45404.600x338.jpg?t=1778518110",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_3a71463e4ccaf28c5c27f6cf8d32a3a125f45404.1920x1080.jpg?t=1778518110"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_92b2ba470cbfdb8839b649b3f478e5531dd81a17.600x338.jpg?t=1778518110",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_92b2ba470cbfdb8839b649b3f478e5531dd81a17.1920x1080.jpg?t=1778518110"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_626cc310dc9ac7fb146011582c864a35e5f3e381.600x338.jpg?t=1778518110",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_626cc310dc9ac7fb146011582c864a35e5f3e381.1920x1080.jpg?t=1778518110"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_f1617a419eb3b0cd877ec71230c59aa2672b62dc.600x338.jpg?t=1778518110",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_f1617a419eb3b0cd877ec71230c59aa2672b62dc.1920x1080.jpg?t=1778518110"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_f60f54e58b13d0744853672ccd35810397e3fa26.600x338.jpg?t=1778518110",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/ss_f60f54e58b13d0744853672ccd35810397e3fa26.1920x1080.jpg?t=1778518110"
+   ]
+  ]
+ },
+ "journey": {
+  "id": 638230,
+  "name": "Journey",
+  "dev": [
+   "thatgamecompany"
+  ],
+  "date": "Jun 11, 2020",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.600x338.jpg?t=1729099361",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.1920x1080.jpg?t=1729099361"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_c7741b2d22bdd5e5765816c9ef1b1e675616ce81.600x338.jpg?t=1729099361",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_c7741b2d22bdd5e5765816c9ef1b1e675616ce81.1920x1080.jpg?t=1729099361"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_040366eaf8bdf1dfb5a16ba5e503742ce96f2f6d.600x338.jpg?t=1729099361",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_040366eaf8bdf1dfb5a16ba5e503742ce96f2f6d.1920x1080.jpg?t=1729099361"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_ed77e7844e32c4cb181ce585fa1a368285c66ec5.600x338.jpg?t=1729099361",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_ed77e7844e32c4cb181ce585fa1a368285c66ec5.1920x1080.jpg?t=1729099361"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_90dde9d4701385c7c7ffe22569ed1855b118ea4c.600x338.jpg?t=1729099361",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_90dde9d4701385c7c7ffe22569ed1855b118ea4c.1920x1080.jpg?t=1729099361"
+   ]
+  ]
+ },
+ "papers-please": {
+  "id": 239030,
+  "name": "Papers, Please",
+  "dev": [
+   "Lucas Pope"
+  ],
+  "date": "Aug 8, 2013",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4cd77e3ef5b147b011a5cf8f96b8bcbcd79b3e15.600x338.jpg?t=1678266428",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4cd77e3ef5b147b011a5cf8f96b8bcbcd79b3e15.1920x1080.jpg?t=1678266428"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_a1d08145ac2d3e85e8db440ccfeb7f7ad3c8247a.600x338.jpg?t=1678266428",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_a1d08145ac2d3e85e8db440ccfeb7f7ad3c8247a.1920x1080.jpg?t=1678266428"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4b50458fbc4afe2917803b59a35afb3e5d61c960.600x338.jpg?t=1678266428",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_4b50458fbc4afe2917803b59a35afb3e5d61c960.1920x1080.jpg?t=1678266428"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_958285f31774906eb4def9d98a83e7926ceb3be2.600x338.jpg?t=1678266428",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_958285f31774906eb4def9d98a83e7926ceb3be2.1920x1080.jpg?t=1678266428"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_d24155eecb65aaff7367b791bc7d4910fe59b303.600x338.jpg?t=1678266428",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/ss_d24155eecb65aaff7367b791bc7d4910fe59b303.1920x1080.jpg?t=1678266428"
+   ]
+  ]
+ },
+ "her-story": {
+  "id": 368370,
+  "name": "Her Story",
+  "dev": [
+   "Sam Barlow"
+  ],
+  "date": "Jun 24, 2015",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.600x338.jpg?t=1684962832",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.1920x1080.jpg?t=1684962832"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_0d88d85f2797f769c51a56d236ed4449d103401e.600x338.jpg?t=1684962832",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_0d88d85f2797f769c51a56d236ed4449d103401e.1920x1080.jpg?t=1684962832"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_9a5538329a233de7c86e14e331c3894a942b1693.600x338.jpg?t=1684962832",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_9a5538329a233de7c86e14e331c3894a942b1693.1920x1080.jpg?t=1684962832"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_eb901afe41d8680530960809e7a7196288f29793.600x338.jpg?t=1684962832",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_eb901afe41d8680530960809e7a7196288f29793.1920x1080.jpg?t=1684962832"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_ace1c258138f39bf3eacbe7a976f765134289cd6.600x338.jpg?t=1684962832",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_ace1c258138f39bf3eacbe7a976f765134289cd6.1920x1080.jpg?t=1684962832"
+   ]
+  ]
+ },
+ "the-witness": {
+  "id": 210970,
+  "name": "The Witness",
+  "dev": [
+   "Thekla, Inc."
+  ],
+  "date": "Jan 26, 2016",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_9c73ac83c8acfb69db6166f239fdba2ffa099b32.600x338.jpg?t=1720810823",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_9c73ac83c8acfb69db6166f239fdba2ffa099b32.1920x1080.jpg?t=1720810823"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_6a7964a4dede8ad7d8b4e413e8b291defbbaa55b.600x338.jpg?t=1720810823",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_6a7964a4dede8ad7d8b4e413e8b291defbbaa55b.1920x1080.jpg?t=1720810823"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_583fdbf6aa66a179d60a2261bab7b10c102e36e8.600x338.jpg?t=1720810823",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_583fdbf6aa66a179d60a2261bab7b10c102e36e8.1920x1080.jpg?t=1720810823"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_05033717114ac8a697fbf45c149d26bb1cfc6893.600x338.jpg?t=1720810823",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_05033717114ac8a697fbf45c149d26bb1cfc6893.1920x1080.jpg?t=1720810823"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_86c4e2f0fd7cc62d3bfbc4a6cd8f7423650610bb.600x338.jpg?t=1720810823",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/ss_86c4e2f0fd7cc62d3bfbc4a6cd8f7423650610bb.1920x1080.jpg?t=1720810823"
+   ]
+  ]
+ },
+ "inside": {
+  "id": 304430,
+  "name": "INSIDE",
+  "dev": [
+   "Playdead"
+  ],
+  "date": "Jul 7, 2016",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_d23769199f1e3d498f8293892f0456696458c717.600x338.jpg?t=1793958852",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_d23769199f1e3d498f8293892f0456696458c717.1920x1080.jpg?t=1793958852"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_b15d0a5c037198b5b9db6a82fedf5018f1b43de5.600x338.jpg?t=1793958852",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_b15d0a5c037198b5b9db6a82fedf5018f1b43de5.1920x1080.jpg?t=1793958852"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_ebeba62a8d2141b4fd36760500529fb2d9a29190.600x338.jpg?t=1793958852",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_ebeba62a8d2141b4fd36760500529fb2d9a29190.1920x1080.jpg?t=1793958852"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_8b67b9a40e620c7316df60cb5a783820f77b935c.600x338.jpg?t=1793958852",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_8b67b9a40e620c7316df60cb5a783820f77b935c.1920x1080.jpg?t=1793958852"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_82584c66b8ff7d935481e753596ab36d9b5e9fb7.600x338.jpg?t=1793958852",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_82584c66b8ff7d935481e753596ab36d9b5e9fb7.1920x1080.jpg?t=1793958852"
+   ]
+  ]
+ },
+ "what-remains-of-edith-finch": {
+  "id": 501300,
+  "name": "What Remains of Edith Finch",
+  "dev": [
+   "Giant Sparrow"
+  ],
+  "date": "Apr 24, 2017",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_5e17b98cf2effabcb74aedc537ef3d68578b5c66.600x338.jpg?t=1785424558",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_5e17b98cf2effabcb74aedc537ef3d68578b5c66.1920x1080.jpg?t=1785424558"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_b33a742463deb8564a382e1744febceaa91a5bab.600x338.jpg?t=1785424558",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_b33a742463deb8564a382e1744febceaa91a5bab.1920x1080.jpg?t=1785424558"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_cc50bb10f1858d16a4df684f4dd264bda5d432ba.600x338.jpg?t=1785424558",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_cc50bb10f1858d16a4df684f4dd264bda5d432ba.1920x1080.jpg?t=1785424558"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_77ebb61562a25dbcd0c4cc1c5090b76a76a055b2.600x338.jpg?t=1785424558",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_77ebb61562a25dbcd0c4cc1c5090b76a76a055b2.1920x1080.jpg?t=1785424558"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_7a68ff5a7b3e6c85ab89f9bbf549a0232281bd19.600x338.jpg?t=1785424558",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/ss_7a68ff5a7b3e6c85ab89f9bbf549a0232281bd19.1920x1080.jpg?t=1785424558"
+   ]
+  ]
+ },
+ "opus-magnum": {
+  "id": 558990,
+  "name": "Opus Magnum",
+  "dev": [
+   "Zachtronics"
+  ],
+  "date": "Dec 7, 2017",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_e54f24ab7b2bebaee812be7e46e907ccc6323643.600x338.jpg?t=1774910584",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_e54f24ab7b2bebaee812be7e46e907ccc6323643.1920x1080.jpg?t=1774910584"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_e395f88a023ad623f64a622d343eee17e1e6ea9d.600x338.jpg?t=1774910584",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_e395f88a023ad623f64a622d343eee17e1e6ea9d.1920x1080.jpg?t=1774910584"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_0e35cab840c52b9d39b988d0b0c96b8fe9117264.600x338.jpg?t=1774910584",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_0e35cab840c52b9d39b988d0b0c96b8fe9117264.1920x1080.jpg?t=1774910584"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_92c30b0f0d8737cfe8c0b70364bbb3712e2bdd43.600x338.jpg?t=1774910584",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_92c30b0f0d8737cfe8c0b70364bbb3712e2bdd43.1920x1080.jpg?t=1774910584"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_b699747de6a3335040160f7fc4af3b5158981b43.600x338.jpg?t=1774910584",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_b699747de6a3335040160f7fc4af3b5158981b43.1920x1080.jpg?t=1774910584"
+   ]
+  ]
+ },
+ "celeste": {
+  "id": 504230,
+  "name": "Celeste",
+  "dev": [
+   "Maddy Makes Games Inc.",
+   "Extremely OK Games, Ltd."
+  ],
+  "date": "Jan 25, 2018",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1ad297c2044cdcf450ee83e56350cafb590da755.600x338.jpg?t=1714089525",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1ad297c2044cdcf450ee83e56350cafb590da755.1920x1080.jpg?t=1714089525"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_03bfe6bd5ddac7f747c8d2aa1a4f82cfd53c6dcb.600x338.jpg?t=1714089525",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_03bfe6bd5ddac7f747c8d2aa1a4f82cfd53c6dcb.1920x1080.jpg?t=1714089525"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_4b0f0222341b64a37114033aca9994551f27c161.600x338.jpg?t=1714089525",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_4b0f0222341b64a37114033aca9994551f27c161.1920x1080.jpg?t=1714089525"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1012b11ad364ad6c138a25a654108de28de56c5f.600x338.jpg?t=1714089525",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1012b11ad364ad6c138a25a654108de28de56c5f.1920x1080.jpg?t=1714089525"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_832ef0f27c3d6efdaa4b5d1cc896dce0999bc9e8.600x338.jpg?t=1714089525",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_832ef0f27c3d6efdaa4b5d1cc896dce0999bc9e8.1920x1080.jpg?t=1714089525"
+   ]
+  ]
+ },
+ "into-the-breach": {
+  "id": 590380,
+  "name": "Into the Breach",
+  "dev": [
+   "Subset Games"
+  ],
+  "date": "Feb 27, 2018",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_6113590509c195f98fa64cd738df534762e0c358.600x338.jpg?t=1755610784",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_6113590509c195f98fa64cd738df534762e0c358.1920x1080.jpg?t=1755610784"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_edc919f964fd053441967b89592bc930a65f4171.600x338.jpg?t=1755610784",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_edc919f964fd053441967b89592bc930a65f4171.1920x1080.jpg?t=1755610784"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_82cfc5241c4a093091fbd7d2e124a52a57930527.600x338.jpg?t=1755610784",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_82cfc5241c4a093091fbd7d2e124a52a57930527.1920x1080.jpg?t=1755610784"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_4b985c7747c1ff0b7fbbf3eaf8ca5a1272f0dadb.600x338.jpg?t=1755610784",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_4b985c7747c1ff0b7fbbf3eaf8ca5a1272f0dadb.1920x1080.jpg?t=1755610784"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_1ac6f8ce8e81bc1b3fe9cb23f58c477cbda04a04.600x338.jpg?t=1755610784",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_1ac6f8ce8e81bc1b3fe9cb23f58c477cbda04a04.1920x1080.jpg?t=1755610784"
+   ]
+  ]
+ },
+ "return-of-the-obra-dinn": {
+  "id": 653530,
+  "name": "Return of the Obra Dinn",
+  "dev": [
+   "Lucas Pope"
+  ],
+  "date": "Oct 18, 2018",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_7dd3476ace2170e134141e487f9491d4c9d094f3.600x338.jpg?t=1686697594",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_7dd3476ace2170e134141e487f9491d4c9d094f3.1920x1080.jpg?t=1686697594"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_380dc35237fde7d3863a44270abafc37924d1db4.600x338.jpg?t=1686697594",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_380dc35237fde7d3863a44270abafc37924d1db4.1920x1080.jpg?t=1686697594"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_69b3c98eda3c3476a4dee6a1a220169ac70dcb6d.600x338.jpg?t=1686697594",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_69b3c98eda3c3476a4dee6a1a220169ac70dcb6d.1920x1080.jpg?t=1686697594"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_4f555f01fa82723c28fcce8f0909570caaee8e8f.600x338.jpg?t=1686697594",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_4f555f01fa82723c28fcce8f0909570caaee8e8f.1920x1080.jpg?t=1686697594"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_7a8824f581b399abc52f598966b339fada982349.600x338.jpg?t=1686697594",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/ss_7a8824f581b399abc52f598966b339fada982349.1920x1080.jpg?t=1686697594"
+   ]
+  ]
+ },
+ "baba-is-you": {
+  "id": 736260,
+  "name": "Baba Is You",
+  "dev": [
+   "Hempuli Oy"
+  ],
+  "date": "Mar 13, 2019",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_908c8a4fd0ffec9f29341eb50eb7f074c105342f.600x338.jpg?t=1760102539",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_908c8a4fd0ffec9f29341eb50eb7f074c105342f.1920x1080.jpg?t=1760102539"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_9eadb1cdc09f574d49d32a722d7bda5813c96a64.600x338.jpg?t=1760102539",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_9eadb1cdc09f574d49d32a722d7bda5813c96a64.1920x1080.jpg?t=1760102539"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_c535fc337bdb15bfe35a164cc13db7ec92fd1f44.600x338.jpg?t=1760102539",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_c535fc337bdb15bfe35a164cc13db7ec92fd1f44.1920x1080.jpg?t=1760102539"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_e421ba3fb93e902eb4af05564ebf3afcabaae951.600x338.jpg?t=1760102539",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_e421ba3fb93e902eb4af05564ebf3afcabaae951.1920x1080.jpg?t=1760102539"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_4e489dcc482e3f094cd8caf0a10317fdc71345af.600x338.jpg?t=1760102539",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/ss_4e489dcc482e3f094cd8caf0a10317fdc71345af.1920x1080.jpg?t=1760102539"
+   ]
+  ]
+ },
+ "outer-wilds": {
+  "id": 753640,
+  "name": "Outer Wilds",
+  "dev": [
+   "Mobius Digital"
+  ],
+  "date": "Jun 18, 2020",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.600x338.jpg?t=1785424341",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.1920x1080.jpg?t=1785424341"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_09f0fa8d9b8d7da1408cf4e03303d896cbd9be18.600x338.jpg?t=1785424341",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_09f0fa8d9b8d7da1408cf4e03303d896cbd9be18.1920x1080.jpg?t=1785424341"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_c624a6b8edca0d451605592edd927dbcc14917a8.600x338.jpg?t=1785424341",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_c624a6b8edca0d451605592edd927dbcc14917a8.1920x1080.jpg?t=1785424341"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_8683942f8d09eec32daeebe94867287424968f97.600x338.jpg?t=1785424341",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_8683942f8d09eec32daeebe94867287424968f97.1920x1080.jpg?t=1785424341"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_fe4a6504c49efa6e7cb9ecda7aeddb6f7451a2cc.600x338.jpg?t=1785424341",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_fe4a6504c49efa6e7cb9ecda7aeddb6f7451a2cc.1920x1080.jpg?t=1785424341"
+   ]
+  ]
+ },
+ "disco-elysium": {
+  "id": 632470,
+  "name": "Disco Elysium - The Final Cut",
+  "dev": [
+   "ZA/UM"
+  ],
+  "date": "Oct 15, 2019",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_b3694e99ffdb686d1bbbbe16a540d3d2ccd509c4.600x338.jpg?t=1780913406",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_b3694e99ffdb686d1bbbbe16a540d3d2ccd509c4.1920x1080.jpg?t=1780913406"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_9125a718ee9ba85386ae5d4eb820f3266073fc97.600x338.jpg?t=1780913406",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_9125a718ee9ba85386ae5d4eb820f3266073fc97.1920x1080.jpg?t=1780913406"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_4f5fdc3cf42feca8dafb1f7d2910ef96e62708a2.600x338.jpg?t=1780913406",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_4f5fdc3cf42feca8dafb1f7d2910ef96e62708a2.1920x1080.jpg?t=1780913406"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_fc6969799ebf19fd2a2c8a986c9419e053606a17.600x338.jpg?t=1780913406",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_fc6969799ebf19fd2a2c8a986c9419e053606a17.1920x1080.jpg?t=1780913406"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_dec29c440fab2f7817d68c1380c019290eb1755e.600x338.jpg?t=1780913406",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_dec29c440fab2f7817d68c1380c019290eb1755e.1920x1080.jpg?t=1780913406"
+   ]
+  ]
+ },
+ "factorio": {
+  "id": 427520,
+  "name": "Factorio",
+  "dev": [
+   "Wube Software LTD."
+  ],
+  "date": "Aug 14, 2020",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_36e4d8e5540805f5ed492d24d784ed9ba661752b.600x338.jpg?t=1792752343",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_36e4d8e5540805f5ed492d24d784ed9ba661752b.1920x1080.jpg?t=1792752343"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_171f398a8e347fad650a9c1b6c3b77c612781510.600x338.jpg?t=1792752343",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_171f398a8e347fad650a9c1b6c3b77c612781510.1920x1080.jpg?t=1792752343"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_0bf814493f247b6baa093511b46c352cf9e98435.600x338.jpg?t=1792752343",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_0bf814493f247b6baa093511b46c352cf9e98435.1920x1080.jpg?t=1792752343"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.600x338.jpg?t=1792752343",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.1920x1080.jpg?t=1792752343"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_192864c00fc38b5ef97b97ca7fa655a9aed7c0da.600x338.jpg?t=1792752343",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_192864c00fc38b5ef97b97ca7fa655a9aed7c0da.1920x1080.jpg?t=1792752343"
+   ]
+  ]
+ },
+ "hades": {
+  "id": 1145360,
+  "name": "Hades",
+  "dev": [
+   "Supergiant Games"
+  ],
+  "date": "Sep 17, 2020",
+  "shots": [
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.600x338.jpg?t=1758127023",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.1920x1080.jpg?t=1758127023"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_8a9f0953e8a014bd3df2789c2835cb787cd3764d.600x338.jpg?t=1758127023",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_8a9f0953e8a014bd3df2789c2835cb787cd3764d.1920x1080.jpg?t=1758127023"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_68300459a8c3daacb2ec687adcdbf4442fcc4f47.600x338.jpg?t=1758127023",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_68300459a8c3daacb2ec687adcdbf4442fcc4f47.1920x1080.jpg?t=1758127023"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_bcb499a0dd001f4101823f99ec5094d2872ba6ee.600x338.jpg?t=1758127023",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_bcb499a0dd001f4101823f99ec5094d2872ba6ee.1920x1080.jpg?t=1758127023"
+   ],
+   [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_8e07e477fa7ff2f88c8984bc89b9652a655da0e9.600x338.jpg?t=1758127023",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_8e07e477fa7ff2f88c8984bc89b9652a655da0e9.1920x1080.jpg?t=1758127023"
+   ]
+  ]
+ }
+}

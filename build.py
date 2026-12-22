@@ -68,6 +68,11 @@ url = lambda b: f'{kind(b)[3]}/{b["slug"]}.html'
 noun = lambda b: "cuốn sách" if b["kind"] == "sach" else "tư liệu"
 LEVEL_NAME = {"A": "Phạm vi công cộng", "B1": "Giấy phép mở, dịch được", "B2": "Giấy phép mở, giữ nguyên bản", "C": "Miễn phí tại nguồn", "D": "Giới thiệu", "E": "Tác giả cho phép"}
 # Nhãn ngắn trên thẻ: mức B chỉ hiện tên giấy phép (xem row())
+# Game tuyển chọn: bốn tiêu chí chọn của Ludo Lab (trường game.criteria ghi các số 1 đến 4)
+CRITERIA = {1: ("Mở rộng giới hạn của game", "Thúc đẩy giới hạn của game như một loại hình biểu đạt."),
+            2: ("Điển hình cho một triết lý thiết kế", "Là ví dụ tiêu biểu của một cách nghĩ rõ ràng về thiết kế game."),
+            3: ("Tay nghề", "Đưa một hay nhiều khía cạnh của việc làm game lên tầm craftsmanship."),
+            4: ("Giàu tính giáo dục", "Chơi và mổ xẻ nó dạy được nhiều điều.")}
 TAG_NAME = {"A": "Public Domain", "C": "Miễn phí tại nguồn", "D": "Giới thiệu", "E": "Tác giả cho phép"}
 e = html.escape
 # Bình luận qua Giscus (GitHub Discussions). Điền category_id sau khi bật Discussions và cài ứng dụng giscus cho repo;
@@ -176,7 +181,8 @@ REQUIRED = ["slug", "title", "authors", "year", "lang", "shelf", "license", "lic
 def validate():
     """Kiểm tra data/books.json trước khi build. Báo lỗi bằng tiếng Việt và dừng nếu có lỗi."""
     errs, seen = [], set()
-    for b in BOOKS:   # mọi tác giả phải có trang trong data/authors.json
+    for b in BOOKS:   # mọi tác giả phải có trang trong data/authors.json (trừ game: studio và nhà thiết kế chỉ ghi tên)
+        if b.get("kind") == "game": continue
         for n in b.get("authors", []):
             if n not in SKIP_AUTHORS and not author_of(n)[0]:
                 errs.append(f'{b.get("slug")}: tác giả "{n}" chưa có trong data/authors.json')
@@ -347,6 +353,10 @@ def thumb_src(b, prefix=""):
     return t["url"] if t.get("url") else prefix + t["path"]
 
 
+def tile_label(b):
+    return b["game"]["form"] if b["kind"] == "game" else kind(b)[0]
+
+
 def media_tile(b, prefix="", big=False):
     """Hình đại diện cho tư liệu không phải sách: màn hình cho video và bài nói, tờ giấy cho bài viết và bài báo."""
     big = " big" if big else ""
@@ -355,11 +365,11 @@ def media_tile(b, prefix="", big=False):
         if b.get("series"): play += f'<span class="np">{len(b["series"]["parts"])} phần</span>'
         stack = " stack" if b.get("series") else ""
         return (f'<div class="tile{big}{stack}"><div class="ti"><img src="{e(thumb_src(b, prefix))}" alt="" loading="lazy">{play}</div>'
-                f'<div class="tt"><span class="sk">{e(b["series"]["label"] if b.get("series") else kind(b)[0])}</span><b>{e(b["title"])}</b><span class="sm">{e(meta_line(b))}</span></div></div>')
+                f'<div class="tt"><span class="sk">{e(b["series"]["label"] if b.get("series") else tile_label(b))}</span><b>{e(b["title"])}</b><span class="sm">{e(meta_line(b))}</span></div></div>')
     if b["kind"] in ("video", "bai-noi"):
         return (f'<div class="screen{big}" style="--c:var(--s-{b["shelf"]})"><span class="play" aria-hidden="true"></span>'
                 f'<span class="sk">{e(kind(b)[0])}</span><b>{e(b["title"])}</b><span class="sm">{e(meta_line(b))}</span></div>')
-    return (f'<div class="sheet{big}" style="--c:var(--s-{b["shelf"]})"><span class="sk">{e(kind(b)[0])}</span>'
+    return (f'<div class="sheet{big}" style="--c:var(--s-{b["shelf"]})"><span class="sk">{e(tile_label(b))}</span>'
             f'<b>{e(b["title"])}</b><span class="sm">{e(meta_line(b))}</span></div>')
 
 
@@ -392,13 +402,15 @@ def card(b, prefix=""):
 def row(b, prefix=""):
     meta = authors_html(b, prefix) + (f", {e(b['year'])}" if b["year"] else "")
     vi = vi_any(b)   # cc_vi: phụ đề tiếng Việt trên video gốc; vi_sub: bản có phụ đề tiếng Việt ở nơi khác
-    tags = [] if b["kind"] == "sach" else [f'<span class="tag kd">{e(kind(b)[0])}</span>']
+    tags = [] if b["kind"] == "sach" else [f'<span class="tag kd">{e(tile_label(b))}</span>']
     if b.get("series"): tags.append(f'<span class="tag sr">{e(b["series"]["label"])} · {len(b["series"]["parts"])} phần</span>')
-    if b["level"] in TAG_NAME:
+    if b["kind"] == "game": pass
+    elif b["level"] in TAG_NAME:
         tags.append(f'<span class="tag lv lv-{b["level"]}">{TAG_NAME[b["level"]]}</span>')
     else:   # mức B: chỉ tên giấy phép
         tags.append(f'<span class="tag lv lv-{b["level"]}">{e(b["license"])}</span>')
-    tags.append(f'<span class="tag">{"Tiếng Việt" if vi else "Tiếng Anh"}</span>')
+    if b["kind"] == "game": tags += [f'<span class="tag">{e(CRITERIA[c][0])}</span>' for c in b["game"]["criteria"]]
+    else: tags.append(f'<span class="tag">{"Tiếng Việt" if vi else "Tiếng Anh"}</span>')
     if b.get("vi_translation"):
         tags.append('<span class="tag">Bài dịch</span>')
     elif (b.get("cc_vi") or b.get("vi_sub")) and b["lang"] != "vi":
@@ -410,6 +422,8 @@ def row(b, prefix=""):
     elif hosted(b):
         f = b["files"][0]
         acts = f'<a href="{prefix}doc.html?b={b["slug"]}">Đọc ngay</a><a href="{prefix}{f["path"]}" download>Tải {f["type"].upper()}</a>'
+    elif b["kind"] == "game":
+        acts = f'<a href="{prefix}{url(b)}">Vì sao được chọn</a>'
     elif b["level"] == "D":
         acts = f'<a href="{prefix}{url(b)}">Đọc giới thiệu</a>'
     else:
@@ -426,6 +440,7 @@ def build_index():
     spines = "".join(spine(b) for b in sorted((b for b in LISTED if b["kind"] == "sach"), key=lambda b: list(SHELVES).index(b["shelf"])))
     listens = "".join(card(b) for b in LISTED if b["kind"] in ("bai-noi", "video"))
     reads = "".join(card(b) for b in LISTED if b["kind"] in ("bai-viet", "bai-bao"))
+    games = "".join(card(b) for b in sorted((b for b in LISTED if b["kind"] == "game"), key=lambda b: not b.get("thumb")))   # game có ảnh đứng trước
     colls = "".join(coll_card(c) for c in COLLS)
     legend = "".join(f'<li style="--c:var(--s-{s})">{e(v["name"])}</li>' for s, v in SHELVES.items())
     sections = ""
@@ -448,6 +463,7 @@ def build_index():
 <ul class="legend">{legend}</ul></section>
 <section class="band"><div class="bh"><h2>Nghe và xem</h2></div><div class="strip">{listens}</div></section>
 <section class="band"><div class="bh"><h2>Bài đọc ngắn</h2></div><div class="strip">{reads}</div></section>
+{f'<section class="band"><div class="bh"><h2>Game tuyển chọn</h2><a href="#game">Xem tiêu chí và danh sách</a></div><div class="strip">{games}</div></section>' if games else ""}
 <section class="band catalog"><div class="bh"><h2>Toàn bộ thư viện</h2></div></section>
 <div class="filters kinds" role="group" aria-label="Loại tư liệu"><button class="chip" data-k="" aria-pressed="true">Tất cả</button>{"".join(f'<button class="chip" data-k="{k}" aria-pressed="false">{e(v[0])}</button>' for k, v in KINDS.items() if cnt[k])}</div>
 <div class="filters" role="group" aria-label="Lọc"><button class="chip" data-f="hosted" aria-pressed="false">Đọc ngay trên trang</button><button class="chip" data-f="tr" aria-pressed="false">Dịch được sang tiếng Việt</button><button class="chip" data-f="vi" aria-pressed="false">Tiếng Việt</button><button class="chip" data-f="cur" aria-pressed="false">Giới thiệu</button><span class="count" id="count" aria-live="polite"></span></div>
@@ -505,6 +521,11 @@ def rights_d(b):
 
 
 def rights(b):
+    if b["kind"] == "game":
+        g = b["game"]
+        r = [("Loại hình", e(g["form"])), ("Ra đời", e(b["year"])), ("Chơi trên", e(g["platforms"])), ("Bản quyền", e(b["license"])),
+             ("Tìm game", f'<a href="{e(b["source_url"])}" rel="noopener">{e(b["source_name"])}</a>')]
+        return "".join(f"<tr><th scope=\"row\">{k}</th><td>{v}</td></tr>" for k, v in r)
     if b["level"] == "D":
         return rights_d(b)
     lv, lic = b["level"], b["license"]
@@ -561,6 +582,8 @@ def build_book(b):
         for f in b["files"]:
             cta += f'<a class="btn" href="../{f["path"]}" download>Tải {f["type"].upper()}</a>'
         cta += f'<a class="btn" href="{e(b["source_url"])}" rel="noopener">Xem tại nguồn</a>'
+    elif b["kind"] == "game":
+        cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">{e(b["game"]["cta"])}</a>'
     elif b["level"] == "D":
         cta += f'<a class="btn primary" href="{e(b["source_url"])}" rel="noopener">{"Tìm ở thư viện gần bạn" if "WorldCat" in b["source_name"] else "Mua tại " + e(b["source_name"])}</a>'
     else:
@@ -615,7 +638,12 @@ def build_book(b):
         snav = f'<nav class="snav" aria-label="Các phần trong loạt">{prv}{nxt}</nav>'
     review = ""
     if b.get("review"):
-        review = '<section class="review"><h2>Giới thiệu</h2>' + "".join(f"<p>{e(x)}</p>" for x in b["review"]) + "</section>"
+        review = f'<section class="review"><h2>{"Vì sao được chọn" if b["kind"] == "game" else "Giới thiệu"}</h2>' + "".join(f"<p>{e(x)}</p>" for x in b["review"]) + "</section>"
+    if b["kind"] == "game":
+        g = b["game"]
+        review = ('<ul class="crit">' + "".join(f'<li><b>{e(CRITERIA[c][0])}</b><span>{e(CRITERIA[c][1])}</span></li>' for c in g["criteria"]) + "</ul>" + review
+                  + '<section class="about"><h2>Chơi để học gì</h2><ul class="whyfor">' + "".join(f"<li>{e(x)}</li>" for x in g["learn"]) + "</ul></section>"
+                  + ('<section class="grel"><h2>Đọc và xem cùng</h2>' + "".join(row(by_slug(x), "../") for x in g["related"]) + "</section>" if g.get("related") else ""))
     about = ""
     if b.get("about"):
         ab = b["about"]
@@ -654,9 +682,9 @@ def build_book(b):
 {yt_embed(b)}<article class="book{' hasyt' if yt_embed(b) else ''}">{'' if yt_embed(b) else cover_html}
 <div><h1>{e(b['title'])}</h1>{f'<p class="orig">Tên gốc: <i>{e(b["orig_title"])}</i></p>' if b.get("orig_title") else ""}<p class="by">{authors_html(b, "../")}{e(year)}</p>{vi}
 <p class="why">{e(b['note'])}</p>{incl}<div class="cta">{deco(cta)}{cite_btn}</div>{series}{about}{review}{vsum(b)}{snav}
-<h2 class="skip">Bạn được làm gì với {noun(b)} này</h2>
-<table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>{links}
-<p class="small">{"Sách còn bản quyền, có mặt trên Ludo Lab dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Lab kiểm tra giấy phép</a>.</p>{readers}{discuss(b)}</div></article>"""
+<h2 class="skip">{"Thông tin về game" if b["kind"] == "game" else f"Bạn được làm gì với {noun(b)} này"}</h2>
+<table class="rights"><caption class="skip">{"Thông tin" if b["kind"] == "game" else "Quyền sử dụng"}</caption>{rights(b)}</table>{links}
+<p class="small">{"Ludo Lab chỉ giới thiệu, không lưu và không phân phối bản sao của game. Tên game và hình ảnh thuộc về nhà phát hành." if b["kind"] == "game" else "Sách còn bản quyền, có mặt trên Ludo Lab dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Lab kiểm tra giấy phép</a>.</p>{readers}{discuss(b)}</div></article>"""
     (OUT / url(b)).write_text(page(f"{b['title']} · Ludo Lab", body, prefix="../", desc=b["note"], path=url(b), image=(f"assets/og/{b['slug']}.jpg" if (ROOT / "assets/og" / f"{b['slug']}.jpg").exists() else "assets/og/site.jpg"), otype="book" if b["kind"] == "sach" else ("video.other" if b["kind"] in ("video", "bai-noi") else "article")), encoding="utf-8")
 
 
