@@ -375,6 +375,16 @@ def gt_url(b):
     if not p.netloc or p.query: return ""
     return f"https://translate.kagi.com/vi/{p.netloc}{quote(p.path or '/')}"
 
+# Biểu tượng cho nút: tải xuống (đổi thành dấu tích sau khi bấm) và mở trang ngoài (mũi tên chéo nhích lên khi di chuột)
+DL_ICO = ('<span class="aico" aria-hidden="true"><svg class="i1" viewBox="0 0 16 16"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+          '<svg class="i2" viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span>')
+EXT_ICO = '<svg class="ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4h6v6M12 4l-7.5 7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+def deco(h):
+    """Gắn biểu tượng vào các link hành động: link tải có download, link ra ngoài có rel=noopener."""
+    h = re.sub(r'<a ([^>]*?)download>(.*?)</a>', lambda m: f'<a {m.group(1).replace("class=\"btn", "class=\"btn dl") if "class=" in m.group(1) else "class=\"dl\" " + m.group(1)}download>{DL_ICO}{m.group(2)}</a>', h)
+    h = re.sub(r'(<a [^>]*rel="noopener"[^>]*>)(.*?)</a>', lambda m: f'{m.group(1)}{m.group(2)}{EXT_ICO}</a>', h)
+    return h
+
 def card(b, prefix=""):
     return f'<a class="card k-{b["kind"]}" href="{prefix}{url(b)}" data-slug="{b["slug"]}">{media_tile(b, prefix)}</a>'
 
@@ -409,7 +419,7 @@ def row(b, prefix=""):
             f'data-q="{e((b["title"] + " " + b.get("orig_title", "") + " " + authors(b) + " " + b["note"] + " " + " ".join(p["title"] + " " + p.get("orig_title", "") for p in parts_of(b))).lower())}">'
             f'<a class="thumb" href="{prefix}{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, prefix, "fc sm") if b["kind"] == "sach" else ('<img class="mt im" src="' + e(thumb_src(b, prefix)) + '" alt="" loading="lazy">' if thumb_src(b, prefix) else '<span class="mt k-' + b["kind"] + '" style="--c:var(--s-' + b["shelf"] + ')"></span>')}</a>'
             f'<div><h3><a href="{prefix}{url(b)}">{e(b["title"])}</a></h3><div class="meta">{meta}</div></div>'
-            f'<div class="acts">{acts}</div><div class="tags">{"".join(tags)}</div></div>')
+            f'<div class="acts">{deco(acts)}</div><div class="tags">{"".join(tags)}</div></div>')
 
 
 def build_index():
@@ -643,7 +653,7 @@ def build_book(b):
     body = f"""<p class="crumb"><a href="../index.html#{b['shelf']}">{e(s['name'])}</a>{crumb_par}{"" if b["kind"] == "sach" else " · " + e(kind(b)[0]) + (f" · {e(b['venue'])}" if b.get("venue") else "") + (f" · {e(b['duration'])}" if b.get("duration") else "")}</p>
 {yt_embed(b)}<article class="book{' hasyt' if yt_embed(b) else ''}">{'' if yt_embed(b) else cover_html}
 <div><h1>{e(b['title'])}</h1>{f'<p class="orig">Tên gốc: <i>{e(b["orig_title"])}</i></p>' if b.get("orig_title") else ""}<p class="by">{authors_html(b, "../")}{e(year)}</p>{vi}
-<p class="why">{e(b['note'])}</p>{incl}<div class="cta">{cta}{cite_btn}</div>{series}{about}{review}{vsum(b)}{snav}
+<p class="why">{e(b['note'])}</p>{incl}<div class="cta">{deco(cta)}{cite_btn}</div>{series}{about}{review}{vsum(b)}{snav}
 <h2 class="skip">Bạn được làm gì với {noun(b)} này</h2>
 <table class="rights"><caption class="skip">Quyền sử dụng</caption>{rights(b)}</table>{links}
 <p class="small">{"Sách còn bản quyền, có mặt trên Ludo Lab dưới dạng bài giới thiệu." if b['level'] == "D" else f"Mức {b['level']}: {LEVEL_NAME[b['level']]}. Tóm tắt này giúp bạn đọc nhanh, không thay cho văn bản giấy phép."} <a href="../giay-phep.html">Cách Ludo Lab kiểm tra giấy phép</a>.</p>{readers}{discuss(b)}</div></article>"""

@@ -32,4 +32,30 @@
       });
     });
   });
+
+  /* PressDown: nhấn nút thì lún nhẹ, thả ra thì bật lại theo lò xo */
+  var press = '.btn, .acts a, .snav a, .ereset';
+  document.addEventListener('pointerdown', function (ev) {
+    var el = ev.target.closest && ev.target.closest(press); if (!el) return;
+    LM.play(el, [{ transform: 'scale(1)' }, { transform: 'scale(.96)' }], { duration: 90, easing: LM.easeOut });
+    function up() {
+      el.removeEventListener('pointerup', up); el.removeEventListener('pointerleave', up); el.removeEventListener('pointercancel', up);
+      var sp = LM.spring(20, 0.55);
+      LM.play(el, [{ transform: 'scale(.96)' }, { transform: 'scale(1)' }], { duration: sp.duration, easing: sp.easing });
+    }
+    el.addEventListener('pointerup', up); el.addEventListener('pointerleave', up); el.addEventListener('pointercancel', up);
+  });
+  /* LoadSuccess: bấm tải thì mũi tên tải xuống đổi thành dấu tích trong khoảng 1,5 giây */
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a.dl'); if (!a) return;
+    var i1 = a.querySelector('.i1'), i2 = a.querySelector('.i2'); if (!i1 || !i2 || a.dataset.busy) return;
+    a.dataset.busy = '1';
+    LM.play(i1, [{ opacity: 1, transform: 'translateY(0)' }, { opacity: 0, transform: 'translateY(5px)' }], { duration: 160, easing: LM.easeIn });
+    LM.play(i2, [{ opacity: 0, transform: 'scale(.3)' }, { opacity: 1, transform: 'scale(1)' }], { duration: 260, delay: 80, easing: LM.easeBack });
+    setTimeout(function () {
+      LM.play(i2, [{ opacity: 1 }, { opacity: 0 }], { duration: 150 });
+      LM.play(i1, [{ opacity: 0, transform: 'translateY(-5px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 240, easing: LM.easeOut });
+      delete a.dataset.busy;
+    }, 1500);
+  });
 })();
