@@ -612,7 +612,7 @@ def build_book(b):
     if b.get("cover"):
         c = b["cover"]
         cover_html = (f'<figure class="cimg"><img src="../{c["path"]}" alt="Bìa {e(b["title"])}">'
-                      + (f'<figcaption>Bìa do Ludo Lab dựng từ tranh <i>{e(c["art"])}</i>, {e(c.get("license", ""))}, qua <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>' if c.get("art") else f'<figcaption>Ảnh bìa: <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>'))
+                      + (f'<figcaption>{e(c["source_name"])}, {e(c.get("license", ""))}</figcaption></figure>' if c["source_name"].startswith("Bìa do Ludo School") else f'<figcaption>Bìa do Ludo Lab dựng từ tranh <i>{e(c["art"])}</i>, {e(c.get("license", ""))}, qua <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>' if c.get("art") else f'<figcaption>Ảnh bìa: <a href="{e(c["source_url"])}" rel="noopener">{e(c["source_name"])}</a></figcaption></figure>'))
     else:
         t = b.get("thumb") or {}
         cap = (f'{e(t["credit"])} (<a href="{e(t["source_url"])}" rel="noopener">nguồn</a>)' if t.get("credit")
