@@ -50,11 +50,12 @@ Mở `data/books.json`, chép mẫu trong file `data/MAU-SACH.json`, dán vào t
 | Trường | Điền gì |
 |---|---|
 | `slug` | Như mục 2.1 |
+| `added` | Ngày đưa lên thư viện, dạng `"2026-12-31"`. Dải "Mới thêm" ở trang chủ và cách xếp "Mới thêm" dựa vào trường này; để trống thì mục luôn bị coi là mới nhất |
 | `title` | Tên sách đúng như trên bìa |
 | `authors` | Danh sách tác giả, ví dụ `["Ian Schreiber"]`; chủ biên thì ghi `"Tên (chủ biên)"` |
 | `year` | Năm xuất bản, để `""` nếu không chắc |
 | `lang` | `"vi"` hoặc `"en"` |
-| `shelf` | Một trong: `tieng-viet`, `thiet-ke`, `lap-trinh`, `nghien-cuu`, `kinh-dien`, `lien-nganh`, `viet-nam` |
+| `shelf` | Một trong: `tieng-viet`, `thiet-ke`, `lap-trinh`, `nghien-cuu`, `kinh-dien`, `lien-nganh`, `viet-nam`, `game` |
 | `license` | Tên giấy phép, ví dụ `"CC BY-NC-ND 4.0"` hoặc `"Public domain"` |
 | `license_url` | Link văn bản giấy phép (bảng ở cuối file này); mức C để `""` |
 | `level` | `"A"`, `"B1"`, `"B2"` hoặc `"C"` |
@@ -306,3 +307,9 @@ python3 scripts/lay_anh_tac_gia.py
 ```
 
 Script chỉ lấy ảnh cho tác giả chưa có ảnh và có link Wikipedia trong `data/authors.json`, rồi tự commit và push. Sau đó nhắn Claude "xong": Claude kiểm tra giấy phép, gộp ảnh vào `authors.json`, build và đăng lên site. Lần đầu cần `pip3 install pillow`.
+
+## Trang chủ và trang Thư viện
+
+- **Trang chủ** là lối vào, không liệt kê hết: ô tìm có gợi ý khi gõ, tám kệ, và ba dải ngắn (Mới thêm, Có tiếng Việt, Game tuyển chọn), mỗi dải tám mục. "Mới thêm" lấy theo trường `added`, tối đa ba mục mỗi loại. Hai dải kia tự đổi nhóm theo tuần, tính vào lúc site được build. Ai đang đọc dở cuốn nào trên máy đó sẽ thấy thêm dải "Đang đọc dở".
+- **Trang Thư viện** (`/thu-vien`) là danh mục đầy đủ. Khi chưa lọc, mỗi kệ hiện bốn mục và nút mở cả kệ. Trạng thái lọc nằm trên địa chỉ trang nên chia sẻ được, ví dụ `/thu-vien?ke=thiet-ke&loai=video&vi=1`. Các tham số: `ke` (id kệ), `loai` (`sach`, `bai-viet`, `bai-bao`, `video`, `bai-noi`, `game`), `vi=1` (có tiếng Việt), `doc=1` (đọc ngay trên trang), `dich=1` (dịch được), `xep` (`moi`, `ten`, `nam`), `q` (từ tìm).
+- Muốn đổi mấy game đứng trên kệ Game ở trang chủ: sửa `SHELF_FIRST` trong `build.py`. Các kệ khác tự lấy những cuốn sách đầu tiên của kệ trong `data/books.json`.

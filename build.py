@@ -305,7 +305,7 @@ def stats_tag(prefix=""):
 
 
 def page(title, body, prefix="", current="", desc="", cls="", path="", image="assets/og/site.jpg", otype="website"):
-    nav = [("index.html", "Thư viện"), ("tac-gia.html", "Tác giả"), ("giay-phep.html", "Giấy phép"), ("gioi-thieu.html", "Giới thiệu")]
+    nav = [("thu-vien.html", "Thư viện"), ("tac-gia.html", "Tác giả"), ("giay-phep.html", "Giấy phép"), ("gioi-thieu.html", "Giới thiệu")]
     links = "".join(
         f'<a href="{prefix}{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in nav)
     return f"""<!DOCTYPE html>
@@ -365,6 +365,9 @@ def tile_label(b):
 
 def media_tile(b, prefix="", big=False):
     """Hình đại diện cho tư liệu không phải sách: màn hình cho video và bài nói, tờ giấy cho bài viết và bài báo."""
+    if b["kind"] == "sach" and not big:
+        return (f'<div class="tile"><div class="ti bk">{mini_cover(b, prefix)}</div>'
+                f'<div class="tt"><span class="sk">{e(tile_label(b))}</span><b>{e(b["title"])}</b><span class="sm">{e(meta_line(b))}</span></div></div>')
     big = " big" if big else ""
     if thumb_src(b):
         play = '<span class="play" aria-hidden="true"></span>' if b["kind"] in ("video", "bai-noi") else ""
@@ -436,46 +439,133 @@ def row(b, prefix=""):
     else:
         acts = f'<a href="{e(b["source_url"])}" rel="noopener">{kind(b)[2]} tại nguồn</a>'
         if gt_url(b): acts += f'<a href="{e(gt_url(b))}" rel="noopener" title="Bản dịch máy của Kagi Translate">Đọc bản dịch máy</a>'
-    return (f'<div class="row" data-slug="{b["slug"]}" data-kind="{b["kind"]}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if vi else b["lang"]}" '
+    return (f'<div class="row" data-slug="{b["slug"]}" data-kind="{b["kind"]}" data-added="{b.get("added", "9999")}" data-year="{re.sub(r"[^0-9].*", "", str(b["year"])) or 0}" data-cur="{int(b["level"] == "D")}" data-hosted="{int(hosted(b))}" data-tr="{int(b["translatable"])}" data-lang="{"vi" if vi else b["lang"]}" '
             f'data-q="{e((b["title"] + " " + b.get("orig_title", "") + " " + authors(b) + " " + b["note"] + " " + " ".join(p["title"] + " " + p.get("orig_title", "") for p in parts_of(b))).lower())}">'
             f'<a class="thumb" href="{prefix}{url(b)}" tabindex="-1" aria-hidden="true">{mini_cover(b, prefix, "fc sm") if b["kind"] == "sach" else ('<img class="mt im" src="' + e(thumb_src(b, prefix)) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' if thumb_src(b, prefix) else '<span class="mt k-' + b["kind"] + '" style="--c:var(--s-' + b["shelf"] + ')"></span>')}</a>'
             f'<div><h3><a href="{prefix}{url(b)}">{e(b["title"])}</a></h3><div class="meta">{meta}</div></div>'
             f'<div class="acts">{deco(acts)}</div><div class="tags">{"".join(tags)}</div></div>')
 
 
+STEAM_POSTER = "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/{}/library_600x900.jpg"
+SHELF_FIRST = {"game": ["portal", "outer-wilds", "papers-please", "celeste"]}   # những mục đứng mặt kệ; kệ khác tự lấy bìa sách đầu tiên
+
+
+def shelf_face(b):
+    """Một món đứng trên kệ ở trang chủ: bìa sách, poster dọc của game trên Steam, hoặc khung ngang của video."""
+    if b["kind"] == "sach": return mini_cover(b, "", "fc")
+    m = re.search(r"/apps/(\d+)/", thumb_src(b)) if b["kind"] == "game" else None
+    if m: return f'<img class="fc" src="{STEAM_POSTER.format(m.group(1))}" alt="" loading="lazy" referrerpolicy="no-referrer">'
+    return f'<img class="fw" src="{e(thumb_src(b))}" alt="" loading="lazy" referrerpolicy="no-referrer">'
+
+
+def shelf_card(sid, s):
+    items = [b for b in LISTED if b["shelf"] == sid]
+    face = [by_slug(x) for x in SHELF_FIRST.get(sid, [])] or [b for b in items if b["kind"] == "sach"] or items
+    faces = "".join(shelf_face(b) for b in face[:4])
+    return (f'<a class="sc" href="thu-vien.html?ke={sid}" style="--c:var(--s-{sid})"><span class="sf" aria-hidden="true">{faces}</span><span class="plank"></span>'
+            f'<span class="sn"><b>{e(s["name"])}</b><i>{len(items)} mục</i></span><span class="sb">{e(s["blurb"])}</span></a>')
+
+
+def newest(items, n, per_kind=3):
+    """n mục thêm gần đây nhất (trường "added"; mục chưa ghi ngày coi như mới nhất), không để một loại chiếm quá per_kind chỗ."""
+    order = sorted(enumerate(items), key=lambda t: (t[1].get("added", "9999"), t[0]), reverse=True)
+    out, cnt = [], {}
+    for _, b in order:
+        if cnt.get(b["kind"], 0) < per_kind and len(out) < n:
+            out.append(b); cnt[b["kind"]] = cnt.get(b["kind"], 0) + 1
+    return out
+
+
+def rotate(items, n):
+    """Mỗi tuần (tính lúc build) đổi một nhóm n mục, để những mục nằm sâu cũng có lúc ra trang chủ."""
+    import datetime
+    if len(items) <= n: return items
+    k = datetime.date.today().isocalendar()[1] * n % len(items)
+    return (items + items)[k:k + n]
+
+
+def interleave(items):
+    """Trộn xen kẽ các loại, để một dải không toàn sách hay toàn video."""
+    g = {}
+    for b in items: g.setdefault(b["kind"], []).append(b)
+    out = []
+    while any(g.values()):
+        for k in g:
+            if g[k]: out.append(g[k].pop(0))
+    return out
+
+
+def band(title, items, href, more, extra=""):
+    return (f'<section class="band"><div class="bh"><h2>{title}</h2>{extra}<a class="all" href="{href}">{more}</a></div>'
+            f'<div class="strip">{"".join(card(b) for b in items)}</div></section>') if items else ""
+
+
+SEARCH_BOX = ('<label for="q" class="skip">Tìm tư liệu</label><input id="q" name="q" type="search" placeholder="Tìm theo tên, tác giả, chủ đề" autocomplete="off">')
+
+
+def scripts(*names):
+    return "".join(f'<script src="assets/{n}?v={ver("assets/" + n)}"></script>' for n in names)
+
+
+def build_search_index():
+    """Dữ liệu cho gợi ý khi gõ ở trang chủ và dải "Đang đọc dở"; trình duyệt chỉ tải khi cần."""
+    out = [{"s": b["slug"], "t": b["title"], "o": b.get("orig_title", ""), "a": authors(b), "k": tile_label(b), "u": url(b)[:-5],
+            "i": b["cover"]["path"] if b["kind"] == "sach" and b.get("cover") else thumb_src(b), "b": int(b["kind"] == "sach"),
+            "q": (b["note"] + " " + " ".join(p["title"] for p in parts_of(b))).lower()} for b in LISTED]
+    (OUT / "search.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 def build_index():
-    spines = "".join(spine(b) for b in sorted((b for b in LISTED if b["kind"] == "sach"), key=lambda b: list(SHELVES).index(b["shelf"])))
-    listens = "".join(card(b) for b in LISTED if b["kind"] in ("bai-noi", "video"))
-    reads = "".join(card(b) for b in LISTED if b["kind"] in ("bai-viet", "bai-bao"))
-    games = "".join(card(b) for b in sorted((b for b in LISTED if b["kind"] == "game"), key=lambda b: not b.get("thumb")))   # game có ảnh đứng trước
+    """Trang chủ là lối vào: tìm, chọn kệ, vài mục mới. Danh sách đầy đủ nằm ở build_catalog() (thu-vien.html)."""
+    build_search_index()
+    n_kind = {k: sum(b["kind"] == k for b in LISTED) for k in KINDS}
+    kinds = "".join(f'<a href="thu-vien.html?loai={k}">{e(v[0])}</a>' for k, v in KINDS.items() if n_kind[k])
     colls = "".join(coll_card(c) for c in COLLS)
-    legend = "".join(f'<li style="--c:var(--s-{s})">{e(v["name"])}</li>' for s, v in SHELVES.items())
-    sections = ""
-    for sid, s in SHELVES.items():
-        rows = "".join(row(b) for b in LISTED if b["shelf"] == sid)
-        sections += f'<section class="section" style="--c:var(--s-{sid})" data-shelf="{sid}"><h2 id="{sid}">{e(s["name"])}</h2><p>{e(s["blurb"])}</p>{rows}</section>'
-    n_host = sum(hosted(b) for b in LISTED)
-    n_cur = sum(b["level"] == "D" for b in LISTED)
-    cnt = {k: sum(b["kind"] == k for b in LISTED) for k in KINDS}
+    new = newest(LISTED, 8)
+    vi = [b for b in LISTED if vi_any(b)]
+    games = [b for b in LISTED if b["kind"] == "game" and b.get("thumb")]
     body = f"""
 <section class="hero"><h1>Thư viện mở cho người chơi, làm và nghĩ về game.</h1>
 <p>Sách, bài viết, video và bài nói về thiết kế game, nghề thủ công và tư duy liên ngành, cùng những game đáng chơi để học.</p>
-<form class="search" role="search" onsubmit="return false"><label for="q" class="skip">Tìm tư liệu</label><input id="q" type="search" placeholder="Tìm theo tên, tác giả, chủ đề" autocomplete="off"></form>
+<form class="search" role="search" action="thu-vien" method="get">{SEARCH_BOX}</form>
+<nav class="bykind" aria-label="Duyệt theo loại"><span>Duyệt theo loại</span>{kinds}</nav>
 </section>
-{f'<section class="band"><div class="bh"><h2>Tuyển tập</h2><a href="tuyen-tap.html">Xem tất cả</a></div>{colls}</section>' if colls else ""}
-<section class="band"><div class="bh"><h2>Kệ sách</h2></div>
-<div class="shelf" aria-label="Kệ sách"><div class="spines">{spines}</div><div class="plank"></div></div>
-<ul class="legend">{legend}</ul></section>
-<section class="band"><div class="bh"><h2>Nghe và xem</h2></div><div class="strip">{listens}</div></section>
-<section class="band"><div class="bh"><h2>Bài đọc ngắn</h2></div><div class="strip">{reads}</div></section>
-{f'<section class="band"><div class="bh"><h2>Game tuyển chọn</h2><a href="gioi-thieu.html#game-tuyen-chon">Tiêu chí chọn</a></div><div class="strip">{games}</div></section>' if games else ""}
-<section class="band catalog"><div class="bh"><h2>Toàn bộ thư viện</h2></div></section>
-<div class="filters kinds" role="group" aria-label="Loại tư liệu"><button class="chip" data-k="" aria-pressed="true">Tất cả</button>{"".join(f'<button class="chip" data-k="{k}" aria-pressed="false">{e(v[0])}</button>' for k, v in KINDS.items() if cnt[k])}</div>
-<div class="filters" role="group" aria-label="Lọc"><button class="chip" data-f="hosted" aria-pressed="false">Đọc ngay trên trang</button><button class="chip" data-f="tr" aria-pressed="false">Dịch được sang tiếng Việt</button><button class="chip" data-f="vi" aria-pressed="false">Tiếng Việt</button><button class="chip" data-f="cur" aria-pressed="false">Giới thiệu</button><span class="count" id="count" aria-live="polite"></span></div>
-{sections}
-<p class="empty" id="empty" hidden>Không có mục nào khớp. Thử bỏ bớt bộ lọc hoặc tìm từ khác.</p>
-<script src="assets/motion.js?v={ver("assets/motion.js")}"></script><script src="assets/app.js?v={ver("assets/app.js")}"></script>"""
+<section class="band" id="resume" hidden><div class="bh"><h2>Đang đọc dở</h2></div><div class="rlist"></div></section>
+{f'<section class="band"><div class="bh"><h2>Tuyển tập</h2><a class="all" href="tuyen-tap.html">Xem tất cả</a></div>{colls}</section>' if colls else ""}
+<section class="band"><div class="bh"><h2>Kệ</h2><a class="all" href="thu-vien.html">Xem toàn bộ thư viện</a></div>
+<div class="shelves">{"".join(shelf_card(sid, s) for sid, s in SHELVES.items())}</div></section>
+{band("Mới thêm", new, "thu-vien.html?xep=moi", "Xem theo ngày thêm")}
+{band("Có tiếng Việt", rotate(interleave([b for b in vi if b not in new]), 8), "thu-vien.html?vi=1", f"Xem cả {len(vi)} mục")}
+{band("Game tuyển chọn", rotate(games, 8), "thu-vien.html?loai=game", f"Xem cả {n_kind['game']} game", '<a href="gioi-thieu.html#game-tuyen-chon">Tiêu chí chọn</a>')}
+<a id="lib" href="thu-vien.html" hidden></a>
+{scripts("motion.js", "app.js")}"""
     (OUT / "index.html").write_text(page("Ludo Lab · Thư viện mở của Ludo School", body, current="index.html"), encoding="utf-8")
+
+
+def build_catalog():
+    sections = ""
+    for sid, s in SHELVES.items():
+        items = [b for b in LISTED if b["shelf"] == sid]
+        sections += (f'<section class="section" style="--c:var(--s-{sid})" data-shelf="{sid}"><h2 id="{sid}">{e(s["name"])}</h2><p>{e(s["blurb"])}</p>'
+                     f'<div class="rows">{"".join(row(b) for b in items)}</div><button type="button" class="more-s" hidden></button></section>')
+    cnt = {k: sum(b["kind"] == k for b in LISTED) for k in KINDS}
+    kinds = "".join(f'<button class="chip" data-k="{k}" aria-pressed="false">{e(v[0])}</button>' for k, v in KINDS.items() if cnt[k])
+    shelves = "".join(f'<button type="button" data-s="{sid}" aria-pressed="false" style="--c:var(--s-{sid})"><span>{e(s["name"])}</span><i>{sum(b["shelf"] == sid for b in LISTED)}</i></button>' for sid, s in SHELVES.items())
+    checks = "".join(f'<button class="chip" data-f="{f}" aria-pressed="false">{t}</button>' for f, t in
+                     (("vi", "Có tiếng Việt"), ("hosted", "Đọc ngay trên trang"), ("tr", "Dịch được sang tiếng Việt"), ("cur", "Chỉ giới thiệu, không có bản đọc")))
+    body = f"""
+<header class="cathead"><h1>Thư viện</h1><form class="search" role="search" action="thu-vien" method="get">{SEARCH_BOX}</form></header>
+<div class="cat"><aside class="side"><details class="fbox" id="fbox" open><summary>Kệ và bộ lọc<span id="fnum"></span></summary>
+<div class="sgroup" role="group" aria-label="Kệ"><h2>Kệ</h2><button type="button" data-s="" aria-pressed="true"><span>Tất cả các kệ</span><i>{len(LISTED)}</i></button>{shelves}</div>
+<div class="filters" role="group" aria-label="Điều kiện"><h2>Điều kiện</h2>{checks}</div></details></aside>
+<div class="list"><div class="filters kinds" role="group" aria-label="Loại tư liệu"><button class="chip" data-k="" aria-pressed="true">Tất cả</button>{kinds}</div>
+<div class="lbar"><span class="count" id="count" aria-live="polite"></span><button type="button" class="ereset" id="clear" hidden>Bỏ lọc</button><label class="sort">Xếp theo <select id="sort"><option value="">Kệ</option><option value="moi">Mới thêm</option><option value="ten">Tên A–Z</option><option value="nam">Năm, mới trước</option></select></label></div>
+<div id="flat" class="rows" hidden></div>
+{sections}
+<button type="button" class="more-s" id="more" hidden></button>
+<div class="empty" id="empty" hidden></div></div></div>
+{scripts("motion.js", "app.js")}"""
+    (OUT / "thu-vien.html").write_text(page("Thư viện · Ludo Lab", body, current="thu-vien.html", path="thu-vien.html", desc="Danh mục đầy đủ của Ludo Lab: tìm và lọc sách, bài viết, video, bài nói và game theo kệ, loại, ngôn ngữ."), encoding="utf-8")
 
 
 def coll_card(c, prefix=""):
@@ -696,7 +786,7 @@ def build_book(b):
                 '<svg class="i2" viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>'
                 '</span><span class="ctxt">Sao chép trích dẫn</span><span class="tip" role="status"></span></button>')
     crumb_par = f' · <a href="../{url(PARENT[b["slug"]][0])}">{e(PARENT[b["slug"]][0]["title"])}</a>' if b["slug"] in PARENT else ""
-    body = f"""<p class="crumb"><a href="../index.html#{b['shelf']}">{e(s['name'])}</a>{crumb_par}{"" if b["kind"] == "sach" else " · " + e(kind(b)[0]) + (f" · {e(b['venue'])}" if b.get("venue") else "") + (f" · {e(b['duration'])}" if b.get("duration") else "")}</p>
+    body = f"""<p class="crumb"><a href="../thu-vien.html?ke={b['shelf']}">{e(s['name'])}</a>{crumb_par}{"" if b["kind"] == "sach" else " · " + e(kind(b)[0]) + (f" · {e(b['venue'])}" if b.get("venue") else "") + (f" · {e(b['duration'])}" if b.get("duration") else "")}</p>
 {yt_embed(b)}<article class="book{' hasyt' if yt_embed(b) else ''}">{'' if yt_embed(b) else cover_html}
 <div><h1>{e(b['title'])}</h1>{f'<p class="orig">Tên gốc: <i>{e(b["orig_title"])}</i></p>' if b.get("orig_title") else ""}<p class="by">{authors_html(b, "../")}{e(year)}</p>{vi}
 <p class="why">{e(b['note'])}</p>{incl}<div class="cta">{deco(cta)}{cite_btn}</div>{series}{about}{review}{vsum(b)}{snav}
@@ -712,7 +802,7 @@ def build_reader():
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Đọc sách · Ludo Lab</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/style.css?v={ver("assets/style.css")}"><script>try{{var t=localStorage.getItem('ludo-lab:theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script></head>
 <body class="reader">
-<div class="rbar" id="rbar"><a href="index.html" id="back">Thư viện</a><span class="rt" id="rt">Đang mở sách…</span>
+<div class="rbar" id="rbar"><a href="thu-vien.html" id="back">Thư viện</a><span class="rt" id="rt">Đang mở sách…</span>
 <select id="toc" aria-label="Mục lục" hidden></select>
 <button id="findbtn" type="button" hidden>Tìm</button><button id="notesbtn" type="button" hidden>Ghi chú</button><button id="combtn" type="button" hidden>Cộng đồng</button>
 <button id="aabtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Chỉnh chữ và nền" hidden>Aa</button>
@@ -758,7 +848,7 @@ def build_static_pages():
 <p>Mỗi bản dịch được đối chiếu với bản gốc từng đoạn để không sót ý, giữ nguyên tên riêng và tài liệu tham khảo, rồi được duyệt trước khi đăng. Bản dịch chia sẻ theo đúng giấy phép của bản gốc và ghi công cả tác giả lẫn Ludo School.</p>
 <p>Thấy lỗi dịch, hay muốn đề xuất một tác phẩm nên dịch? Hãy nói với chúng tôi ở kênh #ludo-lab trên <a href="https://community.ludo.school">Discord Ludo School</a> (tag Góp ý bản dịch hoặc Đề xuất tư liệu), hoặc gửi email tới <a href="mailto:contact@ludo.school">contact@ludo.school</a>.</p>{ABOUT_GAMES}{ABOUT_DISCUSS if GISCUS["category_id"] else ""}</div>"""
     (OUT / "gioi-thieu.html").write_text(page("Giới thiệu · Ludo Lab", about, current="gioi-thieu.html", path="gioi-thieu.html"), encoding="utf-8")
-    nf = '<div class="prose"><h1>Không tìm thấy trang này</h1><p>Đường dẫn có thể đã đổi. <a href="index.html">Quay lại thư viện</a>.</p></div>'
+    nf = '<div class="prose"><h1>Không tìm thấy trang này</h1><p>Đường dẫn có thể đã đổi. <a href="thu-vien.html">Mở thư viện</a>.</p></div>'
     (OUT / "404.html").write_text(page("Không tìm thấy · Ludo Lab", nf), encoding="utf-8")
 
 
@@ -822,6 +912,7 @@ def main():
     for b in BOOKS:
         build_book(b)
     build_index()
+    build_catalog()
     build_reader()
     build_static_pages()
     if COLLS:
