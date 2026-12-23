@@ -48,7 +48,7 @@ for ln in wrap(dr, "THƯ VIỆN MỞ CHO NGƯỜI CHƠI, LÀM VÀ NGHĨ VỀ GAM
     dr.text((70, y), ln, font=lit(50), fill=INK); y += 62
 n_host = sum(bool(b["files"]) for b in d["books"]); n_cur = sum(b["level"] == "D" for b in d["books"])
 y += 20
-for ln in wrap(dr, f"Sách, bài viết, bài báo, video essay và bài nói về game, thiết kế, nghề thủ công và tư duy liên ngành. {n_host} cuốn đọc và tải miễn phí ngay trên trang.", bvp(24, False), 540):
+for ln in wrap(dr, "Sách, bài viết, video và bài nói về thiết kế game, nghề thủ công và tư duy liên ngành, cùng những game đáng chơi để học.", bvp(24, False), 540):
     dr.text((70, y), ln, font=bvp(24, False), fill=MUTED); y += 36
 by = {b["slug"]: b for b in d["books"]}
 picks = [by[k] for k in ["the-art-of-game-design", "rules-of-play", "the-nature-of-code", "flatland"] if by[k].get("cover")]

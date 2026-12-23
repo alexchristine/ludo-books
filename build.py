@@ -456,12 +456,9 @@ def build_index():
         sections += f'<section class="section" style="--c:var(--s-{sid})" data-shelf="{sid}"><h2 id="{sid}">{e(s["name"])}</h2><p>{e(s["blurb"])}</p>{rows}</section>'
     n_host = sum(hosted(b) for b in LISTED)
     n_cur = sum(b["level"] == "D" for b in LISTED)
-    cnt = {k: sum(b["kind"] == k for b in LISTED) for k in KINDS}
-    parts = [f"{cnt[k]} {KINDS[k][1]}" for k in KINDS if cnt[k]]
-    mix = ", ".join(parts[:-1]) + (" và " + parts[-1] if len(parts) > 1 else parts[0])
     body = f"""
 <section class="hero"><h1>Thư viện mở cho người chơi, làm và nghĩ về game.</h1>
-<p>{mix} về game, thiết kế, nghề thủ công và tư duy liên ngành.</p>
+<p>Sách, bài viết, video và bài nói về thiết kế game, nghề thủ công và tư duy liên ngành, cùng những game đáng chơi để học.</p>
 <form class="search" role="search" onsubmit="return false"><label for="q" class="skip">Tìm tư liệu</label><input id="q" type="search" placeholder="Tìm theo tên, tác giả, chủ đề" autocomplete="off"></form>
 </section>
 {f'<section class="band"><div class="bh"><h2>Tuyển tập</h2><a href="tuyen-tap.html">Xem tất cả</a></div>{colls}</section>' if colls else ""}
