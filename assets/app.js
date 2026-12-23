@@ -272,6 +272,60 @@ LL.field = function (q, onChange) {
   read(); fld.update(); if (location.hash) write(false); apply(false); placePill(false);
 })();
 
+/* MagnifierLens (UI Motion Kit): kính lúp đi theo con trỏ trên tranh ở đầu trang chủ.
+   Lần đầu mỗi phiên, kính tự lướt một lượt rồi biến mất, để người xem biết là soi được; không lặp lại. */
+(function () {
+  var box = document.getElementById('lensbox');
+  if (!box || !window.matchMedia('(hover:hover) and (pointer:fine) and (min-width:901px)').matches) return;
+  var Z = 1.8, R = 84, lens, big, x = 0, y = 0, aim = null, tour = null, raf = 0, last = 0, W = 0;
+  function make() {
+    if (lens) return;
+    lens = document.createElement('span'); lens.className = 'lens'; lens.setAttribute('aria-hidden', 'true');
+    big = document.createElement('img'); big.alt = ''; big.src = box.dataset.lens; lens.appendChild(big); box.appendChild(lens);
+  }
+  function draw() {
+    lens.style.transform = 'translate(' + (x - R) + 'px,' + (y - R) + 'px)';
+    // điểm p của tranh hiện tại vị trí tâm + Z·(p − tâm); trừ 3px viền kính
+    big.style.transform = 'translate(' + (R - 3 - Z * x) + 'px,' + (R - 3 - Z * y) + 'px)';
+  }
+  function frame(now) {
+    var dt = Math.min(now - last, 50) / 1000; last = now;
+    var to = aim;
+    if (!to && tour) {
+      var u = Math.min(1, (now - tour.t0) / 2600), e = u * u * (3 - 2 * u), a = tour.p, q = 1 - e;
+      to = { x: W * (q * q * a[0] + 2 * q * e * a[2] + e * e * a[4]), y: W * (q * q * a[1] + 2 * q * e * a[3] + e * e * a[5]) };
+      if (u >= 1) { tour = null; lens.classList.remove('on'); }
+    }
+    if (to) { var k = 1 - Math.exp(-dt * (aim ? 22 : 9)); x += (to.x - x) * k; y += (to.y - y) * k; draw(); }
+    raf = aim || tour ? requestAnimationFrame(frame) : 0;
+  }
+  function start(px, py) {
+    W = box.clientWidth; big.style.width = big.style.height = W * Z + 'px';
+    if (!lens.classList.contains('on')) { x = px; y = py; draw(); }
+    lens.classList.add('on');
+    if (!raf) { last = performance.now(); raf = requestAnimationFrame(frame); }
+  }
+  box.addEventListener('pointermove', function (ev) {
+    if (ev.pointerType !== 'mouse') return;
+    make(); var r = box.getBoundingClientRect(); aim = { x: ev.clientX - r.left, y: ev.clientY - r.top }; tour = null; start(aim.x, aim.y);
+  });
+  box.addEventListener('pointerleave', function () { aim = null; tour = null; if (lens) lens.classList.remove('on'); });
+  var seen = false; try { seen = sessionStorage.getItem('ludo-lab:lens') === '1'; } catch (e) {}
+  if (seen || LM.reduced()) return;
+  window.addEventListener('load', function () {
+    setTimeout(function () {
+      if (aim || window.scrollY > 200) return;
+      make();
+      big.decode().then(function () {
+        if (aim) return;
+        try { sessionStorage.setItem('ludo-lab:lens', '1'); } catch (e) {}
+        tour = { t0: performance.now(), p: [.3, .34, 1.05, .4, .36, .8] };   // từ đám nhảy cừu, vòng qua thùng gỗ, tới chiếc vòng lăn
+        start(.3 * box.clientWidth, .34 * box.clientWidth);
+      }).catch(function () {});
+    }, 800);
+  });
+})();
+
 /* Nút trước/sau cho các dải cuộn ngang (thay thanh cuộn của trình duyệt) */
 (function () {
   var ico = function (d) { return '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="' + d + '" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'; };

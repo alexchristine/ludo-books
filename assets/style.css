@@ -853,3 +853,20 @@ html[data-theme="dark"]{--s-game:#c9bfae}
 .filters.kinds .kpill+.chip{margin-left:0;border-radius:8px 0 0 8px}
 .lbar .count,.lbar .ereset,.sort{white-space:nowrap}
 @media (max-width:600px){.sort{font-size:0}.sort select{font-size:14px;margin:0}}
+/* tranh ở đầu trang chủ, chỉ trên màn rộng; trên điện thoại phần này không trống nên không hiện và không tải */
+.hero.home{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:32px;align-items:center}
+.hero.home h1{font-size:clamp(34px,4.6vw,56px)}
+.hpic{margin:0}
+.hpic img{display:block;width:100%;height:auto;aspect-ratio:1}
+.hpic figcaption{font-size:13px;line-height:1.4;color:var(--muted);margin-top:8px}
+.hpic figcaption a{color:inherit}
+html[data-theme="dark"] .hpic img{filter:brightness(.85)}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) .hpic img{filter:brightness(.85)}}
+@media (max-width:1100px){.hero.home{grid-template-columns:minmax(0,1fr) 300px}}
+@media (max-width:900px){.hero.home{display:block}.hpic{display:none}}
+@media (min-width:1101px){.hero.home .bykind{gap:8px 14px;font-size:14.5px}}
+/* MagnifierLens (UI Motion Kit): kính lúp theo con trỏ trên tranh; bấm để xem cả bức (hộp ảnh .glb trong ui.js) */
+.lensbox{position:relative;display:block;overflow:hidden;cursor:zoom-in}
+.lens{position:absolute;left:0;top:0;width:168px;height:168px;border-radius:50%;overflow:hidden;opacity:0;pointer-events:none;background:var(--sunken);border:3px solid #f8f5ef;box-shadow:0 0 0 1px rgba(0,0,0,.45),0 6px 16px rgba(0,0,0,.35);transition:opacity .18s var(--ease)}
+.lens.on{opacity:1}
+.lens img{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;will-change:transform}

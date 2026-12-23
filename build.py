@@ -525,10 +525,11 @@ def build_index():
     vi = [b for b in LISTED if vi_any(b)]
     games = [b for b in LISTED if b["kind"] == "game" and b.get("thumb")]
     body = f"""
-<section class="hero"><h1>Thư viện mở cho người chơi, làm và nghĩ về game.</h1>
+<section class="hero home"><div><h1>Thư viện mở cho người chơi, làm và nghĩ về game.</h1>
 <p>Sách, bài viết, video và bài nói về thiết kế game, nghề thủ công và tư duy liên ngành, cùng những game đáng chơi để học.</p>
 <form class="search" role="search" action="thu-vien" method="get">{SEARCH_BOX}</form>
-<nav class="bykind" aria-label="Duyệt theo loại"><span>Duyệt theo loại</span>{kinds}</nav>
+<nav class="bykind" aria-label="Duyệt theo loại"><span>Duyệt theo loại</span>{kinds}</nav></div>
+<figure class="hpic"><a class="gs lensbox" id="lensbox" href="assets/brand/hero-bruegel-full.webp" data-lens="assets/brand/hero-bruegel-lens.webp" aria-label="Xem cả bức tranh"><img src="assets/brand/hero-bruegel.webp?v={ver("assets/brand/hero-bruegel.webp")}" alt="Trích tranh Trò chơi của trẻ em: trẻ con lăn vòng, cưỡi thùng gỗ, nhảy cừu trên quảng trường" width="880" height="880" loading="lazy"></a><figcaption><a href="https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg" rel="noopener">Trò chơi của trẻ em</a>, Pieter Bruegel Cha, 1560 (trích)</figcaption></figure>
 </section>
 <section class="band" id="resume" hidden><div class="bh"><h2>Đang đọc dở</h2></div><div class="rlist"></div></section>
 {f'<section class="band"><div class="bh"><h2>Tuyển tập</h2><a class="all" href="tuyen-tap.html">Xem tất cả</a></div>{colls}</section>' if colls else ""}
