@@ -456,6 +456,7 @@ def build_index():
         sections += f'<section class="section" style="--c:var(--s-{sid})" data-shelf="{sid}"><h2 id="{sid}">{e(s["name"])}</h2><p>{e(s["blurb"])}</p>{rows}</section>'
     n_host = sum(hosted(b) for b in LISTED)
     n_cur = sum(b["level"] == "D" for b in LISTED)
+    cnt = {k: sum(b["kind"] == k for b in LISTED) for k in KINDS}
     body = f"""
 <section class="hero"><h1>Thư viện mở cho người chơi, làm và nghĩ về game.</h1>
 <p>Sách, bài viết, video và bài nói về thiết kế game, nghề thủ công và tư duy liên ngành, cùng những game đáng chơi để học.</p>
