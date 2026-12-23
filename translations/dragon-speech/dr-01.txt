@@ -1,0 +1,118 @@
+# dr-01 (Chris Crawford, The Dragon Speech, 1992; cue 1–116)
+
+[1] question sir was it so very long
+[2] ago when I I knew the dragon that was in
+[3] 1975 when I first encountered the concept of a computer game that was A New Concept to me for for me the
+[4] computer had always been tool for scientific calculation now the notion of using it to play well that was a
+[5] fascinating and utterly unconventional concept to me and so I decided to begin
+[6] to acquaint myself with this technology I had no dream as yet for me the dragon
+[7] still slept but I uh started programming a Mainframe
+[8] computer that was technologically main frames in the life
+[9] of one man it's not ago in 1976 I got my first computer game
+[10] running a strategy war game on a hex grid and at the same time I decided that I was going to get a micro computer I
+[11] wanted to own my own machine I wanted to understand this technology and so I set to work teaching myself everything I
+[12] could about TTL and power supplies LM 309k voltage regulators and 7476 JK
+[13] flipflops and the difference between a tantalum and an electrolytic capacitor and which end of the soldering iron gets
+[14] hot and then in January of 1977 I got my first computer a kim1
+[15] single board micro computer with a 6502 processor 1K of RAM and I was set and
+[16] you know within one month I had got that thing hooked up and running I had learned a code in 6502 machine code and
+[17] I had written a game and gotten it working in 1K of R little strategy war game on a hex grid and then I like all
+[18] microcomputer hobbyists I started expanding my system and expanding my game and then in
+[19] 1978 I bought my first Appliance computer a Commodore pet with 8K of RAM
+[20] and in the same year I sold my first commercial computer game that was in
+[21] 1978 15 years ago it's been a long time in 1979 I joined Atari did a game on the
+[22] video computer system then I went to work on the Atari 800 because this was the premier graphics and sound machine
+[23] of the industry the 800 was so far ahead of everything else it was the machine to learn on and I knew nothing about graphics and sound so I hurled myself
+[24] into the machine absorbing everything I could learning all about graphics and sound some of you may find it ironic to
+[25] learn that for a time there I was known as the graphics wizard of Atari
+[26] and indeed there was a period of time there where my game Eastern Front was the most graphically Advanced product on
+[27] the marketplace because that was a phase I needed to go through I needed to understand Graphics deep level I needed
+[28] to feel that I had a good grip on it and so all through this period from 1975 to
+[29] 1981 for 6 years I was apprenticing myself to this technology I was turning it over and over in my hands I was
+[30] getting the feel of it in my fingertips and for six years I had no dream at all
+[31] all I did was learn and by 1981 I felt that I understood the technology I felt
+[32] that I knew what this medium was about but I had no dream I could I couldn't see the dragon but by
+[33] 1981 I could hear him thrashing about in the forest I knew he was out there somewhere I knew he was big whatever he
+[34] was and I want wanted to find it and then in one of those fortuitous
+[35] circumstances that is so perfectly timed that we can only ascribe it its event its occurrence to the the workings of
+[36] Fate then Allan Kay came into my life Allan had been hired at Atari to form a
+[37] corporate research group and uh first thing he did when he got to Atari was asked around to see if there were any Angry Young Turks who were possibly in
+[38] danger of leaving the company and every finger pointed okay I'll take your job Alan so
+[39] I went to work in corporate research and then Allan very carefully set about planning his Division and starting to interview and hire other people but it
+[40] was three months before he hired anyone else which means that for three months I had Alan K all to myself this is the
+[41] computer scientist equivalent of being marooned on a desert island with Monroe Alan and I talked about all kinds
+[42] of things and I learned so much from him you know some of you may have noticed over
+[43] the years that I tend to have a fairly generous assessment of my own
+[44] talents you don't have to laugh that loud and a correspondingly ungenerous
+[45] assessments of other people's St let me tell you this Alan K is so much smarter than I am I feel stupid
+[46] when I'm talking to him I mean most other people when they think they they go in in little tiny Steps A B C D E F G
+[47] Allan doesn't work that way he goes in big leaps a j m r q and boy if you want
+[48] to keep up with Alan when he's talking you got to run along behind him filling in the blanks BCD e f and it's hard you have to work to keep
+[49] up with this guy I used to to walk out of meetings with him saying Allan I can't take it anymore I got to go back to my office stare at the wall for a
+[50] while so I learned a tremendous amount from Allan but you know the tricky thing is most of what I learned were the
+[51] blanks that I filled in and it's impossible to say whether the blanks that I filled in were blanks that he intended for me to fill in or lanks that
+[52] just came from my own experience I'll never know but perhaps that's the mark of a truly great teacher and one of the
+[53] things that I learned from Allan was how to dream well you know before I met Allan I I dreamed like most other people
+[54] and most people dream in a very shoddy fashion very lazy dreaming good dreaming
+[55] is hard work it takes energy and talent and experience but mostly work work and
+[56] one way to understand dreams is to uh to think of them as existing between two extremes fantasy and planning fantasy is
+[57] the free Indulgence of human desire un unconstrained by the crass limitations of reality whereas planning it exists
+[58] entirely in the world of reality when we plan we have a narrow objective that we've already boiled our desires down to
+[59] a specific objective and then we create a sequence of steps that will achieve that objective and it all lives and breathes the the air of reality in it
+[60] the dreaming dreaming exists in the Nether world between easy fantasy
+[61] and plotting planning dreaming is is an odd mixture an integration of fantasy
+[62] and planning to Dream well we must weave together the the warp of fantasy with the Woof of of reality to create a
+[63] fabric that is strong and that fabric if we do it well is a good dream a dream a
+[64] fantasy spreads its wings and and Soares off into the cosmos where a plan plogs
+[65] along Earthbound but a dream a dream you uh you take takes a running leap and and and jumps up as high as it can to catch
+[66] a handhold by which it can hoist itself up and that that's hard because there are lots of people who can fantasize and
+[67] there are lots of people who can dot eyes and cross teas but people who can do both well at the same time people who
+[68] can keep their eyes on the Stars even as they walk without tripping across Broken Ground such people are very rare and it
+[69] takes work another way of viewing dreaming is to think in terms of alternate realities there is of course
+[70] reality the real reality but when we fantasize we create an imaginary a
+[71] desired universe but we don't care about whether the universe works whether it's possible only when we dream do we create
+[72] a universe that is actually possible a dream universe is a desirable universe that is possible and that means that we
+[73] have to work out the ramifications of our fantasies we have to figure out the consequences and how
+[74] everything fits together oh sure I can fantasize about Sally sex bomb I can
+[75] fantasize about what it would be like to go to bed with Sally sex bomb but if I'm going to dream about Sally sexbomb well
+[76] then I'm going to have to think about where we're going to live and maybe whether we're going to have children and who's going to do the dishes that's part
+[77] of a dream too so under Allan's goating I set to work to dream about computer
+[78] games when you know most people when they dream they draw a sketch of the Dragon but they do it in pencil and all
+[79] they do is sketch out the barest outlines of the Dragon Under Allen's goting I I had to fill in every detail I
+[80] had to see every scale every eyelash I had to know what was inside the dragon where the kidneys were and how big the lungs were and what the skeletal
+[81] structure was and so it took me a year and a half just to hammer together my basic dream I worked as part of this as
+[82] an exercise I wrote a book The Art of computer game design and that was really an exercise to help me dream more
+[83] clearly and by 1983 I had my dream I could see the dragon clearly in my mind's eye let me
+[84] tell you about my dream I dreamed of the day when computer games would be a viable medium of
+[85] artistic expression an art form I dreamed of computer games encompassing the broad range of human experience and
+[86] emotion computer games about tragedy or self-sacrifice games about Duty and honor
+[87] patriotism satirical games about politics or games about human Folly games about man's relationship to God or
+[88] to Nature games about the passionate love between a boy and a girl or the Serene and mature love between husband
+[89] and wife of decades games about family relationships or or or death mortality a boy becoming a man or a man realizing he
+[90] is no longer young games about a man facing Truth at High Noon on a Dusty Main Street or a boy in his dog or
+[91] prostitute with a heart of gold all of these things and more were part of this dream but by themselves they amounted to
+[92] nothing because all of these things have already been done by other art forms there's no Advantage no purchase no
+[93] nothing Superior about this dream it's just an old rehash all we are doing with the computer if if if all we do is just
+[94] reinvent the wheel with poor grade materials well we don't have a dream worth pursuing but there was a second
+[95] part to this dream that catapulted it into the stratosphere the second part is what made this dream important and
+[96] worthy and that is interactivity let me explain to you why interactivity is so overwhelmingly
+[97] important let me talk about the human brain you know our minds are not passive
+[98] receptacles they are active agents it's not as if we have a button on the side of our head and they come along and push the button and the top of our head flips
+[99] open and then they take a picture full of knowledge and pour it into our skull and then they close the top of our
+[100] head and shake well and say congratulations you're educated now it doesn't work that way how does a little boy learn about butterflies does he read
+[101] a big thick book about butterflies no he catches one and tears its wings
+[102] off oh look what's the green stuff coming out of his body I wonder what it tastes
+[103] like that's how they learn and it this isn't some gross characteristic of little boys only the only difference
+[104] between us and Them is we've learn to hide that this is fundamental to our nature it's wired into our brains and if
+[105] you really want to understand that concept sometime you ought to watch a couple of kittens at play here are these
+[106] two kittens here what do they do well one of them sees a little bug and so he he decides to follow that bug all
+[107] through the house okay the second kitten well he sees the first kitten and he gets an idea and what does he do well he
+[108] gets down who and he folds his ears down flat so he'll be harder to see and then he creeps forward stealthily until he
+[109] gets close enough and then he gets ready and then he pounces on the kitten haha and he kicky kicky kicks and he cl cl
+[110] Claws and he bitey bite bites and the two kittens roll around on the floor and we all laugh we say kittens are having
+[111] having fun kittens do nothing but play all day long kittens don't have a care in the
+[112] world and we would be wrong because you see those kittens are not goofing off
+[113] they're engaged in some very serious business and to understand the nature of this business you need merely ask yourself the question what is the job
+[114] description of an adult cat here's the adult cat standing in the
+[115] house just keeping an eye on things when all of a sudden he sees a mouse and what
+[116] does he do well he gets down low and he holds his ears down flat so he'll be harder to see and then he creeps forward
