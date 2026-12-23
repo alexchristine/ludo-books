@@ -177,6 +177,69 @@
       }
     },
     {
+      "slug": "game-balance-concepts",
+      "title": "Game Balance Concepts",
+      "authors": [
+        "Ian Schreiber"
+      ],
+      "year": "2010",
+      "lang": "vi",
+      "shelf": "thiet-ke",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "level": "B1",
+      "translatable": true,
+      "source_name": "Nguyên tác tiếng Anh (blog của tác giả)",
+      "source_url": "https://gamebalanceconcepts.wordpress.com",
+      "files": [
+        {
+          "type": "epub",
+          "path": "files/game-balance-concepts-vi/cac-khai-niem-can-bang-game.epub"
+        },
+        {
+          "type": "pdf",
+          "path": "files/game-balance-concepts-vi/cac-khai-niem-can-bang-game.pdf"
+        }
+      ],
+      "note": "Bản dịch tiếng Việt trọn khoá học 10 Level về cân bằng game: quan hệ số học, đường cong chi phí, xác suất, tiến trình, chỉ số, cơ chế kiểu oẳn tù tì và hệ thống kinh tế trong game.",
+      "exceptions": "Lịch học, học phí và lớp trực tiếp nhắc tới trong sách là của năm 2010, không còn hiệu lực. Đường dẫn trỏ về tài liệu gốc thời đó; một số trang có thể đã không còn.",
+      "links": [
+        {
+          "label": "Nguyên tác tiếng Anh (blog của tác giả)",
+          "url": "https://gamebalanceconcepts.wordpress.com"
+        },
+        {
+          "label": "Bản dịch từng Level (GitHub)",
+          "url": "https://github.com/alexchristine/ludo-books/tree/main/translations/game-balance-concepts"
+        }
+      ],
+      "cover": {
+        "path": "assets/covers/game-balance-concepts-vi.jpg",
+        "source_name": "Bìa do Ludo School thiết kế",
+        "source_url": "https://gamebalanceconcepts.wordpress.com",
+        "art": "Đường cong chi phí",
+        "license": "CC BY 3.0"
+      },
+      "vi_title": "Các khái niệm cân bằng game",
+      "vi_translation": "Ludo School dịch, 2026",
+      "about": {
+        "tom_tat": [
+          "Khoá học trực tuyến miễn phí Ian Schreiber mở vào mùa hè 2010, nối tiếp Các khái niệm thiết kế game và đi sâu vào một chủ đề duy nhất: cân bằng. Nửa đầu dựng công cụ: các quan hệ số học trong game, đường cong chi phí để định giá thẻ bài hay vật phẩm, xác suất, và những chỗ trực giác con người hiểu sai về may rủi.",
+          "Nửa sau áp dụng vào các vấn đề thực tế: cân bằng theo tình huống, tiến trình và nhịp độ, chỉ số và thống kê, cách giải các cơ chế kiểu oẳn tù tì bằng ma trận, hệ thống kinh tế và game nhiều người chơi. Mỗi Level có bài tập về nhà và gợi ý cho người đang làm game thật, phần lớn làm được bằng bảng tính."
+        ],
+        "vi_sao": [
+          {
+            "doi_tuong": "Người thiết kế hệ thống và số liệu",
+            "ly_do": "Dạy cách lập đường cong chi phí và tính xác suất từng bước, có ví dụ từ Magic: the Gathering và các game RPG, thay vì chỉ khuyên chỉnh số theo cảm giác."
+          },
+          {
+            "doi_tuong": "Người ngại toán",
+            "ly_do": "Bắt đầu từ phép tính cơ bản, giải thích bằng giọng trò chuyện và chỉ dùng đại số khi thật cần."
+          }
+        ]
+      }
+    },
+    {
       "slug": "game-design-snacks",
       "title": "Game Design Snacks",
       "authors": [

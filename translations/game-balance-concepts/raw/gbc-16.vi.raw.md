@@ -1,0 +1,91 @@
+=== FILE gbc-16 ===
+
+<<<LEVEL 05 (tiếp)>>>
+
+[100] Các chính trị gia có cả tá chiêu trò để giành phiếu bầu. Một chiêu phổ biến ngày nay là thổi phồng nỗi sợ của công chúng về những sự kiện cực kỳ hiếm gặp nhưng được truyền thông đưa tin rầm rộ như khủng bố hay siêu bão, rồi hứa hẹn khi tranh cử rằng họ sẽ bảo vệ bạn và giữ an toàn cho gia đình bạn. Rất có thể họ sẽ nói đúng, bởi những sự kiện đó hiếm gặp đến mức *dù sao chúng cũng khó mà xảy ra lần nữa*.
+
+[101] *Những kẻ lừa đảo*
+
+[102] Những nhà thiết kế game *thực sự* xấu xa dùng kiến thức tâm lý học của mình để làm những việc cực kỳ hiệu quả, và cũng cực kỳ phi pháp. Một trò lừa đảo mà tôi từng nghe kể là gửi thư cho thật nhiều người, đưa ra “lời khuyên đầu tư” và bảo họ theo dõi một mã cổ phiếu giá rẻ nào đó từ hôm nay sang ngày mai. Một nửa số thư dự đoán cổ phiếu sẽ tăng, nửa còn lại nói nó sẽ giảm. Sau đó, bất kể thực tế diễn ra thế nào, bạn lấy nửa danh sách mà mình đoán đúng rồi đưa ra một dự đoán nữa. Lặp lại như vậy bốn hoặc năm lần, cuối cùng bạn còn lại một nhóm nhỏ những người mà mọi dự đoán bạn gửi cho họ đều đúng phóc. Và những người đó sẽ nghĩ *không đời nào* đó chỉ là ăn may ngẫu nhiên, bạn *chắc chắn* phải có một hệ thống thực sự hiệu quả, thế là họ đưa cho bạn hàng đống tiền, còn bạn thì chuồn khỏi thị trấn và chuyển sang Fiji hay đâu đó sống.
+
+[103] **Thế còn những nhà thiết kế game tốt thì sao?**
+
+[104] Tất cả những điều đó đều rất ổn cho ai trong chúng ta muốn đi làm kẻ lừa đảo (hoặc cho những ai không muốn bị lừa). Nhưng còn những người trong chúng ta vẫn muốn, bạn biết đấy, làm game để giải trí thì sao?
+
+[105] Chúng ta phải nhớ rằng mình đang kiến tạo trải nghiệm cho người chơi. Nếu muốn trải nghiệm đó tích cực, chúng ta cần tính đến việc người chơi sẽ không hiểu được một cách trực giác các xác suất được thể hiện trong game, và điều chỉnh thiết kế của mình cho phù hợp.
+
+[106] *Làm lệch xác suất*
+
+[107] Một cách làm là nói với người chơi một đằng, nhưng thực tế lại làm một nẻo. Nếu ta bảo người chơi rằng họ có 75% cơ hội thắng, thì bên dưới hệ thống ta có thể thực sự tung xác suất như thể đó là 95%. Nếu người chơi gặp thất bại, ta có thể khiến lần thất bại kế tiếp *ít* có khả năng xảy ra hơn theo kiểu cộng dồn; điều này làm cho những chuỗi thua dài trở nên khó xảy ra, còn những chuỗi thua siêu dài thì bất khả thi.
+
+[108] *Sự kiện ngẫu nhiên*
+
+[109] Chúng ta cần sử dụng các sự kiện ngẫu nhiên một cách hết sức cẩn trọng, nhất là những sự kiện có tác động lớn làm thay đổi cục diện game, và *đặc biệt* là những sự kiện bất lợi cho người chơi. Nhìn chung, ta nên tránh vùi dập người chơi quá nặng nề chỉ vì một sự kiện ngẫu nhiên đơn lẻ; nếu không, người chơi có thể tưởng mình đã làm sai điều gì đó (rồi cố tìm hiểu xem sai ở đâu mà chẳng ra), hoặc họ sẽ thấy bực bội vì chiến lược của mình bị phá tan tành chỉ bởi một cú tung xúc xắc xui xẻo và chẳng muốn chơi nữa. Nói thật rõ *tại sao* sự kiện xấu đó lại xảy ra (và có thể làm gì để ngăn nó trong những lần chơi sau) sẽ giúp người chơi vẫn cảm thấy mình đang làm chủ tình thế.
+
+[110] *Khắc chế hiệu ứng “tay đỏ”*
+
+[111] Để khắc chế vấn đề “tay đỏ” (hot-hand — nơi một chuỗi thắng khiến người chơi dễ mắc sai lầm hơn), một cách là giảm nhẹ tầm quan trọng của các “chuỗi” trong game, để ngay từ đầu người chơi không để ý rằng mình đang có chuỗi thắng (và do đó cũng sẽ không để ý, hoặc không thấy tệ đến thế, khi chuỗi đó kết thúc).
+
+[112] Nếu chúng ta *có* đưa vào cơ chế chuỗi thắng, một cách có thể làm là lồng ghép nó vào một vòng phản hồi dương (positive feedback loop), trao cho người chơi một lợi thế trong lối chơi để bù đắp cho khả năng bắn trượt cao hơn sau một loạt cú trúng liên tiếp. Chẳng hạn, trong *Modern Warfare 2*, người chơi nhận được một số phần thưởng nhất định nếu duy trì được chuỗi hạ gục (hạ gục nhiều kẻ địch mà bản thân không bị tiêu diệt), bao gồm vũ khí xịn hơn, yểm trợ đường không, và thậm chí cả một đòn tấn công hạt nhân. Với mỗi phần thưởng, chuỗi của họ lại càng có khả năng kéo dài hơn vì giờ họ đã mạnh hơn.
+
+[113] *Tóm tắt*
+
+[114] Nói ngắn gọn, chúng ta biết người chơi có cách hiểu sai lệch về xác suất. Nếu hiểu rõ *bản chất* của những sai lệch này, chúng ta có thể thay đổi cách vận hành của game để khớp với kỳ vọng của người chơi. Điều này sẽ khiến game có cảm giác vui hơn và công bằng hơn đối với họ. Về cơ bản, đây chính là một trong những bài học lớn rút ra từ bài diễn thuyết chính của Sid Meier tại GDC năm nay.
+
+[115] **Một câu hỏi về đạo đức nghề nghiệp**
+
+[116] Nào, điều này không phải ai cũng thấy xuôi tai. Sau GDC, ít nhất cũng có vài người lên tiếng: khoan đã, như vậy chẳng phải là thiếu trung thực sao? Là những nhà thiết kế game, chúng ta dạy người chơi thông qua các hệ thống do mình thiết kế. Nếu ta bẻ cong các quy luật xác suất trong game nhằm củng cố cách hiểu sai lệch của người chơi về cách xác suất vận hành, chẳng phải ta đang làm hại người chơi sao? Chẳng phải ta đang lấy một điều *mà chính ta biết rõ là sai* để dạy lại cho người chơi *như thể nó là đúng* sao?
+
+[117] Một lập luận phản bác có thể là: nếu người chơi không thấy vui (bất kể nguyên nhân là do thiết kế tệ của ta hay do họ hiểu kém về toán học), thì nhà thiết kế phải thiết kế theo hướng có lợi cho người chơi – đặc biệt khi họ chịu trách nhiệm trước một nhà phát triển và nhà phát hành đang trông chờ doanh số lớn. Nhưng lập luận này có hẳn là xác đáng không? Ví dụ như *Poker*, cực kỳ phổ biến và sinh lời khủng khiếp… dù nó trừng phạt không thương tiếc bất kỳ người chơi nào dám ôm giữ dù chỉ một sai lệch trong cách suy nghĩ về xác suất.
+
+[118] Cho đến tận hôm nay, tôi nghĩ đây vẫn là một câu hỏi mở, và là điều mỗi nhà thiết kế phải tự mình quyết định, dựa trên hệ giá trị cá nhân và những tựa game cụ thể mà họ đang thiết kế. Hãy dành một chút thời gian tự suy ngẫm về những câu hỏi sau:
+
+- [119] Liệu xác suất trong game có phải là thứ ta có thể đặt ra như một vấn đề đạo đức nghề nghiệp không?
+- [120] Ta cân bằng ra sao giữa tầm quan trọng của việc mang lại niềm vui cho người chơi (nhất là khi họ đang *trả tiền* cho điều đó) với việc mang lại cho họ một mô tả chính xác về thực tế?
+- [121] Điều gì quan trọng hơn: game *thực sự* vận hành ra sao, hay người chơi *cảm nhận* nó vận hành ra sao?
+
+[122] **Thêm một giải pháp nữa**
+
+[123] Tôi có thể đề xuất thêm một giải pháp khác hữu hiệu trong một số tình huống cụ thể: đó là đừng chỉ cho người chơi thấy các xác suất được công bố, mà hãy cho họ thấy cả *kết quả* *thực tế* nữa. Chẳng hạn, nếu bạn nhờ người chơi ước lượng tỷ lệ thắng của họ trong một game không theo dõi thông số này, họ rất có thể sẽ ước lượng cao hơn giá trị thực. Nếu số trận thắng, thua và tỷ lệ thắng được hiển thị mỗi khi họ bắt đầu một ván mới, họ sẽ có cái nhìn chính xác hơn nhiều về trình độ thực sự của mình.
+
+[124] Thế còn khi bạn có một bộ sinh số ngẫu nhiên thì sao? Xem thử tình huống này có quen với bạn không nhé: bạn đang chơi *Tetris* và đến một lúc nào đó, bạn đinh ninh rằng cái game này đang cố chơi khăm mình. Hình như bạn chẳng bao giờ ra được cái thanh dài thẳng tắp kia cho tới *ngay sau khi* bạn vừa hết cần nó, đúng không? Phiên bản *Tetris* yêu thích nhất của tôi cho tới tận hôm nay, bản máy thùng (arcade), có một giải pháp rất gọn ghẽ cho chuyện này: khi chơi đơn, màn chơi của bạn chiếm nửa bên trái màn hình, còn nửa bên phải được dùng để thống kê xem mỗi loại khối gạch đã rơi xuống bao nhiêu lần. Thế nên nếu bạn cảm thấy mình đang bị chơi xấu, bạn có thể liếc sang bên đó để xem game có *thực sự* đang chơi xấu bạn không, hay chỉ là do bạn tưởng tượng. Và nếu để ý theo thời gian, bạn sẽ thấy đúng là thi thoảng trong phạm vi một màn chơi duy nhất, bạn có thể nhận được loại khối này nhỉnh hơn loại kia một chút so với mức trung bình, nhưng về lâu dài mọi thứ sẽ tự cân bằng lại, và phần lớn thời gian bạn nhận được số lượng mỗi loại gạch xấp xỉ như nhau. Game vốn công bằng, và nó có thể chứng minh điều đó bằng những con số thực tế rõ ràng, hiển thị cho người chơi ngay theo thời gian thực.
+
+[125] Cách này có thể áp dụng cho các game khác như thế nào? Trong một game điện tử *Poker* đấu với đối thủ AI, sau mỗi ván bài bạn có thể cho người chơi biết liệu họ có thực sự cầm bài thắng hay không, đồng thời liên tục theo dõi tỷ lệ bài thắng của họ, để họ biết việc xào bài là công bằng. (Điều này có thể gây tranh cãi hơn khi đấu với người thật, vì nó tiết lộ cho bạn đôi chút về thói quen cược hù của đối thủ.) Nếu bạn đang làm một phiên bản của board game *RISK* có mô phỏng tung xúc xắc, hãy để game ghi lại tần suất ra của từng con số hoặc từng tổ hợp, và cho phép người chơi xem các thống kê (statistics) đó bất cứ lúc nào. Và cứ thế mà suy rộng ra.
+
+[126] Những thứ như vậy lại trấn an đáng ngạc nhiên đối với một người chơi vốn chẳng bao giờ có thể biết *chắc chắn* liệu sự ngẫu nhiên bên trong máy tính có công bằng hay không.
+
+[127] **Khi ngẫu nhiên không thực sự ngẫu nhiên**
+
+[128] Điều này đưa chúng ta đến sự phân biệt giữa các con số *ngẫu nhiên* và các con số *giả ngẫu nhiên* (pseudorandom). Pseudorandom theo nghĩa đen là “ngẫu nhiên giả”, và trong trường hợp này có nghĩa là nó không thực sự hoàn toàn ngẫu nhiên, mà chỉ trông có vẻ như vậy thôi.
+
+[129] Nào, hầu hết những thứ ta dùng để tạo tính ngẫu nhiên *ngay cả trong các game vật lý* cũng không ngẫu nhiên một cách hoàn hảo. Những quả bóng sơn số trong lồng quay dùng cho Bingo có thể có xác suất rơi ra cao hoặc thấp hơn một chút vì lớp sơn làm trọng lượng của chúng hơi chênh lệch nhau. Xúc xắc 6 mặt có các chấm khoét lõm có thể hơi nặng lệch về một phía nào đó vì thực chất chúng bị khoét bớt vật liệu, khiến trọng tâm hơi bị lệch. Ngoài ra, rất nhiều viên xúc xắc 6 mặt có các cạnh bo cong, và nếu độ cong đó hơi khác nhau thì viên xúc xắc sẽ dễ lăn tiếp hơn một chút khi chạm vào những mặt nhất định, từ đó hơi dễ hoặc hơi khó dừng ở một số con số nhất định hơn. Xúc xắc 20 mặt có thể hơi thuôn dài thay vì tròn đều hoàn hảo (do quy trình sản xuất), khiến các con số ở phần rìa hơi khó ra hơn một chút. Tất cả những chuyện này còn chưa tính đến xúc xắc cố tình độ chì, hay người tung xúc xắc đã luyện tập cách ném ra đúng con số mình muốn!
+
+[130] Thế còn bài tây thì sao? Đủ loại nghiên cứu đã chỉ ra rằng cách chúng ta xào một bộ bài thông thường không hề ngẫu nhiên, và thực tế nếu bạn xào theo một kiểu nhất định đủ một số lần cụ thể (tôi quên con số chính xác rồi nhưng nó không lớn lắm đâu), bộ bài sẽ quay trở lại gần như y nguyên trạng thái ban đầu; các nhà ảo thuật bài dùng mẹo này để tỏ vẻ như đang xào bài trong khi thực chất lại đang xếp bài. Ngay cả một kiểu xào trung thực cũng không ngẫu nhiên hoàn hảo; thử nghĩ xem, ví dụ tùy vào cách bạn xào mà lá bài trên cùng hoặc dưới cùng nhiều khả năng sẽ giữ nguyên vị trí sau một lần xào bài kiểu lồng mép (riffle-shuffle), nên bạn phải xào đủ một số lần nhất định trước khi bộ bài được trộn ngẫu nhiên đủ kỹ. Ngay cả khi *không* cố tình xếp bài, điểm mấu chốt vẫn là không phải mọi kết quả xào bài đều có khả năng xảy ra ngang nhau.
+
+[131] Ở Las Vegas, họ phải *cực kỳ* cẩn trọng với những chuyện này, đó là lý do bạn sẽ thấy xúc xắc ở sòng bạc khác xa mấy viên d6 màu trắng chấm đen bạn có ở nhà. Chỉ một viên xúc xắc hơi thiếu công bằng thôi cũng có thể khiến sòng bạc mất giấy phép kinh doanh cờ bạc (hoặc mất tiền vào tay những người chơi đủ lão luyện biết cách tung xúc xắc gian lận), thứ vốn mang lại hàng tỷ đô la chỉ riêng từ lợi thế nhà cái (House advantage) trung thực và dài hạn của họ, thế nên họ muốn *hết sức* chắc chắn rằng xúc xắc của mình càng tiệm cận mức ngẫu nhiên hoàn hảo càng tốt.
+
+[132] Xào bài là một chuyện nữa mà các sòng bạc phải dè chừng. Nếu bài được xào bằng tay, bạn có thể gặp vài rắc rối về tính ngẫu nhiên (chưa kể các nhân viên chia bài than phiền bị hội chứng ống cổ tay). Một nhân viên chia bài xào không đủ kỹ để bộ bài thực sự ngẫu nhiên – vì họ cố chia được nhiều ván hơn nên đâm ra lười xào – có thể bị khai thác bởi người chơi biết rằng một số lá bài có xác suất xuất hiện nối tiếp nhau cao hơn mức trung bình. Và đó là còn chưa kể những nhân viên chia bài thông đồng với người chơi để cố tình làm vậy.
+
+[133] Phần lớn các sòng bạc đã chuyển sang máy xào bài tự động để xử lý những vấn đề này, nhưng bản thân chúng lại có rắc rối riêng; chẳng hạn, cách xào cơ học có khả năng còn kém ngẫu nhiên hơn người xào, nên một tay cờ bạc cẩn trọng có thể dùng camera giấu kín để phân tích chiếc máy và tìm ra những lá bài nào dễ tụ cụm lại với nhau từ một bộ bài mới, từ đó tự tạo lợi thế cho mình. Ngày nay, một số máy xào tự động đời mới nhất không còn xào kiểu lồng mép nữa, mà thực chất là xếp lại bộ bài theo một thuật toán ngẫu nhiên trên máy tính, nhưng như ta sẽ thấy ngay sau đây, ngay cả những thuật toán đó cũng có thể có vấn đề, và những vấn đề đó có thể khiến sòng bạc mất rất nhiều tiền nếu không cẩn thận.
+
+[134] Ý chính ở đây là, ngay cả những sự kiện trong các game vật lý mà ta vẫn nghĩ là “ngẫu nhiên” cũng không phải lúc nào cũng ngẫu nhiên như ta tưởng. Tất nhiên, không hẳn chúng ta có thể *làm* được gì nhiều cho chuyện này, ít nhất là nếu không chịu chi bộn tiền để mua các phụ kiện game chất lượng siêu cao. Bỏ ra một đống tiền mua xúc xắc gia công chính xác bằng máy thì hơi quá đà đối với hầu hết chúng ta – những người chỉ muốn chơi một ván *Catan* giải trí, thế nên với tư cách game thủ, ta đành chấp nhận rằng game của mình không phải lúc nào cũng hoàn toàn ngẫu nhiên và công bằng… nhưng chúng *đủ gần với mức đó*, chúng tác động lên mọi người chơi như nhau, nên ta bỏ qua.
+
+[135] **Số giả ngẫu nhiên**
+
+[136] Máy tính cũng gặp những vấn đề tương tự, bởi như tôi đã nhắc ở phần mở đầu, bên trong máy tính không hề có bất kỳ sự ngẫu nhiên nào. Tất cả chỉ là những số 1 và số 0, điện áp cao và thấp chạy qua dây dẫn hoặc được lưu trữ dưới dạng điện từ trong bộ nhớ hay trên đĩa đâu đó, hoàn toàn mang tính tất định (deterministic). Và trừ khi bạn sẵn sàng sắm một loại phần cứng đặc biệt nào đó để đo một hiện tượng vật lý biến thiên, kiểu như máy đếm Geiger theo dõi hướng phóng xạ phát ra hay thứ gì tương tự — điều mà hầu hết chúng ta đều không làm — thì máy tính của bạn gần như bị kẹt với bài toán là phải dùng một cỗ máy tất định để chơi một trò chơi may rủi phi tất định.
+
+[137] Chúng ta làm điều này nhờ một chút toán học mà tôi sẽ không đi sâu ở đây (bạn có thể tự lên Google tìm các thuật toán số giả ngẫu nhiên nếu quan tâm). Tất cả những gì bạn cần biết là có một số hàm toán học vận hành cực kỳ thất thường, không có quy luật rõ ràng, thế nên bạn chỉ việc lấy một kết quả từ hàm đó và gọi nó là một số ngẫu nhiên.
+
+[138] Làm sao bạn biết nên lấy kết quả *nào* từ hàm đó? Ừ thì, bạn chọn ngẫu nhiên thôi. Đùa đấy; như ta đã nói, bạn không thực sự làm thế được. Thay vào đó, việc bạn làm là phải *bảo cho máy tính biết* cần lấy kết quả nào, rồi nó sẽ bắt đầu từ đó, và lần tiếp theo bạn cần một số ngẫu nhiên, nó sẽ lấy số kế tiếp trong chuỗi, rồi số kế tiếp nữa, cứ thế tiếp diễn. Nhưng vì chúng ta đã chỉ định điểm bắt đầu cho nó, nên thứ này không còn thực sự ngẫu nhiên nữa, dù với một người chơi phổ thông thì trông nó vẫn có vẻ như vậy. Con số bạn bảo máy tính bắt đầu từ đó được gọi là **hạt giống số ngẫu nhiên** (random number seed), và một khi bạn đã cấp cho máy tính một hạt giống, nó cứ thế dùng công thức của mình để lấy lần lượt các số ngẫu nhiên từ đó trở đi. Vậy nên bạn chỉ cần gieo hạt giống một lần thôi. Nhưng… chỗ này quan trọng đây… nếu bạn đưa cho nó cùng một hạt giống, bạn sẽ nhận lại các kết quả giống hệt nhau. Hãy nhớ, nó mang tính tất định mà!
+
+[139] Thông thường chúng ta lách chuyện này bằng cách chọn một hạt giống số ngẫu nhiên mà người chơi khó lòng cố tình tái tạo lại được, chẳng hạn như số mili-giây đã trôi qua kể từ nửa đêm hay thứ gì tương tự. Dù vậy, bạn phải chọn cho khéo. Ví dụ, nếu bạn chọn hạt giống số ngẫu nhiên chỉ là phần lẻ mili-giây của đồng hồ hệ thống (từ 0 đến 999), thì thực chất game của bạn chỉ có 1000 cách “xào bài” thôi, đủ ít để sau nhiều lần chơi lặp lại, người chơi có thể bắt gặp hai ván game giống nhau một cách đáng ngờ. Nếu game của bạn hướng tới lối chơi thi đấu cạnh tranh, một người chơi đủ quyết tâm có thể nghiên cứu game đến mức đoán trước được những số ngẫu nhiên nào sẽ xuất hiện và vào lúc nào, rồi tận dụng điều đó để giành lợi thế bất công. Vì thế ta phải hết sức cẩn thận khi xây dựng các hệ thống này.
+
+[140] **Tính giả ngẫu nhiên trong game trực tuyến: Giữ các máy khách đồng bộ**
+
+[141] Bạn phải đặc biệt cẩn trọng với số ngẫu nhiên trong game trực tuyến, nếu máy của từng người chơi tự sinh ra số ngẫu nhiên của riêng mình. Tôi đã từng làm game ở *hai* công ty thiết kế kiến trúc theo kiểu đó, dù tốt hay xấu. Chuyện có thể xảy ra là thế này: tất nhiên bạn sẽ để một người chơi (hoặc máy chủ) tạo ra một hạt giống số ngẫu nhiên, và hạt giống đó sẽ được dùng chung cho cả hai người chơi trong một trận đối đầu. Sau đó, mỗi khi một trong hai người chơi cần một số ngẫu nhiên, *cả hai máy* đều phải sinh ra con số đó để hạt giống số ngẫu nhiên của họ luôn đồng bộ với nhau. Đôi khi do lỗi phần mềm (bug), một người chơi có thể sinh ra một số ngẫu nhiên mà quên báo cho đối thủ, và thế là bộ sinh số ngẫu nhiên của hai bên bị lệch pha. Trận đấu vẫn tiếp diễn thêm vài lượt cho đến khi đột nhiên, một người chơi thực hiện một hành động cần yếu tố ngẫu nhiên, máy của họ tung ra thành công, máy đối thủ (với một số ngẫu nhiên khác) lại tung ra thất bại, hai máy khách đối chiếu mã kiểm tra (checksum) và báo lỗi vì lúc này trạng thái game của hai bên đã khác nhau, rồi cả hai người chơi đều đinh ninh rằng tên kia đang cố gian lận. Ối. (Một cách tốt hơn cho game PC là đặt toàn bộ logic game trên máy chủ và dùng các máy khách mỏng — thin client; còn với các game kết nối mạng trên máy chơi game cầm tay hoặc điện thoại vốn không có máy chủ mà kết nối trực tiếp, hãy chỉ định thiết bị của một người chơi đứng ra xử lý toàn bộ những việc này rồi phát trạng thái game sang cho những người chơi còn lại.)
+
+[142] **Tính giả ngẫu nhiên trong game chơi đơn: Lưu và tải game**
+
+[143] Bạn cũng phải cẩn trọng với các số giả ngẫu nhiên trong game chơi đơn, bởi chúng tiềm ẩn khả năng bị lợi dụng kẽ hở (exploit). Đây là một bài toán phần lớn vẫn chưa có lời giải trong thiết kế game. Bạn khó mà thắng trọn vẹn ở đây, nhưng ít ra bạn có thể chọn lấy “liều thuốc độc” dễ nuốt nhất cho mình.
+
+[144] *Lưu mọi lúc*

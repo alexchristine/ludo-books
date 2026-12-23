@@ -1,0 +1,8 @@
+.payoff,.matrix{break-inside:avoid;page-break-inside:avoid;margin:1em 0}
+.payoff table,.matrix table{width:auto;margin:0 auto}
+.payoff th,.payoff td,.matrix td{text-align:center;padding:.35em .8em}
+.payoff td:first-child{font-weight:600;background:#eef0f3}
+.eqs table{width:auto;margin:0 auto}
+.matrix td,.eqs td{border:0}
+.matrix table{border-left:2px solid #1b2433;border-right:2px solid #1b2433}
+h3{break-after:avoid;page-break-after:avoid}
